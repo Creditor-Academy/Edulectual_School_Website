@@ -6,6 +6,7 @@ import Navigation from './components/Navigation';
 import Home from './pages/Home';
 import ErrorBoundary from './components/ErrorBoundary';
 import BlogComingSoon from './pages/BeingAthenaAI/BlogCommingSoon';
+import './App.css';
 
 // Lazy-loaded components
 const Footer = lazy(() => import('./components/Footer'));

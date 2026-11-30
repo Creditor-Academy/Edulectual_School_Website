@@ -51,6 +51,7 @@ const Navigation = memo(() => {
     return () => window.removeEventListener("keydown", handleEscape);
   }, []);
 
+  // Navigation menu data
   const menuItems = [
     {
       title: "Programmes",
@@ -132,16 +133,19 @@ const Navigation = memo(() => {
     },
   ];
 
+  // Simple navigation links
   const simpleLinks = [
     { label: "Home", href: "/" },
     { label: "Fees", href: "/fees" },
     { label: "Contact", href: "/contact" },
   ];
 
+  // Toggle dropdown
   const toggleDropdown = (title) => {
     setActiveDropdown((prev) => (prev === title ? null : title));
   };
 
+  // Close menus
   const closeMenus = () => {
     setIsOpen(false);
     setActiveDropdown(null);
@@ -149,7 +153,8 @@ const Navigation = memo(() => {
 
   return (
     <>
-      {/* ANNOUNCEMENT BAR */}
+      {/* ================= ANNOUNCEMENT BAR ================= */}
+
       <div className="ek-announce">
         <div className="ek-announce-inner">
           <p>
@@ -164,25 +169,31 @@ const Navigation = memo(() => {
         </div>
       </div>
 
-      {/* MAIN NAVIGATION */}
+      {/* ================= MAIN NAVIGATION ================= */}
+
       <nav className={`ek-navbar ${scrolled ? "is-scrolled" : ""}`}>
         <div className="ek-navbar-container">
 
-          {/* LOGO */}
-          <Link to="/" className="ek-logo" aria-label="Edulectual K12 Home">
-            <span className="ek-logo-icon">
-              <span>K</span>
-            </span>
+          {/* LOGO - UPDATED TO MATCH CODE 1 */}
 
-            <span className="ek-logo-text">
-              <strong>
-                k12<span>online</span>school
-              </strong>
-              <small>ONLINE SCHOOL</small>
-            </span>
+          <Link to="/" className="flex items-center gap-2.5 shrink-0" aria-label="Edulectual K12 Home">
+            <div className="w-9 h-9 rounded-xl border-[3px] border-blue-600 flex items-center justify-center text-blue-700 font-extrabold text-lg bg-yellow-50">
+              E
+            </div>
+
+            <div className="leading-tight">
+              <div className="text-[15px] font-extrabold tracking-tight text-[#172554]">
+                Edulectual K12
+              </div>
+
+              <div className="text-[8px] tracking-[0.18em] font-extrabold text-teal-600">
+                ONLINE SCHOOL
+              </div>
+            </div>
           </Link>
 
-          {/* DESKTOP MENU */}
+          {/* ================= DESKTOP MENU ================= */}
+
           <div className="ek-desktop-menu">
             <Link
               to="/"
@@ -210,6 +221,7 @@ const Navigation = memo(() => {
                   aria-expanded={activeDropdown === menu.title}
                 >
                   <span>{menu.title}</span>
+
                   <ChevronDown
                     size={14}
                     className={`ek-chevron ${
@@ -236,7 +248,8 @@ const Navigation = memo(() => {
             ))}
           </div>
 
-          {/* CTA BUTTONS */}
+          {/* ================= CTA BUTTONS ================= */}
+
           <div className="ek-nav-cta">
             <Link to="/contact" className="ek-btn ek-btn-outline">
               Book a free 2-week trial
@@ -247,7 +260,8 @@ const Navigation = memo(() => {
             </Link>
           </div>
 
-          {/* MOBILE TOGGLE */}
+          {/* ================= MOBILE TOGGLE ================= */}
+
           <button
             type="button"
             className="ek-mobile-toggle"
@@ -262,12 +276,14 @@ const Navigation = memo(() => {
           </button>
         </div>
 
-        {/* MOBILE MENU */}
+        {/* ================= MOBILE MENU ================= */}
+
         {isOpen && (
           <div className="ek-mobile-menu">
             <div className="ek-mobile-menu-inner">
 
               {/* QUICK LINKS */}
+
               <div className="ek-mobile-quicklinks">
                 {simpleLinks.map((link) => (
                   <Link
@@ -281,6 +297,7 @@ const Navigation = memo(() => {
               </div>
 
               {/* MOBILE DROPDOWNS */}
+
               {menuItems.map((menu) => (
                 <div className="ek-mobile-dropdown" key={menu.title}>
                   <button
@@ -316,6 +333,7 @@ const Navigation = memo(() => {
               ))}
 
               {/* MOBILE CTA */}
+
               <div className="ek-mobile-cta">
                 <Link
                   to="/contact"

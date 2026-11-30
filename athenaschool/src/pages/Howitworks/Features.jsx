@@ -1,985 +1,848 @@
-export default function Features() {
-  return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
-      {/* Hero Section */}
-      <div className="bg-gradient-to-r from-blue-100 to-blue-200 text-gray-800 py-20">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold mb-6">
-              Online School Features
-            </h1>
-            <p className="text-xl mb-8">
-              What's Included at Edulectual K12
-            </p>
-            <div className="flex flex-wrap gap-4 justify-center">
-              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
-                Book a free 2-week trial
-              </button>
-              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors">
-                Apply for 2027-28
-              </button>
-            </div>
-          </div>
-        </div>
+import React from "react";
+import { Link } from "react-router-dom";
+import {
+  BookOpen,
+  Users,
+  Clock,
+  Star,
+  Tag,
+  Monitor,
+  Laptop,
+  Tablet,
+  Headphones,
+  GraduationCap,
+  Heart,
+  Globe,
+  Lightbulb,
+  ShieldCheck,
+  MessageCircle,
+  ClipboardCheck,
+  FileText,
+  Video,
+  Languages,
+  Palette,
+  Bot,
+  Wifi,
+  ArrowRight,
+  CheckCircle2,
+  Sparkles,
+  UserRound,
+  Trophy,
+  CalendarCheck,
+} from "lucide-react";
+
+const Features = () => {
+  const learnersFeatures = [
+    {
+      icon: Globe,
+      title: "Live Classes",
+      description:
+        "Teacher-led lessons on a fixed timetable for your region, with discussion, questions and group work.",
+      color: "bg-pink-100 text-pink-600",
+    },
+    {
+      icon: Video,
+      title: "Assignments and Projects",
+      description:
+        "Practice tasks after lessons, longer projects each term, and written feedback from teachers on the platform.",
+      color: "bg-sky-100 text-sky-600",
+    },
+    {
+      icon: Clock,
+      title: "Assessments",
+      description:
+        "Quizzes, end-of-unit checks and term assessments, plus mock exams and exam preparation in Grades 9–12.",
+      color: "bg-amber-100 text-amber-600",
+    },
+    {
+      icon: Star,
+      title: "Group Work and Clubs",
+      description:
+        "Breakout rooms, presentations, a learner council and a student podcast give children opportunities to work and speak together.",
+      color: "bg-purple-100 text-purple-600",
+    },
+    {
+      icon: Tag,
+      title: "Learning Materials",
+      description:
+        "Digital resources on the platform for every lesson to support classroom learning and independent practice.",
+      color: "bg-emerald-100 text-emerald-600",
+    },
+    {
+      icon: Trophy,
+      title: "Student Activities",
+      description:
+        "Opportunities to collaborate, explore interests, develop leadership and participate in a wider learning community.",
+      color: "bg-orange-100 text-orange-600",
+    },
+  ];
+
+  const parentFeatures = [
+    "A parent view of timetable, attendance, assignments and grades.",
+    "Regular progress reports [PLACEHOLDER: frequency].",
+    "Online parent–teacher meetings.",
+    "Onboarding and routine guidance for learning at home.",
+  ];
+
+  const supportFeatures = [
+    "Learner support for technical issues.",
+    "An inclusion team for children with additional needs.",
+    "University and career guidance in the senior years.",
+  ];
+
+  const enrichmentFeatures = [
+    {
+      icon: Languages,
+      title: "Languages",
+      description:
+        "Explore additional languages and develop communication skills.",
+    },
+    {
+      icon: Lightbulb,
+      title: "Computational Thinking",
+      description:
+        "Develop logical reasoning, problem-solving and digital thinking.",
+    },
+    {
+      icon: Palette,
+      title: "Music and Arts",
+      description:
+        "Explore creativity through artistic expression, music and activities.",
+    },
+    {
+      icon: Bot,
+      title: "Learning Garage",
+      description:
+        "Making, robotics and hands-on workshops for creative exploration.",
+    },
+  ];
+
+  const platformFeatures = [
+    {
+      icon: Video,
+      title: "The Virtual Classroom",
+      description:
+        "Live lessons run in a virtual classroom with video, audio, a shared whiteboard, screen sharing, polls and breakout rooms. Teachers can bring students into small groups, check answers in real time and give individual help.",
+    },
+    {
+      icon: FileText,
+      title: "Assignments and Feedback",
+      description:
+        "Teachers post tasks after lessons. Students upload their work, and teachers mark it and return feedback, so everything stays in one timeline that parents can see too.",
+    },
+    {
+      icon: ClipboardCheck,
+      title: "Progress Tracking",
+      description:
+        "Attendance, assignment completion and assessment results are recorded. Teachers use this to spot children who need help early, and parents see the same picture in their dashboard.",
+    },
+  ];
+
+  const safetyFeatures = [
+    {
+      icon: ShieldCheck,
+      title: "Learner Login and Access",
+      description:
+        "Each learner has a unique login. Classes are only open to enrolled students and staff.",
+    },
+    {
+      icon: Users,
+      title: "Classroom Controls",
+      description:
+        "Teachers control who can speak, share screens and chat in lessons.",
+    },
+    {
+      icon: Heart,
+      title: "Safety and Privacy",
+      description:
+        "Personal data is handled according to our privacy policy [PLACEHOLDER: link] and applicable law.",
+    },
+    {
+      icon: Laptop,
+      title: "Everyday Device Compatibility",
+      description:
+        "The platform runs in a modern web browser on a laptop, desktop or tablet. There is nothing complicated to install. [PLACEHOLDER: confirm app availability.]",
+    },
+    {
+      icon: Bot,
+      title: "AI Tools, Used Carefully",
+      description:
+        "Where we use AI, for example to suggest practice questions or flag when a learner may need support, teachers stay in charge and decide what reaches children. [PLACEHOLDER: confirm the AI features in use.]",
+    },
+    {
+      icon: MessageCircle,
+      title: "Help When You Need It",
+      description:
+        "If something goes wrong, learner support can help by message, email or call during support hours, and common fixes are listed on our help page.",
+    },
+  ];
+
+  const setupFeatures = [
+    {
+      icon: Monitor,
+      title: "Study Table",
+      description: "A dedicated and organised learning space.",
+    },
+    {
+      icon: UserRound,
+      title: "Comfortable Chair",
+      description: "Comfortable seating for focused learning.",
+    },
+    {
+      icon: Laptop,
+      title: "Laptop or Desktop",
+      description: "Recommended primary learning device.",
+    },
+    {
+      icon: Tablet,
+      title: "Tablet",
+      description: "An alternative device for younger learners.",
+    },
+  ];
+
+  const excludedFeatures = [
+    {
+      icon: GraduationCap,
+      title: "Exam Entry Fees",
+      description:
+        "Pearson Edexcel exam entry fees are paid directly to the exam centre and are not included in tuition. [PLACEHOLDER: confirm NIOS exam fees and any other extras.]",
+    },
+    {
+      icon: Star,
+      title: "Optional Enrichment",
+      description:
+        "Optional enrichment activities such as Learning Garage workshops or partner music classes may involve additional costs.",
+    },
+    {
+      icon: Laptop,
+      title: "Home Equipment",
+      description:
+        "The device, internet connection and learning setup at home are provided by the family.",
+    },
+  ];
+
+  const Card = ({ icon: Icon, title, description, color = "bg-blue-100 text-blue-600" }) => (
+    <div className="group h-full rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+      <div
+        className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${color}`}
+      >
+        <Icon size={27} />
       </div>
-
-      {/* Breadcrumb */}
-      <div className="bg-white border-b">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center gap-2 text-sm text-gray-600">
-            <span>Home</span>
-            <span>›</span>
-            <span className="text-blue-600 font-medium">Features</span>
-          </div>
-        </div>
-      </div>
-
-      {/* Main Content */}
-      <div className="container mx-auto px-4 py-16">
-        <div className="max-w-6xl mx-auto">
-          {/* Introduction */}
-          <div className="text-center mb-16">
-            <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto">
-              When you enrol with Edulectual K12 Online School, your child gets
-              a complete school experience delivered online. This page lists
-              what is included so you can compare like with like.
-            </p>
-          </div>
-
-          {/* Requirements Section */}
-          <div className="bg-blue-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-blue-900 mb-6">
-              Recommended Setup at Home
-            </h2>
-            <p className="text-gray-700 mb-6">
-              To get the most out of online learning, students should have a
-              dedicated study space, a comfortable chair, a laptop or desktop
-              computer, and a headset with a microphone. A tablet may be
-              suitable for younger learners. Check our full requirements page
-              for more details.
-            </p>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
-                <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Study Table</h3>
-                <p className="text-gray-600 text-sm">
-                  A dedicated and organised learning space
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
-                <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Comfortable Chair</h3>
-                <p className="text-gray-600 text-sm">
-                  Comfortable seating for focused learning
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
-                <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Laptop/Desktop</h3>
-                <p className="text-gray-600 text-sm">
-                  Recommended primary learning device
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm">
-                <div className="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Tablet</h3>
-                <p className="text-gray-600 text-sm">
-                  An alternative device for younger learners
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Program Elements */}
-          <div className="bg-green-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-green-900 mb-8">
-              Features for Learners
-            </h2>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">Live Classes</h3>
-                <p className="text-gray-600">
-                  Teacher-led lessons on a fixed timetable for your region,
-                  with discussion, questions and group work.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">
-                  Assignments and Projects
-                </h3>
-                <p className="text-gray-600">
-                  Practice tasks after lessons, longer projects each term,
-                  and written feedback from teachers on the platform.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">Assessments</h3>
-                <p className="text-gray-600">
-                  Quizzes, end-of-unit checks and term assessments, plus mock
-                  exams and exam preparation in Grades 9–12.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Learning Activities */}
-          <div className="bg-purple-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-purple-900 mb-8">
-              Group Work, Clubs and Learning
-            </h2>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-purple-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Group Activities</h3>
-                <p className="text-gray-600 text-sm">
-                  Breakout rooms, collaborative discussions and presentations
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-purple-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Learner Council</h3>
-                <p className="text-gray-600 text-sm">
-                  Student participation, leadership and shared ideas
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-purple-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Student Podcast</h3>
-                <p className="text-gray-600 text-sm">
-                  Opportunities to communicate, share ideas and express creativity
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 text-center shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                  <svg
-                    className="w-8 h-8 text-purple-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">Online Clubs</h3>
-                <p className="text-gray-600 text-sm">
-                  Shared interests, activities and social learning opportunities
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* #Beingk12onlineschool Section */}
-          <div className="bg-gray-100 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-gray-900 mb-8">
-              Learning Materials and Enrichment
-            </h2>
-
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600 mx-auto"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  Digital Learning Materials
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  Resources for every lesson
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Digital resources are available on the learning platform to
-                  support classroom learning and independent practice.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600 mx-auto"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  Optional Enrichment
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  Explore interests beyond academics
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Languages, computational thinking, music, arts and additional
-                  enrichment activities help learners explore their interests.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600 mx-auto"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  Learning Garage
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  Hands-on workshops and making
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Learning Garage workshops, including making and robotics,
-                  offer opportunities for practical exploration and creativity.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Additional Features */}
-          <div className="bg-yellow-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-yellow-900 mb-6">
-              Support, Technology and Parent Features
-            </h2>
-
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Parent Dashboard
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      View timetables, attendance, assignments and grades
-                      through the parent view.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Progress Reports
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Regular progress reporting to help parents understand
-                      their child's learning and development.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Parent–Teacher Meetings
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Online meetings to discuss learning progress, strengths
-                      and areas for development.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Learner Support
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Assistance with technical issues and platform-related
-                      challenges.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Inclusion Support
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      An inclusion team to support children with additional
-                      learning needs.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      University and Career Guidance
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Guidance and support for learners navigating university
-                      and career choices in the senior years.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Platform and Safety Section */}
-          <div className="bg-blue-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-blue-900 mb-8">
-              Our Online School Learning Platform and How We Keep It Safe
-            </h2>
-
-            <p className="text-gray-700 mb-8">
-              Every Edulectual K12 class, assignment and report lives on one
-              learning platform. Our online learning environment brings
-              learners, teachers and parents together, helping everyone access
-              the information and tools they need in one place.
-            </p>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  The Virtual Classroom
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  Interactive online lessons
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Live lessons use video, audio, shared whiteboards, screen
-                  sharing, polls and breakout rooms to support interactive
-                  teaching and collaboration.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  Assignments and Feedback
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  Learning beyond the classroom
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Teachers post tasks, students upload their work and teachers
-                  provide feedback, keeping learning activity organised on the
-                  platform.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-blue-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-lg font-semibold mb-2">
-                  Progress Tracking
-                </h3>
-                <p className="text-gray-600 text-sm mb-2">
-                  A clearer picture of learning
-                </p>
-                <p className="text-gray-500 text-sm">
-                  Attendance, assignment completion and assessment results
-                  help teachers identify learners who may need additional
-                  support.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Additional Platform Features */}
-          <div className="bg-yellow-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-yellow-900 mb-6">
-              Safety, Accessibility and AI
-            </h2>
-
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Learner Login and Access
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Each learner has an individual login, with classes
-                      designed for enrolled students and staff.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Classroom Controls
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Teachers manage speaking, screen sharing and chat
-                      permissions during lessons.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Safety and Privacy
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Personal data is handled according to our privacy
-                      policy and applicable law.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Everyday Device Compatibility
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      The learning platform is designed to work through a
-                      modern browser on a laptop, desktop or tablet.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      AI Tools Used Carefully
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Where AI tools are used to support learning, teachers
-                      remain responsible for decisions and what reaches
-                      learners.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="bg-yellow-100 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
-                    <svg
-                      className="w-4 h-4 text-yellow-600"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M5 13l4 4L19 7"
-                      ></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-gray-800">
-                      Help When You Need It
-                    </h3>
-                    <p className="text-gray-600 text-sm">
-                      Learner support can help with platform-related issues,
-                      and common fixes can be accessed through the help
-                      resources.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* What is Not Included */}
-          <div className="bg-green-50 rounded-xl p-8 mb-16">
-            <h2 className="text-3xl font-bold text-green-900 mb-8">
-              What Is Not Included
-            </h2>
-
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">
-                  Exam Entry Fees
-                </h3>
-                <p className="text-gray-600">
-                  Pearson Edexcel exam entry fees are paid directly to the
-                  exam centre and are not included in tuition.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">
-                  Optional Enrichment
-                </h3>
-                <p className="text-gray-600">
-                  Optional enrichment activities, including certain workshops
-                  and partner music classes, may involve additional costs.
-                </p>
-              </div>
-
-              <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
-                <div className="bg-green-100 rounded-lg p-4 mb-4">
-                  <svg
-                    className="w-12 h-12 text-green-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                    ></path>
-                  </svg>
-                </div>
-                <h3 className="text-xl font-semibold mb-3">
-                  Home Equipment
-                </h3>
-                <p className="text-gray-600">
-                  Devices, internet connection and the learning setup at home
-                  are provided by the family.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* CTA Section */}
-          <div className="bg-gradient-to-r from-blue-100 to-blue-200 text-gray-800 rounded-xl p-12 text-center">
-            <h2 className="text-3xl font-bold mb-4">
-              Admissions for 2027-28 are open
-            </h2>
-            <p className="text-lg mb-8">
-              Try a free 2-week trial class with our teachers, then apply
-              when you are ready. The ₹999 registration fee is waived during
-              our launch.
-            </p>
-            <div className="flex flex-wrap gap-4 justify-center">
-              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
-                Book a free 2-week trial
-              </button>
-              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors">
-                Apply for 2027-28
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
+      <p className="leading-relaxed text-slate-600">{description}</p>
     </div>
   );
-}
+
+  const TickItem = ({ children }) => (
+    <li className="flex items-start gap-3 rounded-xl bg-white/80 p-4 shadow-sm">
+      <CheckCircle2
+        className="mt-0.5 shrink-0 text-emerald-500"
+        size={21}
+      />
+      <span className="leading-relaxed text-slate-700">{children}</span>
+    </li>
+  );
+
+  return (
+    <div className="min-h-screen overflow-hidden bg-white font-sans text-slate-800">
+
+      {/* Announcement */}
+      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
+        Admissions for 2027-28 are open. Founding families save 25% when they
+        enrol by 31 March 2027.
+        <Link
+          to="/fees"
+          className="ml-2 inline-block font-bold text-yellow-300 underline underline-offset-4"
+        >
+          See fees and offers →
+        </Link>
+      </div>
+
+      {/* Hero Section */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-20 md:py-28">
+        <div className="absolute -left-32 top-10 h-72 w-72 rounded-full bg-pink-200/40 blur-3xl" />
+        <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-yellow-200/40 blur-3xl" />
+
+        <div className="relative mx-auto max-w-7xl px-5">
+          <div className="mb-8 flex flex-wrap items-center gap-2 text-sm text-slate-600">
+            <Link to="/" className="hover:text-blue-700">
+              Home
+            </Link>
+            <span>›</span>
+            <span>Online Learning</span>
+            <span>›</span>
+            <span className="font-semibold text-blue-700">
+              Features and Technology
+            </span>
+          </div>
+
+          <div className="grid items-center gap-14 lg:grid-cols-2">
+            <div>
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/80 px-5 py-2 text-sm font-bold text-blue-700 shadow-sm">
+                <Sparkles size={17} />
+                Features and Technology
+              </div>
+
+              <h1 className="mb-6 text-4xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-6xl">
+                Online School Features:
+                <span className="mt-2 block text-blue-600">
+                  What's Included at Edulectual K12
+                </span>
+              </h1>
+
+              <p className="max-w-xl text-lg leading-relaxed text-slate-700 md:text-xl">
+                When you enrol with Edulectual K12 Online School, your child
+                gets a complete school experience delivered online. This page
+                lists what is included so you can compare like with like.
+              </p>
+
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link
+                  to="/apply-now#free-trial"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700"
+                >
+                  Book a free 2-week trial
+                  <ArrowRight size={18} />
+                </Link>
+
+                <Link
+                  to="/apply-now#apply"
+                  className="rounded-xl border-2 border-blue-600 px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-600 hover:text-white"
+                >
+                  Apply for 2027-28
+                </Link>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                {["Nursery to Grade 12", "Live Online Classes", "Global Learning"].map(
+                  (item) => (
+                    <span
+                      key={item}
+                      className="rounded-full bg-white/70 px-4 py-2 text-sm font-semibold text-blue-900 shadow-sm"
+                    >
+                      ✓ {item}
+                    </span>
+                  )
+                )}
+              </div>
+            </div>
+
+            <div className="relative mx-auto w-full max-w-lg">
+              <div className="absolute -inset-5 rounded-[3rem] bg-gradient-to-tr from-pink-200 via-yellow-100 to-blue-300 opacity-70 blur-xl" />
+
+              <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
+                <img
+                  src="/images/tablet-girl.jpg"
+                  alt="Girl learning on a tablet at home"
+                  className="h-[450px] w-full object-cover"
+                />
+              </div>
+
+              <div className="absolute -left-5 top-10 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl md:-left-10">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-pink-100">
+                  <Video className="text-pink-600" />
+                </div>
+                <div>
+                  <p className="font-bold text-slate-800">Live online classes</p>
+                  <p className="text-sm text-slate-500">Nursery to Grade 12</p>
+                </div>
+              </div>
+
+              <div className="absolute -bottom-5 -right-3 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl md:-right-8">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-yellow-100">
+                  <Star className="text-amber-500" />
+                </div>
+                <div>
+                  <p className="font-bold text-slate-800">Admissions open</p>
+                  <p className="text-sm text-slate-500">2027-28</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Learner Features */}
+      <section className="bg-gradient-to-b from-sky-50 to-white py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-700">
+              The student experience
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Everything learners need to thrive
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+              A complete learning experience combining live teaching, feedback,
+              assessments, collaboration and digital learning resources.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {learnersFeatures.map((feature) => (
+              <Card
+                key={feature.title}
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+                color={feature.color}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Parent Features */}
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-purple-100 px-4 py-2 text-sm font-bold text-purple-700">
+              Parent partnership
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Features for parents
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+              Stay informed, involved and connected to your child's learning
+              journey.
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {parentFeatures.map((feature, index) => (
+              <TickItem key={index}>{feature}</TickItem>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Support */}
+      <section className="bg-gradient-to-br from-orange-50 to-pink-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-bold text-orange-700">
+              We're here to help
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Support throughout the journey
+            </h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {supportFeatures.map((feature, index) => (
+              <div
+                key={index}
+                className="flex items-start gap-4 rounded-2xl bg-white p-6 shadow-sm transition hover:shadow-lg"
+              >
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-100">
+                  {index === 0 ? (
+                    <Monitor className="text-orange-600" />
+                  ) : index === 1 ? (
+                    <Heart className="text-orange-600" />
+                  ) : (
+                    <GraduationCap className="text-orange-600" />
+                  )}
+                </div>
+                <p className="font-semibold leading-relaxed text-slate-700">
+                  {feature}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Enrichment */}
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-green-100 px-4 py-2 text-sm font-bold text-green-700">
+              Beyond academics
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Optional enrichment
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+              Opportunities for learners to explore new interests, develop
+              creativity and discover their strengths.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {enrichmentFeatures.map((feature) => (
+              <Card
+                key={feature.title}
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+                color="bg-green-100 text-green-600"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Home Setup */}
+      <section className="bg-gradient-to-br from-emerald-50 to-teal-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <span className="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-2 text-sm font-bold text-emerald-700">
+                Learning from home
+              </span>
+
+              <h2 className="mb-6 text-3xl font-extrabold text-emerald-950 md:text-4xl">
+                Recommended setup at home
+              </h2>
+
+              <p className="mb-6 text-lg leading-relaxed text-slate-700">
+                A study table and a comfortable chair, a laptop or desktop (a
+                tablet for the youngest), and a headset with a microphone.
+                Prepare a comfortable space where learners can attend classes
+                and focus on their work.
+              </p>
+
+              <Link
+                to="/essential-requirements"
+                className="inline-flex items-center gap-2 font-bold text-emerald-700 hover:text-emerald-900"
+              >
+                See the full requirements page
+                <ArrowRight size={18} />
+              </Link>
+            </div>
+
+            <div className="grid gap-5 sm:grid-cols-2">
+              {setupFeatures.map((feature) => (
+                <Card
+                  key={feature.title}
+                  icon={feature.icon}
+                  title={feature.title}
+                  description={feature.description}
+                  color="bg-emerald-100 text-emerald-600"
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Learning Platform */}
+      <section className="bg-gradient-to-br from-blue-50 to-indigo-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-700">
+                Connected learning
+              </span>
+
+              <h2 className="mb-6 text-3xl font-extrabold text-blue-950 md:text-4xl">
+                Our Online School Learning Platform
+              </h2>
+
+              <p className="mb-6 text-lg leading-relaxed text-slate-700">
+                Every Edulectual K12 class, assignment and report lives on one
+                learning platform. We built it with Athena LMS, a
+                learning-technology company [PLACEHOLDER: Farah to confirm
+                this wording], so that children, teachers and parents each
+                see what they need in one place.
+              </p>
+            </div>
+
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-3xl bg-blue-200/50 blur-xl" />
+              <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
+                <img
+                  src="/images/boy-tablet.jpg"
+                  alt="Boy learning on a laptop and tablet"
+                  loading="lazy"
+                  className="h-[350px] w-full rounded-2xl object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-16 grid gap-6 md:grid-cols-3">
+            {platformFeatures.map((feature) => (
+              <Card
+                key={feature.title}
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+                color="bg-blue-100 text-blue-600"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Virtual Classroom */}
+      <section className="bg-gradient-to-br from-purple-50 to-pink-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-3xl bg-purple-200/50 blur-xl" />
+              <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
+                <img
+                  src="/images/early-letters.jpg"
+                  alt="Young child holding a letter card in an online class"
+                  loading="lazy"
+                  className="h-[350px] w-full rounded-2xl object-cover"
+                />
+              </div>
+            </div>
+
+            <div>
+              <span className="mb-3 inline-block rounded-full bg-purple-100 px-4 py-2 text-sm font-bold text-purple-700">
+                Interactive lessons
+              </span>
+
+              <h2 className="mb-6 text-3xl font-extrabold text-blue-950 md:text-4xl">
+                The virtual classroom
+              </h2>
+
+              <p className="text-lg leading-relaxed text-slate-700">
+                Live lessons run in a virtual classroom with video, audio, a
+                shared whiteboard, screen sharing, polls and breakout rooms.
+                Teachers can bring students into small groups, check answers
+                in real time and give individual help.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Learning Materials */}
+      <section className="bg-gradient-to-br from-yellow-50 to-orange-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-yellow-100 px-4 py-2 text-sm font-bold text-yellow-700">
+              Learning resources
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Learning materials and progress
+            </h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2">
+            <Card
+              icon={BookOpen}
+              title="Assignments and Feedback"
+              description="Teachers post tasks after lessons. Students upload their work, and teachers mark it and return feedback, so everything stays in one timeline that parents can see too."
+              color="bg-yellow-100 text-yellow-600"
+            />
+
+            <Card
+              icon={ClipboardCheck}
+              title="Progress Tracking"
+              description="Attendance, assignment completion and assessment results are recorded automatically. Teachers use this to spot children who need help early, and parents see the same picture in their dashboard."
+              color="bg-orange-100 text-orange-600"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Safety */}
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-indigo-100 px-4 py-2 text-sm font-bold text-indigo-700">
+              Responsible learning
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              Safety and privacy
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+              A structured learning environment with managed access, teacher
+              controls and a focus on responsible technology use.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {safetyFeatures.map((feature) => (
+              <Card
+                key={feature.title}
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+                color="bg-indigo-100 text-indigo-600"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What is not included */}
+      <section className="bg-gradient-to-br from-rose-50 to-orange-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="mb-12 text-center">
+            <span className="mb-3 inline-block rounded-full bg-rose-100 px-4 py-2 text-sm font-bold text-rose-700">
+              Transparent fees
+            </span>
+            <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
+              What is not included
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+              To avoid surprises, here is what sits outside tuition.
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {excludedFeatures.map((feature) => (
+              <Card
+                key={feature.title}
+                icon={feature.icon}
+                title={feature.title}
+                description={feature.description}
+                color="bg-rose-100 text-rose-600"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Trial */}
+      <section className="bg-gradient-to-br from-green-50 to-emerald-50 py-20">
+        <div className="mx-auto max-w-7xl px-5">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <span className="mb-3 inline-block rounded-full bg-green-100 px-4 py-2 text-sm font-bold text-green-700">
+                Experience it first
+              </span>
+
+              <h2 className="mb-6 text-3xl font-extrabold text-blue-950 md:text-4xl">
+                Try it before you decide
+              </h2>
+
+              <p className="text-lg leading-relaxed text-slate-700">
+                Every feature on this page is part of the free 2-week trial
+                or demo class, so your child can experience live lessons,
+                feedback and the platform before you apply.
+              </p>
+
+              <Link
+                to="/apply-now#free-trial"
+                className="mt-8 inline-flex items-center gap-2 rounded-xl bg-green-600 px-7 py-4 font-bold text-white shadow-lg shadow-green-200 transition hover:bg-green-700"
+              >
+                Book a free 2-week trial
+                <ArrowRight size={18} />
+              </Link>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl shadow-xl">
+              <img
+                src="/images/girls-wave.jpg"
+                alt="Two girls waving to their class on a laptop"
+                loading="lazy"
+                className="h-[350px] w-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Explore more */}
+      <section className="bg-orange-50 py-14">
+        <div className="mx-auto max-w-7xl px-5">
+          <h2 className="mb-6 text-2xl font-extrabold text-blue-950">
+            Explore more
+          </h2>
+
+          <div className="flex flex-wrap gap-3">
+            {[
+              { text: "How online school works", link: "/how-it-works" },
+              { text: "Our learning platform", link: "/features" },
+              {
+                text: "Device and internet requirements",
+                link: "/essential-requirements",
+              },
+              { text: "Fees and what tuition covers", link: "/fees" },
+            ].map((chip) => (
+              <Link
+                key={chip.text}
+                to={chip.link}
+                className="rounded-full border border-orange-200 bg-white px-5 py-3 font-semibold text-slate-700 shadow-sm transition hover:border-orange-400 hover:bg-orange-100 hover:text-orange-800"
+              >
+                {chip.text} →
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="px-5 py-20">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-blue-600 via-blue-700 to-blue-950 p-8 text-white shadow-2xl md:p-14">
+          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-yellow-300/20 blur-3xl" />
+          <div className="absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-pink-300/20 blur-3xl" />
+
+          <div className="relative grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold">
+                <CalendarCheck size={17} />
+                Admissions 2027-28
+              </div>
+
+              <h2 className="mb-6 text-3xl font-extrabold md:text-5xl">
+                Admissions for 2027-28 are open!
+              </h2>
+
+              <p className="mb-5 text-lg leading-relaxed text-blue-100">
+                Try a free 2-week trial class with our teachers, then apply
+                when you are ready. The{" "}
+                <span className="font-bold text-yellow-300">₹999</span> /{" "}
+                <span className="font-bold text-yellow-300">USD 12</span>{" "}
+                registration fee is waived during our launch.
+              </p>
+
+              <p className="mb-8 text-lg font-semibold text-white">
+                Annual fees from{" "}
+                <span className="text-yellow-300">₹71,000</span> (India) /{" "}
+                <span className="text-yellow-300">USD 2,200</span>{" "}
+                (international families).
+              </p>
+
+              <Link
+                to="/fees"
+                className="mb-8 inline-block font-bold text-yellow-300 underline underline-offset-4 hover:text-yellow-100"
+              >
+                See full fees →
+              </Link>
+
+              <div className="flex flex-wrap gap-4">
+                <Link
+                  to="/apply-now#free-trial"
+                  className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-bold text-blue-950 transition hover:bg-yellow-300"
+                >
+                  Book a free 2-week trial
+                  <ArrowRight size={18} />
+                </Link>
+
+                <Link
+                  to="/apply-now#apply"
+                  className="rounded-xl border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-950"
+                >
+                  Apply for 2027-28
+                </Link>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-3xl bg-white/10 blur-xl" />
+              <div className="relative overflow-hidden rounded-3xl border-4 border-white/20 shadow-xl">
+                <img
+                  src="/images/girls-wave.jpg"
+                  alt="Two girls waving to their class on a laptop"
+                  loading="lazy"
+                  className="h-[400px] w-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  );
+};
+
+export default Features;
