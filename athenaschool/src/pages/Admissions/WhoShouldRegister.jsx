@@ -1,521 +1,573 @@
-import { useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect } from "react";
+import { Link } from "react-router-dom";
+import {
+  Globe,
+  Trophy,
+  Heart,
+  Star,
+  BookOpen,
+  Laptop,
+  CheckCircle2,
+  Clock,
+  ArrowRight,
+  Lightbulb,
+} from "lucide-react";
 
 function WhoShouldRegister() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const requirements = [
+    "A device, headset and reliable internet connection.",
+    "A quiet place to learn.",
+    "An adult nearby to support younger children.",
+    "Willingness to take part on camera and in discussions.",
+  ];
+
+  const faqs = [
+    {
+      question: "Can my child do online school alongside sports training?",
+      answer:
+        "Yes. Many families choose online school for this reason. Choose the batch that fits around your child's training schedule.",
+    },
+    {
+      question: "Is online school suitable for children with additional needs?",
+      answer:
+        "Often, yes. Our inclusion team can discuss your child's needs before you enrol.",
+    },
+    {
+      question: "Can we switch back to a regular school later?",
+      answer:
+        "Yes. Students earn recognised qualifications and receive reports and transfer documents. [PLACEHOLDER: Confirm transfer certificate process.]",
+    },
+  ];
+
+  const audiences = [
+    {
+      title: "Families Who Move or Live Abroad",
+      subtitle: "Consistent education across countries",
+      description:
+        "If you are posted to Dubai, Doha or Muscat, moving between India and the UK, or living in Canada, the US or Australia, your child can keep the same school, teachers and curriculum through every move.",
+      icon: Globe,
+      color: "bg-sky-100",
+      iconColor: "text-sky-600",
+      sectionColor: "bg-sky-50",
+    },
+    {
+      title: "Young Athletes, Performers and Specialists",
+      subtitle: "Flexible learning for dedicated talents",
+      description:
+        "Children who train seriously in sport, music, dance or chess need a timetable that leaves room for practice and competitions. Online school can make that balance possible.",
+      icon: Trophy,
+      color: "bg-rose-100",
+      iconColor: "text-rose-600",
+      sectionColor: "bg-rose-50",
+    },
+    {
+      title: "Children Who Learn Better at Home",
+      subtitle: "A learning environment that fits the child",
+      description:
+        "Online learning can be helpful for students ready to move ahead, children who find busy classrooms overwhelming, learners recovering from illness or managing health challenges, and children looking for a fresh start after difficult school experiences.",
+      icon: Heart,
+      color: "bg-purple-100",
+      iconColor: "text-purple-600",
+      sectionColor: "bg-purple-50",
+    },
+    {
+      title: "Families Wanting a Strong Curriculum Locally Unavailable",
+      subtitle: "Quality education without relocating",
+      description:
+        "Families in India's tier 2 and tier 3 cities can access a Pearson Edexcel British education or a well-taught Indian curriculum without moving to another city.",
+      icon: Star,
+      color: "bg-amber-100",
+      iconColor: "text-amber-600",
+      sectionColor: "bg-amber-50",
+    },
+    {
+      title: "Homeschooling Families Who Want Structure",
+      subtitle: "Structured learning at home",
+      description:
+        "If you have been homeschooling and want recognised qualifications, live teachers and a proper curriculum, online school gives you that while keeping learning at home.",
+      icon: BookOpen,
+      color: "bg-emerald-100",
+      iconColor: "text-emerald-600",
+      sectionColor: "bg-emerald-50",
+    },
+  ];
+
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white py-50">
-      <div className="container mx-auto px-4">
-        {/* Hero Section */}
-        <div className="text-center mb-12">
-          <h1 className="text-6xl md:text-6xl font-bold text-blue-900 mb-4">
-            Who Is Online School For?
-          </h1>
-
-          <p className="text-xl text-gray-600 mb-8">
-            Edulectual K12 Online School works well for many families, but not
-            for everyone. Here are the situations where online school tends to
-            help most, followed by what your child will need to do well.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              to="/apply-now"
-              className="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold"
-            >
-              Book a Free 2-Week Trial
-            </Link>
-
-            <Link
-              to="/apply-now"
-              className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg hover:bg-blue-50 transition-colors font-semibold"
-            >
-              Apply for 2027-28
-            </Link>
-          </div>
-        </div>
-
-        {/* Intro Section */}
-        <div className="max-w-4xl mx-auto mb-12">
-          <div className="bg-white rounded-xl shadow-lg p-8">
-            <p className="text-lg text-gray-700 leading-relaxed">
-              Edulectual K12 Online School is designed for families seeking a
-              flexible, structured and quality education that fits their
-              circumstances. Whether your family moves frequently, your child
-              pursues specialist activities or you simply want a different
-              learning environment, online schooling may be the right choice.
-              Explore the situations where our approach can help.
-            </p>
-          </div>
-        </div>
-
-        {/* Main Sections */}
-        <div className="space-y-12 max-w-6xl mx-auto">
-
-          {/* Section 1 */}
-          <section className="bg-white rounded-xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <svg
-                  className="w-8 h-8 text-blue-600"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                  />
-                </svg>
-              </div>
-
-              <h2 className="text-2xl font-bold text-blue-900">
-                Families Who Move or Live Abroad
-              </h2>
-            </div>
-
-            <div className="space-y-4 ml-16">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Consistent Education Across Countries:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    If you are posted to Dubai, Doha or Muscat, moving between
-                    India and the UK, or living in Canada, the US or Australia,
-                    your child can keep the same school, teachers and curriculum
-                    through every move.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section 2 */}
-          <section className="bg-white rounded-xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
-              <div className="bg-green-100 p-3 rounded-full mr-4">
-                <svg
-                  className="w-8 h-8 text-green-600"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                  />
-                </svg>
-              </div>
-
-              <h2 className="text-2xl font-bold text-blue-900">
-                Young Athletes, Performers and Specialists
-              </h2>
-            </div>
-
-            <div className="space-y-4 ml-16">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Flexible Learning for Dedicated Talents:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Children who train seriously in sport, music, dance or chess
-                    need a timetable that leaves room for practice and
-                    competitions. Online school can make that balance possible.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section 3 */}
-          <section className="bg-white rounded-xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
-              <div className="bg-purple-100 p-3 rounded-full mr-4">
-                <svg
-                  className="w-8 h-8 text-purple-600"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-                  />
-                </svg>
-              </div>
-
-              <h2 className="text-2xl font-bold text-blue-900">
-                Children Who Learn Better at Home
-              </h2>
-            </div>
-
-            <div className="space-y-4 ml-16">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Advanced Learners:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Students who are ready to work faster than their class and
-                    benefit from learning at their own pace.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Learners Seeking a Calm Environment:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Children who find busy classrooms overwhelming and prefer
-                    a more comfortable learning environment.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Learners Managing Health Challenges:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Learners recovering from illness or managing a health
-                    condition that makes regular school attendance difficult.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Children Seeking a Fresh Start:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Children who have had difficult experiences at school and
-                    are looking for a supportive alternative learning
-                    environment.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section 4 */}
-          <section className="bg-white rounded-xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
-              <div className="bg-orange-100 p-3 rounded-full mr-4">
-                <svg
-                  className="w-8 h-8 text-orange-600"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                  />
-                </svg>
-              </div>
-
-              <h2 className="text-2xl font-bold text-blue-900">
-                Families Wanting a Strong Curriculum Locally Unavailable
-              </h2>
-            </div>
-
-            <div className="space-y-4 ml-16">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Access to Quality Education:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    Families in India's tier 2 and tier 3 cities can access a
-                    Pearson Edexcel British education or a well-taught Indian
-                    curriculum without moving to another city.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section 5 */}
-          <section className="bg-white rounded-xl shadow-lg p-8">
-            <div className="flex items-center mb-6">
-              <div className="bg-blue-100 p-3 rounded-full mr-4">
-                <svg
-                  className="w-8 h-8 text-blue-600"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253"
-                  />
-                </svg>
-              </div>
-
-              <h2 className="text-2xl font-bold text-blue-900">
-                Homeschooling Families Who Want Structure
-              </h2>
-            </div>
-
-            <div className="space-y-4 ml-16">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-800 mb-1">
-                    Structured Learning at Home:
-                  </h3>
-
-                  <p className="text-gray-600">
-                    If you have been homeschooling and want recognised
-                    qualifications, live teachers and a proper curriculum,
-                    online school gives you that while keeping learning at home.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-
-        {/* What Your Child Will Need */}
-        <div className="max-w-4xl mx-auto mt-12">
-          <div className="bg-white rounded-xl shadow-lg p-8">
-            <h2 className="text-2xl font-bold text-blue-900 mb-6">
-              What Your Child Will Need
-            </h2>
-
-            <div className="space-y-4">
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <p className="text-gray-600">
-                  A device, headset and reliable internet connection.
-                </p>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <p className="text-gray-600">
-                  A quiet place to learn.
-                </p>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <p className="text-gray-600">
-                  An adult nearby to support younger children.
-                </p>
-              </div>
-
-              <div className="flex items-start">
-                <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                <p className="text-gray-600">
-                  Willingness to take part on camera and in discussions.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Frequently Asked Questions */}
-        <div className="max-w-6xl mx-auto mt-12">
-          <h2 className="text-3xl font-bold text-center mb-12 text-blue-900">
-            Frequently Asked Questions
-          </h2>
-
-          <div className="space-y-12">
-            {/* FAQ 1 */}
-            <section className="bg-white rounded-xl shadow-lg p-8">
-              <div className="flex items-center mb-6">
-                <div className="bg-blue-100 p-3 rounded-full mr-4">
-                  <svg
-                    className="w-8 h-8 text-blue-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                </div>
-
-                <h2 className="text-2xl font-bold text-blue-900">
-                  Can My Child Do Online School Alongside Sports Training?
-                </h2>
-              </div>
-
-              <div className="space-y-4 ml-16">
-                <div className="flex items-start">
-                  <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                  <div>
-                    <p className="text-gray-600">
-                      Yes. Many families choose online school for this reason.
-                      Choose the batch that fits around your child's training
-                      schedule.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            {/* FAQ 2 */}
-            <section className="bg-white rounded-xl shadow-lg p-8">
-              <div className="flex items-center mb-6">
-                <div className="bg-purple-100 p-3 rounded-full mr-4">
-                  <svg
-                    className="w-8 h-8 text-purple-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
-                    />
-                  </svg>
-                </div>
-
-                <h2 className="text-2xl font-bold text-blue-900">
-                  Is Online School Suitable for Children with Additional Needs?
-                </h2>
-              </div>
-
-              <div className="space-y-4 ml-16">
-                <div className="flex items-start">
-                  <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                  <div>
-                    <p className="text-gray-600">
-                      Often, yes. Our inclusion team can discuss your child's
-                      needs before you enrol.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            {/* FAQ 3 */}
-            <section className="bg-white rounded-xl shadow-lg p-8">
-              <div className="flex items-center mb-6">
-                <div className="bg-orange-100 p-3 rounded-full mr-4">
-                  <svg
-                    className="w-8 h-8 text-orange-600"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                </div>
-
-                <h2 className="text-2xl font-bold text-blue-900">
-                  Can We Switch Back to a Regular School Later?
-                </h2>
-              </div>
-
-              <div className="space-y-4 ml-16">
-                <div className="flex items-start">
-                  <div className="bg-yellow-400 w-2 h-2 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-
-                  <div>
-                    <p className="text-gray-600">
-                      Yes. Students earn recognised qualifications and receive
-                      reports and transfer documents.
-                      [PLACEHOLDER: Confirm transfer certificate process.]
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </div>
-        </div>
-
-        {/* CTA Section */}
-        <div className="text-center mt-16">
-          <div className="bg-blue-900 text-white rounded-xl p-8 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-4">
-              Admissions for 2027-28 Are Open
-            </h2>
-
-            <p className="text-xl mb-6">
-              Try a free 2-week trial class with our teachers, then apply when
-              you are ready. The ₹999 registration fee is waived during our
-              launch.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                to="/apply-now"
-                className="bg-yellow-400 text-blue-900 px-8 py-3 rounded-lg hover:bg-yellow-300 transition-colors font-semibold"
-              >
-                Book a Free 2-Week Trial
-              </Link>
-
-              <Link
-                to="/apply-now"
-                className="border-2 border-white text-white px-8 py-3 rounded-lg hover:bg-white hover:text-blue-900 transition-colors font-semibold"
-              >
-                Apply for 2027-28
-              </Link>
-            </div>
-          </div>
-        </div>
+    <div className="min-h-screen bg-white text-gray-800">
+
+      {/* Announcement Banner */}
+      <div className="bg-blue-900 text-white text-center px-4 py-3 text-sm sm:text-base">
+        <span className="font-semibold">
+          Admissions for 2027-28 are open!
+        </span>{" "}
+        Founding families save 25% when they enrol by 31 March 2027.{" "}
+        <Link
+          to="/fees"
+          className="underline underline-offset-4 font-bold hover:text-yellow-300"
+        >
+          See fees and offers →
+        </Link>
       </div>
+
+      {/* HERO */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-rose-50 py-16 md:py-24">
+        <div className="absolute top-10 left-10 w-40 h-40 bg-yellow-200/40 rounded-full blur-3xl" />
+        <div className="absolute bottom-10 right-10 w-56 h-56 bg-sky-200/40 rounded-full blur-3xl" />
+
+        <div className="max-w-7xl mx-auto px-4 relative">
+          {/* Breadcrumb */}
+          <div className="text-sm text-gray-500 mb-10">
+            <Link to="/" className="hover:text-blue-600">
+              Home
+            </Link>{" "}
+            <span className="mx-2">›</span>
+            <Link to="/apply-now" className="hover:text-blue-600">
+              Admissions & Fees
+            </Link>{" "}
+            <span className="mx-2">›</span>
+            <span className="text-blue-900 font-semibold">
+              Who Should Register
+            </span>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Hero Content */}
+            <div>
+              <span className="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-bold text-sm mb-6">
+                <Star size={16} />
+                Who Should Register
+              </span>
+
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-blue-900 leading-tight mb-6">
+                Who Is Online{" "}
+                <span className="text-sky-500">School For?</span>
+              </h1>
+
+              <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
+                Edulectual K12 Online School works well for many families, but
+                not for everyone. Here are the situations where online school
+                tends to help most, followed by what your child will need to do
+                well.
+              </p>
+
+              <div className="flex flex-col sm:flex-row gap-4 mt-8">
+                <Link
+                  to="/apply-now#free-trial"
+                  className="inline-flex justify-center items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-xl font-bold shadow-lg transition-all free-trial-cta trial-cta-no-hover"
+                >
+                  Book a free 2-week trial <ArrowRight size={18} />
+                </Link>
+
+                <Link
+                  to="/apply-now#apply"
+                  className="inline-flex justify-center items-center bg-white border-2 border-blue-600 text-blue-600 px-7 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue"
+                >
+                  Apply for 2027-28
+                </Link>
+              </div>
+
+              {/* Hero Highlights */}
+              <div className="flex flex-wrap gap-3 mt-8">
+                <span className="bg-white shadow-sm border border-gray-100 rounded-full px-4 py-2 text-sm font-semibold text-gray-700">
+                  ✓ Nursery to Grade 12
+                </span>
+                <span className="bg-white shadow-sm border border-gray-100 rounded-full px-4 py-2 text-sm font-semibold text-gray-700">
+                  ✓ Live online classes
+                </span>
+                <span className="bg-white shadow-sm border border-gray-100 rounded-full px-4 py-2 text-sm font-semibold text-gray-700">
+                  ✓ Flexible learning
+                </span>
+              </div>
+            </div>
+
+            {/* Hero Image */}
+            <div className="relative">
+              <div className="absolute inset-0 bg-yellow-200 rounded-[2.5rem] rotate-6" />
+
+              <div className="relative rounded-[2.5rem] overflow-hidden border-8 border-white shadow-2xl">
+                <img
+                  src="/assets/images/family-india.jpg"
+                  alt="Family at home with a laptop and drawing activities"
+                  className="w-full h-[350px] md:h-[480px] object-cover"
+                />
+              </div>
+
+              {/* Floating Card */}
+              <div className="absolute -bottom-5 -left-4 md:-left-8 bg-white shadow-xl rounded-2xl p-4 md:p-5 flex items-center gap-4">
+                <div className="bg-rose-100 p-3 rounded-xl">
+                  <Laptop className="text-rose-600" size={28} />
+                </div>
+                <div>
+                  <p className="font-bold text-blue-900">
+                    Live online classes
+                  </p>
+                  <p className="text-sm text-gray-500">
+                    Nursery to Grade 12
+                  </p>
+                </div>
+              </div>
+
+              <div className="absolute -top-4 -right-3 bg-yellow-400 text-blue-900 rounded-2xl px-5 py-3 shadow-lg font-bold rotate-3">
+                Admissions 2027-28
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* INTRO */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="bg-gradient-to-r from-blue-50 to-sky-50 rounded-3xl p-8 md:p-12 border border-blue-100">
+            <div className="flex flex-col md:flex-row gap-6 items-start">
+              <div className="bg-blue-100 p-4 rounded-2xl">
+                <Lightbulb size={36} className="text-blue-600" />
+              </div>
+
+              <div>
+                <h2 className="text-2xl md:text-3xl font-bold text-blue-900 mb-4">
+                  Finding the Right Learning Environment
+                </h2>
+
+                <p className="text-lg text-gray-700 leading-relaxed">
+                  Edulectual K12 Online School is designed for families seeking
+                  a flexible, structured and quality education that fits their
+                  circumstances. Whether your family moves frequently, your
+                  child pursues specialist activities or you simply want a
+                  different learning environment, online schooling may be the
+                  right choice. Explore the situations where our approach can
+                  help.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAMILY SITUATIONS */}
+      <section className="py-16 bg-sky-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="text-sky-600 font-bold uppercase tracking-wider text-sm">
+              A flexible approach
+            </span>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mt-3">
+              Who Can Benefit from Online School?
+            </h2>
+
+            <p className="text-gray-600 text-lg mt-4">
+              Different families have different needs. Our online school offers
+              an alternative learning environment for a variety of situations.
+            </p>
+          </div>
+
+          {/* First audience */}
+          <div className="grid md:grid-cols-2 gap-10 items-center mb-16">
+            <div className="relative">
+              <div className="absolute inset-0 bg-yellow-200 rounded-3xl rotate-3" />
+              <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
+                <img
+                  src="/assets/images/screen-call.jpg"
+                  alt="Laptop showing a video lesson"
+                  loading="lazy"
+                  className="w-full h-[300px] object-cover"
+                />
+              </div>
+            </div>
+
+            <div className="bg-white rounded-3xl p-8 md:p-10 shadow-lg">
+              <div className="bg-sky-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                <Globe className="text-sky-600" size={32} />
+              </div>
+
+              <h3 className="text-2xl md:text-3xl font-bold text-blue-900 mb-3">
+                {audiences[0].title}
+              </h3>
+
+              <p className="text-sky-600 font-semibold mb-4">
+                {audiences[0].subtitle}
+              </p>
+
+              <p className="text-gray-600 leading-relaxed text-lg">
+                {audiences[0].description}
+              </p>
+            </div>
+          </div>
+
+          {/* Other audience cards */}
+          <div className="grid md:grid-cols-2 gap-8">
+            {audiences.slice(1).map((audience, index) => {
+              const Icon = audience.icon;
+
+              return (
+                <div
+                  key={audience.title}
+                  className={`rounded-3xl p-8 md:p-10 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${audience.sectionColor}`}
+                >
+                  <div
+                    className={`${audience.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6`}
+                  >
+                    <Icon size={32} className={audience.iconColor} />
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-blue-900 mb-3">
+                    {audience.title}
+                  </h3>
+
+                  <p className="font-semibold text-gray-700 mb-4">
+                    {audience.subtitle}
+                  </p>
+
+                  <p className="text-gray-600 leading-relaxed">
+                    {audience.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* WHAT THE CHILD NEEDS */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <span className="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full font-bold text-sm mb-5">
+                <CheckCircle2 size={16} />
+                Getting Started
+              </span>
+
+              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-5">
+                What Your Child Will Need
+              </h2>
+
+              <p className="text-gray-600 text-lg mb-8 leading-relaxed">
+                A successful online learning experience starts with a few
+                simple essentials. Make sure your child has access to the
+                following.
+              </p>
+
+              <div className="space-y-4">
+                {requirements.map((requirement, index) => (
+                  <div
+                    key={index}
+                    className="flex items-start gap-4 bg-gray-50 p-4 rounded-xl border border-gray-100"
+                  >
+                    <div className="bg-emerald-100 rounded-full p-2 flex-shrink-0">
+                      <CheckCircle2
+                        className="text-emerald-600"
+                        size={20}
+                      />
+                    </div>
+
+                    <p className="text-gray-700 font-medium pt-1">
+                      {requirement}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="absolute inset-0 bg-emerald-200 rounded-3xl -rotate-3" />
+
+              <div className="relative bg-white rounded-3xl shadow-xl p-8 border-4 border-white">
+                <div className="bg-emerald-50 rounded-2xl p-8 text-center">
+                  <Laptop
+                    size={80}
+                    className="mx-auto text-emerald-600 mb-6"
+                  />
+
+                  <h3 className="text-2xl font-bold text-blue-900 mb-3">
+                    Ready for Online Learning?
+                  </h3>
+
+                  <p className="text-gray-600 leading-relaxed">
+                    A supportive home environment, reliable technology and
+                    participation in live lessons help children make the most
+                    of online education.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20 bg-gradient-to-b from-blue-50 to-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12">
+            {/* FAQ intro */}
+            <div>
+              <span className="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full text-sm font-bold">
+                <Lightbulb size={16} />
+                FAQ
+              </span>
+
+              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mt-5 mb-5">
+                Frequently Asked Questions
+              </h2>
+
+              <p className="text-gray-600 text-lg mb-8">
+                Still deciding? Explore more about online schooling, learner
+                support and the admissions process.
+              </p>
+
+              <div className="flex flex-wrap gap-3">
+                {[
+                  {
+                    label: "Benefits of online school",
+                    to: "/why-online-school",
+                  },
+                  {
+                    label: "Special education and learner support",
+                    to: "/special-education",
+                  },
+                  {
+                    label: "Requirements checklist",
+                    to: "/essential-requirements",
+                  },
+                  {
+                    label: "Apply for 2027-28",
+                    to: "/apply-now",
+                  },
+                ].map((chip) => (
+                  <Link
+                    key={chip.label}
+                    to={chip.to}
+                    className="bg-white border border-blue-100 text-blue-700 rounded-full px-4 py-3 text-sm font-semibold hover:bg-blue-600 hover:text-white transition-all"
+                  >
+                    {chip.label} →
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* FAQ accordion */}
+            <div className="space-y-4">
+              {faqs.map((faq, index) => (
+                <details
+                  key={faq.question}
+                  className="group bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden"
+                  open={index === 0}
+                >
+                  <summary className="cursor-pointer list-none flex items-center justify-between gap-4 p-6 font-bold text-blue-900 text-lg">
+                    {faq.question}
+
+                    <span className="text-blue-600 text-2xl group-open:rotate-45 transition-transform flex-shrink-0">
+                      +
+                    </span>
+                  </summary>
+
+                  <div className="px-6 pb-6">
+                    <p className="text-gray-600 leading-relaxed">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ADMISSIONS CTA */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="relative overflow-hidden rounded-[2rem] bg-blue-900 text-white shadow-2xl">
+            <div className="absolute -top-20 -right-20 w-72 h-72 bg-blue-500 rounded-full opacity-30 blur-3xl" />
+            <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-yellow-400 rounded-full opacity-20 blur-3xl" />
+
+            <div className="relative grid lg:grid-cols-2 items-center">
+              <div className="p-8 md:p-12 lg:p-16">
+                <span className="inline-flex bg-yellow-400 text-blue-900 rounded-full px-4 py-2 text-sm font-bold mb-6">
+                  Admissions Open
+                </span>
+
+                <h2 className="text-3xl md:text-4xl font-bold mb-6">
+                  Admissions for 2027-28 Are Open!
+                </h2>
+
+                <p className="text-blue-100 text-lg leading-relaxed mb-6">
+                  Try a free 2-week trial class with our teachers, then apply
+                  when you are ready. The{" "}
+                  <span className="text-yellow-300 font-bold">
+                    ₹999 / USD 12
+                  </span>{" "}
+                  registration fee is waived during our launch.
+                </p>
+
+                <div className="bg-white/10 backdrop-blur-sm border border-white/10 rounded-2xl p-5 mb-8">
+                  <p className="font-semibold text-blue-100 mb-2">
+                    Annual fees from
+                  </p>
+
+                  <p className="text-2xl font-bold text-yellow-300">
+                    ₹71,000 / USD 2,200
+                  </p>
+
+                  <Link
+                    to="/fees"
+                    className="inline-flex items-center gap-2 mt-3 font-bold text-white hover:text-yellow-300 transition-colors"
+                  >
+                    See full fees <ArrowRight size={16} />
+                  </Link>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <Link
+                    to="/apply-now#free-trial"
+                    className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-blue-900 px-7 py-4 rounded-xl font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  >
+                    Book a free 2-week trial <ArrowRight size={18} />
+                  </Link>
+
+                  <Link
+                    to="/apply-now#apply"
+                    className="inline-flex items-center justify-center bg-white/10 border-2 border-white text-white px-7 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-900 transition-all apply-2027-28-cta"
+                  >
+                    Apply for 2027-28
+                  </Link>
+                </div>
+              </div>
+
+              <div className="h-full min-h-[300px] lg:min-h-[500px]">
+                <img
+                  src="/assets/images/girls-wave.jpg"
+                  alt="Two girls waving to their class on a laptop"
+                  loading="lazy"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* MOBILE STICKY CTA */}
+      <div className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 md:hidden">
+        <Link
+          to="/apply-now#apply"
+          className="flex-1 text-center bg-white border-2 border-blue-600 text-blue-600 rounded-xl py-3 font-bold apply-2027-28-cta apply-2027-28-cta-blue"
+        >
+          Apply 2027-28
+        </Link>
+
+        <Link
+          to="/apply-now#free-trial"
+          className="flex-1 text-center bg-blue-600 text-white rounded-xl py-3 font-bold free-trial-cta trial-cta-no-hover"
+        >
+          Free 2-week trial
+        </Link>
+      </div>
+
     </div>
   );
 }

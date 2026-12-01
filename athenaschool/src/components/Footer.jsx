@@ -1,519 +1,363 @@
-import { Link } from 'react-router-dom';
-import { memo } from 'react';
+import React from "react";
+import { Link } from "react-router-dom";
 
-const Footer = memo(() => {
-  const linkStyle = {
-    color: '#C3CCE8',
-    textDecoration: 'none',
-    transition: 'color 0.2s ease',
-  };
-
-  const linkGroups = [
-    {
-      title: 'Programmes',
-      links: [
-        { text: 'Early Years', href: '/early-years' },
-        { text: 'British Primary', href: '/british-primary' },
-        { text: 'Indian Primary', href: '/primary' },
-        { text: 'Middle School', href: '/middle' },
-        { text: 'IGCSE', href: '/british-upper-secondary' },
-        { text: 'A Levels', href: '/british-advanced-levels' },
-        { text: 'NIOS Senior School', href: '/senior-school' },
-      ],
-    },
-    {
-      title: 'Admissions',
-      links: [
-        { text: 'Fees 2027-28', href: '/fees' },
-        { text: 'How to Apply', href: '/apply-now' },
-        { text: 'Class Timings', href: '/batch-timings' },
-        { text: 'Refer a Family', href: '/refer-a-parent' },
-        { text: 'FAQs', href: '/faq' },
-      ],
-    },
-    {
-      title: 'School',
-      links: [
-        { text: 'About Us', href: '/about' },
-        { text: 'Our Leaders', href: '/our-leaders' },
-        { text: 'Our Values', href: '/values-and-ethos' },
-        { text: 'How It Works', href: '/how-it-works' },
-        { text: 'Special Education', href: '/special-education' },
-        { text: 'Contact', href: '/contact' },
-      ],
-    },
+const Footer = () => {
+  const programmes = [
+    { label: "Early Years", path: "/early-years" },
+    { label: "British Primary", path: "/british-primary" },
+    { label: "Indian Primary", path: "/primary" },
+    { label: "Middle School", path: "/middle" },
+    { label: "IGCSE", path: "/british-upper-secondary" },
+    { label: "A Levels", path: "/british-advanced-levels" },
+    { label: "NIOS Senior School", path: "/senior-school" },
   ];
 
-  const socialStyle = {
-    display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    width: 38,
-    height: 38,
-    borderRadius: '50%',
-    background: 'rgba(255,255,255,.12)',
-    color: '#fff',
-    textDecoration: 'none',
-    transition: 'background .2s ease',
-  };
+  const admissions = [
+    { label: "Fees 2027–28", path: "/fees" },
+    { label: "How to Apply", path: "/apply-now" },
+    { label: "Class Timings", path: "/batch-timings" },
+    { label: "Refer a Family", path: "/refer-a-parent" },
+    { label: "FAQs", path: "/faq" },
+  ];
+
+  const schoolLinks = [
+    { label: "About Us", path: "/about" },
+    { label: "Our Leaders", path: "/our-leaders" },
+    { label: "Our Values", path: "/values-and-ethos" },
+    { label: "How It Works", path: "/how-it-works" },
+    { label: "Special Education", path: "/special-education" },
+    { label: "Contact", path: "/contact" },
+  ];
+
+  const linkStyle =
+    "text-sm text-slate-300 hover:text-white hover:translate-x-1 transition-all duration-300 inline-block";
+
+  const headingStyle =
+    "text-white text-lg font-bold mb-6 tracking-wide";
+
+  const socialButton =
+    "w-10 h-10 rounded-xl bg-white/10 text-white flex items-center justify-center hover:bg-blue-600 hover:-translate-y-1 transition-all duration-300";
 
   return (
     <>
-      {/* Wave divider */}
-      <div
-        style={{
-          position: 'relative',
-          height: 40,
-          overflow: 'hidden',
-          background: '#fff',
-        }}
-      >
-        <svg
-          viewBox="0 0 1440 40"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-          style={{
-            position: 'absolute',
-            left: 0,
-            right: 0,
-            bottom: 0,
-            width: '100%',
-            height: '100%',
-          }}
-        >
-          <path
-            d="M0 40 C 360 0, 1080 0, 1440 40 Z"
-            fill="#101A4A"
-          />
-        </svg>
-      </div>
+      {/* ================= FOOTER ================= */}
 
-      {/* Main Footer */}
-      <footer
-        style={{
-          background: '#101A4A',
-          color: '#C3CCE8',
-          padding: '56px 0 28px',
-          fontSize: 15,
-          position: 'relative',
-        }}
-      >
-        <div
-          style={{
-            maxWidth: 'var(--container)',
-            margin: '0 auto',
-            padding: '0 24px',
-          }}
-        >
+      <footer className="home-footer bg-slate-950 text-white pt-16 pb-8">
+        <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
 
-          {/* Footer Grid */}
-          <div
-            className="footer-grid"
-            style={{
-              display: 'grid',
-              gridTemplateColumns: '1.5fr 1fr 1fr 1fr 1.3fr',
-              gap: 40,
-            }}
-          >
+          {/* FOOTER CONTENT */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 pb-14">
 
             {/* BRAND */}
-            <div>
-              <Link
-                to="/"
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 11,
-                  textDecoration: 'none',
-                  marginBottom: 16,
-                }}
-              >
-                <span
-                  style={{
-                    width: 44,
-                    height: 44,
-                    borderRadius: 14,
-                    flexShrink: 0,
-                    background:
-                      'conic-gradient(from 200deg,#1660D9,#0D7F7A,#FFC83D,#FF8A5B,#1660D9)',
-                    display: 'grid',
-                    placeItems: 'center',
-                    position: 'relative',
-                  }}
-                >
-                  <span
-                    style={{
-                      position: 'absolute',
-                      inset: 5,
-                      borderRadius: 10,
-                      background: '#fff',
-                      display: 'grid',
-                      placeItems: 'center',
-                      font: '700 18px/1 var(--font-h)',
-                      color: 'var(--ink-900)',
-                    }}
-                  >
-                    K
-                  </span>
-                </span>
+            <div className="lg:col-span-1">
+              <Link to="/" className="flex items-center gap-3 mb-6 group">
+                <div className="w-12 h-12 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-600/20 group-hover:scale-105 transition-transform">
+                  E
+                </div>
 
-                <span
-                  style={{
-                    font: '700 20px/1 var(--font-h)',
-                    color: '#fff',
-                    whiteSpace: 'nowrap',
-                  }}
-                >
-                  Edulectual <span style={{ color: '#67C5F5' }}>K12</span>
+                <span className="text-xl font-extrabold text-white">
+                  Edulectual K12
                 </span>
               </Link>
 
-              <p
-                style={{
-                  fontSize: 14.5,
-                  color: '#C3CCE8',
-                  lineHeight: 1.7,
-                  margin: 0,
-                }}
-              >
-                Edulectual K12 Online School is a fully online school
-                for Nursery to Grade 12, teaching the Pearson Edexcel
-                British pathway and the Indian curriculum with NIOS exams
-                to families in India, the Gulf, the UK, North America
-                and Australia.
-              </p>
-
-              <p
-                style={{
-                  fontSize: 13,
-                  color: '#8A9ABE',
-                  lineHeight: 1.6,
-                  marginTop: 12,
-                }}
-              >
-                Edulectual K12 is a fully online school. Our offices
-                handle administration only.
+              <p className="home-footer-description text-slate-300 text-sm leading-7">
+                Edulectual K12 Online School is a fully online school for Nursery
+                to Grade 12, teaching the Pearson Edexcel British pathway and
+                the Indian curriculum with NIOS exams to families in India, the
+                Gulf, the UK, North America and Australia.
               </p>
             </div>
 
-            {/* LINK GROUPS */}
-            {linkGroups.map((group) => (
-              <div key={group.title}>
-                <h4
-                  style={{
-                    color: '#fff',
-                    fontSize: 17,
-                    marginBottom: 14,
-                    font: '600 17px var(--font-h)',
-                  }}
-                >
-                  {group.title}
-                </h4>
+            {/* PROGRAMMES */}
+            <div>
+              <h4 className={headingStyle}>Programmes</h4>
 
-                <ul
-                  style={{
-                    listStyle: 'none',
-                    padding: 0,
-                    margin: 0,
-                  }}
-                >
-                  {group.links.map(({ text, href }) => (
-                    <li key={href} style={{ marginBottom: 9 }}>
-                      <Link
-                        to={href}
-                        style={linkStyle}
-                        onMouseEnter={(e) =>
-                          (e.currentTarget.style.color = '#fff')
-                        }
-                        onMouseLeave={(e) =>
-                          (e.currentTarget.style.color = '#C3CCE8')
-                        }
-                      >
-                        {text}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+              <ul className="space-y-3">
+                {programmes.map((item) => (
+                  <li key={item.path}>
+                    <Link to={item.path} className={linkStyle}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* ADMISSIONS */}
+            <div>
+              <h4 className={headingStyle}>Admissions</h4>
+
+              <ul className="space-y-3">
+                {admissions.map((item) => (
+                  <li key={item.path}>
+                    <Link to={item.path} className={linkStyle}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* SCHOOL */}
+            <div>
+              <h4 className={headingStyle}>School</h4>
+
+              <ul className="space-y-3">
+                {schoolLinks.map((item) => (
+                  <li key={item.path}>
+                    <Link to={item.path} className={linkStyle}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
             {/* CONTACT */}
             <div>
-              <h4
-                style={{
-                  color: '#fff',
-                  fontSize: 17,
-                  marginBottom: 14,
-                  font: '600 17px var(--font-h)',
-                }}
-              >
-                Contact
-              </h4>
+              <h4 className={headingStyle}>Contact</h4>
 
-              <ul
-                style={{
-                  listStyle: 'none',
-                  padding: 0,
-                  margin: 0,
-                  fontSize: 14,
-                  color: '#C3CCE8',
-                }}
-              >
-                <li style={{ marginBottom: 8 }}>
-                  Phone (India):{' '}
-                  <a
-                    href="tel:+919811773207"
-                    style={{
-                      color: 'var(--sun-400)',
-                      fontWeight: 700,
-                    }}
-                  >
-                    +91 98117 73207
-                  </a>
+              <ul className="space-y-4 text-sm text-slate-300">
+
+                <li>
+                  <span className="text-white font-semibold">India:</span>{" "}
+                  +91 98117 73207
                 </li>
 
-                <li style={{ marginBottom: 8 }}>
-                  Phone (USA):{' '}
-                  <a
-                    href="tel:+14254009246"
-                    style={{
-                      color: 'var(--sun-400)',
-                      fontWeight: 700,
-                    }}
-                  >
-                    +1 (425) 400-9246
-                  </a>
+                <li>
+                  <span className="text-white font-semibold">USA:</span>{" "}
+                  +1 (425) 400-9246
                 </li>
 
-                <li style={{ marginBottom: 8 }}>
-                  Email:{' '}
+                <li>
+                  <span className="text-white font-semibold">Email:</span>{" "}
                   <a
                     href="mailto:farah@lmsathena.com"
-                    style={{
-                      color: 'var(--sun-400)',
-                      fontWeight: 700,
-                      wordBreak: 'break-all',
-                    }}
+                    className="text-blue-300 hover:text-white transition-colors"
                   >
                     farah@lmsathena.com
                   </a>
                 </li>
 
-                <li style={{ marginBottom: 8 }}>
-                  WhatsApp:{' '}
+                <li>
+                  <span className="text-white font-semibold">WhatsApp:</span>{" "}
                   <a
                     href="https://wa.me/919811773207"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{
-                      color: 'var(--sun-400)',
-                      fontWeight: 700,
-                    }}
+                    className="text-blue-300 hover:text-white transition-colors"
                   >
                     +91 98117 73207
                   </a>
                 </li>
 
-                <li
-                  style={{
-                    marginBottom: 8,
-                    lineHeight: 1.6,
-                  }}
-                >
-                  India office: GF-20, Omaxe Square, Jasola District
-                  Centre, New Delhi – 110025
+                <li className="leading-6">
+                  <span className="text-white font-semibold">
+                    India Office:
+                  </span>{" "}
+                  GF-20, Omaxe Square, Jasola District Centre, New Delhi – 110025
                 </li>
 
-                <li style={{ lineHeight: 1.6 }}>
-                  USA office: 600 1st Ave, Seattle, WA 98104
+                <li className="leading-6">
+                  <span className="text-white font-semibold">USA Office:</span>{" "}
+                  600 1st Ave, Seattle, WA 98104
                 </li>
               </ul>
 
-              {/* SOCIAL MEDIA */}
-              <h4
-                style={{
-                  color: '#fff',
-                  fontSize: 15,
-                  marginTop: 20,
-                  marginBottom: 10,
-                  font: '600 15px var(--font-h)',
-                }}
-              >
-                Follow us
-              </h4>
+              {/* OFFICE DISCLAIMER */}
+              <p className="home-footer-disclaimer text-xs text-slate-400 mt-5 leading-6">
+                Edulectual K12 is a fully online school. Our offices handle
+                administration only.
+              </p>
 
-              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              {/* SOCIAL LINKS */}
+              <div className="mt-7">
+                <h4 className="text-white font-bold text-lg mb-4">
+                  Follow Us
+                </h4>
 
-                {/* YouTube */}
-                <a
-                  href="https://www.youtube.com/@edulectualk12"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={socialStyle}
-                  onMouseEnter={(e) =>
-                    (e.currentTarget.style.background = '#FF0000')
-                  }
-                  onMouseLeave={(e) =>
-                    (e.currentTarget.style.background =
-                      'rgba(255,255,255,.12)')
-                  }
-                  aria-label="YouTube"
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="18"
-                    height="18"
-                    aria-hidden="true"
+                <div className="flex flex-wrap gap-3">
+
+                  {/* YOUTUBE */}
+                  <a
+                    href="https://www.youtube.com/@edulectualk12"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={socialButton}
+                    aria-label="Edulectual K12 on YouTube"
                   >
-                    <path
-                      fill="currentColor"
-                      d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"
-                    />
-                  </svg>
-                </a>
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"
+                      />
+                    </svg>
+                  </a>
 
-                {/* LinkedIn */}
-                <a
-                  href="https://www.linkedin.com/company/edulectual-k12/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={socialStyle}
-                  onMouseEnter={(e) =>
-                    (e.currentTarget.style.background = '#0A66C2')
-                  }
-                  onMouseLeave={(e) =>
-                    (e.currentTarget.style.background =
-                      'rgba(255,255,255,.12)')
-                  }
-                  aria-label="LinkedIn"
-                >
-                  <svg
-                    viewBox="0 0 24 24"
-                    width="18"
-                    height="18"
-                    aria-hidden="true"
+                  {/* LINKEDIN */}
+                  <a
+                    href="https://www.linkedin.com/company/edulectual-k12/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={socialButton}
+                    aria-label="Edulectual K12 on LinkedIn"
                   >
-                    <path
-                      fill="currentColor"
-                      d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"
-                    />
-                  </svg>
-                </a>
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"
+                      />
+                    </svg>
+                  </a>
 
+                  {/* INSTAGRAM PLACEHOLDER */}
+                  <span
+                    className={`${socialButton} opacity-50 cursor-not-allowed`}
+                    title="Instagram link coming soon [PLACEHOLDER: Instagram URL]"
+                    aria-disabled="true"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        x="3"
+                        y="3"
+                        width="18"
+                        height="18"
+                        rx="5"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      />
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="4"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      />
+                      <circle
+                        cx="17.5"
+                        cy="6.5"
+                        r="1.2"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </span>
+
+                  {/* X PLACEHOLDER */}
+                  <span
+                    className={`${socialButton} opacity-50 cursor-not-allowed`}
+                    title="X link coming soon [PLACEHOLDER: X URL]"
+                    aria-disabled="true"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M17.8 3h3.3l-7.2 8.2L22.3 21h-6.6l-5.2-6.8L4.6 21H1.3l7.7-8.8L1 3h6.8l4.7 6.2zm-1.2 16h1.8L7.5 4.9H5.6z"
+                      />
+                    </svg>
+                  </span>
+
+                  {/* FACEBOOK PLACEHOLDER */}
+                  <span
+                    className={`${socialButton} opacity-50 cursor-not-allowed`}
+                    title="Facebook link coming soon [PLACEHOLDER: Facebook URL]"
+                    aria-disabled="true"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      aria-hidden="true"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.6V12h2.7v9.8H14V12h2.7l.4-3.5z"
+                      />
+                    </svg>
+                  </span>
+
+                </div>
               </div>
             </div>
           </div>
 
-          {/* BOTTOM BAR */}
-          <div
-            style={{
-              borderTop: '1px solid #26336B',
-              marginTop: 44,
-              paddingTop: 22,
-              fontSize: 13.5,
-              display: 'flex',
-              justifyContent: 'space-between',
-              gap: 16,
-              flexWrap: 'wrap',
-            }}
-          >
-            <span>
-              © {new Date().getFullYear()} Edulectual K12 Online School.
-              All rights reserved. ·{' '}
-              <Link to="/privacy-policy" style={{ color: '#C3CCE8' }}>
-                Privacy
-              </Link>{' '}
-              ·{' '}
-              <Link to="/terms" style={{ color: '#C3CCE8' }}>
-                Terms
-              </Link>{' '}
-              ·{' '}
-              <Link to="/refund-policy" style={{ color: '#C3CCE8' }}>
-                Refunds
-              </Link>{' '}
-              ·{' '}
-              <Link to="/safeguarding" style={{ color: '#C3CCE8' }}>
-                Safeguarding
-              </Link>
-            </span>
+          {/* FOOTER BOTTOM */}
+          <div className="border-t border-white/10 pt-8 flex flex-col gap-5 text-xs text-slate-400">
 
-            <span
-              style={{
-                color: '#8A9ABE',
-                lineHeight: 1.6,
-              }}
-            >
-              Pearson Edexcel and NIOS qualifications are awarded by
-              those organisations. [PLACEHOLDER: registered legal
-              entity name]
-            </span>
+            <div className="flex flex-col lg:flex-row lg:justify-between gap-4">
+              <span className="leading-7">
+                © 2026 Edulectual K12 Online School. All rights reserved.
+                {" · "}Privacy{" "}
+                <span className="text-slate-500">
+                  [PLACEHOLDER: link]
+                </span>
+                {" · "}Terms{" "}
+                <span className="text-slate-500">
+                  [PLACEHOLDER: link]
+                </span>
+                {" · "}Refunds{" "}
+                <span className="text-slate-500">
+                  [PLACEHOLDER: link]
+                </span>
+                {" · "}Safeguarding{" "}
+                <span className="text-slate-500">
+                  [PLACEHOLDER: link]
+                </span>
+              </span>
+            </div>
+
+            <p className="leading-6">
+              Pearson Edexcel and NIOS qualifications are awarded by those
+              organisations.{" "}
+              <span className="text-slate-500">
+                [PLACEHOLDER: registered legal entity name]
+              </span>
+            </p>
           </div>
-
         </div>
       </footer>
 
-      {/* MOBILE STICKY CTA */}
-      <div
-        className="lg:hidden"
-        style={{
-          position: 'fixed',
-          left: 0,
-          right: 0,
-          bottom: 0,
-          zIndex: 30,
-          background: '#fff',
-          borderTop: '1px solid var(--line)',
-          padding: '10px 14px calc(12px + env(safe-area-inset-bottom))',
-          boxShadow: '0 -8px 24px rgba(20,33,91,.10)',
-          display: 'flex',
-          gap: 10,
-        }}
-      >
+      {/* ================= MOBILE STICKY CTA ================= */}
+
+      <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 lg:hidden">
+
         <Link
-          to="/apply-now"
-          className="ek-btn ek-btn-secondary"
-          style={{
-            flex: 1,
-            height: 50,
-            fontSize: 15,
-          }}
+          to="/apply-now#apply"
+          className="flex-1 text-center py-3 rounded-full border border-blue-200 text-blue-700 font-bold text-sm hover:bg-blue-50 transition"
         >
-          Apply 2027-28
+          Apply 2027–28
         </Link>
 
         <Link
-          to="/book-trial"
-          className="ek-btn ek-btn-primary"
-          style={{
-            flex: 1,
-            height: 50,
-            fontSize: 15,
-          }}
+          to="/apply-now#free-trial"
+          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>
       </div>
-
-      {/* RESPONSIVE FOOTER */}
-      <style>{`
-        @media (max-width: 900px) {
-          .footer-grid {
-            grid-template-columns: 1fr 1fr !important;
-          }
-        }
-
-        @media (max-width: 600px) {
-          .footer-grid {
-            grid-template-columns: 1fr !important;
-          }
-
-          footer {
-            padding-bottom: 100px !important;
-          }
-        }
-      `}</style>
     </>
   );
-});
+};
 
 export default Footer;

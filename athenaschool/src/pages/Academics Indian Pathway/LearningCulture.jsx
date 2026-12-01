@@ -100,10 +100,10 @@ const LearningCulture = () => {
             </p>
 
             <div className="cta-buttons mt-8">
-              <a href="/trial" className="btn-primary">
+              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
-              <a href="/admissions" className="btn-secondary">
+              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
                 Apply for 2027-28
               </a>
             </div>
@@ -163,10 +163,10 @@ const LearningCulture = () => {
             </p>
 
             <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary">
+              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
-              <a href="/admissions" className="btn-secondary">
+              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
                 Apply for 2027-28
               </a>
             </div>
@@ -395,7 +395,7 @@ const LearningCulture = () => {
             </p>
 
             <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary">
+              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
             </div>
@@ -414,11 +414,11 @@ const LearningCulture = () => {
             </p>
 
             <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary">
+              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
 
-              <a href="/admissions" className="btn-secondary">
+              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
                 Apply for 2027-28
               </a>
             </div>

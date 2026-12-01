@@ -1,5 +1,8 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "../../Academics.css";
+import "../ProgrammeDetailPages.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Baby,
   BookOpen,
@@ -17,10 +20,18 @@ import {
   MessageCircle,
   Shapes,
   Star,
+  Globe,
+  Play,
+  Monitor,
+  ChevronDown,
+  Languages,
+  Home,
+  School,
+  Pencil,
 } from "lucide-react";
 
 const PrePrimary = () => {
-  const [openFAQ, setOpenFAQ] = useState(null);
+  const [openFAQ, setOpenFAQ] = useState(0);
 
   const stages = [
     {
@@ -56,7 +67,7 @@ const PrePrimary = () => {
       description:
         "Blending sounds to read simple words, writing short words, numbers to 100, early addition and subtraction, and confident speaking in front of the class.",
       activities: [
-        "Reading simple words",
+        "Blending sounds to read simple words",
         "Writing short words",
         "Numbers up to 100",
         "Early addition and subtraction",
@@ -65,53 +76,124 @@ const PrePrimary = () => {
     },
   ];
 
+  const learningFeatures = [
+    {
+      icon: Heart,
+      title: "Play-Based Learning",
+      description:
+        "Children explore new ideas through play, songs, stories and hands-on activities.",
+    },
+    {
+      icon: Music,
+      title: "Songs & Stories",
+      description:
+        "Rhymes, picture stories and music help develop listening, language and imagination.",
+    },
+    {
+      icon: Shapes,
+      title: "Hands-on Activities",
+      description:
+        "Everyday household materials help children practise, explore and learn away from the screen.",
+    },
+    {
+      icon: Star,
+      title: "Grade 1 Readiness",
+      description:
+        "Children gradually develop the foundational skills and confidence needed for Grade 1.",
+    },
+  ];
+
+  const infoCards = [
+    {
+      icon: Languages,
+      title: "Languages",
+      description: (
+        <>
+          English is the main language of teaching.{" "}
+          <span className="text-blue-700 font-medium">
+            [PLACEHOLDER: confirm whether Hindi or a regional language is
+            offered in Pre-Primary.]
+          </span>
+        </>
+      ),
+    },
+    {
+      icon: Home,
+      title: "Play-Based Learning at Home",
+      description: (
+        <>
+          Teachers plan hands-on activities using everyday household items, so
+          learning carries on away from the screen. Parents receive a short
+          weekly note with ideas to practise.{" "}
+          <span className="text-blue-700 font-medium">
+            [PLACEHOLDER: confirm whether an activity kit is posted to
+            families.]
+          </span>
+        </>
+      ),
+    },
+    {
+      icon: GraduationCap,
+      title: "Moving to Grade 1",
+      description:
+        "After UKG, children move into our Indian curriculum Primary programme. Families who later prefer the British pathway can move to British Primary at the start of Grade 1.",
+    },
+    {
+      icon: Clock,
+      title: "A Day in Pre-Primary",
+      description:
+        "A typical pre-primary day has a few short live sessions separated by breaks. A session might open with a rhyme, move to a picture story, then a counting or sorting game and a short drawing or craft activity. Teachers keep children moving and talking, and they end with something simple for families to try together.",
+    },
+  ];
+
   const engagementFeatures = [
     {
       icon: Clock,
       title: "Short & Varied Sessions",
-      description:
-        "Short live sessions with plenty of variety to keep young learners engaged.",
+      description: "Short sessions with lots of variety.",
     },
     {
       icon: Music,
       title: "Songs, Puppets & Props",
-      description:
-        "Teachers use songs, puppets and props on camera to make lessons fun and interactive.",
+      description: "Songs, puppets and props on camera.",
     },
     {
       icon: Baby,
       title: "Movement Breaks",
-      description:
-        "Children enjoy movement breaks every few minutes to stay active and attentive.",
+      description: "Movement breaks every few minutes.",
     },
     {
       icon: Heart,
       title: "Personal Encouragement",
       description:
-        "Teachers call children by name and encourage them by praising their effort and participation.",
+        "Calling children by name and praising effort.",
     },
   ];
 
   const parentSupport = [
     {
+      icon: Users,
       title: "Stay Close in the First Weeks",
       description:
-        "Sit with your child during the first few weeks to help them adjust to the online classroom.",
+        "Sit with your child in the first weeks to help them settle into the online classroom and become comfortable with the routine.",
     },
     {
+      icon: Palette,
       title: "Prepare Learning Materials",
       description:
-        "Keep crayons, paper and a few toys or household objects ready for counting and activities.",
+        "Keep a small set of materials ready, such as crayons, paper and a few toys or household objects for counting.",
     },
     {
+      icon: MessageCircle,
       title: "Continue Learning at Home",
       description:
-        "Talk about the day's story, song or activity to reinforce what your child has learned.",
+        "Chat about the day's story or song afterwards to help your child practise and remember what they have learned.",
     },
     {
+      icon: Monitor,
       title: "Join the Welcome Session",
       description:
-        "Attend a short welcome session before the first day to set up the learning platform together.",
+        "Pre-primary families can join a short welcome session before the first day to set up the learning platform together.",
     },
   ];
 
@@ -119,200 +201,294 @@ const PrePrimary = () => {
     {
       question: "What is the difference between LKG and UKG?",
       answer:
-        "LKG is generally the first year of kindergarten, around age 4, while UKG is the second year, around age 5, before children move to Grade 1. The learning progression moves from foundational skills in LKG towards greater reading, writing, number skills and classroom confidence in UKG.",
+        "LKG is the first year of kindergarten (around age 4) and UKG the second (around age 5), just before Grade 1.",
     },
     {
-      question: "How long are Pre-Primary sessions?",
-      answer:
-        "Pre-Primary sessions are kept short and are separated by breaks to support young children's attention spans. The exact session length will be confirmed.",
+      question: "How long are pre-primary sessions?",
+      answer: (
+        <>
+          <span className="text-blue-700 font-medium">
+            [PLACEHOLDER: session length.]
+          </span>{" "}
+          They are kept short, with breaks.
+        </>
+      ),
     },
   ];
 
-  const handleTrialClick = () => {
-    window.location.href = "/contact";
-  };
+  const dayActivities = [
+    {
+      title: "Rhyme & Welcome",
+      description:
+        "A cheerful rhyme or song helps children settle in and get ready to participate.",
+    },
+    {
+      title: "Picture Story",
+      description:
+        "A picture story develops listening, language, imagination and communication.",
+    },
+    {
+      title: "Counting or Sorting Game",
+      description:
+        "Children practise numbers, patterns, sorting and comparing through simple interactive games.",
+    },
+    {
+      title: "Drawing or Craft",
+      description:
+        "A short creative activity gives children an opportunity to express their ideas.",
+    },
+    {
+      title: "Breaks & Movement",
+      description:
+        "Short sessions are separated by breaks and movement to help children stay refreshed.",
+    },
+    {
+      title: "Family Activity",
+      description:
+        "Teachers finish with something simple for families to try together at home.",
+    },
+  ];
 
-  const handleApplyClick = () => {
-    window.location.href = "/admissions";
+  const handleFAQ = (index) => {
+    setOpenFAQ(openFAQ === index ? null : index);
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-blue-50">
+    <main className="academics-page programme-detail-page programme-detail-page--pre-primary min-h-screen overflow-hidden bg-white text-gray-800">
+      {/* Announcement Bar */}
+      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
+        Admissions for 2027-28 are open. Founding families save 25% when they
+        enrol by 31 March 2027.
+        <Link
+          to="/fees"
+          className="ml-2 inline-flex items-center gap-1 font-bold text-yellow-300 hover:text-white"
+        >
+          See fees and offers <ArrowRight size={15} />
+        </Link>
+      </div>
+
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-400/10 rounded-full blur-3xl" />
+      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
+        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl" />
+        <div className="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-indigo-400/20 blur-3xl" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
-          <div className="max-w-4xl mx-auto text-center">
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-blue-100 text-sm mb-6">
-              <Sparkles size={16} />
-              Nursery | LKG | UKG
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 md:py-24 lg:px-8">
+          {/* Breadcrumb */}
+          <nav
+            aria-label="Breadcrumb"
+            className="programme-detail-breadcrumb mb-10 flex flex-wrap items-center gap-2 text-sm text-blue-200"
+          >
+            <Link to="/" className="transition hover:text-white">
+              Home
+            </Link>
+            <span>›</span>
+            <Link to="/programmes" className="transition hover:text-white">
+              Programmes
+            </Link>
+            <span>›</span>
+            <span className="font-semibold text-white">
+              Pre-Primary (Nursery, LKG, UKG)
             </span>
+          </nav>
 
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              Online Pre-Primary Classes
-              <span className="block text-blue-300 mt-2">
-                Nursery, LKG and UKG
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <span className="programme-detail-badge mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
+                <Sparkles size={17} />
+                Pre-Primary (Nursery, LKG, UKG)
               </span>
-            </h1>
 
-            <p className="text-lg md:text-xl text-blue-100 leading-relaxed max-w-3xl mx-auto mb-10">
-              Pre-Primary at Edulectual K12 is the Indian curriculum start to
-              school. Children learn through play, songs, stories and activities
-              in short live online sessions designed for little attention spans.
-              Our programme prepares children for Grade 1 on the Indian
-              curriculum pathway.
-            </p>
+              <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
+                Online Pre-Primary Classes:
+                <span className="mt-2 block text-blue-300">
+                  Nursery, LKG and UKG
+                </span>
+              </h1>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button
-                onClick={handleTrialClick}
-                className="bg-white text-blue-900 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 shadow-lg"
-              >
-                Book a free 2-week trial
-              </button>
+              <p className="mb-9 max-w-2xl text-lg leading-relaxed text-blue-100 md:text-xl">
+                Pre-Primary at Edulectual K12 is the Indian curriculum start to
+                school: Nursery, LKG (Lower Kindergarten) and UKG (Upper
+                Kindergarten). Children learn through play, songs, stories and
+                activities, in short live online sessions designed for little
+                attention spans. It prepares them for Grade 1 on our Indian
+                curriculum pathway, which leads to NIOS exams in the senior
+                years.
+              </p>
 
-              <button
-                onClick={handleApplyClick}
-                className="border border-white/40 bg-white/10 text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300"
-              >
-                Apply for 2027-28
-              </button>
+              <div className="flex flex-col gap-4 sm:flex-row">
+                <Link
+                  to="/apply-now#free-trial"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                >
+                  Book a free 2-week trial
+                  <ArrowRight size={19} />
+                </Link>
+
+                <Link
+                  to="/apply-now#apply"
+                  className="programme-detail-secondary-cta inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-7 py-4 font-bold text-white transition hover:bg-white/20 apply-2027-28-cta"
+                >
+                  Apply for 2027-28
+                </Link>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-blue-100">
+                  <Monitor size={16} />
+                  Live online classes
+                </span>
+                <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-blue-100">
+                  <Star size={16} />
+                  Admissions open 2027-28
+                </span>
+              </div>
+            </div>
+
+            <div className="relative mx-auto w-full max-w-xl">
+              <div className="absolute inset-4 rotate-3 rounded-[2.5rem] bg-blue-300/20" />
+
+              <div className="programme-detail-hero-image-frame relative overflow-hidden rounded-[2rem] border-8 border-white/10 bg-blue-100 shadow-2xl">
+                <img
+                  src="/assets/images/alphabet.jpg"
+                  alt="Child pointing at an alphabet poster at home"
+                  className="programme-detail-hero-image h-[340px] w-full object-cover sm:h-[430px]"
+                />
+              </div>
+
+              <div className="absolute -left-4 top-10 flex items-center gap-3 rounded-2xl bg-white p-4 text-gray-900 shadow-xl sm:-left-8">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-pink-100 text-pink-600">
+                  <span className="h-3 w-3 animate-pulse rounded-full bg-pink-500" />
+                </span>
+                <span className="text-sm font-bold">
+                  Live online classes
+                  <small className="block font-medium text-gray-500">
+                    Nursery to Grade 12
+                  </small>
+                </span>
+              </div>
+
+              <div className="absolute -bottom-5 right-3 flex items-center gap-3 rounded-2xl bg-white p-4 text-gray-900 shadow-xl sm:right-0">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-yellow-100 text-yellow-600">
+                  <Star size={24} />
+                </span>
+                <span className="text-sm font-bold">
+                  Admissions open
+                  <small className="block font-medium text-gray-500">
+                    2027-28
+                  </small>
+                </span>
+              </div>
             </div>
           </div>
         </div>
+
+        <div className="h-12 rounded-t-[50%] bg-white" />
       </section>
 
-      {/* Breadcrumb */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        <div className="text-sm text-gray-500">
-          <a href="/" className="hover:text-blue-600 transition-colors">
-            Home
-          </a>
-          <span className="mx-2">&gt;</span>
-          <span className="text-blue-600 font-medium">Pre-Primary</span>
-        </div>
-      </div>
-
       {/* Introduction */}
-      <section className="py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
-                Little Learners, Big Beginnings
-              </span>
+      <section className="bg-white py-16 md:py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <div>
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
+              Little Learners, Big Beginnings
+            </span>
 
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-6">
-                A Playful Start to School
-              </h2>
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
+              A Playful Start to School
+            </h2>
 
-              <p className="text-gray-600 text-lg leading-relaxed mb-5">
-                Pre-Primary at Edulectual K12 is the Indian curriculum starting
-                point for young learners. It includes Nursery, LKG (Lower
-                Kindergarten) and UKG (Upper Kindergarten).
-              </p>
+            <p className="mt-6 text-lg leading-relaxed text-gray-600">
+              Pre-Primary at Edulectual K12 is the Indian curriculum starting
+              point for young learners. It includes Nursery, LKG (Lower
+              Kindergarten) and UKG (Upper Kindergarten).
+            </p>
 
-              <p className="text-gray-600 leading-relaxed">
-                Through songs, stories, play and hands-on activities, children
-                begin developing language, literacy, numeracy, creativity and
-                social skills. Our short live online classes are designed around
-                little attention spans and help prepare children for Grade 1.
-              </p>
-            </div>
+            <p className="mt-4 leading-relaxed text-gray-600">
+              Through songs, stories, play and hands-on activities, children
+              begin developing language, literacy, numeracy, creativity and
+              social skills. Our short live online classes are designed around
+              little attention spans and help prepare children for Grade 1.
+            </p>
 
-            <div className="bg-gradient-to-br from-blue-100 to-indigo-100 rounded-3xl p-8 md:p-10">
-              <div className="grid grid-cols-2 gap-6">
-                {[
-                  {
-                    icon: Heart,
-                    title: "Play-Based Learning",
-                  },
-                  {
-                    icon: Music,
-                    title: "Songs & Stories",
-                  },
-                  {
-                    icon: Shapes,
-                    title: "Hands-on Activities",
-                  },
-                  {
-                    icon: Star,
-                    title: "Grade 1 Readiness",
-                  },
-                ].map((item, index) => {
-                  const Icon = item.icon;
+            <Link
+              to="/primary"
+              className="mt-7 inline-flex items-center gap-2 font-bold text-blue-700 transition hover:gap-3"
+            >
+              Explore Indian Primary
+              <ArrowRight size={18} />
+            </Link>
+          </div>
 
-                  return (
-                    <div
-                      key={index}
-                      className="bg-white rounded-2xl p-6 text-center shadow-sm"
-                    >
-                      <div className="bg-blue-100 text-blue-700 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4">
-                        <Icon size={28} />
-                      </div>
+          <div className="rounded-[2rem] bg-gradient-to-br from-blue-100 to-indigo-100 p-6 sm:p-9">
+            <div className="grid grid-cols-2 gap-4 sm:gap-6">
+              {learningFeatures.map((item, index) => {
+                const Icon = item.icon;
 
-                      <h3 className="font-semibold text-gray-900">
-                        {item.title}
-                      </h3>
+                return (
+                  <div
+                    key={index}
+                    className="rounded-2xl bg-white p-5 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-6"
+                  >
+                    <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
+                      <Icon size={27} />
                     </div>
-                  );
-                })}
-              </div>
+                    <h3 className="font-bold text-gray-900">{item.title}</h3>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
       </section>
 
       {/* The Three Years */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
+      <section className="bg-sky-50 py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
               Learning Progression
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
-              The Three Years of Pre-Primary
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
+              The Three Years
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
               Each year builds on the previous one, helping children develop
               confidence, independence and foundational academic skills.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
             {stages.map((stage, index) => {
               const Icon = stage.icon;
 
               return (
-                <div
-                  key={index}
-                  className="group bg-white border border-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300"
+                <article
+                  key={stage.title}
+                  className="group rounded-3xl border border-blue-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl md:p-8"
                 >
-                  <div className="w-16 h-16 bg-blue-100 text-blue-700 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                  <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-600 text-white transition group-hover:rotate-6 group-hover:bg-indigo-700">
                     <Icon size={30} />
                   </div>
 
-                  <span className="text-sm font-semibold text-blue-600">
+                  <span className="text-sm font-bold uppercase tracking-wider text-blue-600">
                     Year {index + 1}
                   </span>
 
-                  <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-3">
+                  <h3 className="mt-2 text-2xl font-bold text-gray-900">
                     {stage.title}
                   </h3>
 
-                  <p className="text-blue-600 font-medium mb-4">
+                  <p className="mt-2 font-semibold text-blue-700">
                     {stage.subtitle}
                   </p>
 
-                  <p className="text-gray-600 leading-relaxed mb-6">
+                  <p className="mt-4 leading-relaxed text-gray-600">
                     {stage.description}
                   </p>
 
-                  <div className="space-y-3">
+                  <div className="mt-6 space-y-3 border-t border-gray-100 pt-5">
                     {stage.activities.map((activity, activityIndex) => (
                       <div
                         key={activityIndex}
@@ -320,374 +496,345 @@ const PrePrimary = () => {
                       >
                         <CheckCircle
                           size={18}
-                          className="text-blue-600 shrink-0 mt-1"
+                          className="mt-0.5 shrink-0 text-blue-600"
                         />
-                        <p className="text-gray-600 text-sm">{activity}</p>
+                        <span className="text-sm leading-relaxed text-gray-600">
+                          {activity}
+                        </span>
                       </div>
                     ))}
                   </div>
-                </div>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* Languages */}
-      <section className="py-16 bg-gradient-to-br from-blue-50 to-indigo-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-blue-100">
-            <div className="w-16 h-16 bg-blue-100 text-blue-700 rounded-2xl flex items-center justify-center mb-6">
-              <MessageCircle size={32} />
-            </div>
-
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
-              Language Development
+      {/* Programme Information Cards */}
+      <section className="bg-emerald-50 py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
+              Learning & Development
             </span>
-
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-6">
-              Languages
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
+              Growing Through Everyday Learning
             </h2>
-
-            <p className="text-gray-600 text-lg leading-relaxed">
-              English is the main language of teaching in our Pre-Primary
-              programme. Additional language offerings, such as Hindi or a
-              regional language, are to be confirmed.
-            </p>
-
-            <div className="mt-6 bg-blue-50 border border-blue-100 rounded-xl p-5">
-              <p className="text-blue-800 text-sm leading-relaxed">
-                <strong>Language options:</strong> Hindi or regional language
-                availability in Pre-Primary will be confirmed.
-              </p>
-            </div>
           </div>
-        </div>
-      </section>
 
-      {/* Play-based learning at home */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
-                Learning Beyond the Classroom
-              </span>
+          <div className="grid gap-6 md:grid-cols-2">
+            {infoCards.map((card, index) => {
+              const Icon = card.icon;
 
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-6">
-                Play-Based Learning at Home
-              </h2>
-
-              <p className="text-gray-600 text-lg leading-relaxed mb-5">
-                Learning doesn't stop when the live class ends. Teachers plan
-                hands-on activities using everyday household items, allowing
-                children to continue exploring and practising away from the
-                screen.
-              </p>
-
-              <p className="text-gray-600 leading-relaxed">
-                Parents receive a short weekly note with activity ideas to
-                support their child's learning and development at home.
-              </p>
-            </div>
-
-            <div className="bg-gradient-to-br from-blue-100 to-indigo-100 rounded-3xl p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                Everyday Learning Materials
-              </h3>
-
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  "Crayons",
-                  "Paper",
-                  "Toys",
-                  "Counting Objects",
-                  "Household Items",
-                  "Creative Materials",
-                ].map((item, index) => (
+              return (
+                <article
+                  key={card.title}
+                  className="rounded-3xl border border-white bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg md:p-8"
+                >
                   <div
-                    key={index}
-                    className="bg-white rounded-xl p-5 text-center shadow-sm"
+                    className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl text-white ${
+                      index === 0
+                        ? "bg-blue-600"
+                        : index === 1
+                          ? "bg-pink-500"
+                          : index === 2
+                            ? "bg-emerald-600"
+                            : "bg-indigo-600"
+                    }`}
                   >
-                    <div className="w-10 h-10 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mx-auto mb-3">
-                      <Palette size={20} />
-                    </div>
-
-                    <p className="font-medium text-gray-800">{item}</p>
+                    <Icon size={27} />
                   </div>
-                ))}
-              </div>
 
-              <div className="mt-6 bg-white/80 border border-blue-100 rounded-xl p-4">
-                <p className="text-sm text-gray-700">
-                  <strong>Activity kit:</strong> Whether a physical activity kit
-                  is posted to families will be confirmed.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Moving to Grade 1 */}
-      <section className="py-16 bg-gradient-to-br from-blue-900 to-indigo-900 text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-300 uppercase tracking-wide text-sm font-semibold">
-              The Next Step
-            </span>
-
-            <h2 className="text-3xl md:text-4xl font-bold mt-3 mb-4">
-              Moving to Grade 1
-            </h2>
-
-            <p className="text-blue-100 text-lg max-w-3xl mx-auto">
-              After UKG, children are ready to transition into primary
-              education, building on the skills, confidence and curiosity
-              developed during Pre-Primary.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bg-white/10 border border-white/20 rounded-2xl p-8 backdrop-blur-sm">
-              <div className="bg-blue-500/20 w-14 h-14 rounded-xl flex items-center justify-center mb-6">
-                <BookOpen size={28} className="text-blue-300" />
-              </div>
-
-              <h3 className="text-2xl font-bold mb-4">
-                Indian Curriculum Primary
-              </h3>
-
-              <p className="text-blue-100 leading-relaxed">
-                Children move into our Indian curriculum Primary programme
-                after UKG and continue their academic journey towards the NIOS
-                examination pathway in the senior years.
-              </p>
-            </div>
-
-            <div className="bg-white/10 border border-white/20 rounded-2xl p-8 backdrop-blur-sm">
-              <div className="bg-green-500/20 w-14 h-14 rounded-xl flex items-center justify-center mb-6">
-                <Globe className="text-green-300" size={28} />
-              </div>
-
-              <h3 className="text-2xl font-bold mb-4">
-                British Primary
-              </h3>
-
-              <p className="text-blue-100 leading-relaxed">
-                Families who later prefer the British pathway can transition
-                their children to British Primary at the start of Grade 1.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* A Day in Pre-Primary */}
-      <section className="py-16 bg-gradient-to-br from-blue-50 to-indigo-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
-              Daily Learning Routine
-            </span>
-
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
-              A Day in Pre-Primary
-            </h2>
-
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              A typical Pre-Primary day includes a few short live sessions
-              separated by breaks, combining stories, songs, games and
-              creative activities.
-            </p>
-          </div>
-
-          <div className="max-w-4xl mx-auto space-y-5">
-            {[
-              {
-                title: "Rhyme & Welcome",
-                description:
-                  "The day begins with a cheerful rhyme, song or greeting to help children settle in.",
-              },
-              {
-                title: "Picture Story",
-                description:
-                  "Teachers introduce a picture story to develop listening, language and imagination.",
-              },
-              {
-                title: "Counting or Sorting Game",
-                description:
-                  "Children practise numbers, patterns, sorting or comparing through an interactive game.",
-              },
-              {
-                title: "Drawing or Craft",
-                description:
-                  "A short creative activity helps children express their ideas through drawing or making.",
-              },
-              {
-                title: "Breaks & Movement",
-                description:
-                  "Sessions are separated by breaks, movement and opportunities to refresh.",
-              },
-              {
-                title: "Family Activity",
-                description:
-                  "Teachers end with something simple for families to try together at home.",
-              },
-            ].map((item, index) => (
-              <div
-                key={index}
-                className="flex gap-5 items-start"
-              >
-                <div className="w-12 h-12 shrink-0 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold shadow-md">
-                  {index + 1}
-                </div>
-
-                <div className="flex-1 bg-white rounded-2xl p-6 shadow-sm border border-blue-100">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
-                    {item.title}
+                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                    {card.title}
                   </h3>
 
-                  <p className="text-gray-600 leading-relaxed">
-                    {item.description}
+                  <p className="leading-relaxed text-gray-600">
+                    {card.description}
                   </p>
-                </div>
-              </div>
-            ))}
+
+                  {index === 2 && (
+                    <div className="mt-5 flex flex-wrap gap-3">
+                      <Link
+                        to="/primary"
+                        className="inline-flex items-center gap-1 text-sm font-bold text-blue-700 hover:text-blue-900"
+                      >
+                        Indian Primary <ArrowRight size={15} />
+                      </Link>
+                      <Link
+                        to="/british-primary"
+                        className="inline-flex items-center gap-1 text-sm font-bold text-blue-700 hover:text-blue-900"
+                      >
+                        British Primary <ArrowRight size={15} />
+                      </Link>
+                    </div>
+                  )}
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
       {/* How We Keep Little Ones Engaged */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
+      <section className="bg-white py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
               Interactive Online Learning
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
               How We Keep Little Ones Engaged Online
             </h2>
-
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              Our teachers use a variety of interactive strategies to make
-              online learning lively, engaging and enjoyable.
-            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {engagementFeatures.map((feature, index) => {
               const Icon = feature.icon;
 
               return (
-                <div
-                  key={index}
-                  className="bg-blue-50 border border-blue-100 rounded-2xl p-7 hover:shadow-lg transition-all duration-300"
+                <article
+                  key={feature.title}
+                  className="rounded-3xl border border-blue-100 bg-blue-50 p-7 transition hover:-translate-y-2 hover:shadow-lg"
                 >
-                  <div className="w-14 h-14 bg-white text-blue-600 rounded-xl flex items-center justify-center mb-5 shadow-sm">
+                  <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-blue-700 shadow-sm">
                     <Icon size={28} />
                   </div>
 
-                  <h3 className="text-lg font-bold text-gray-900 mb-3">
+                  <h3 className="mb-3 text-lg font-bold text-gray-900">
                     {feature.title}
                   </h3>
 
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="leading-relaxed text-gray-600">
                     {feature.description}
                   </p>
-                </div>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
+      {/* A Day in Pre-Primary */}
+      <section className="bg-indigo-50 py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
+              Daily Learning Routine
+            </span>
+
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
+              A Day in Pre-Primary
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
+              A typical pre-primary day includes a few short live sessions
+              separated by breaks, combining stories, songs, games and creative
+              activities.
+            </p>
+          </div>
+
+          <div className="mx-auto grid max-w-5xl gap-5 md:grid-cols-2">
+            {dayActivities.map((item, index) => (
+              <article
+                key={item.title}
+                className="flex gap-4 rounded-2xl border border-blue-100 bg-white p-6 shadow-sm"
+              >
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-blue-600 font-bold text-white shadow-md">
+                  {index + 1}
+                </div>
+
+                <div>
+                  <h3 className="mb-2 text-lg font-bold text-gray-900">
+                    {item.title}
+                  </h3>
+                  <p className="leading-relaxed text-gray-600">
+                    {item.description}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* How Parents Can Help */}
-      <section className="py-16 bg-gradient-to-br from-blue-50 to-indigo-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
+      <section className="bg-amber-50 py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
               Parent Partnership
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
               How Parents Can Help
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
-              Your involvement helps your child feel comfortable, supported
-              and confident in their online learning environment.
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">
+              Your involvement helps your child feel comfortable, supported and
+              confident in their online learning environment.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {parentSupport.map((item, index) => (
-              <div
-                key={index}
-                className="bg-white rounded-2xl p-8 border border-blue-100 shadow-sm hover:shadow-lg transition-all duration-300"
-              >
-                <div className="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-5">
-                  <Users size={24} />
-                </div>
+          <div className="grid gap-6 sm:grid-cols-2">
+            {parentSupport.map((item) => {
+              const Icon = item.icon;
 
-                <h3 className="text-xl font-bold text-gray-900 mb-3">
-                  {item.title}
-                </h3>
+              return (
+                <article
+                  key={item.title}
+                  className="rounded-3xl border border-amber-100 bg-white p-7 shadow-sm transition hover:shadow-lg"
+                >
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+                    <Icon size={24} />
+                  </div>
 
-                <p className="text-gray-600 leading-relaxed">
-                  {item.description}
-                </p>
+                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                    {item.title}
+                  </h3>
+
+                  <p className="leading-relaxed text-gray-600">
+                    {item.description}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Moving to Grade 1 */}
+      <section className="pre-primary-grade-transition bg-gradient-to-br from-blue-950 to-indigo-950 py-16 text-white md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-yellow-300">
+              The Next Step
+            </span>
+
+            <h2 className="mt-3 text-3xl font-bold text-white md:text-4xl">
+              Moving to Grade 1
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-white">
+              After UKG, children move into our Indian curriculum Primary
+              programme. Families who later prefer the British pathway can
+              choose British Primary at the start of Grade 1.
+            </p>
+          </div>
+
+          <div className="grid gap-7 md:grid-cols-2">
+            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-sm">
+              <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-yellow-400/15 text-yellow-300">
+                <BookOpen size={29} />
               </div>
-            ))}
-          </div>
 
-          <div className="mt-8 bg-white border border-blue-100 rounded-2xl p-6 text-center">
-            <p className="text-gray-600 leading-relaxed">
-              Pre-Primary families can also join a short welcome session
-              before the first day to set up the learning platform together.
-            </p>
+              <h3 className="mb-4 text-2xl font-bold text-yellow-300">
+                Indian Curriculum Primary
+              </h3>
+
+              <p className="leading-relaxed text-white">
+                Children move into our Indian curriculum Primary programme
+                after UKG and continue their academic journey towards the NIOS
+                examination pathway in the senior years.
+              </p>
+
+              <Link
+                to="/primary"
+                className="mt-6 inline-flex items-center justify-center gap-2 font-bold text-yellow-300 hover:text-yellow-100"
+              >
+                Explore Indian Primary <ArrowRight size={18} />
+              </Link>
+            </article>
+
+            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-sm">
+              <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-yellow-400/15 text-yellow-300">
+                <Globe size={29} />
+              </div>
+
+              <h3 className="mb-4 text-2xl font-bold text-yellow-300">
+                British Primary
+              </h3>
+
+              <p className="leading-relaxed text-white">
+                Families who later prefer the British pathway can move their
+                children to British Primary at the start of Grade 1.
+              </p>
+
+              <Link
+                to="/british-primary"
+                className="mt-6 inline-flex items-center justify-center gap-2 font-bold text-yellow-300 hover:text-yellow-100"
+              >
+                Explore British Primary <ArrowRight size={18} />
+              </Link>
+            </article>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="py-16 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
+      <section className="bg-white py-16 md:py-20">
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <div>
+            <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
               Frequently Asked Questions
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+            <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
               Parents' Questions
             </h2>
+
+            <p className="mt-5 leading-relaxed text-gray-600">
+              Still deciding which programme is right for your child? Explore
+              the other stages and programme options.
+            </p>
+
+            <div className="mt-7 flex flex-wrap gap-3">
+              {[
+                { label: "Early Years programme", to: "/early-years" },
+                { label: "Indian curriculum Primary", to: "/primary" },
+                { label: "British Primary", to: "/british-primary" },
+                { label: "Online school fees", to: "/fees" },
+              ].map((item) => (
+                <Link
+                  key={item.label}
+                  to={item.to}
+                  className="rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700 transition hover:bg-blue-600 hover:text-white"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
           </div>
 
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <div
-                key={index}
-                className="border border-gray-200 rounded-2xl overflow-hidden hover:border-blue-200 transition-all duration-300"
+                key={faq.question}
+                className="overflow-hidden rounded-2xl border border-gray-200 transition hover:border-blue-200"
               >
                 <button
-                  onClick={() =>
-                    setOpenFAQ(openFAQ === index ? null : index)
-                  }
-                  className="w-full flex justify-between items-center text-left p-6 bg-white hover:bg-blue-50 transition-colors"
+                  type="button"
+                  onClick={() => handleFAQ(index)}
+                  aria-expanded={openFAQ === index}
+                  className="flex w-full items-center justify-between gap-4 bg-white p-6 text-left transition hover:bg-blue-50"
                 >
-                  <span className="text-lg font-semibold text-gray-900">
+                  <span className="font-bold text-gray-900">
                     {faq.question}
                   </span>
 
-                  <span className="text-blue-600 text-2xl ml-4">
-                    {openFAQ === index ? "−" : "+"}
-                  </span>
+                  <ChevronDown
+                    size={21}
+                    className={`shrink-0 text-blue-600 transition-transform ${
+                      openFAQ === index ? "rotate-180" : ""
+                    }`}
+                  />
                 </button>
 
                 {openFAQ === index && (
-                  <div className="px-6 pb-6 bg-blue-50">
-                    <p className="text-gray-600 leading-relaxed">
+                  <div className="border-t border-blue-100 bg-blue-50 px-6 py-5">
+                    <p className="leading-relaxed text-gray-600">
                       {faq.answer}
                     </p>
                   </div>
@@ -698,42 +845,25 @@ const PrePrimary = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-blue-200 text-sm mb-6">
-            <Sparkles size={16} />
-            Admissions Open
-          </span>
+      <AdmissionsCTA />
 
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            Admissions for 2027-28 Are Open
-          </h2>
+      {/* Mobile Sticky CTA */}
+      <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-2xl backdrop-blur md:hidden">
+        <Link
+          to="/apply-now#apply"
+          className="flex-1 rounded-xl border border-blue-700 px-3 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
+        >
+          Apply 2027-28
+        </Link>
 
-          <p className="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-8 leading-relaxed">
-            Try a free 2-week trial class with our teachers, then apply when
-            you are ready. The ₹999 registration fee is waived during our
-            launch.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button
-              onClick={handleTrialClick}
-              className="bg-white text-blue-900 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 shadow-lg"
-            >
-              Book a free 2-week trial
-            </button>
-
-            <button
-              onClick={handleApplyClick}
-              className="border border-white/40 bg-white/10 text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300"
-            >
-              Apply for 2027-28
-            </button>
-          </div>
-        </div>
-      </section>
-    </div>
+        <Link
+          to="/apply-now#free-trial"
+          className="flex-1 rounded-xl bg-blue-700 px-3 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
+        >
+          Free 2-week trial
+        </Link>
+      </div>
+    </main>
   );
 };
 

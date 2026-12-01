@@ -320,14 +320,14 @@ function Accordion() {
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-8">
             <Link
               to="/apply-now#free-trial"
-              className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors"
+              className="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold transition-colors free-trial-cta trial-cta-no-hover"
             >
               Book a Free 2-Week Trial
             </Link>
 
             <Link
               to="/apply-now#apply"
-              className="border border-blue-600 text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors"
+              className="border border-blue-600 text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition-colors apply-2027-28-cta apply-2027-28-cta-blue"
             >
               Apply for 2027-28
             </Link>
@@ -416,7 +416,7 @@ function Accordion() {
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 to="/apply-now#free-trial"
-                className="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors inline-block"
+                className="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold transition-colors inline-block free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a Free 2-Week Trial
               </Link>

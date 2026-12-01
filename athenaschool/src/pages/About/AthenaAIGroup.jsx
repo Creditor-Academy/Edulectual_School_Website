@@ -105,14 +105,14 @@ const K12OnlineSchoolGroup = () => {
 
                 <button
                   onClick={handleTrialClick}
-                  className="bg-blue-950 text-white px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-blue-800 transition-all duration-300"
+                  className="bg-blue-950 text-white px-8 py-4 font-bold text-sm uppercase tracking-widest transition-all duration-300 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                 </button>
 
                 <button
                   onClick={handleApplyClick}
-                  className="border border-blue-950 text-blue-950 px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-blue-950 hover:text-white transition-all duration-300"
+                  className="border border-blue-950 text-blue-950 px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-blue-950 hover:text-white transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -603,14 +603,14 @@ const K12OnlineSchoolGroup = () => {
 
               <button
                 onClick={handleTrialClick}
-                className="bg-white text-blue-950 px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-blue-100 transition-colors"
+                className="bg-white text-blue-950 px-8 py-4 font-bold text-sm uppercase tracking-widest transition-colors free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
               </button>
 
               <button
                 onClick={handleApplyClick}
-                className="border border-white text-white px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-white hover:text-blue-950 transition-colors"
+                className="border border-white text-white px-8 py-4 font-bold text-sm uppercase tracking-widest hover:bg-white hover:text-blue-950 transition-colors apply-2027-28-cta"
               >
                 Apply for 2027-28
               </button>

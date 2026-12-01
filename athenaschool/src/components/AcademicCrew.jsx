@@ -53,7 +53,7 @@ const AcademicCrew = () => {
 
               <a
                 href="/book-trial"
-                className="group inline-flex items-center gap-3 px-7 py-4 bg-blue-950 text-white rounded-full font-bold transition-all duration-300 hover:bg-sky-600 hover:shadow-xl hover:-translate-y-1"
+                className="group inline-flex items-center gap-3 px-7 py-4 bg-blue-950 text-white rounded-full font-bold transition-all duration-300 free-trial-cta trial-cta-no-hover"
               >
                 Book a Free 2-Week Trial
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -61,7 +61,7 @@ const AcademicCrew = () => {
 
               <a
                 href="/apply"
-                className="inline-flex items-center gap-3 px-7 py-4 border-2 border-blue-950 text-blue-950 rounded-full font-bold transition-all duration-300 hover:bg-blue-950 hover:text-white"
+                className="inline-flex items-center gap-3 px-7 py-4 border-2 border-blue-950 text-blue-950 rounded-full font-bold transition-all duration-300 hover:bg-blue-950 hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
               </a>
@@ -442,7 +442,7 @@ const AcademicCrew = () => {
 
           <a
             href="/book-trial"
-            className="inline-flex items-center gap-3 px-8 py-4 bg-blue-950 text-white rounded-full font-bold hover:bg-sky-600 transition-all duration-300"
+            className="inline-flex items-center gap-3 px-8 py-4 bg-blue-950 text-white rounded-full font-bold transition-all duration-300 free-trial-cta trial-cta-no-hover"
           >
             Book a Free 2-Week Trial
             <ArrowRight className="w-5 h-5" />
