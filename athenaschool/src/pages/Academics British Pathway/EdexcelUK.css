@@ -1,0 +1,921 @@
+.edexcel-page {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: #14215b;
+  font-family: "Nunito", Arial, sans-serif;
+}
+
+.edexcel-page .edx-container {
+  width: min(100% - 40px, 1200px);
+  margin: 0 auto;
+}
+
+.edexcel-page .edx-announcement {
+  position: relative;
+  z-index: 1;
+  padding: 10px 0;
+  background: linear-gradient(100deg, #1764d8, #0d807b);
+  color: #fff;
+}
+
+.edexcel-page .edx-announcement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.edexcel-page .edx-announcement p {
+  margin: 0;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.edexcel-page .edx-announcement a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffda57;
+  font-size: 14px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.edexcel-page .edx-hero {
+  position: relative;
+  isolation: isolate;
+  padding: 58px 0 100px;
+  background: linear-gradient(125deg, #eff7ff 0%, #f6f2ff 52%, #fff2e8 100%);
+}
+
+.edexcel-page .edx-blob {
+  position: absolute;
+  z-index: -1;
+  display: block;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.edexcel-page .edx-blob-one {
+  top: 12%;
+  left: -100px;
+  width: 280px;
+  height: 280px;
+  background: rgba(91, 166, 255, 0.12);
+}
+
+.edexcel-page .edx-blob-two {
+  right: -80px;
+  bottom: 8%;
+  width: 260px;
+  height: 260px;
+  background: rgba(255, 196, 61, 0.15);
+}
+
+.edexcel-page .edx-dots {
+  position: absolute;
+  z-index: -1;
+  top: 10%;
+  right: 7%;
+  width: 130px;
+  height: 110px;
+  background-image: radial-gradient(#8fb9f3 2px, transparent 2px);
+  background-size: 18px 18px;
+  opacity: 0.55;
+}
+
+.edexcel-page .edx-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 78px);
+}
+
+.edexcel-page .edx-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 28px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.edexcel-page .edx-breadcrumb a {
+  color: #1764d8;
+}
+
+.edexcel-page .edx-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1764d8;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.edexcel-page .edx-hero-content > .edx-eyebrow {
+  padding: 9px 14px;
+  border: 1px solid #dce9ff;
+  border-radius: 999px;
+  background: #fff;
+  letter-spacing: 0.08em;
+}
+
+.edexcel-page .edx-hero-content > .edx-eyebrow svg {
+  color: #f5b400;
+}
+
+.edexcel-page .edx-hero h1 {
+  max-width: 720px;
+  margin: 20px 0 16px;
+  color: #14215b;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.35rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.edexcel-page .edx-lead {
+  max-width: 650px;
+  margin: 0;
+  color: #52627e;
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.8;
+}
+
+.edexcel-page .edx-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.edexcel-page .edx-btn {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 23px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.edexcel-page .edx-btn-primary {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.edexcel-page .edx-btn-secondary {
+  border-color: #1764d8;
+  background: #fff;
+  color: #1764d8;
+}
+
+.edexcel-page .edx-btn-light {
+  background: #fff;
+  color: #14215b;
+}
+
+#root .edexcel-page a.edx-btn-secondary.apply-2027-28-cta {
+  color: #1764d8;
+}
+
+#root .edexcel-page a.edx-btn-light.apply-2027-28-cta-blue {
+  border-color: #fff;
+  background: #fff;
+  color: #14215b;
+}
+
+.edexcel-page .edx-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 26px;
+}
+
+.edexcel-page .edx-hero-features > div {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.edexcel-page .edx-hero-features svg {
+  color: #0b817a;
+}
+
+.edexcel-page .edx-hero-art {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  min-height: 380px;
+  justify-self: center;
+}
+
+.edexcel-page .edx-ring {
+  position: absolute;
+  inset: 12px 0 6px 12px;
+  border: 2px dashed #9fc2f4;
+  border-radius: 46% 54% 54% 46% / 44% 42% 58% 56%;
+  transform: rotate(-5deg);
+}
+
+.edexcel-page .edx-photo {
+  position: absolute;
+  inset: 30px 24px 24px 30px;
+  overflow: hidden;
+  border: 10px solid #fff;
+  border-radius: 42px;
+  background: #dcecff;
+  box-shadow: 0 24px 60px rgba(31, 65, 130, 0.2);
+  transform: rotate(2deg);
+}
+
+.edexcel-page .edx-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+}
+
+.edexcel-page .edx-float {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid rgba(226, 232, 243, 0.8);
+  border-radius: 18px;
+  background: #fff;
+  color: #14215b;
+  font-size: 13px;
+  font-weight: 900;
+  box-shadow: 0 12px 35px rgba(20, 33, 91, 0.14);
+}
+
+.edexcel-page .edx-float small {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.edexcel-page .edx-float-one {
+  top: 72px;
+  left: -18px;
+}
+
+.edexcel-page .edx-float-two {
+  right: -6px;
+  bottom: 52px;
+}
+
+.edexcel-page .edx-float-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+}
+
+.edexcel-page .edx-pink {
+  background: #fce7f3;
+}
+
+.edexcel-page .edx-yellow {
+  background: #fff3c4;
+  color: #b77900;
+}
+
+.edexcel-page .edx-live-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f43f5e;
+  box-shadow: 0 0 0 5px rgba(244, 63, 94, 0.14);
+}
+
+.edexcel-page .edx-wave {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 58px;
+}
+
+.edexcel-page .edx-section {
+  padding: 82px 0;
+  background: #fff;
+}
+
+.edexcel-page .edx-bg-sky {
+  background: #f1f7ff;
+}
+
+.edexcel-page .edx-bg-mint {
+  background: #eefaf6;
+}
+
+.edexcel-page .edx-bg-lemon {
+  background: #fffbea;
+}
+
+.edexcel-page .edx-bg-peach {
+  background: #fff3e9;
+}
+
+.edexcel-page .edx-section-tight {
+  padding: 56px 0;
+}
+
+.edexcel-page .edx-section-intro {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.edexcel-page .edx-section-intro h2,
+.edexcel-page .edx-explore-heading {
+  margin: 14px 0 12px;
+  color: #14215b;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.edexcel-page .edx-section-intro p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.edexcel-page .edx-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.edexcel-page .edx-benefit-card {
+  display: flex;
+  min-height: 180px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid #e4ecf8;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(20, 33, 91, 0.06);
+}
+
+.edexcel-page .edx-benefit-card p {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.edexcel-page .edx-benefit-icon,
+.edexcel-page .edx-stage-icon,
+.edexcel-page .edx-info-icon {
+  display: flex;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #e8f1ff;
+  color: #1764d8;
+}
+
+.edexcel-page .edx-stage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.edexcel-page .edx-stage-card {
+  position: relative;
+  min-height: 250px;
+  padding: 25px 22px;
+  border: 1px solid #e5eaf2;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(20, 33, 91, 0.07);
+}
+
+.edexcel-page .edx-stage-one {
+  border-top: 5px solid #2563eb;
+}
+
+.edexcel-page .edx-stage-two {
+  border-top: 5px solid #0b817a;
+}
+
+.edexcel-page .edx-stage-three {
+  border-top: 5px solid #f59e0b;
+}
+
+.edexcel-page .edx-stage-four {
+  border-top: 5px solid #a855f7;
+}
+
+.edexcel-page .edx-stage-grade {
+  display: block;
+  margin: 18px 0 8px;
+  color: #1764d8;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.edexcel-page .edx-stage-card h3,
+.edexcel-page .edx-info-card h3 {
+  margin: 0 0 10px;
+  color: #14215b;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.edexcel-page .edx-stage-card p,
+.edexcel-page .edx-info-card p {
+  margin: 0;
+  color: #5b6780;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.edexcel-page .edx-stage-arrow {
+  position: absolute;
+  top: 44%;
+  right: -22px;
+  z-index: 2;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dbeafe;
+  border-radius: 50%;
+  background: #fff;
+  color: #1764d8;
+}
+
+.edexcel-page .edx-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.edexcel-page .edx-info-card {
+  padding: 28px;
+  border: 1px solid rgba(226, 232, 243, 0.85);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(20, 33, 91, 0.06);
+}
+
+.edexcel-page .edx-info-card h3 {
+  margin-top: 18px;
+}
+
+.edexcel-page .edx-card-two .edx-info-icon {
+  background: #fff0e8;
+  color: #c2410c;
+}
+
+.edexcel-page .edx-card-three .edx-info-icon {
+  background: #f3eeff;
+  color: #7c3aed;
+}
+
+.edexcel-page .edx-card-four .edx-info-icon {
+  background: #fff8dd;
+  color: #b77900;
+}
+
+.edexcel-page .edx-placeholder {
+  color: #9a3412;
+  font-weight: 800;
+}
+
+.edexcel-page .edx-suited-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.edexcel-page .edx-suited-image {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  min-height: 380px;
+  justify-self: center;
+  overflow: hidden;
+  border: 9px solid #fff;
+  border-radius: 30px;
+  background: #dcecff;
+  box-shadow: 0 18px 45px rgba(20, 33, 91, 0.13);
+}
+
+.edexcel-page .edx-suited-image img,
+.edexcel-page .edx-band-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.edexcel-page .edx-image-caption {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #14215b;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.edexcel-page .edx-image-caption svg {
+  color: #1764d8;
+}
+
+.edexcel-page .edx-suited-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.edexcel-page .edx-suited-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 17px;
+  border: 1px solid #e8edf3;
+  border-radius: 16px;
+  background: #fff;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.edexcel-page .edx-suited-item svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #0b817a;
+}
+
+.edexcel-page .edx-suited-note {
+  margin-top: 4px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #e8f1ff;
+}
+
+.edexcel-page .edx-suited-note p {
+  margin: 0 0 12px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.edexcel-page .edx-inline-link,
+.edexcel-page .edx-band-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #1764d8;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.edexcel-page .edx-explore-heading {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.edexcel-page .edx-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.edexcel-page .edx-chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 18px;
+  border: 1px solid #e5eaf2;
+  border-radius: 999px;
+  background: #fff;
+  color: #1764d8;
+  font-size: 14px;
+  font-weight: 900;
+  box-shadow: 0 5px 15px rgba(20, 33, 91, 0.06);
+}
+
+.edexcel-page .edx-admissions-section {
+  padding: 20px 0 88px;
+  background: #fff;
+}
+
+.edexcel-page .edx-admissions-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+  align-items: center;
+  gap: 34px;
+  overflow: hidden;
+  padding: clamp(30px, 5vw, 54px);
+  border-radius: 32px;
+  background: linear-gradient(120deg, #14215b, #1d4ed8);
+  box-shadow: 0 20px 45px rgba(20, 33, 91, 0.2);
+}
+
+.edexcel-page .edx-admissions-blob {
+  position: absolute;
+  top: -110px;
+  right: 32%;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.edexcel-page .edx-band-content {
+  position: relative;
+  z-index: 1;
+}
+
+.edexcel-page .edx-band-eyebrow {
+  color: #ffda57;
+}
+
+.edexcel-page .edx-band-content h2 {
+  margin: 14px 0;
+  color: #fff;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2rem, 3.7vw, 2.8rem);
+  line-height: 1.12;
+}
+
+.edexcel-page .edx-band-content p {
+  margin: 0 0 14px;
+  color: #e3eaff;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.edexcel-page .edx-band-content .edx-band-fees {
+  color: #fff;
+  font-weight: 800;
+}
+
+.edexcel-page .edx-money {
+  color: #ffda57;
+  font-weight: 900;
+}
+
+.edexcel-page .edx-band-link {
+  margin-left: 8px;
+  color: #ffda57;
+  white-space: nowrap;
+}
+
+.edexcel-page .edx-band-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 360px;
+  height: 300px;
+  justify-self: center;
+  overflow: hidden;
+  border: 7px solid rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  background: #dcecff;
+  transform: rotate(2deg);
+}
+
+.edexcel-page .edx-mobile-cta {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .edexcel-page .edx-benefit-grid,
+  .edexcel-page .edx-stage-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .edexcel-page .edx-stage-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .edexcel-page .edx-hero {
+    padding: 42px 0 74px;
+  }
+
+  .edexcel-page .edx-hero-grid,
+  .edexcel-page .edx-suited-layout,
+  .edexcel-page .edx-admissions-band {
+    grid-template-columns: 1fr;
+  }
+
+  .edexcel-page .edx-hero-art {
+    max-width: 400px;
+    min-height: 390px;
+  }
+
+  .edexcel-page .edx-photo {
+    inset: 24px 20px 20px;
+  }
+
+  .edexcel-page .edx-photo img {
+    min-height: 320px;
+  }
+
+  .edexcel-page .edx-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edexcel-page .edx-suited-layout {
+    gap: 28px;
+  }
+
+  .edexcel-page .edx-suited-image {
+    min-height: 320px;
+  }
+
+  .edexcel-page .edx-band-image {
+    height: 260px;
+  }
+
+  .edexcel-page .edx-admissions-section {
+    padding-bottom: 34px;
+  }
+}
+
+@media (max-width: 520px) {
+  .edexcel-page .edx-container {
+    width: min(100% - 32px, 1200px);
+  }
+
+  .edexcel-page .edx-announcement-inner {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .edexcel-page .edx-announcement p,
+  .edexcel-page .edx-announcement a {
+    font-size: 12px;
+  }
+
+  .edexcel-page .edx-breadcrumb {
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+
+  .edexcel-page .edx-hero h1 {
+    font-size: clamp(2.2rem, 11vw, 3.2rem);
+  }
+
+  .edexcel-page .edx-cta-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .edexcel-page .edx-btn {
+    width: 100%;
+  }
+
+  .edexcel-page .edx-hero-art {
+    max-width: 360px;
+    min-height: 330px;
+  }
+
+  .edexcel-page .edx-photo {
+    inset: 20px 14px 18px;
+    border-width: 7px;
+    border-radius: 30px;
+  }
+
+  .edexcel-page .edx-photo img {
+    min-height: 270px;
+  }
+
+  .edexcel-page .edx-float {
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .edexcel-page .edx-float-one {
+    top: 38px;
+    left: -4px;
+  }
+
+  .edexcel-page .edx-float-two {
+    right: -4px;
+    bottom: 30px;
+  }
+
+  .edexcel-page .edx-float-icon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .edexcel-page .edx-section {
+    padding: 58px 0;
+  }
+
+  .edexcel-page .edx-section-tight {
+    padding: 42px 0;
+  }
+
+  .edexcel-page .edx-benefit-grid,
+  .edexcel-page .edx-stage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edexcel-page .edx-benefit-card {
+    min-height: auto;
+  }
+
+  .edexcel-page .edx-suited-image {
+    min-height: 260px;
+  }
+
+  .edexcel-page .edx-admissions-band {
+    gap: 22px;
+    padding: 26px 20px;
+    border-radius: 24px;
+  }
+
+  .edexcel-page .edx-band-image {
+    height: 220px;
+  }
+
+  .edexcel-page .edx-mobile-cta {
+    position: fixed;
+    z-index: 40;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid #e2e8f3;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 -8px 25px rgba(20, 33, 91, 0.1);
+  }
+
+  .edexcel-page .edx-mobile-cta .edx-btn {
+    min-height: 46px;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}

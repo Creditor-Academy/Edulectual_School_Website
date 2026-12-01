@@ -142,7 +142,7 @@ const MusicArtsPartner = () => {
               <div className="mt-9 flex flex-col gap-4 sm:flex-row">
                 <a
                   href="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-800 px-7 py-4 font-extrabold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-blue-950"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-800 px-7 py-4 font-extrabold text-white shadow-lg transition-all duration-300 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <span>→</span>
                 </a>
@@ -162,7 +162,7 @@ const MusicArtsPartner = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-white shadow-2xl">
                 <img
-                  src="/images/music.jpg"
+                  src="/assets/images/music.jpg"
                   alt="Girl learning ukulele in an online lesson"
                   className="h-[320px] w-full object-cover md:h-[430px]"
                 />
@@ -461,7 +461,7 @@ const MusicArtsPartner = () => {
               <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
                 <a
                   href="/apply-now#free-trial"
-                  className="rounded-xl bg-yellow-400 px-8 py-4 font-extrabold text-blue-950 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-yellow-300"
+                  className="rounded-xl bg-yellow-400 px-8 py-4 font-extrabold text-blue-950 shadow-lg transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial →
                 </a>

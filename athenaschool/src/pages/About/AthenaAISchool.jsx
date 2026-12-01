@@ -237,7 +237,7 @@ const K12OnlineSchoolPage = () => {
             <div className="flex flex-wrap gap-4 mt-8">
               <Link
                 to="/apply-now#free-trial"
-                className="inline-flex items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-full font-bold shadow-lg hover:bg-blue-700 transition"
+                className="inline-flex items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-full font-bold shadow-lg transition free-trial-cta trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={18} />
@@ -275,7 +275,7 @@ const K12OnlineSchoolPage = () => {
 
             <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
               <img
-                src="/images/screen-call.jpg"
+                src="/assets/images/screen-call.jpg"
                 alt="Laptop showing a video lesson"
                 className="w-full h-[420px] md:h-[550px] object-cover"
               />
@@ -664,7 +664,7 @@ const K12OnlineSchoolPage = () => {
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link
                   to="/apply-now#free-trial"
-                  className="bg-yellow-300 text-blue-900 px-7 py-4 rounded-full font-bold hover:bg-yellow-200 transition inline-flex items-center gap-2"
+                  className="bg-yellow-300 text-blue-900 px-7 py-4 rounded-full font-bold transition inline-flex items-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -681,7 +681,7 @@ const K12OnlineSchoolPage = () => {
 
             <div className="relative min-h-[350px] lg:min-h-full">
               <img
-                src="/images/cta.jpg"
+                src="/assets/images/boy-tablet.jpg"
                 alt="Boy joining an online class from home on a laptop"
                 className="w-full h-full object-cover min-h-[350px]"
               />
@@ -918,7 +918,7 @@ const K12OnlineSchoolPage = () => {
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white py-3 rounded-full font-bold"
+          className="flex-1 text-center bg-blue-600 text-white py-3 rounded-full font-bold free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

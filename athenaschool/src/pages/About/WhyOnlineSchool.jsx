@@ -219,7 +219,7 @@ const WhyOnlineSchool = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-900">
+    <div className="why-online-school-page min-h-screen bg-white font-sans text-slate-900">
 
       {/* ================= ANNOUNCEMENT ================= */}
 
@@ -298,7 +298,7 @@ const WhyOnlineSchool = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 bg-blue-950 hover:bg-blue-800 text-white font-bold px-6 py-4 rounded-xl transition-all shadow-lg shadow-blue-900/20"
+                  className="inline-flex items-center gap-2 bg-blue-950 text-white font-bold px-6 py-4 rounded-xl transition-all shadow-lg shadow-blue-900/20 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -306,7 +306,7 @@ const WhyOnlineSchool = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center border-2 border-blue-950 text-blue-950 hover:bg-blue-950 hover:text-white font-bold px-6 py-4 rounded-xl transition-all"
+                  className="inline-flex items-center justify-center border-2 border-blue-950 text-blue-950 hover:bg-blue-950 hover:text-white font-bold px-6 py-4 rounded-xl transition-all apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -316,7 +316,7 @@ const WhyOnlineSchool = () => {
 
             {/* Hero Image */}
 
-            <div className="relative">
+            <div className="relative max-w-xl mx-auto">
 
               <div className="absolute inset-0 bg-blue-300 rounded-[2.5rem] rotate-6 opacity-30" />
 
@@ -324,9 +324,9 @@ const WhyOnlineSchool = () => {
                 <div className="overflow-hidden rounded-[2rem]">
 
                   <img
-                    src="/images/girls-wave.jpg"
+                    src="/assets/images/girls-wave.jpg"
                     alt="Two girls waving to their class on a laptop"
-                    className="w-full h-[350px] md:h-[480px] object-cover"
+                    className="w-full h-[300px] md:h-[400px] object-cover"
                   />
 
                 </div>
@@ -598,17 +598,17 @@ const WhyOnlineSchool = () => {
 
             {/* Image */}
 
-            <div className="relative">
+            <div className="relative max-w-lg mx-auto">
 
               <div className="absolute -top-4 -left-4 w-32 h-32 border-2 border-emerald-300 rounded-3xl" />
 
               <div className="relative rounded-[2rem] overflow-hidden shadow-xl">
 
                 <img
-                  src="/images/girl-curly.jpg"
+                  src="/assets/images/girl-curly.jpg"
                   alt="Girl writing notes beside her laptop"
                   loading="lazy"
-                  className="w-full h-[350px] md:h-[450px] object-cover"
+                  className="w-full h-[300px] md:h-[380px] object-cover"
                 />
 
               </div>
@@ -916,7 +916,7 @@ const WhyOnlineSchool = () => {
                   Admissions for 2027-28 are open
                 </h2>
 
-                <p className="text-blue-100 leading-relaxed mb-6">
+                <p className="why-online-school-admissions-copy text-white leading-relaxed mb-6">
                   Try a free 2-week trial class with our teachers, then
                   apply when you are ready. The{" "}
                   <span className="font-black text-white">
@@ -929,7 +929,7 @@ const WhyOnlineSchool = () => {
                   registration fee is waived during our launch.
                 </p>
 
-                <p className="text-blue-100 mb-6 leading-relaxed">
+                <p className="why-online-school-admissions-copy text-white mb-6 leading-relaxed">
                   Annual fees from{" "}
                   <span className="font-black text-white">
                     ₹71,000
@@ -952,7 +952,7 @@ const WhyOnlineSchool = () => {
 
                   <Link
                     to="/apply-now#free-trial"
-                    className="inline-flex items-center gap-2 bg-white text-blue-950 hover:bg-blue-100 font-bold px-6 py-4 rounded-xl transition-all"
+                    className="inline-flex items-center gap-2 bg-white text-blue-950 font-bold px-6 py-4 rounded-xl transition-all trial-cta-no-hover"
                   >
                     Book a free 2-week trial
                     <ArrowRight size={18} />
@@ -960,7 +960,7 @@ const WhyOnlineSchool = () => {
 
                   <Link
                     to="/apply-now#apply"
-                    className="inline-flex items-center justify-center border border-white/50 text-white hover:bg-white hover:text-blue-950 font-bold px-6 py-4 rounded-xl transition-all"
+                    className="inline-flex items-center justify-center border border-white/50 text-white hover:bg-white hover:text-blue-950 font-bold px-6 py-4 rounded-xl transition-all apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </Link>
@@ -971,10 +971,10 @@ const WhyOnlineSchool = () => {
 
               {/* CTA Image */}
 
-              <div className="h-full min-h-[350px] lg:min-h-[500px]">
+              <div className="h-[300px] lg:h-[400px] max-w-lg mx-auto">
 
                 <img
-                  src="/images/family-gulf.jpg"
+                  src="/assets/images/family-gulf.jpg"
                   alt="Father and son looking at a laptop together at home"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -1225,14 +1225,14 @@ const WhyOnlineSchool = () => {
 
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center bg-white border border-blue-950 text-blue-950 font-bold py-3 rounded-xl"
+          className="flex-1 text-center bg-white border border-blue-950 text-blue-950 font-bold py-3 rounded-xl apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-950 text-white font-bold py-3 rounded-xl"
+          className="flex-1 text-center bg-blue-950 text-white font-bold py-3 rounded-xl free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

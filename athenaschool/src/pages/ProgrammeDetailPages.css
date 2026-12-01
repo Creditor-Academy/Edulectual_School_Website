@@ -1,0 +1,85 @@
+.programme-detail-page--early,
+.programme-detail-page--pre-primary,
+.programme-detail-page--british-primary {
+  min-height: 100vh;
+  background: #f8faff;
+  color: #142b59;
+  font-family: "Nunito", sans-serif;
+}
+
+.programme-detail-page--early > div:first-child,
+.programme-detail-page--pre-primary > div:first-child,
+.programme-detail-page--british-primary > div:first-child {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8, #0f766e);
+  color: #fff;
+}
+
+.programme-detail-page--early .programme-detail-hero-image-frame,
+.programme-detail-page--pre-primary .programme-detail-hero-image-frame,
+.programme-detail-page--british-primary .programme-detail-hero-image-frame {
+  overflow: hidden;
+  border-radius: 2rem;
+  box-shadow: 0 24px 60px rgba(20, 43, 89, 0.16);
+}
+
+.programme-detail-page--early .programme-detail-hero-image,
+.programme-detail-page--pre-primary .programme-detail-hero-image,
+.programme-detail-page--british-primary .programme-detail-hero-image {
+  display: block;
+  width: 100%;
+  height: clamp(20rem, 38vw, 30rem);
+  object-fit: cover;
+  object-position: center;
+}
+
+#root .programme-detail-page--pre-primary .programme-detail-hero h1 {
+  color: #fff;
+}
+
+#root .programme-detail-page--pre-primary .programme-detail-hero p {
+  color: #eff6ff;
+}
+
+.programme-detail-page--early section:not(.programme-detail-hero) .grid > .bg-white,
+.programme-detail-page--pre-primary section:not(.programme-detail-hero) .grid > .bg-white,
+.programme-detail-page--british-primary section:not(.programme-detail-hero) .grid > .bg-white {
+  border: 1px solid #e5ebf5;
+  box-shadow: 0 12px 30px rgba(20, 43, 89, 0.07);
+}
+
+#root .programme-detail-page--pre-primary .pre-primary-grade-transition h2,
+#root .programme-detail-page--pre-primary .pre-primary-grade-transition p {
+  color: #fff;
+}
+
+#root .programme-detail-page--pre-primary .pre-primary-grade-transition article h3,
+#root .programme-detail-page--pre-primary .pre-primary-grade-transition article a {
+  color: #facc15;
+}
+
+#root .programme-detail-page--pre-primary .pre-primary-grade-transition article a:hover {
+  color: #fef9c3;
+}
+
+#root .early-years-pathway-section h2,
+#root .early-years-pathway-section p {
+  color: #fff;
+}
+
+#root .early-years-pathway-section .early-years-pathway-eyebrow,
+#root .early-years-pathway-section h3,
+#root .early-years-pathway-section a {
+  color: #facc15;
+}
+
+#root .early-years-pathway-section a:hover {
+  color: #fef9c3;
+}
+
+@media (max-width: 640px) {
+  .programme-detail-page--early .programme-detail-hero-image,
+  .programme-detail-page--pre-primary .programme-detail-hero-image,
+  .programme-detail-page--british-primary .programme-detail-hero-image {
+    height: 20rem;
+  }
+}

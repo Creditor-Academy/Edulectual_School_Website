@@ -183,7 +183,7 @@ const Middle = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#4056B4] px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:-translate-y-1 hover:bg-[#2F438F]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#4056B4] px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
@@ -215,7 +215,7 @@ const Middle = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-[#DCEBFF] shadow-2xl">
                 <img
-                  src="/images/boy-tablet.jpg"
+                  src="/assets/images/boy-tablet.jpg"
                   alt="Boy learning on a laptop and tablet"
                   className="h-[360px] w-full object-cover md:h-[440px]"
                 />
@@ -571,7 +571,7 @@ const Middle = () => {
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
                 to={trialLink}
-                className="inline-flex items-center gap-2 rounded-full bg-[#F6C85F] px-6 py-4 font-extrabold text-[#14215B] transition hover:-translate-y-1 hover:bg-[#FFDA78]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F6C85F] px-6 py-4 font-extrabold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial <ArrowRight size={18} />
               </Link>
@@ -587,7 +587,7 @@ const Middle = () => {
 
           <div className="relative min-h-[280px] md:min-h-full">
             <img
-              src="/images/girls-wave.jpg"
+              src="/assets/images/girls-wave.jpg"
               alt="Two girls waving to their class on a laptop"
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover"
@@ -651,7 +651,7 @@ const Middle = () => {
         </Link>
         <Link
           to={trialLink}
-          className="flex-1 rounded-full bg-[#4056B4] px-3 py-3 text-center text-sm font-extrabold text-white"
+          className="flex-1 rounded-full bg-[#4056B4] px-3 py-3 text-center text-sm font-extrabold text-white free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

@@ -149,19 +149,6 @@ const HabitsOfMind = () => {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans overflow-hidden">
-
-      {/* Announcement Bar */}
-      <div className="bg-blue-950 text-white text-center px-4 py-3 text-sm font-semibold">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 text-blue-200 underline underline-offset-4 hover:text-white"
-        >
-          See fees and offers →
-        </Link>
-      </div>
-
       <main>
 
         {/* Hero Section */}
@@ -214,7 +201,7 @@ const HabitsOfMind = () => {
                 <div className="flex flex-col sm:flex-row gap-4 mt-8">
                   <Link
                     to="/apply-now#free-trial"
-                    className="inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl bg-blue-950 text-white font-bold shadow-lg shadow-blue-950/20 hover:bg-blue-900 hover:-translate-y-1 transition-all"
+                    className="inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl bg-blue-950 text-white font-bold shadow-lg shadow-blue-950/20 transition-all free-trial-cta trial-cta-no-hover"
                   >
                     Book a free 2-week trial
                     <ArrowRight size={18} />
@@ -222,7 +209,7 @@ const HabitsOfMind = () => {
 
                   <Link
                     to="/apply-now#apply"
-                    className="inline-flex justify-center items-center px-8 py-4 rounded-xl bg-white text-blue-950 font-bold border border-blue-950/10 shadow-sm hover:bg-blue-50 transition-all"
+                    className="inline-flex justify-center items-center px-8 py-4 rounded-xl bg-white text-blue-950 font-bold border border-blue-950/10 shadow-sm hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue"
                   >
                     Apply for 2027-28
                   </Link>
@@ -236,7 +223,7 @@ const HabitsOfMind = () => {
 
                   <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
                     <img
-                      src="/images/reading.jpg"
+                      src="/assets/images/reading.jpg"
                       alt="Parent and child reading a colourful book"
                       className="w-full h-[400px] md:h-[500px] object-cover"
                     />
@@ -582,7 +569,7 @@ const HabitsOfMind = () => {
                   <div className="flex flex-col sm:flex-row gap-4">
                     <Link
                       to="/apply-now#free-trial"
-                      className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-blue-950 rounded-xl font-bold hover:bg-blue-100 transition-all"
+                      className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-blue-950 rounded-xl font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                     >
                       Book a free 2-week trial
                       <ArrowRight size={18} />
@@ -590,7 +577,7 @@ const HabitsOfMind = () => {
 
                     <Link
                       to="/apply-now#apply"
-                      className="inline-flex items-center justify-center px-8 py-4 border border-white/30 text-white rounded-xl font-bold hover:bg-white/10 transition-all"
+                      className="inline-flex items-center justify-center px-8 py-4 border border-white/30 text-white rounded-xl font-bold hover:bg-white/10 transition-all apply-2027-28-cta"
                     >
                       Apply for 2027-28
                     </Link>
@@ -600,7 +587,7 @@ const HabitsOfMind = () => {
                 {/* CTA Image */}
                 <div className="lg:col-span-5 h-full min-h-[300px] lg:min-h-[500px]">
                   <img
-                    src="/images/family-gulf.jpg"
+                    src="/assets/images/family-gulf.jpg"
                     alt="Father and son looking at a laptop together at home"
                     loading="lazy"
                     className="w-full h-full object-cover"

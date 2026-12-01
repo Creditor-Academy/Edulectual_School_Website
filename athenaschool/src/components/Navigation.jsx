@@ -1,6 +1,6 @@
 import { useState, useEffect, memo, useCallback } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, ChevronDown, ChevronRight } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 
 const Navigation = memo(() => {
   const [isOpen, setIsOpen] = useState(false);
@@ -153,22 +153,6 @@ const Navigation = memo(() => {
 
   return (
     <>
-      {/* ================= ANNOUNCEMENT BAR ================= */}
-
-      <div className="ek-announce">
-        <div className="ek-announce-inner">
-          <p>
-            Admissions for 2027–28 are open. Founding families save 25% when
-            they enrol by 31 March 2027.
-          </p>
-
-          <Link to="/fees" className="ek-announce-link">
-            View fees and offers
-            <ChevronRight size={14} />
-          </Link>
-        </div>
-      </div>
-
       {/* ================= MAIN NAVIGATION ================= */}
 
       <nav className={`ek-navbar ${scrolled ? "is-scrolled" : ""}`}>
@@ -251,7 +235,7 @@ const Navigation = memo(() => {
           {/* ================= CTA BUTTONS ================= */}
 
           <div className="ek-nav-cta">
-            <Link to="/contact" className="ek-btn ek-btn-outline">
+            <Link to="/contact" className="ek-btn ek-btn-outline free-trial-cta trial-cta-no-hover">
               Book a free 2-week trial
             </Link>
 
@@ -337,7 +321,7 @@ const Navigation = memo(() => {
               <div className="ek-mobile-cta">
                 <Link
                   to="/contact"
-                  className="ek-btn ek-btn-outline"
+                  className="ek-btn ek-btn-outline free-trial-cta trial-cta-no-hover"
                   onClick={closeMenus}
                 >
                   Book a free 2-week trial

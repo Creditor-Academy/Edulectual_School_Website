@@ -118,7 +118,7 @@ const TeacherQualifications = () => {
 
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition hover:-translate-y-1 hover:bg-[#F0B92D]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free trial
                 <ArrowRight size={17} />
@@ -126,7 +126,7 @@ const TeacherQualifications = () => {
 
               <a
                 href="/admissions"
-                className="inline-flex items-center gap-2 rounded-full border-2 border-[#1D477E] px-7 py-3.5 text-sm font-bold text-[#1D477E] transition hover:bg-[#1D477E] hover:text-white"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-[#1D477E] px-7 py-3.5 text-sm font-bold text-[#1D477E] transition hover:bg-[#1D477E] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
               </a>
@@ -142,7 +142,7 @@ const TeacherQualifications = () => {
 
             <div className="relative h-[300px] overflow-hidden rounded-[48%] border-[8px] border-white shadow-2xl md:h-[390px]">
               <img
-                src="/assets/images/teacher.webp"
+                src="/assets/images/teacher-online.jpg"
                 alt="Online school teacher"
                 loading="lazy"
                 className="h-full w-full object-cover"
@@ -372,7 +372,7 @@ const TeacherQualifications = () => {
 
                 <a
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] transition hover:-translate-y-1 hover:bg-white"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free trial
                   <ArrowRight size={17} />
@@ -380,7 +380,7 @@ const TeacherQualifications = () => {
 
                 <a
                   href="/admissions"
-                  className="inline-flex items-center gap-2 rounded-full border border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-[#1769AA]"
+                  className="inline-flex items-center gap-2 rounded-full border border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-[#1769AA] apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>

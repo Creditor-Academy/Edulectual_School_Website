@@ -212,7 +212,7 @@ const K12OnlineSchoolPage = () => {
 
               <Link
                 to="/apply-now#free-trial"
-                className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:-translate-y-1 hover:bg-blue-700"
+                className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition free-trial-cta trial-cta-no-hover"
               >
                 Book a Free 2-Week Trial
                 <ArrowRight size={18} />
@@ -220,7 +220,7 @@ const K12OnlineSchoolPage = () => {
 
               <Link
                 to="/apply-now#apply"
-                className="inline-flex items-center gap-2 rounded-full border-2 border-blue-600 bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-blue-600 bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
               </Link>
@@ -893,7 +893,7 @@ const K12OnlineSchoolPage = () => {
 
             <Link
               to="/apply-now#free-trial"
-              className="inline-flex items-center gap-3 rounded-full bg-yellow-400 px-8 py-5 font-bold text-[#142B59] shadow-lg transition hover:-translate-y-1 hover:bg-yellow-300"
+              className="inline-flex items-center gap-3 rounded-full bg-yellow-400 px-8 py-5 font-bold text-[#142B59] shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a Free 2-Week Trial
               <ArrowRight size={20} />
@@ -901,7 +901,7 @@ const K12OnlineSchoolPage = () => {
 
             <Link
               to="/apply-now#apply"
-              className="inline-flex items-center gap-3 rounded-full border-2 border-white/70 px-8 py-5 font-bold text-white transition hover:bg-white hover:text-[#142B59]"
+              className="inline-flex items-center gap-3 rounded-full border-2 border-white/70 px-8 py-5 font-bold text-white transition hover:bg-white hover:text-[#142B59] apply-2027-28-cta"
             >
               Apply for 2027-28
             </Link>

@@ -157,14 +157,14 @@ function WhoShouldRegister() {
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex justify-center items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-xl font-bold shadow-lg hover:bg-blue-700 hover:-translate-y-1 transition-all"
+                  className="inline-flex justify-center items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-xl font-bold shadow-lg transition-all free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex justify-center items-center bg-white border-2 border-blue-600 text-blue-600 px-7 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all"
+                  className="inline-flex justify-center items-center bg-white border-2 border-blue-600 text-blue-600 px-7 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -190,7 +190,7 @@ function WhoShouldRegister() {
 
               <div className="relative rounded-[2.5rem] overflow-hidden border-8 border-white shadow-2xl">
                 <img
-                  src="/images/family-india.jpg"
+                  src="/assets/images/family-india.jpg"
                   alt="Family at home with a laptop and drawing activities"
                   className="w-full h-[350px] md:h-[480px] object-cover"
                 />
@@ -272,7 +272,7 @@ function WhoShouldRegister() {
               <div className="absolute inset-0 bg-yellow-200 rounded-3xl rotate-3" />
               <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white">
                 <img
-                  src="/images/screen-call.jpg"
+                  src="/assets/images/screen-call.jpg"
                   alt="Laptop showing a video lesson"
                   loading="lazy"
                   className="w-full h-[300px] object-cover"
@@ -524,14 +524,14 @@ function WhoShouldRegister() {
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link
                     to="/apply-now#free-trial"
-                    className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-blue-900 px-7 py-4 rounded-xl font-bold hover:bg-yellow-300 transition-all"
+                    className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-blue-900 px-7 py-4 rounded-xl font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial <ArrowRight size={18} />
                   </Link>
 
                   <Link
                     to="/apply-now#apply"
-                    className="inline-flex items-center justify-center bg-white/10 border-2 border-white text-white px-7 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-900 transition-all"
+                    className="inline-flex items-center justify-center bg-white/10 border-2 border-white text-white px-7 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-900 transition-all apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </Link>
@@ -540,7 +540,7 @@ function WhoShouldRegister() {
 
               <div className="h-full min-h-[300px] lg:min-h-[500px]">
                 <img
-                  src="/images/girls-wave.jpg"
+                  src="/assets/images/girls-wave.jpg"
                   alt="Two girls waving to their class on a laptop"
                   loading="lazy"
                   className="w-full h-full object-cover"
@@ -555,14 +555,14 @@ function WhoShouldRegister() {
       <div className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 md:hidden">
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center bg-white border-2 border-blue-600 text-blue-600 rounded-xl py-3 font-bold"
+          className="flex-1 text-center bg-white border-2 border-blue-600 text-blue-600 rounded-xl py-3 font-bold apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white rounded-xl py-3 font-bold"
+          className="flex-1 text-center bg-blue-600 text-white rounded-xl py-3 font-bold free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

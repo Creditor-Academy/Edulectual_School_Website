@@ -260,7 +260,7 @@ const ResourcesDownloads = () => {
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <a
                   href="#prospective-families"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-extrabold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
+                  className="download-prospectus-cta inline-flex items-center justify-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-extrabold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
                 >
                   <Download className="h-5 w-5" />
                   Download the Prospectus
@@ -268,7 +268,7 @@ const ResourcesDownloads = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-blue-600 bg-white px-7 py-4 font-extrabold text-blue-700 transition hover:-translate-y-1 hover:bg-blue-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-blue-600 bg-white px-7 py-4 font-extrabold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="h-4 w-4" />
@@ -282,7 +282,7 @@ const ResourcesDownloads = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
                 <img
-                  src="/images/reading.jpg"
+                  src="/assets/images/reading.jpg"
                   alt="Parent and child reading a colourful book"
                   className="h-[360px] w-full object-cover sm:h-[440px]"
                 />
@@ -586,7 +586,7 @@ const ResourcesDownloads = () => {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-extrabold text-slate-900 shadow-lg transition hover:-translate-y-1 hover:bg-yellow-300"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-extrabold text-slate-900 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="h-4 w-4" />
@@ -594,7 +594,7 @@ const ResourcesDownloads = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-700"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -604,7 +604,7 @@ const ResourcesDownloads = () => {
             <div className="lg:col-span-2">
               <div className="overflow-hidden rounded-3xl border-4 border-white/20 shadow-2xl">
                 <img
-                  src="/images/cta.jpg"
+                  src="/assets/images/boy-tablet.jpg"
                   alt="Boy joining an online class from home on a laptop"
                   loading="lazy"
                   className="h-64 w-full object-cover md:h-80"

@@ -165,7 +165,7 @@ const LearnerWork = () => {
       {/* Hero Banner */}
       <section className="relative mt-14 flex min-h-[420px] w-full items-center justify-center overflow-hidden md:min-h-[500px]">
         <img
-          src="/images/robotics-group.jpg"
+          src="/assets/images/robotics-group.jpg"
           onError={(e) => {
             e.currentTarget.src = LearnerHeroBg;
           }}
@@ -197,14 +197,14 @@ const LearnerWork = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
               href="/apply-now#free-trial"
-              className="inline-flex items-center gap-2 rounded-full bg-[#2563EB] px-7 py-3.5 font-bold text-white shadow-lg transition hover:-translate-y-1 hover:bg-blue-700"
+              className="inline-flex items-center gap-2 rounded-full bg-[#2563EB] px-7 py-3.5 font-bold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
             >
               Book a free 2-week trial <ArrowRight size={18} />
             </a>
 
             <a
               href="/apply-now#apply"
-              className="rounded-full border-2 border-white bg-white/10 px-7 py-3.5 font-bold text-white backdrop-blur transition hover:-translate-y-1 hover:bg-white hover:text-[#14215B]"
+              className="rounded-full border-2 border-white bg-white/10 px-7 py-3.5 font-bold text-white backdrop-blur transition hover:-translate-y-1 hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
             >
               Apply for 2027-28
             </a>
@@ -441,7 +441,7 @@ const LearnerWork = () => {
 
                   <a
                     href="/apply-now#free-trial"
-                    className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#FFB400] px-7 py-3.5 font-bold text-[#14215B] shadow-lg transition hover:-translate-y-1 hover:bg-yellow-300"
+                    className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#FFB400] px-7 py-3.5 font-bold text-[#14215B] shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial <ArrowRight size={18} />
                   </a>
@@ -606,14 +606,14 @@ const LearnerWork = () => {
                 <div className="mt-8 flex flex-wrap gap-4">
                   <a
                     href="/apply-now#free-trial"
-                    className="rounded-full bg-[#FFB400] px-7 py-3.5 font-bold text-[#14215B] transition hover:-translate-y-1 hover:bg-yellow-300"
+                    className="rounded-full bg-[#FFB400] px-7 py-3.5 font-bold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial →
                   </a>
 
                   <a
                     href="/apply-now#apply"
-                    className="rounded-full border-2 border-white/50 px-7 py-3.5 font-bold text-white transition hover:bg-white hover:text-[#14215B]"
+                    className="rounded-full border-2 border-white/50 px-7 py-3.5 font-bold text-white transition hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </a>
@@ -622,7 +622,7 @@ const LearnerWork = () => {
 
               <div className="relative">
                 <img
-                  src="/images/toddler-parent.jpg"
+                  src="/assets/images/toddler-parent.jpg"
                   alt="Mother and toddler waving at a laptop"
                   loading="lazy"
                   className="h-[300px] w-full rounded-3xl border-4 border-white/20 object-cover shadow-xl md:h-[370px]"
@@ -834,14 +834,14 @@ const LearnerWork = () => {
       <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-lg backdrop-blur md:hidden">
         <a
           href="/apply-now#apply"
-          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B]"
+          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </a>
 
         <a
           href="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white"
+          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </a>

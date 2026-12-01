@@ -104,7 +104,7 @@ const AffiliationsAccreditation = () => {
 
                 <button
                   onClick={handleTrialClick}
-                  className="bg-[#14215B] text-white px-7 py-4 rounded-full font-bold hover:bg-[#263a82] transition-all duration-300 flex items-center justify-center gap-2 shadow-lg"
+                  className="bg-[#14215B] text-white px-7 py-4 rounded-full font-bold transition-all duration-300 flex items-center justify-center gap-2 shadow-lg free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -112,7 +112,7 @@ const AffiliationsAccreditation = () => {
 
                 <button
                   onClick={handleApplyClick}
-                  className="bg-white text-[#14215B] border-2 border-[#14215B] px-7 py-4 rounded-full font-bold hover:bg-[#14215B] hover:text-white transition-all duration-300"
+                  className="bg-white text-[#14215B] border-2 border-[#14215B] px-7 py-4 rounded-full font-bold hover:bg-[#14215B] hover:text-white transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -127,7 +127,7 @@ const AffiliationsAccreditation = () => {
               <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
 
                 <img
-                  src="/images/teen-classroom.jpg"
+                  src="/assets/images/teen-classroom.jpg"
                   alt="Student learning online"
                   className="w-full h-[400px] md:h-[500px] object-cover"
                 />
@@ -693,7 +693,7 @@ const AffiliationsAccreditation = () => {
 
                   <button
                     onClick={handleTrialClick}
-                    className="bg-white text-[#14215B] px-7 py-4 rounded-full font-bold hover:bg-blue-100 transition flex items-center justify-center gap-2"
+                    className="bg-white text-[#14215B] px-7 py-4 rounded-full font-bold transition flex items-center justify-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial
                     <ArrowRight size={18} />
@@ -701,7 +701,7 @@ const AffiliationsAccreditation = () => {
 
                   <button
                     onClick={handleApplyClick}
-                    className="border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-[#14215B] transition"
+                    className="border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-[#14215B] transition apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </button>
@@ -721,7 +721,7 @@ const AffiliationsAccreditation = () => {
               <div className="h-full min-h-[300px] lg:min-h-[550px]">
 
                 <img
-                  src="/images/family-gulf.jpg"
+                  src="/assets/images/family-gulf.jpg"
                   alt="Family learning together at home"
                   className="w-full h-full object-cover"
                 />

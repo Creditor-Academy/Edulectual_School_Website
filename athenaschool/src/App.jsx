@@ -1,112 +1,216 @@
+import { Routes, Route, useLocation } from "react-router-dom";
+import { useEffect, Suspense, lazy } from "react";
 
-import { Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect, Suspense, lazy } from 'react';
+import Navigation from "./components/Navigation";
+import Home from "./pages/Home";
+import ErrorBoundary from "./components/ErrorBoundary";
+import BlogComingSoon from "./pages/BeingAthenaAI/BlogCommingSoon";
 
-import Navigation from './components/Navigation';
-import Home from './pages/Home';
-import ErrorBoundary from './components/ErrorBoundary';
-import BlogComingSoon from './pages/BeingAthenaAI/BlogCommingSoon';
-import './App.css';
+import "./App.css";
 
-// Lazy-loaded components
-const Footer = lazy(() => import('./components/Footer'));
-const EnquireTab = lazy(() => import('./components/EnquireTab'));
+// ======================================================
+// LAZY-LOADED COMPONENTS
+// ======================================================
 
-const About = lazy(() => import('./pages/About'));
-const Programs = lazy(() => import('./components/Programs'));
-const Pathway = lazy(() => import('./pages/Pathway'));
-const Contact = lazy(() => import('./pages/Contact'));
+// Layout Components
+const Footer = lazy(() => import("./components/Footer"));
+const EnquireTab = lazy(() => import("./components/EnquireTab"));
+
+// Main Pages
+const About = lazy(() => import("./pages/About"));
+const Programs = lazy(() => import("./components/Programs"));
+const Pathway = lazy(() => import("./pages/Pathway"));
+const Contact = lazy(() => import("./pages/Contact"));
 
 // Admissions
-const ApplyNow = lazy(() => import('./pages/Admissions/ApplyNow'));
-const WhoShouldRegister = lazy(() => import('./pages/Admissions/WhoShouldRegister'));
-const BatchTimings = lazy(() => import('./pages/Admissions/BatchTimings'));
-const EssentialRequirements = lazy(() => import('./pages/Admissions/EssentialRequirements'));
-const Fees = lazy(() => import('./pages/Admissions/Fees'));
+const ApplyNow = lazy(() => import("./pages/Admissions/ApplyNow"));
+const WhoShouldRegister = lazy(
+  () => import("./pages/Admissions/WhoShouldRegister")
+);
+const BatchTimings = lazy(() => import("./pages/Admissions/BatchTimings"));
+const EssentialRequirements = lazy(
+  () => import("./pages/Admissions/EssentialRequirements")
+);
+const Fees = lazy(() => import("./pages/Admissions/Fees"));
 
 // How It Works
-const HowItWorks = lazy(() => import('./pages/Howitworks/HowItWorksSimple'));
-const SpecialEducation = lazy(() => import('./pages/Howitworks/SpecialEducation'));
-const Technology = lazy(() => import('./pages/Howitworks/Technology'));
-const Features = lazy(() => import('./pages/Howitworks/Features'));
-const WhyOnlineOnly = lazy(() => import('./pages/Howitworks/WhyOnlineOnly'));
-const FAQ = lazy(() => import('./pages/Howitworks/FAQ'));
-const AffiliationsAccreditation = lazy(() => import('./pages/Howitworks/AffiliationsAccreditation'));
-const Resources = lazy(() => import('./pages/Howitworks/Resources'));
-const ResourcesDownloads = lazy(() => import('./pages/Howitworks/ResourcesDownloads'));
+const HowItWorks = lazy(
+  () => import("./pages/Howitworks/HowItWorksSimple")
+);
+const SpecialEducation = lazy(
+  () => import("./pages/Howitworks/SpecialEducation")
+);
+const Technology = lazy(() => import("./pages/Howitworks/Technology"));
+const Features = lazy(() => import("./pages/Howitworks/Features"));
+const WhyOnlineOnly = lazy(
+  () => import("./pages/Howitworks/WhyOnlineOnly")
+);
+const FAQ = lazy(() => import("./pages/Howitworks/FAQ"));
+const AffiliationsAccreditation = lazy(
+  () => import("./pages/Howitworks/AffiliationsAccreditation")
+);
+const Resources = lazy(() => import("./pages/Howitworks/Resources"));
+const ResourcesDownloads = lazy(
+  () => import("./pages/Howitworks/ResourcesDownloads")
+);
 
 // Being Athena AI
-const Follow = lazy(() => import('./pages/Follow'));
-const LearningGarage = lazy(() => import('./pages/LearningGarage'));
+const Follow = lazy(() => import("./pages/Follow"));
+const LearningGarage = lazy(() => import("./pages/LearningGarage"));
 
 // Electives
-const Computational = lazy(() => import('./pages/Electives/Computational'));
-const Languages = lazy(() => import('./pages/Electives/Languages'));
-const InternationalBenchmarkTest = lazy(() => import('./pages/Electives/InternationalBenchmarkTest'));
+const Computational = lazy(
+  () => import("./pages/Electives/Computational")
+);
+const Languages = lazy(() => import("./pages/Electives/Languages"));
+const InternationalBenchmarkTest = lazy(
+  () => import("./pages/Electives/InternationalBenchmarkTest")
+);
 
 // Indian Pathway
-const NCFIndia = lazy(() => import('./pages/Academics Indian Pathway/NCFIndia'));
-const LearningCulture = lazy(() => import('./pages/Academics Indian Pathway/LearningCulture'));
-const PrePrimary = lazy(() => import('./pages/Academics Indian Pathway/PrePrimary'));
-const Primary = lazy(() => import('./pages/Academics Indian Pathway/Primary'));
-const Middle = lazy(() => import('./pages/Academics Indian Pathway/Middle'));
-const SeniorSchool = lazy(() => import('./pages/Academics Indian Pathway/SeniorSchool'));
-const MusicArtsPartner = lazy(() => import('./pages/Academics Indian Pathway/MusicArtsPartner'));
+const NCFIndia = lazy(
+  () => import("./pages/Academics Indian Pathway/NCFIndia")
+);
+const LearningCulture = lazy(
+  () => import("./pages/Academics Indian Pathway/LearningCulture")
+);
+const PrePrimary = lazy(
+  () => import("./pages/Academics Indian Pathway/PrePrimary")
+);
+const Primary = lazy(
+  () => import("./pages/Academics Indian Pathway/Primary")
+);
+const Middle = lazy(
+  () => import("./pages/Academics Indian Pathway/Middle")
+);
+const SeniorSchool = lazy(
+  () => import("./pages/Academics Indian Pathway/SeniorSchool")
+);
+const MusicArtsPartner = lazy(
+  () => import("./pages/Academics Indian Pathway/MusicArtsPartner")
+);
 
 // British Pathway
-const CambridgeInternationalUK = lazy(() => import('./pages/Academics British Pathway/CambridgeInternationalUK'));
-const EdexcelUK = lazy(() => import('./pages/Academics British Pathway/EdexcelUK'));
-const EarlyYears = lazy(() => import('./pages/Academics British Pathway/EarlyYears'));
-const BritishPrimary = lazy(() => import('./pages/Academics British Pathway/BritishPrimary'));
-const BritishLowerSecondary = lazy(() => import('./pages/Academics British Pathway/BritishLowerSecondary'));
-const BritishUpperSecondary = lazy(() => import('./pages/Academics British Pathway/BritishUpperSecondary'));
-const CambridgeIGCSE = lazy(() => import('./pages/Academics British Pathway/CambridgeIGCSE'));
-const EdexcelInternationalGCSE = lazy(() => import('./pages/Academics British Pathway/EdexcelInternationalGCSE'));
-const BritishAdvancedLevels = lazy(() => import('./pages/Academics British Pathway/BritishAdvancedLevels'));
-const CambridgeAdvancedLevel = lazy(() => import('./pages/Academics British Pathway/CambridgeAdvancedLevel'));
-const EdexcelInternationalAdvancedLevel = lazy(() => import('./pages/Academics British Pathway/EdexcelInternationalAdvancedLevel'));
+const CambridgeInternationalUK = lazy(
+  () => import("./pages/Academics British Pathway/CambridgeInternationalUK")
+);
+const EdexcelUK = lazy(
+  () => import("./pages/Academics British Pathway/EdexcelUK")
+);
+const EarlyYears = lazy(
+  () => import("./pages/Academics British Pathway/EarlyYears")
+);
+const BritishPrimary = lazy(
+  () => import("./pages/Academics British Pathway/BritishPrimary")
+);
+const BritishLowerSecondary = lazy(
+  () => import("./pages/Academics British Pathway/BritishLowerSecondary")
+);
+const BritishUpperSecondary = lazy(
+  () => import("./pages/Academics British Pathway/BritishUpperSecondary")
+);
+const CambridgeIGCSE = lazy(
+  () => import("./pages/Academics British Pathway/CambridgeIGCSE")
+);
+const EdexcelInternationalGCSE = lazy(
+  () => import("./pages/Academics British Pathway/EdexcelInternationalGCSE")
+);
+const BritishAdvancedLevels = lazy(
+  () => import("./pages/Academics British Pathway/BritishAdvancedLevels")
+);
+const CambridgeAdvancedLevel = lazy(
+  () => import("./pages/Academics British Pathway/CambridgeAdvancedLevel")
+);
+const EdexcelInternationalAdvancedLevel = lazy(
+  () => import("./pages/Academics British Pathway/EdexcelInternationalAdvancedLevel")
+);
 
-// Being Athena AI pages
-const WallOfLove = lazy(() => import('./pages/BeingAthenaAI/WallOfLove'));
-const ReferAParent = lazy(() => import('./pages/BeingAthenaAI/ReferAParent'));
-const LearnerLedPodcast = lazy(() => import('./pages/BeingAthenaAI/LearnerLedPodcast'));
-const StudentSpotlight = lazy(() => import('./pages/BeingAthenaAI/StudentSpotlight'));
-const MeetOurAcademicCrew = lazy(() => import('./pages/BeingAthenaAI/MeetOurAcademicCrew'));
-const LearnerWork = lazy(() => import('./pages/BeingAthenaAI/LearnerWork'));
-const ParentsSpeak = lazy(() => import('./pages/BeingAthenaAI/ParentsSpeak'));
-const Press = lazy(() => import('./pages/BeingAthenaAI/Press'));
-const Awards = lazy(() => import('./pages/BeingAthenaAI/Awards'));
-const OurLearnerCouncil = lazy(() => import('./pages/BeingAthenaAI/OurLearnerCouncil'));
+// Being Athena AI Pages
+const WallOfLove = lazy(
+  () => import("./pages/BeingAthenaAI/WallOfLove")
+);
+const ReferAParent = lazy(
+  () => import("./pages/BeingAthenaAI/ReferAParent")
+);
+const LearnerLedPodcast = lazy(
+  () => import("./pages/BeingAthenaAI/LearnerLedPodcast")
+);
+const StudentSpotlight = lazy(
+  () => import("./pages/BeingAthenaAI/StudentSpotlight")
+);
+const MeetOurAcademicCrew = lazy(
+  () => import("./pages/BeingAthenaAI/MeetOurAcademicCrew")
+);
+const LearnerWork = lazy(
+  () => import("./pages/BeingAthenaAI/LearnerWork")
+);
+const ParentsSpeak = lazy(
+  () => import("./pages/BeingAthenaAI/ParentsSpeak")
+);
+const Press = lazy(
+  () => import("./pages/BeingAthenaAI/Press")
+);
+const Awards = lazy(
+  () => import("./pages/BeingAthenaAI/Awards")
+);
+const OurLearnerCouncil = lazy(
+  () => import("./pages/BeingAthenaAI/OurLearnerCouncil")
+);
 
-// About pages
-const WhatSetsUsApart = lazy(() => import('./pages/About/WhatSetsUsApart'));
-const ValuesAndEthos = lazy(() => import('./pages/About/ValuesAndEthos'));
-const AthenaAIGroup = lazy(() => import('./pages/About/AthenaAIGroup'));
-const OurLeaders = lazy(() => import('./pages/About/OurLeaders'));
-const HabitsOfMind = lazy(() => import('./pages/About/HabitsOfMind'));
-const AthenaAISchool = lazy(() => import('./pages/About/AthenaAISchool'));
-const MissionBridge = lazy(() => import('./pages/About/MissionBridge'));
-const WhyOnlineSchool = lazy(() => import('./pages/About/WhyOnlineSchool'));
-const OurVision = lazy(() => import('./pages/About/OurVision'));
+// About Pages
+const WhatSetsUsApart = lazy(
+  () => import("./pages/About/WhatSetsUsApart")
+);
+const ValuesAndEthos = lazy(
+  () => import("./pages/About/ValuesAndEthos")
+);
+const AthenaAIGroup = lazy(
+  () => import("./pages/About/AthenaAIGroup")
+);
+const OurLeaders = lazy(
+  () => import("./pages/About/OurLeaders")
+);
+const HabitsOfMind = lazy(
+  () => import("./pages/About/HabitsOfMind")
+);
+const AthenaAISchool = lazy(
+  () => import("./pages/About/AthenaAISchool")
+);
+const MissionBridge = lazy(
+  () => import("./pages/About/MissionBridge")
+);
+const WhyOnlineSchool = lazy(
+  () => import("./pages/About/WhyOnlineSchool")
+);
+const OurVision = lazy(
+  () => import("./pages/About/OurVision")
+);
 
-// 404
-const NotFound = lazy(() => import('./components/NotFound'));
+// 404 Page
+const NotFound = lazy(() => import("./components/NotFound"));
 
-// Scroll to top on route change
+// ======================================================
+// SCROLL TO TOP
+// ======================================================
+
 function ScrollToTopWrapper({ children }) {
   const location = useLocation();
 
   useEffect(() => {
     window.scrollTo({
       top: 0,
-      behavior: 'smooth',
+      left: 0,
+      behavior: "instant",
     });
   }, [location.pathname]);
 
   return children;
 }
 
-// Route wrapper
+// ======================================================
+// PAGE WRAPPER
+// ======================================================
+
 function Page({ children }) {
   return (
     <ScrollToTopWrapper>
@@ -114,6 +218,24 @@ function Page({ children }) {
     </ScrollToTopWrapper>
   );
 }
+
+// ======================================================
+// LOADING FALLBACK
+// ======================================================
+
+function PageLoader() {
+  return (
+    <div className="min-h-[50vh] flex items-center justify-center px-6">
+      <p className="text-gray-500 text-lg font-medium">
+        Loading page...
+      </p>
+    </div>
+  );
+}
+
+// ======================================================
+// APP
+// ======================================================
 
 function App() {
   return (
@@ -123,23 +245,21 @@ function App() {
         {/* Main Navigation */}
         <Navigation />
 
-        {/* Main Pages */}
-        <Suspense
-          fallback={
-            <div className="py-16 text-center text-gray-500">
-              Loading...
-            </div>
-          }
-        >
+        {/* Main Route Content */}
+        <Suspense fallback={<PageLoader />}>
           <Routes>
 
             {/* Home */}
-            <Route path="/" element={<Page><Home /></Page>} />
+            <Route
+              path="/"
+              element={<Page><Home /></Page>}
+            />
 
             {/* Main Website */}
             <Route path="/pathway" element={<Page><Pathway /></Page>} />
             <Route path="/about" element={<Page><About /></Page>} />
             <Route path="/programs" element={<Page><Programs /></Page>} />
+            <Route path="/programmes" element={<Page><Programs /></Page>} />
             <Route path="/contact" element={<Page><Contact /></Page>} />
             <Route path="/follow" element={<Page><Follow /></Page>} />
             <Route path="/floww" element={<Page><Follow /></Page>} />
@@ -152,7 +272,7 @@ function App() {
             <Route path="/essential-requirements" element={<Page><EssentialRequirements /></Page>} />
             <Route path="/fees" element={<Page><Fees /></Page>} />
 
-            {/* Admissions aliases */}
+            {/* Admissions Aliases */}
             <Route path="/how-to-apply" element={<Page><ApplyNow /></Page>} />
             <Route path="/class-timings" element={<Page><BatchTimings /></Page>} />
             <Route path="/refer-a-family" element={<Page><ReferAParent /></Page>} />
@@ -203,7 +323,7 @@ function App() {
             <Route path="/cambridge-advanced-level" element={<Page><CambridgeAdvancedLevel /></Page>} />
             <Route path="/edexcel-international-advanced-level" element={<Page><EdexcelInternationalAdvancedLevel /></Page>} />
 
-            {/* Pathway aliases */}
+            {/* Pathway Aliases */}
             <Route path="/british-vs-indian-pathway" element={<Page><Pathway /></Page>} />
             <Route path="/pathways" element={<Page><Pathway /></Page>} />
 
@@ -238,10 +358,20 @@ function App() {
             <Route path="/habits-of-mind" element={<Page><HabitsOfMind /></Page>} />
 
             {/* Blog */}
-            <Route path="/blog" element={<Page><BlogComingSoon /></Page>} />
+            <Route
+              path="/blog"
+              element={<Page><BlogComingSoon /></Page>}
+            />
 
-            {/* 404 */}
-            <Route path="*" element={<Page><NotFound /></Page>} />
+            {/* ==================================================
+                REAL CLIENT-SIDE 404 ROUTE
+                Unknown paths render NotFound.
+                They are NOT redirected to the homepage.
+            ================================================== */}
+            <Route
+              path="*"
+              element={<Page><NotFound /></Page>}
+            />
 
           </Routes>
         </Suspense>

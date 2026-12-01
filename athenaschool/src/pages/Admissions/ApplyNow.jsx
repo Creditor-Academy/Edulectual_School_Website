@@ -376,7 +376,7 @@ const ApplyNow = () => {
           <div className="hidden items-center gap-3 xl:flex">
             <a
               href="#application"
-              className="rounded-full border border-blue-200 px-5 py-3 text-sm font-bold text-blue-700 transition hover:bg-blue-50"
+              className="rounded-full border border-blue-200 px-5 py-3 text-sm font-bold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
             >
               Apply 2027-28
             </a>
@@ -415,14 +415,14 @@ const ApplyNow = () => {
 
             <a
               href="#free-trial"
-              className="mt-2 rounded-full bg-blue-600 px-5 py-3 text-center font-bold text-white"
+              className="mt-2 rounded-full bg-blue-600 px-5 py-3 text-center font-bold text-white free-trial-cta trial-cta-no-hover"
             >
               Book a Free 2-Week Trial
             </a>
 
             <a
               href="#application"
-              className="rounded-full border border-blue-200 px-5 py-3 text-center font-bold text-blue-700"
+              className="rounded-full border border-blue-200 px-5 py-3 text-center font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
             >
               Apply for 2027-28
             </a>
@@ -485,7 +485,7 @@ const ApplyNow = () => {
 
                   <a
                     href="#free-trial"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-blue-200 bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-blue-200 bg-white px-7 py-4 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     <Download size={20} />
                     Book a Free 2-Week Trial
@@ -1004,7 +1004,7 @@ const ApplyNow = () => {
                   <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                     <a
                       href="#free-trial"
-                      className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-300 px-7 py-4 font-bold text-[#14215B] transition hover:bg-blue-200"
+                      className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-300 px-7 py-4 font-bold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                     >
                       Book a Free 2-Week Trial
                       <ArrowRight size={20} />
@@ -1012,7 +1012,7 @@ const ApplyNow = () => {
 
                     <a
                       href="#application"
-                      className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50"
+                      className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                     >
                       Apply for 2027-28
                       <FileText size={20} />
@@ -1213,14 +1213,14 @@ const ApplyNow = () => {
         <div className="mx-auto flex max-w-7xl gap-3">
           <a
             href="#application"
-            className="flex-1 rounded-full border border-blue-200 px-4 py-3 text-center text-sm font-bold text-blue-700"
+            className="flex-1 rounded-full border border-blue-200 px-4 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
           >
             Apply 2027-28
           </a>
 
           <a
             href="#free-trial"
-            className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white"
+            className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
           >
             Free 2-Week Trial
           </a>

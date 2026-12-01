@@ -37,7 +37,7 @@ const OurLeaders = () => {
       tagline: "Transforming how the world learns.",
       description:
         "PaulMichael is a visionary leader with over 15 years of experience in educational technology. He is passionate about creating learning solutions that transform lives and bridge the gap between traditional and digital education. He is also a co-founder of Athena LMS, the learning platform company behind our technology.",
-      image: "/images/founder-paulmichael.jpg",
+      image: "/assets/images/founder-paulmichael.jpg",
       alt: "PaulMichael Rowland, Co-Founder of Edulectual K12 Online School",
     },
     {
@@ -46,7 +46,7 @@ const OurLeaders = () => {
       tagline: "Crafting engaging learning experiences.",
       description:
         "An education specialist with 25 years of experience, including 8 years in e-learning and content writing. An expert in designing engaging learning experiences that captivate and educate, and a co-founder of Athena LMS.",
-      image: "/images/founder-javed.jpg",
+      image: "/assets/images/founder-javed.jpg",
       alt: "Javed Irshad, Co-Founder of Edulectual K12 Online School",
     },
   ];
@@ -141,7 +141,7 @@ const OurLeaders = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn btn-primary"
+                  className="btn btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={17} />
@@ -149,7 +149,7 @@ const OurLeaders = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn btn-secondary"
+                  className="btn btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -537,7 +537,7 @@ const OurLeaders = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn btn-primary"
+                  className="btn btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={17} />
@@ -545,7 +545,7 @@ const OurLeaders = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn btn-light"
+                  className="btn btn-light apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -556,7 +556,7 @@ const OurLeaders = () => {
 
             <div className="band-img">
               <img
-                src="/images/girls-wave.jpg"
+                src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
                 loading="lazy"
               />
@@ -793,14 +793,14 @@ const OurLeaders = () => {
 
         <Link
           to="/apply-now#apply"
-          className="btn btn-secondary"
+          className="btn btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="btn btn-primary"
+          className="btn btn-primary free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

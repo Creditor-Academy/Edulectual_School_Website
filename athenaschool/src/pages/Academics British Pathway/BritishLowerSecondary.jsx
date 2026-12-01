@@ -141,30 +141,6 @@ const BritishLowerSecondary = () => {
 
   return (
     <div className="academics-page">
-      {/* Announcement Bar */}
-      <div
-        style={{
-          background: "#14215B",
-          color: "#fff",
-          padding: "12px 20px",
-          textAlign: "center",
-          fontSize: "14px",
-          fontWeight: 700,
-        }}
-      >
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link
-          to="/fees"
-          style={{
-            color: "#FFD166",
-            textDecoration: "underline",
-            marginLeft: "6px",
-          }}
-        >
-          See fees and offers →
-        </Link>
-      </div>
 
       {/* Hero Section */}
       <section
@@ -249,7 +225,7 @@ const BritishLowerSecondary = () => {
               <div className="cta-buttons" style={{ marginTop: "30px" }}>
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary"
+                  className="btn-primary free-trial-cta trial-cta-no-hover"
                   style={{
                     textDecoration: "none",
                     display: "inline-flex",
@@ -262,7 +238,7 @@ const BritishLowerSecondary = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary"
+                  className="btn-secondary apply-2027-28-cta"
                   style={{ textDecoration: "none" }}
                 >
                   Apply for 2027-28
@@ -302,7 +278,7 @@ const BritishLowerSecondary = () => {
                 }}
               >
                 <img
-                  src="/images/stage-lower.jpg"
+                  src="/assets/images/stage-lower.jpg"
                   alt="Middle-school student learning on a tablet"
                   style={{
                     width: "100%",
@@ -938,7 +914,7 @@ const BritishLowerSecondary = () => {
               <div className="cta-buttons">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary"
+                  className="btn-primary free-trial-cta trial-cta-no-hover"
                   style={{
                     textDecoration: "none",
                     display: "inline-flex",
@@ -951,7 +927,7 @@ const BritishLowerSecondary = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary"
+                  className="btn-secondary apply-2027-28-cta"
                   style={{
                     background: "#fff",
                     color: "#14215B",
@@ -972,7 +948,7 @@ const BritishLowerSecondary = () => {
               }}
             >
               <img
-                src="/images/family-gulf.jpg"
+                src="/assets/images/family-gulf.jpg"
                 alt="Father and son looking at a laptop together at home"
                 loading="lazy"
                 style={{
@@ -1056,7 +1032,7 @@ const BritishLowerSecondary = () => {
       >
         <Link
           to="/apply-now#apply"
-          className="btn-secondary"
+          className="btn-secondary apply-2027-28-cta"
           style={{ textDecoration: "none" }}
         >
           Apply 2027-28
@@ -1064,7 +1040,7 @@ const BritishLowerSecondary = () => {
 
         <Link
           to="/apply-now#free-trial"
-          className="btn-primary"
+          className="btn-primary free-trial-cta trial-cta-no-hover"
           style={{ textDecoration: "none" }}
         >
           Free 2-week trial

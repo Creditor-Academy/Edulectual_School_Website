@@ -63,7 +63,7 @@ const HeroSection = () => {
               {/* Free Trial */}
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[#FACC15] hover:bg-yellow-500 text-[#172554] font-bold rounded-full shadow-sm transition-all duration-300 hover:-translate-y-1"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#FACC15] text-[#172554] font-bold rounded-full shadow-sm transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={17} />

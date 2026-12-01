@@ -75,7 +75,7 @@ const Testimonials = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="/contact"
-                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-blue-600 text-white font-semibold shadow-lg shadow-blue-600/20 hover:bg-blue-700 transition-all duration-300 hover:-translate-y-1"
+                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-blue-600 text-white font-semibold shadow-lg shadow-blue-600/20 transition-all duration-300 free-trial-cta trial-cta-no-hover"
               >
                 Book a Free 2-Week Trial
                 <ArrowRight className="w-5 h-5" />
@@ -183,7 +183,7 @@ const CTASection = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a
             href="/contact"
-            className="group inline-flex items-center gap-3 px-8 py-4 bg-white text-blue-900 rounded-full font-bold shadow-lg hover:bg-blue-50 hover:-translate-y-1 transition-all duration-300"
+            className="group inline-flex items-center gap-3 px-8 py-4 bg-white text-blue-900 rounded-full font-bold shadow-lg transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
           >
             Book a Free 2-Week Trial
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

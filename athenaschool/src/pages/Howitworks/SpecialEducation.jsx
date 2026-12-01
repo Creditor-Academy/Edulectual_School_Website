@@ -98,7 +98,7 @@ export default function SpecialEducation() {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-3 font-bold text-white shadow transition hover:bg-blue-700"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-3 font-bold text-white shadow transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
@@ -114,7 +114,7 @@ export default function SpecialEducation() {
             <div className="relative mx-auto w-full max-w-xl">
               <div className="absolute -inset-4 rounded-[2.5rem] bg-white/50" />
               <img
-                src="/images/parent-help-2.jpg"
+                src="/assets/images/parent-help-2.jpg"
                 alt="Father helping his daughter with schoolwork"
                 className="relative h-[360px] w-full rounded-[2rem] object-cover shadow-xl md:h-[440px]"
               />
@@ -326,20 +326,20 @@ export default function SpecialEducation() {
                 <div className="flex flex-wrap gap-4">
                   <Link
                     to="/apply-now#free-trial"
-                    className="rounded-xl bg-white px-7 py-3 font-bold text-blue-700 transition hover:bg-blue-50"
+                    className="rounded-xl bg-white px-7 py-3 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial
                   </Link>
                   <Link
                     to="/apply-now#apply"
-                    className="rounded-xl border-2 border-white px-7 py-3 font-bold text-white transition hover:bg-white hover:text-blue-700"
+                    className="rounded-xl border-2 border-white px-7 py-3 font-bold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </Link>
                 </div>
               </div>
               <img
-                src="/images/cta.jpg"
+                src="/assets/images/boy-tablet.jpg"
                 alt="Boy joining an online class from home on a laptop"
                 loading="lazy"
                 className="h-64 w-full rounded-2xl object-cover shadow-xl md:h-80"

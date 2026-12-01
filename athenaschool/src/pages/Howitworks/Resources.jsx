@@ -217,7 +217,7 @@ function Resources() {
   ];
 
   return (
-    <div className="min-h-screen overflow-hidden bg-white font-sans text-blue-950">
+    <div className="help-support-page min-h-screen overflow-hidden bg-white font-sans text-blue-950">
       {/* ANNOUNCEMENT */}
       <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
         Admissions for 2027-28 are open. Founding families save 25% when they
@@ -278,7 +278,7 @@ function Resources() {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-blue-600 bg-white px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-50"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-blue-600 bg-white px-7 py-4 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                 </Link>
@@ -301,7 +301,7 @@ function Resources() {
 
               <div className="relative rounded-[2.5rem] border-8 border-white bg-white p-2 shadow-2xl">
                 <img
-                  src="/images/parent-help-2.jpg"
+                  src="/assets/images/parent-help-2.jpg"
                   alt="Father helping his daughter with schoolwork"
                   className="h-[340px] w-full rounded-[2rem] object-cover md:h-[440px]"
                 />
@@ -673,7 +673,7 @@ function Resources() {
       </section>
 
       {/* CONTACT SUPPORT */}
-      <section className="relative overflow-hidden bg-blue-950 px-5 py-20 text-white md:px-8 md:py-24">
+      <section className="help-support-contact relative overflow-hidden bg-blue-950 px-5 py-20 text-white md:px-8 md:py-24">
         <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-sky-500/20 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-indigo-500/20 blur-3xl" />
 
@@ -682,18 +682,18 @@ function Resources() {
             <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-sky-300">
               Get in Touch
             </span>
-            <h2 className="mb-4 text-3xl font-bold md:text-5xl">
+            <h2 className="help-support-contact-title mb-4 text-3xl font-bold md:text-5xl">
               Contact Support
             </h2>
             <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
-            <p className="mx-auto max-w-3xl text-lg leading-relaxed text-sky-100">
+            <p className="help-support-intro mx-auto max-w-3xl text-lg leading-relaxed text-yellow-300">
               Need help with your child's learning or the platform? Reach out
               to our support team.
             </p>
           </div>
 
           <div className="grid gap-7 md:grid-cols-2">
-            <div className="rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
+            <div className="help-support-card rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
               <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-500">
                 <Mail className="h-8 w-8 text-white" />
               </div>
@@ -717,7 +717,7 @@ function Resources() {
               </Link>
             </div>
 
-            <div className="rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
+            <div className="help-support-card rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
               <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-500">
                 <MessageCircle className="h-8 w-8 text-white" />
               </div>
@@ -786,8 +786,8 @@ function Resources() {
               <p className="mb-5 max-w-2xl text-lg leading-relaxed text-sky-100">
                 Try a free 2-week trial class with our teachers, then apply
                 when you are ready. The{' '}
-                <span className="font-extrabold text-white">₹999</span> /{' '}
-                <span className="font-extrabold text-white">USD 12</span>{' '}
+                <span className="font-extrabold text-black">₹999</span> /{' '}
+                <span className="font-extrabold text-black">USD 12</span>{' '}
                 registration fee is waived during our launch.
               </p>
 
@@ -805,7 +805,7 @@ function Resources() {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-blue-700 shadow-lg transition hover:-translate-y-1 hover:bg-sky-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-bold text-blue-700 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight className="h-5 w-5" />
@@ -813,7 +813,7 @@ function Resources() {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-700"
+                  className="help-support-apply-link inline-flex items-center justify-center rounded-full border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -823,7 +823,7 @@ function Resources() {
             <div className="relative">
               <div className="absolute -inset-3 rounded-[2rem] bg-white/20 blur-xl" />
               <img
-                src="/images/family-india.jpg"
+                src="/assets/images/family-india.jpg"
                 alt="Family at home with a laptop and drawing activities"
                 loading="lazy"
                 className="relative h-72 w-full rounded-[2rem] border-4 border-white/30 object-cover shadow-2xl md:h-96"

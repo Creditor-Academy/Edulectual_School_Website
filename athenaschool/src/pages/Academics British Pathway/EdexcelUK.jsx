@@ -15,6 +15,7 @@ import {
   Award,
 } from "lucide-react";
 import "../../Academics.css";
+import "./EdexcelUK.css";
 
 const EdexcelUK = () => {
   const whyEdexcel = [
@@ -184,14 +185,14 @@ const EdexcelUK = () => {
               <div className="edx-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="edx-btn edx-btn-primary"
+                  className="edx-btn edx-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="edx-btn edx-btn-secondary"
+                  className="edx-btn edx-btn-secondary apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -215,7 +216,7 @@ const EdexcelUK = () => {
 
               <div className="edx-photo">
                 <img
-                  src="/images/teen-classroom.jpg"
+                  src="/assets/images/teen-classroom.jpg"
                   alt="Smiling student using a laptop"
                 />
               </div>
@@ -350,7 +351,7 @@ const EdexcelUK = () => {
           <div className="edx-suited-layout">
             <div className="edx-suited-image">
               <img
-                src="/images/teen-classroom.jpg"
+                src="/assets/images/teen-classroom.jpg"
                 alt="Student learning through an online classroom"
                 loading="lazy"
               />
@@ -376,7 +377,7 @@ const EdexcelUK = () => {
                 </p>
                 <Link
                   to="/apply-now#free-trial"
-                  className="edx-inline-link"
+                  className="edx-inline-link free-trial-cta trial-cta-no-hover"
                 >
                   Book a free trial <ArrowRight size={16} />
                 </Link>
@@ -435,14 +436,14 @@ const EdexcelUK = () => {
               <div className="edx-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="edx-btn edx-btn-primary"
+                  className="edx-btn edx-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="edx-btn edx-btn-light"
+                  className="edx-btn edx-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -451,7 +452,7 @@ const EdexcelUK = () => {
 
             <div className="edx-band-image">
               <img
-                src="/images/girls-wave.jpg"
+                src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
                 loading="lazy"
               />
@@ -462,12 +463,12 @@ const EdexcelUK = () => {
 
       {/* Mobile Sticky CTA */}
       <div className="edx-mobile-cta">
-        <Link to="/apply-now#apply" className="edx-btn edx-btn-secondary">
+        <Link to="/apply-now#apply" className="edx-btn edx-btn-secondary apply-2027-28-cta">
           Apply 2027-28
         </Link>
         <Link
           to="/apply-now#free-trial"
-          className="edx-btn edx-btn-primary"
+          className="edx-btn edx-btn-primary free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

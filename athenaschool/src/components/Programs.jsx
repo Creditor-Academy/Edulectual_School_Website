@@ -21,14 +21,18 @@ const programs = [
     title: "Early Years",
     subtitle: "Nursery to Kindergarten",
     grades: "Around ages 3–5",
+    imageAlt: "Young child learning letters during an online class at home",
     description:
       "A nurturing start for young learners through play-based activities, early communication, creativity and foundational learning.",
     features: ["Play-based learning", "Early literacy", "Early numeracy"],
     icon: Baby,
-    image:
-      "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=85",
+    image: "/assets/images/stage-early.jpg",
     accent: "#F4B83F",
     bg: "#FFF8E8",
+    links: [
+      { label: "Early Years", to: "/early-years" },
+      { label: "Pre-Primary", to: "/pre-primary" },
+    ],
   },
   {
     title: "Primary",
@@ -42,6 +46,10 @@ const programs = [
       "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85",
     accent: "#269B91",
     bg: "#EAF8F5",
+    links: [
+      { label: "British Primary", to: "/british-primary" },
+      { label: "Indian Primary", to: "/primary" },
+    ],
   },
   {
     title: "Middle School",
@@ -55,19 +63,28 @@ const programs = [
       "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=85",
     accent: "#3679D8",
     bg: "#EEF4FF",
+    links: [
+      { label: "British Lower Secondary", to: "/british-lower-secondary" },
+      { label: "Indian Middle School", to: "/middle" },
+    ],
   },
   {
     title: "Senior School",
     subtitle: "Grades 9–12",
     grades: "Senior education",
+    imageAlt: "Senior student studying with a laptop and headphones",
     description:
       "A focused academic pathway that prepares learners for recognised qualifications, higher education and future opportunities.",
     features: ["IGCSE", "A Levels", "NIOS Senior School"],
     icon: GraduationCap,
-    image:
-      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85",
+    image: "/assets/images/stage-igcse.jpg",
     accent: "#E77C52",
     bg: "#FFF0E9",
+    links: [
+      { label: "IGCSE", to: "/british-upper-secondary" },
+      { label: "A Levels", to: "/british-advanced-levels" },
+      { label: "NIOS Senior School", to: "/senior-school" },
+    ],
   },
 ];
 
@@ -79,6 +96,7 @@ const enrichmentPrograms = [
     icon: Brain,
     image:
       "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85",
+    to: "/computational-thinking",
   },
   {
     title: "Languages",
@@ -87,6 +105,7 @@ const enrichmentPrograms = [
     icon: Languages,
     image:
       "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=85",
+    to: "/languages",
   },
   {
     title: "Music and Arts",
@@ -95,6 +114,7 @@ const enrichmentPrograms = [
     icon: Music,
     image:
       "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=700&q=85",
+    to: "/music-arts-partner",
   },
   {
     title: "Learning Garage",
@@ -103,21 +123,22 @@ const enrichmentPrograms = [
     icon: Lightbulb,
     image:
       "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=700&q=85",
+    to: "/learning-garage",
   },
 ];
 
 const exploreLinks = [
-  "Early Years programme",
-  "British Primary",
-  "Online Middle School",
-  "International GCSE options",
-  "NIOS Senior School",
-  "Fees and admissions",
+  { label: "Early Years programme", to: "/early-years" },
+  { label: "British Primary", to: "/british-primary" },
+  { label: "Online Middle School", to: "/middle" },
+  { label: "International GCSE options", to: "/british-upper-secondary" },
+  { label: "NIOS Senior School", to: "/senior-school" },
+  { label: "Fees and admissions", to: "/fees" },
 ];
 
 const Programs = () => {
   return (
-    <main className="w-full overflow-hidden bg-white font-sans text-[#172554]">
+    <main className="programmes-page w-full overflow-hidden bg-white font-sans text-[#172554]">
 
       {/* ================= HERO SECTION ================= */}
       <section className="relative overflow-hidden bg-gradient-to-r from-[#F0F5FF] via-[#FFF8F1] to-[#FCEEF2] px-6 py-16 md:px-12 md:py-20">
@@ -154,7 +175,7 @@ const Programs = () => {
             <div className="flex flex-wrap gap-4">
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition hover:-translate-y-1 hover:bg-[#F4B82F]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={17} />
@@ -249,9 +270,9 @@ const Programs = () => {
                   <div className="relative h-52 overflow-hidden">
                     <img
                       src={program.image}
-                      alt={program.title}
+                      alt={program.imageAlt || program.title}
                       loading="lazy"
-                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                      className="programme-stage-image h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-[#10234B]/50 to-transparent" />
@@ -301,13 +322,18 @@ const Programs = () => {
                       ))}
                     </div>
 
-                    <a
-                      href="/programmes"
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#1769AA] transition hover:gap-3"
-                    >
-                      Explore programme
-                      <ArrowRight size={17} />
-                    </a>
+                    <div className="mt-6 flex flex-wrap gap-x-5 gap-y-3">
+                      {program.links.map((link) => (
+                        <a
+                          key={link.to}
+                          href={link.to}
+                          className="inline-flex items-center gap-2 text-sm font-bold text-[#1769AA] transition hover:gap-3"
+                        >
+                          {link.label}
+                          <ArrowRight size={17} />
+                        </a>
+                      ))}
+                    </div>
 
                   </div>
                 </article>
@@ -370,6 +396,14 @@ const Programs = () => {
                     <p className="mt-2 text-sm leading-6 text-gray-600">
                       {item.description}
                     </p>
+
+                    <a
+                      href={item.to}
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#1769AA] transition hover:gap-3"
+                    >
+                      Explore {item.title}
+                      <ArrowRight size={17} />
+                    </a>
 
                   </div>
                 </article>
@@ -544,11 +578,11 @@ const Programs = () => {
 
             {exploreLinks.map((link) => (
               <a
-                key={link}
-                href="/programmes"
+                key={link.to}
+                href={link.to}
                 className="rounded-full border border-[#E8DCD5] bg-white px-5 py-3 text-sm font-semibold text-[#334155] shadow-sm transition hover:border-[#1769AA] hover:bg-[#1769AA] hover:text-white"
               >
-                {link}
+                {link.label}
               </a>
             ))}
 

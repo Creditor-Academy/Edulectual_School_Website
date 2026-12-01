@@ -149,7 +149,7 @@ const OurPrograms = () => {
       title: "Early Years (Nursery to Kindergarten)",
       description:
         "Short, interactive sessions for young learners, guided by stories, movement, play and confidence-building. Early Years and Pre-Primary.",
-      image: "/assets/images/early-years.webp",
+      image: "/assets/images/stage-early.jpg",
       links: ["Early Years", "Pre-Primary"],
       accent: "bg-blue-500",
     },
@@ -157,7 +157,7 @@ const OurPrograms = () => {
       title: "Primary (Grades 1–5)",
       description:
         "Reading, writing, maths, science and the wider world, with steady practice and teacher feedback. British Primary and Indian Primary.",
-      image: "/assets/images/primary.webp",
+      image: "/assets/images/stage-primary.jpg",
       links: ["British Primary", "Indian Primary"],
       accent: "bg-teal-500",
     },
@@ -165,7 +165,7 @@ const OurPrograms = () => {
       title: "Middle School / Lower Secondary (Grades 6–8)",
       description:
         "A broader timetable with separate sciences, humanities, languages and computing, plus more independent study.",
-      image: "/assets/images/middle-school.webp",
+      image: "/assets/images/stage-lower.jpg",
       links: ["British Lower Secondary", "Indian Middle School"],
       accent: "bg-blue-500",
     },
@@ -173,7 +173,7 @@ const OurPrograms = () => {
       title: "Senior School (Grades 9–12)",
       description:
         "Qualifications-first preparation: International GCSE in Grades 9–10 and International A Level in Grades 11–12, or NIOS.",
-      image: "/assets/images/senior-school.webp",
+      image: "/assets/images/stage-alevel.jpg",
       links: ["IGCSE", "A Levels", "NIOS Senior School"],
       accent: "bg-purple-500",
     },
@@ -253,12 +253,12 @@ const OurPrograms = () => {
               </p>
 
               <div className="flex flex-wrap gap-4">
-                <button className="bg-[#FFC928] hover:bg-yellow-400 text-[#14245B] px-7 py-3 rounded-full font-bold text-sm shadow-md transition-all hover:scale-105 flex items-center gap-2">
+                <button className="bg-[#FFC928] text-[#14245B] px-7 py-3 rounded-full font-bold text-sm shadow-md transition-all flex items-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover">
                   Book a free 2-week trial
                   <ArrowRight size={16} />
                 </button>
 
-                <button className="bg-white border border-blue-300 text-[#14245B] px-7 py-3 rounded-full font-bold text-sm hover:bg-blue-50 transition-all">
+                <button className="bg-white border border-blue-300 text-[#14245B] px-7 py-3 rounded-full font-bold text-sm hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue">
                   Apply for 2027-28
                 </button>
               </div>

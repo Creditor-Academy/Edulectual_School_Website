@@ -167,7 +167,7 @@ const TeacherHero = () => (
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/apply-now#free-trial"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1685C5] px-7 py-4 font-extrabold text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#116FA8]"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1685C5] px-7 py-4 font-extrabold text-white shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={18} />
@@ -175,7 +175,7 @@ const TeacherHero = () => (
 
             <Link
               to="/apply-now#apply"
-              className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-4 font-extrabold text-[#14215B] transition hover:bg-[#14215B] hover:text-white"
+              className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-4 font-extrabold text-[#14215B] transition hover:bg-[#14215B] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
             >
               Apply for 2027-28
             </Link>
@@ -188,7 +188,7 @@ const TeacherHero = () => (
 
           <div className="relative z-10 overflow-hidden rounded-[36px] border-8 border-white shadow-2xl">
             <img
-              src="/images/teacher-online.jpg"
+              src="/assets/images/teacher-online.jpg"
               alt="Teacher presenting an online class to camera"
               className="h-[320px] w-full object-cover sm:h-[420px]"
             />
@@ -507,7 +507,7 @@ const AdmissionsCTA = () => (
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/apply-now#free-trial"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-7 py-4 font-extrabold text-[#14215B] shadow-lg transition hover:-translate-y-1 hover:bg-white"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-7 py-4 font-extrabold text-[#14215B] shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={18} />
@@ -515,7 +515,7 @@ const AdmissionsCTA = () => (
 
             <Link
               to="/apply-now#apply"
-              className="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-[#14215B]"
+              className="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
             >
               Apply for 2027-28
             </Link>
@@ -526,7 +526,7 @@ const AdmissionsCTA = () => (
           <div className="absolute -left-5 -top-5 h-20 w-20 rounded-full bg-[#FFD166]" />
 
           <img
-            src="/images/toddler-parent.jpg"
+            src="/assets/images/toddler-parent.jpg"
             alt="Mother and toddler waving at a laptop"
             loading="lazy"
             className="relative z-10 h-[340px] w-full rounded-[30px] object-cover shadow-2xl"
@@ -575,14 +575,14 @@ const AcademicCrewPage = () => {
       <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-2 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-5px_20px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden">
         <Link
           to="/apply-now#apply"
-          className="flex-1 rounded-full border border-[#14215B] px-3 py-3 text-center text-sm font-extrabold text-[#14215B]"
+          className="flex-1 rounded-full border border-[#14215B] px-3 py-3 text-center text-sm font-extrabold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#1685C5] px-3 py-3 text-center text-sm font-extrabold text-white shadow-md"
+          className="flex-1 rounded-full bg-[#1685C5] px-3 py-3 text-center text-sm font-extrabold text-white shadow-md free-trial-cta free-trial-cta-blue trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

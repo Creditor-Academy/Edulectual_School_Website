@@ -15,10 +15,10 @@ export default function WhyOnlineOnly() {
               to ask, so you can decide on your own terms.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </button>
-              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors">
+              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors apply-2027-28-cta apply-2027-28-cta-blue">
                 Apply for 2027-28
               </button>
             </div>
@@ -456,10 +456,10 @@ export default function WhyOnlineOnly() {
               during our launch.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+              <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </button>
-              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors">
+              <button className="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors apply-2027-28-cta apply-2027-28-cta-blue">
                 Apply for 2027-28
               </button>
             </div>

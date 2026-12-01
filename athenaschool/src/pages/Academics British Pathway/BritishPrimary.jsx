@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import "../../Academics.css";
+import "../ProgrammeDetailPages.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   BookOpen,
   Calculator,
@@ -19,7 +21,6 @@ import {
   Heart,
   Sparkles,
   Laptop,
-  BookMarked,
   Award,
   CheckCircle2,
 } from "lucide-react";
@@ -211,7 +212,7 @@ const BritishPrimary = () => {
   ];
 
   return (
-    <div className="academics-page bg-white overflow-hidden">
+    <div className="academics-page programme-detail-page programme-detail-page--british-primary bg-white overflow-hidden">
       {/* Announcement */}
       <div className="bg-[#14215B] text-white px-4 py-3 text-center text-sm md:text-base">
         <p>
@@ -281,7 +282,7 @@ const BritishPrimary = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={handleTrialClick}
-                  className="px-8 py-4 bg-[#14215B] text-white font-bold rounded-xl shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
+                  className="px-8 py-4 bg-[#14215B] text-white font-bold rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2 free-trial-cta trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="w-5 h-5" />
@@ -289,7 +290,7 @@ const BritishPrimary = () => {
 
                 <button
                   onClick={handleApplyClick}
-                  className="px-8 py-4 bg-white text-[#14215B] border-2 border-blue-200 font-bold rounded-xl hover:bg-blue-50 hover:-translate-y-1 transition-all duration-300"
+                  className="px-8 py-4 bg-white text-[#14215B] border-2 border-blue-200 font-bold rounded-xl hover:bg-blue-50 hover:-translate-y-1 transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -316,11 +317,11 @@ const BritishPrimary = () => {
               <div className="absolute inset-0 bg-blue-700/20 rounded-[3rem] rotate-6 scale-95" />
               <div className="absolute inset-0 border-4 border-white/50 rounded-[3rem] -rotate-3" />
 
-              <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
+              <div className="programme-detail-hero-image-frame relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
                 <img
-                  src="/images/path-british.jpg"
+                  src="/assets/images/path-british.jpg"
                   alt="Girl waving to her teacher during an online class"
-                  className="w-full h-[400px] md:h-[480px] object-cover"
+                  className="programme-detail-hero-image w-full h-[400px] md:h-[480px] object-cover"
                 />
               </div>
 
@@ -799,101 +800,7 @@ const BritishPrimary = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="py-16 md:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-blue-600 via-indigo-700 to-[#14215B] shadow-2xl">
-            <div className="absolute -top-20 -left-20 w-72 h-72 bg-white/10 rounded-full blur-3xl" />
-            <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-blue-300/20 rounded-full blur-3xl" />
-
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 items-center">
-              <div className="px-8 py-12 md:px-12 lg:py-16 text-white">
-                <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/15 border border-white/20 text-sm font-bold mb-6">
-                  <Star className="w-4 h-4 text-yellow-300 fill-yellow-300" />
-                  Admissions Open
-                </span>
-
-                <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
-                  Admissions for 2027-28 Are Open
-                </h2>
-
-                <p className="text-lg md:text-xl text-blue-100 leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The ₹999 / USD 12 registration fee is
-                  waived during our launch.
-                </p>
-
-                <div className="bg-white/10 border border-white/20 rounded-2xl p-5 mb-8">
-                  <p className="text-blue-100 mb-2">
-                    Annual fees from
-                  </p>
-
-                  <p className="text-2xl md:text-3xl font-bold text-white">
-                    ₹71,000 / USD 2,200
-                  </p>
-
-                  <p className="text-sm text-blue-100 mt-1">
-                    India / International families
-                  </p>
-
-                  <a
-                    href="/fees"
-                    className="inline-flex items-center gap-2 mt-4 text-yellow-300 font-bold hover:underline"
-                  >
-                    See full fees
-                    <ArrowRight className="w-4 h-4" />
-                  </a>
-                </div>
-
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <button
-                    onClick={handleTrialClick}
-                    className="px-8 py-4 bg-white text-blue-900 font-bold rounded-xl shadow-lg hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
-                  >
-                    Book a Free 2-Week Trial
-                    <ArrowRight className="w-5 h-5" />
-                  </button>
-
-                  <button
-                    onClick={handleApplyClick}
-                    className="px-8 py-4 bg-white/10 border border-white/40 text-white font-bold rounded-xl hover:bg-white/20 hover:-translate-y-1 transition-all duration-300"
-                  >
-                    Apply for 2027-28
-                  </button>
-                </div>
-              </div>
-
-              <div className="relative h-full min-h-[350px] lg:min-h-[600px]">
-                <img
-                  src="/images/family-india.jpg"
-                  alt="Family at home with a laptop and drawing activities"
-                  loading="lazy"
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#14215B]/40 to-transparent lg:bg-gradient-to-l lg:from-[#14215B]/30 lg:to-transparent" />
-
-                <div className="absolute bottom-8 left-6 right-6 md:left-10 md:right-10 bg-white/95 backdrop-blur-sm rounded-2xl p-5 shadow-xl">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-xl bg-yellow-100 flex items-center justify-center shrink-0">
-                      <BookMarked className="w-6 h-6 text-yellow-600" />
-                    </div>
-
-                    <div>
-                      <p className="font-bold text-[#14215B]">
-                        Start Your Learning Journey
-                      </p>
-                      <p className="text-sm text-gray-600">
-                        Discover a school that grows with your child.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
     </div>
   );
 };

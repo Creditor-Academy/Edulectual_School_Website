@@ -235,7 +235,7 @@ function Fees() {
           <div className="flex flex-wrap gap-4 mt-10">
             <a
               href="/apply-now#free-trial"
-              className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold hover:bg-white transition-all flex items-center gap-3"
+              className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-3 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={20} />
@@ -243,7 +243,7 @@ function Fees() {
 
             <a
               href="/apply-now#apply"
-              className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all"
+              className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all apply-2027-28-cta"
             >
               Apply for 2027-28
             </a>
@@ -263,7 +263,7 @@ function Fees() {
 
         <div className="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-auto">
           <img
-            src="/images/family-gulf.jpg"
+            src="/assets/images/family-gulf.jpg"
             alt="Father and son looking at a laptop together at home"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -573,14 +573,14 @@ function Fees() {
             <div className="flex flex-wrap gap-4">
               <a
                 href="/apply-now#free-trial"
-                className="bg-blue-950 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all flex items-center gap-2"
+                className="bg-blue-950 text-white px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-2 free-trial-cta trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={20} />
               </a>
               <a
                 href="/apply-now#apply"
-                className="border border-blue-950 text-blue-950 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all"
+                className="border border-blue-950 text-blue-950 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
               </a>
@@ -853,7 +853,7 @@ function Fees() {
                 <div className="flex flex-wrap gap-4">
                   <a
                     href="/apply-now#free-trial"
-                    className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold hover:bg-white transition-all flex items-center gap-2"
+                    className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial
                     <ArrowRight size={20} />
@@ -861,7 +861,7 @@ function Fees() {
 
                   <a
                     href="/apply-now#apply"
-                    className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all"
+                    className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </a>
@@ -870,7 +870,7 @@ function Fees() {
 
               <div className="relative min-h-[350px]">
                 <img
-                  src="/images/family-india.jpg"
+                  src="/assets/images/family-india.jpg"
                   alt="Family at home with a laptop and drawing activities"
                   className="absolute inset-0 w-full h-full object-cover"
                   loading="lazy"
@@ -1062,13 +1062,13 @@ function Fees() {
       <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 shadow-2xl">
         <a
           href="/apply-now#apply"
-          className="flex-1 py-3 rounded-xl border border-blue-950 text-blue-950 text-center font-bold text-sm"
+          className="flex-1 py-3 rounded-xl border border-blue-950 text-blue-950 text-center font-bold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </a>
         <a
           href="/apply-now#free-trial"
-          className="flex-1 py-3 rounded-xl bg-blue-950 text-white text-center font-bold text-sm"
+          className="flex-1 py-3 rounded-xl bg-blue-950 text-white text-center font-bold text-sm free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </a>

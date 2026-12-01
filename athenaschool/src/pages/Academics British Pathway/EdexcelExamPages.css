@@ -1,0 +1,1023 @@
+.igcse-page,
+.ial-page {
+  --exam-navy: #14215b;
+  --exam-blue: #1764d8;
+  --exam-teal: #0b817a;
+  --exam-muted: #52627e;
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  color: var(--exam-navy);
+  font-family: "Nunito", Arial, sans-serif;
+}
+
+.igcse-page .igcse-container,
+.ial-page .ial-container {
+  width: min(100% - 40px, 1200px);
+  margin: 0 auto;
+}
+
+.igcse-page .igcse-announcement,
+.ial-page .ial-announcement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(100deg, #1764d8, #0d807b);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.igcse-page .igcse-announcement .igcse-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.igcse-page .igcse-announcement p {
+  margin: 0;
+  color: inherit;
+}
+
+.igcse-page .igcse-announcement a,
+.ial-page .ial-announcement a {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  color: #ffda57;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.igcse-page .igcse-hero,
+.ial-page .ial-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 48px 0 92px;
+  background: linear-gradient(125deg, #eff7ff 0%, #f6f2ff 52%, #fff2e8 100%);
+}
+
+.igcse-page .igcse-blob,
+.ial-page .ial-hero-decor {
+  position: absolute;
+  z-index: -1;
+  display: block;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.igcse-page .igcse-blob-one,
+.ial-page .ial-blob-one {
+  top: -90px;
+  left: -100px;
+  width: 310px;
+  height: 310px;
+  background: rgba(91, 166, 255, 0.14);
+  filter: blur(2px);
+}
+
+.igcse-page .igcse-blob-two,
+.ial-page .ial-blob-two {
+  right: -80px;
+  bottom: -90px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 196, 61, 0.17);
+  filter: blur(2px);
+}
+
+.igcse-page .igcse-dots {
+  position: absolute;
+  z-index: -1;
+  top: 10%;
+  right: 7%;
+  width: 130px;
+  height: 110px;
+  background-image: radial-gradient(#8fb9f3 2px, transparent 2px);
+  background-size: 18px 18px;
+  opacity: 0.55;
+}
+
+.igcse-page .igcse-hero-grid,
+.ial-page .ial-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 78px);
+}
+
+.igcse-page .igcse-breadcrumb,
+.ial-page .ial-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 26px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.igcse-page .igcse-breadcrumb a,
+.ial-page .ial-breadcrumb a {
+  color: var(--exam-blue);
+}
+
+.igcse-page .igcse-eyebrow,
+.ial-page .ial-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--exam-blue);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.igcse-page .igcse-hero-content > .igcse-eyebrow,
+.ial-page .ial-hero-content > .ial-eyebrow {
+  padding: 9px 14px;
+  border: 1px solid #dce9ff;
+  border-radius: 999px;
+  background: #fff;
+  letter-spacing: 0.06em;
+}
+
+.igcse-page .igcse-hero-content > .igcse-eyebrow svg,
+.ial-page .ial-hero-content > .ial-eyebrow svg {
+  color: #f5b400;
+}
+
+.igcse-page .igcse-hero h1,
+.ial-page .ial-hero h1 {
+  max-width: 720px;
+  margin: 20px 0 16px;
+  color: var(--exam-navy);
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.igcse-page .igcse-lead,
+.ial-page .ial-lead {
+  max-width: 650px;
+  margin: 0;
+  color: var(--exam-muted);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.8;
+}
+
+.igcse-page .igcse-cta-row,
+.ial-page .ial-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.igcse-page .igcse-btn,
+.ial-page .ial-btn {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 22px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.igcse-page .igcse-btn-primary,
+.ial-page .ial-btn-primary {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.igcse-page .igcse-btn-secondary,
+.ial-page .ial-btn-secondary {
+  border-color: #1764d8;
+  background: #fff;
+  color: #1764d8;
+}
+
+.igcse-page .igcse-btn-light,
+.ial-page .ial-btn-light {
+  border-color: #fff;
+  background: #fff;
+  color: var(--exam-navy);
+}
+
+#root .igcse-page a.igcse-btn-secondary.apply-2027-28-cta,
+#root .ial-page a.ial-btn-secondary.apply-2027-28-cta {
+  color: var(--exam-blue);
+}
+
+#root .igcse-page a.igcse-btn-light.apply-2027-28-cta-blue,
+#root .ial-page a.ial-btn-light.apply-2027-28-cta-blue {
+  border-color: #fff;
+  background: #fff;
+  color: var(--exam-navy);
+}
+
+.igcse-page .igcse-hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 26px;
+}
+
+.igcse-page .igcse-hero-trust > div {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.igcse-page .igcse-hero-trust svg {
+  color: var(--exam-teal);
+}
+
+.igcse-page .igcse-hero-art,
+.ial-page .ial-hero-art {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  min-height: 380px;
+  justify-self: center;
+}
+
+.igcse-page .igcse-ring,
+.ial-page .ial-ring {
+  position: absolute;
+  inset: 12px 0 6px 12px;
+  border: 2px dashed #9fc2f4;
+  border-radius: 46% 54% 54% 46% / 44% 42% 58% 56%;
+  transform: rotate(-5deg);
+}
+
+.igcse-page .igcse-hero-photo,
+.ial-page .ial-hero-photo {
+  position: absolute;
+  inset: 30px 24px 24px 30px;
+  overflow: hidden;
+  border: 10px solid #fff;
+  border-radius: 42px;
+  background: #dcecff;
+  box-shadow: 0 24px 60px rgba(31, 65, 130, 0.2);
+  transform: rotate(2deg);
+}
+
+.igcse-page .igcse-hero-photo img,
+.ial-page .ial-hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+}
+
+.igcse-page .igcse-floating-card,
+.ial-page .ial-float {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid rgba(226, 232, 243, 0.8);
+  border-radius: 18px;
+  background: #fff;
+  color: var(--exam-navy);
+  font-size: 13px;
+  font-weight: 900;
+  box-shadow: 0 12px 35px rgba(20, 33, 91, 0.14);
+}
+
+.igcse-page .igcse-floating-card small,
+.ial-page .ial-float small {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.igcse-page .igcse-float-one,
+.ial-page .ial-float-one {
+  top: 72px;
+  left: -18px;
+}
+
+.igcse-page .igcse-float-two,
+.ial-page .ial-float-two {
+  right: -6px;
+  bottom: 52px;
+}
+
+.igcse-page .igcse-float-icon,
+.ial-page .ial-float-icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.igcse-page .igcse-yellow,
+.ial-page .ial-yellow {
+  background: #fff3c4;
+  color: #b77900;
+}
+
+.igcse-page .igcse-live-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f43f5e;
+  box-shadow: 0 0 0 5px rgba(244, 63, 94, 0.14);
+}
+
+.igcse-page .igcse-wave {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 58px;
+}
+
+.igcse-page .igcse-section,
+.ial-page .ial-section {
+  padding: 78px 0;
+  background: #fff;
+}
+
+.igcse-page .igcse-bg-mint,
+.ial-page .ial-bg-mint {
+  background: #eefaf6;
+}
+
+.igcse-page .igcse-bg-peach {
+  background: #fff3e9;
+}
+
+.igcse-page .igcse-bg-lemon,
+.ial-page .ial-bg-lemon {
+  background: #fffbea;
+}
+
+.igcse-page .igcse-grid,
+.ial-page .ial-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.igcse-page .igcse-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ial-page .ial-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.igcse-page .igcse-card,
+.ial-page .ial-card {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid #e4ecf8;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(20, 33, 91, 0.07);
+}
+
+.igcse-page .igcse-icon-box,
+.ial-page .ial-icon-box {
+  display: flex;
+  width: 54px;
+  height: 54px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #e8f1ff;
+  color: var(--exam-blue);
+}
+
+.igcse-page .igcse-card h3,
+.ial-page .ial-card h3 {
+  margin: 19px 0 10px;
+  color: var(--exam-navy);
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.igcse-page .igcse-card p,
+.ial-page .ial-card p {
+  margin: 0;
+  color: #5b6780;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.igcse-page .igcse-card-1 .igcse-icon-box,
+.ial-page .ial-card-1 .ial-icon-box {
+  background: #fff3c4;
+  color: #b77900;
+}
+
+.ial-page .ial-card-2 .ial-icon-box {
+  background: #f3eeff;
+  color: #7c3aed;
+}
+
+.igcse-page .igcse-placeholder {
+  display: inline-block;
+  margin-top: 8px;
+  color: #9a3412;
+  font-weight: 800;
+}
+
+.igcse-page .igcse-section-intro,
+.ial-page .ial-section-intro {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.igcse-page .igcse-section-intro h2,
+.ial-page .ial-section-intro h2,
+.igcse-page .igcse-faq-intro h2,
+.ial-page .ial-faq-intro h2 {
+  margin: 14px 0 12px;
+  color: var(--exam-navy);
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.igcse-page .igcse-section-intro p,
+.ial-page .ial-section-intro p,
+.igcse-page .igcse-faq-intro > p,
+.ial-page .ial-faq-intro > p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.igcse-page .igcse-tick-list {
+  display: grid;
+  max-width: 850px;
+  gap: 12px;
+  margin: 0 auto;
+}
+
+.igcse-page .igcse-tick-item,
+.ial-page .ial-tick-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 18px;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  background: #fff;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.65;
+}
+
+.igcse-page .igcse-tick-item svg,
+.ial-page .ial-tick-list svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: var(--exam-teal);
+}
+
+.igcse-page .igcse-note-box {
+  display: flex;
+  max-width: 850px;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 22px auto 0;
+  padding: 20px;
+  border: 1px solid #f3d9b8;
+  border-radius: 18px;
+  background: #fffaf0;
+  color: #b45309;
+}
+
+.igcse-page .igcse-note-box svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+.igcse-page .igcse-note-box p {
+  margin: 0;
+  color: #714b22;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.igcse-page .igcse-preparation-layout,
+.ial-page .ial-teaching-box {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: 38px;
+}
+
+.igcse-page .igcse-preparation-image,
+.ial-page .ial-teaching-image {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  min-height: 340px;
+  justify-self: center;
+  overflow: hidden;
+  border: 8px solid #fff;
+  border-radius: 28px;
+  background: #dcecff;
+  box-shadow: 0 16px 40px rgba(20, 33, 91, 0.13);
+}
+
+.igcse-page .igcse-preparation-image img,
+.ial-page .ial-teaching-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.igcse-page .igcse-image-caption {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  left: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--exam-navy);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.igcse-page .igcse-image-caption svg {
+  color: var(--exam-blue);
+}
+
+.igcse-page .igcse-preparation-list {
+  display: grid;
+  gap: 14px;
+}
+
+.igcse-page .igcse-preparation-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.igcse-page .igcse-check-icon {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e3f7f4;
+  color: var(--exam-teal);
+}
+
+.igcse-page .igcse-preparation-item p {
+  margin: 4px 0 0;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.ial-page .ial-tick-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ial-page .ial-faq-section,
+.igcse-page .igcse-faq-section {
+  padding: 78px 0;
+  background: #f3f7ff;
+}
+
+.igcse-page .igcse-faq-grid,
+.ial-page .ial-faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 48px;
+}
+
+.igcse-page .igcse-chips,
+.ial-page .ial-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.igcse-page .igcse-chips a,
+.ial-page .ial-chips a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 13px;
+  border: 1px solid #dce6f5;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--exam-blue);
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.igcse-page .igcse-faq-list,
+.ial-page .ial-faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.igcse-page .igcse-faq-item,
+.ial-page .ial-faq-list details {
+  padding: 18px 20px;
+  border: 1px solid #e2e8f3;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(20, 33, 91, 0.05);
+}
+
+.igcse-page .igcse-faq-item summary,
+.ial-page .ial-faq-list summary {
+  color: var(--exam-navy);
+  font-weight: 900;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.igcse-page .igcse-faq-item p,
+.ial-page .ial-faq-list details p {
+  margin: 12px 0 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.igcse-page .igcse-admissions-section,
+.ial-page .ial-admissions-section {
+  padding: 20px 0 82px;
+  background: #fff;
+}
+
+.igcse-page .igcse-admissions-band,
+.ial-page .ial-admissions-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+  align-items: center;
+  gap: 34px;
+  overflow: hidden;
+  padding: clamp(30px, 5vw, 54px);
+  border-radius: 32px;
+  background: linear-gradient(120deg, #14215b, #1d4ed8);
+  box-shadow: 0 20px 45px rgba(20, 33, 91, 0.2);
+}
+
+.igcse-page .igcse-admissions-blob,
+.ial-page .ial-band-decor {
+  position: absolute;
+  top: -110px;
+  right: 32%;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.igcse-page .igcse-admissions-content,
+.ial-page .ial-band-content {
+  position: relative;
+  z-index: 1;
+}
+
+.igcse-page .igcse-admissions-eyebrow,
+.ial-page .ial-band-content > .ial-eyebrow {
+  color: #ffda57;
+}
+
+.igcse-page .igcse-admissions-content h2,
+.ial-page .ial-band-content h2 {
+  margin: 14px 0;
+  color: #fff;
+  font-family: "Fredoka", "Nunito", sans-serif;
+  font-size: clamp(2rem, 3.7vw, 2.8rem);
+  line-height: 1.12;
+}
+
+.igcse-page .igcse-admissions-content p,
+.ial-page .ial-band-content p {
+  margin: 0 0 14px;
+  color: #e3eaff;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.igcse-page .igcse-money,
+.ial-page .ial-band-content strong {
+  color: #ffda57;
+  font-weight: 900;
+}
+
+.igcse-page .igcse-admissions-content .igcse-fees-text,
+.ial-page .ial-band-content .ial-fees-text {
+  color: #fff;
+  font-weight: 800;
+}
+
+.igcse-page .igcse-fees-link,
+.ial-page .ial-fees-text a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+  color: #ffda57;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.igcse-page .igcse-admissions-image,
+.ial-page .ial-band-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 360px;
+  height: 290px;
+  justify-self: center;
+  overflow: hidden;
+  border: 7px solid rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
+  background: #dcecff;
+  transform: rotate(2deg);
+}
+
+.igcse-page .igcse-admissions-image img,
+.ial-page .ial-band-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.igcse-page .igcse-mobile-cta,
+.ial-page .ial-mobile-cta {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .igcse-page .igcse-grid-two,
+  .ial-page .ial-grid-three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .igcse-page .igcse-card:last-child:nth-child(odd),
+  .ial-page .ial-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .igcse-page .igcse-hero,
+  .ial-page .ial-hero {
+    padding: 38px 0 76px;
+  }
+
+  .igcse-page .igcse-hero-grid,
+  .ial-page .ial-hero-grid,
+  .igcse-page .igcse-preparation-layout,
+  .ial-page .ial-teaching-box,
+  .igcse-page .igcse-faq-grid,
+  .ial-page .ial-faq-grid,
+  .igcse-page .igcse-admissions-band,
+  .ial-page .ial-admissions-band {
+    grid-template-columns: 1fr;
+  }
+
+  .igcse-page .igcse-hero-art,
+  .ial-page .ial-hero-art {
+    max-width: 400px;
+    min-height: 380px;
+  }
+
+  .igcse-page .igcse-hero-photo,
+  .ial-page .ial-hero-photo {
+    inset: 24px 20px 20px;
+  }
+
+  .igcse-page .igcse-hero-photo img,
+  .ial-page .ial-hero-photo img {
+    min-height: 310px;
+  }
+
+  .igcse-page .igcse-faq-grid,
+  .ial-page .ial-faq-grid {
+    gap: 26px;
+  }
+
+  .igcse-page .igcse-admissions-image,
+  .ial-page .ial-band-image {
+    height: 260px;
+  }
+
+  .igcse-page .igcse-admissions-section,
+  .ial-page .ial-admissions-section {
+    padding-bottom: 34px;
+  }
+}
+
+@media (max-width: 520px) {
+  .igcse-page .igcse-container,
+  .ial-page .ial-container {
+    width: min(100% - 32px, 1200px);
+  }
+
+  .igcse-page .igcse-announcement,
+  .igcse-page .igcse-announcement .igcse-container,
+  .ial-page .ial-announcement {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .igcse-page .igcse-announcement,
+  .ial-page .ial-announcement {
+    font-size: 12px;
+  }
+
+  .igcse-page .igcse-breadcrumb,
+  .ial-page .ial-breadcrumb {
+    margin-bottom: 20px;
+    font-size: 11px;
+  }
+
+  .igcse-page .igcse-hero h1,
+  .ial-page .ial-hero h1 {
+    font-size: clamp(2.2rem, 11vw, 3.2rem);
+  }
+
+  .igcse-page .igcse-cta-row,
+  .ial-page .ial-cta-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .igcse-page .igcse-btn,
+  .ial-page .ial-btn {
+    width: 100%;
+  }
+
+  .igcse-page .igcse-hero-art,
+  .ial-page .ial-hero-art {
+    max-width: 360px;
+    min-height: 330px;
+  }
+
+  .igcse-page .igcse-hero-photo,
+  .ial-page .ial-hero-photo {
+    inset: 20px 14px 18px;
+    border-width: 7px;
+    border-radius: 30px;
+  }
+
+  .igcse-page .igcse-hero-photo img,
+  .ial-page .ial-hero-photo img {
+    min-height: 270px;
+  }
+
+  .igcse-page .igcse-floating-card,
+  .ial-page .ial-float {
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .igcse-page .igcse-float-one,
+  .ial-page .ial-float-one {
+    top: 38px;
+    left: -4px;
+  }
+
+  .igcse-page .igcse-float-two,
+  .ial-page .ial-float-two {
+    right: -4px;
+    bottom: 30px;
+  }
+
+  .igcse-page .igcse-float-icon,
+  .ial-page .ial-float-icon {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .igcse-page .igcse-section,
+  .ial-page .ial-section,
+  .igcse-page .igcse-faq-section,
+  .ial-page .ial-faq-section {
+    padding: 56px 0;
+  }
+
+  .igcse-page .igcse-grid-two,
+  .ial-page .ial-grid-three {
+    grid-template-columns: 1fr;
+  }
+
+  .igcse-page .igcse-card:last-child:nth-child(odd),
+  .ial-page .ial-card:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .igcse-page .igcse-preparation-image,
+  .ial-page .ial-teaching-image {
+    min-height: 260px;
+  }
+
+  .igcse-page .igcse-preparation-image img,
+  .ial-page .ial-teaching-image img {
+    min-height: 240px;
+  }
+
+  .igcse-page .igcse-admissions-band,
+  .ial-page .ial-admissions-band {
+    gap: 22px;
+    padding: 26px 20px;
+    border-radius: 24px;
+  }
+
+  .igcse-page .igcse-admissions-image,
+  .ial-page .ial-band-image {
+    height: 220px;
+  }
+
+  .igcse-page .igcse-mobile-cta,
+  .ial-page .ial-mobile-cta {
+    position: fixed;
+    z-index: 40;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid #e2e8f3;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 -8px 25px rgba(20, 33, 91, 0.1);
+  }
+
+  .igcse-page .igcse-mobile-cta .igcse-btn,
+  .ial-page .ial-mobile-cta .ial-btn {
+    min-height: 44px;
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+}

@@ -299,7 +299,7 @@ const Features = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -307,7 +307,7 @@ const Features = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="rounded-xl border-2 border-blue-600 px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-600 hover:text-white"
+                  className="rounded-xl border-2 border-blue-600 px-7 py-4 font-bold text-blue-700 transition hover:bg-blue-600 hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -332,7 +332,7 @@ const Features = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
                 <img
-                  src="/images/tablet-girl.jpg"
+                  src="/assets/images/tablet-girl.jpg"
                   alt="Girl learning on a tablet at home"
                   className="h-[450px] w-full object-cover"
                 />
@@ -552,7 +552,7 @@ const Features = () => {
               <div className="absolute -inset-4 rounded-3xl bg-blue-200/50 blur-xl" />
               <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
                 <img
-                  src="/images/boy-tablet.jpg"
+                  src="/assets/images/boy-tablet.jpg"
                   alt="Boy learning on a laptop and tablet"
                   loading="lazy"
                   className="h-[350px] w-full rounded-2xl object-cover"
@@ -583,7 +583,7 @@ const Features = () => {
               <div className="absolute -inset-4 rounded-3xl bg-purple-200/50 blur-xl" />
               <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
                 <img
-                  src="/images/early-letters.jpg"
+                  src="/assets/images/early-letters.jpg"
                   alt="Young child holding a letter card in an online class"
                   loading="lazy"
                   className="h-[350px] w-full rounded-2xl object-cover"
@@ -721,7 +721,7 @@ const Features = () => {
 
               <Link
                 to="/apply-now#free-trial"
-                className="mt-8 inline-flex items-center gap-2 rounded-xl bg-green-600 px-7 py-4 font-bold text-white shadow-lg shadow-green-200 transition hover:bg-green-700"
+                className="mt-8 inline-flex items-center gap-2 rounded-xl bg-green-600 px-7 py-4 font-bold text-white shadow-lg shadow-green-200 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={18} />
@@ -730,7 +730,7 @@ const Features = () => {
 
             <div className="overflow-hidden rounded-3xl shadow-xl">
               <img
-                src="/images/girls-wave.jpg"
+                src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
                 loading="lazy"
                 className="h-[350px] w-full object-cover"
@@ -811,7 +811,7 @@ const Features = () => {
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-bold text-blue-950 transition hover:bg-yellow-300"
+                  className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-bold text-blue-950 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -819,7 +819,7 @@ const Features = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="rounded-xl border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-950"
+                  className="rounded-xl border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-950 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -830,7 +830,7 @@ const Features = () => {
               <div className="absolute -inset-4 rounded-3xl bg-white/10 blur-xl" />
               <div className="relative overflow-hidden rounded-3xl border-4 border-white/20 shadow-xl">
                 <img
-                  src="/images/girls-wave.jpg"
+                  src="/assets/images/girls-wave.jpg"
                   alt="Two girls waving to their class on a laptop"
                   loading="lazy"
                   className="h-[400px] w-full object-cover"

@@ -165,7 +165,7 @@ const HeroOptimized = () => {
             >
               <Link
                 to="/contact"
-                className="ek-btn ek-btn-primary"
+                className="ek-btn ek-btn-primary free-trial-cta trial-cta-no-hover"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',

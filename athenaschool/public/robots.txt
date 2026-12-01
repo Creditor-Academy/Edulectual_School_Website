@@ -4,12 +4,12 @@
 User-agent: *
 Allow: /
 
-# Sitemaps
+# Sitemap
 Sitemap: https://athenaschool.in/sitemap.xml
 
-# Crawl-delay for politeness
+# Crawl delay
 Crawl-delay: 1
 
-# Disallow admin/private areas (add as needed)
+# Disallow private areas
 Disallow: /api/
 Disallow: /admin/

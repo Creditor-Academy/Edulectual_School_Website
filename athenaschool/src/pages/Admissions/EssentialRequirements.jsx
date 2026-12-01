@@ -126,7 +126,7 @@ export default function EssentialRequirements() {
               <div className="essential-hero-buttons">
                 <Link
                   to="/apply-now#free-trial"
-                  className="essential-btn essential-btn-primary"
+                  className="essential-btn essential-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -134,7 +134,7 @@ export default function EssentialRequirements() {
 
                 <Link
                   to="/apply-now#apply"
-                  className="essential-btn essential-btn-secondary"
+                  className="essential-btn essential-btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -168,7 +168,7 @@ export default function EssentialRequirements() {
 
               <div className="essential-hero-image">
                 <img
-                  src="/images/boy-tablet.jpg"
+                  src="/assets/images/boy-tablet.jpg"
                   alt="Boy learning on a laptop and tablet"
                 />
               </div>
@@ -587,7 +587,7 @@ export default function EssentialRequirements() {
               <div className="essential-admissions-buttons">
                 <Link
                   to="/apply-now#free-trial"
-                  className="essential-btn essential-btn-white"
+                  className="essential-btn essential-btn-white free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -595,7 +595,7 @@ export default function EssentialRequirements() {
 
                 <Link
                   to="/apply-now#apply"
-                  className="essential-btn essential-btn-band-secondary"
+                  className="essential-btn essential-btn-band-secondary apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -604,7 +604,7 @@ export default function EssentialRequirements() {
 
             <div className="essential-band-image">
               <img
-                src="/images/boy-wave.jpg"
+                src="/assets/images/boy-wave.jpg"
                 alt="Boy waving to his online class"
                 loading="lazy"
               />

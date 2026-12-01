@@ -23,7 +23,7 @@ class ErrorBoundary extends React.Component {
     });
 
     // Log errors in production
-    if (process.env.NODE_ENV === "production") {
+    if (import.meta.env.PROD) {
       console.error("Error caught by boundary:", error, errorInfo);
     }
   }
@@ -119,7 +119,7 @@ class ErrorBoundary extends React.Component {
               </button>
 
               {/* Development Error Details */}
-              {process.env.NODE_ENV === "development" && (
+              {import.meta.env.DEV && (
                 <details className="mt-8 text-left
                 bg-[#F4F8FF]
                 border border-[#E5EAF5]

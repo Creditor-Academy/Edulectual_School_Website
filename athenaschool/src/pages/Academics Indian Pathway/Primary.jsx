@@ -212,13 +212,13 @@ const Primary = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary inline-flex items-center gap-2"
+                  className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary inline-flex items-center gap-2"
+                  className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -241,7 +241,7 @@ const Primary = () => {
               <div className="absolute inset-5 rotate-3 rounded-[2.5rem] bg-yellow-300/70" />
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-white shadow-2xl">
                 <img
-                  src="/images/stage-primary.jpg"
+                  src="/assets/images/stage-primary.jpg"
                   alt="Primary student watching a lesson on a laptop"
                   className="h-[320px] w-full object-cover md:h-[430px]"
                 />
@@ -310,10 +310,10 @@ const Primary = () => {
             “Strong foundations today, confident learners tomorrow.”
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-4">
-            <Link to="/apply-now#free-trial" className="btn-primary">
+            <Link to="/apply-now#free-trial" className="btn-primary free-trial-cta trial-cta-no-hover">
               Book a free 2-week trial
             </Link>
-            <Link to="/apply-now#apply" className="btn-secondary">
+            <Link to="/apply-now#apply" className="btn-secondary apply-2027-28-cta">
               Apply for 2027-28
             </Link>
           </div>
@@ -587,13 +587,13 @@ const Primary = () => {
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary inline-flex items-center gap-2"
+                  className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary inline-flex items-center gap-2"
+                  className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -602,7 +602,7 @@ const Primary = () => {
 
             <div className="relative min-h-[280px] lg:min-h-full">
               <img
-                src="/images/cta.jpg"
+                src="/assets/images/boy-tablet.jpg"
                 alt="Boy joining an online class from home on a laptop"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"

@@ -230,14 +230,14 @@ function Accordion() {
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 to="/apply-now#free-trial"
-                className="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors inline-block"
+                className="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold transition-colors inline-block free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a Free 2-Week Trial
               </Link>
 
               <Link
                 to="/apply-now#apply"
-                className="border border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors inline-block"
+                className="border border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors inline-block apply-2027-28-cta"
               >
                 Apply for 2027-28
               </Link>

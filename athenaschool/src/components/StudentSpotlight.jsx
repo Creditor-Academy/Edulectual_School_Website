@@ -83,7 +83,7 @@ const StudentSpotlight = () => {
 
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition hover:-translate-y-1 hover:bg-[#F0B92D]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={17} />

@@ -909,11 +909,11 @@ export default function BatchTimings() {
               </p>
 
               <div className="bt-cta-row">
-                <Link to="/apply-now#free-trial" className="bt-btn bt-btn-primary">
+                <Link to="/apply-now#free-trial" className="bt-btn bt-btn-primary free-trial-cta">
                   Book a free 2-week trial <ArrowRight size={19} />
                 </Link>
 
-                <Link to="/apply-now#apply" className="bt-btn bt-btn-secondary">
+                <Link to="/apply-now#apply" className="bt-btn bt-btn-secondary apply-2027-28-cta">
                   Apply for 2027-28 <ArrowRight size={19} />
                 </Link>
               </div>
@@ -922,7 +922,7 @@ export default function BatchTimings() {
             <div className="bt-hero-art">
               <div className="bt-hero-photo">
                 <img
-                  src="/images/screen-call.jpg"
+                  src="/assets/images/screen-call.jpg"
                   alt="Laptop showing a live online lesson"
                   onError={(e) => {
                     e.currentTarget.style.display = "none";
@@ -1080,7 +1080,7 @@ export default function BatchTimings() {
               <ChevronRight size={18} /> What you need at home
             </Link>
 
-            <Link to="/apply-now" className="bt-chip">
+            <Link to="/apply-now" className="bt-chip apply-2027-28-cta apply-2027-28-cta-blue">
               <ChevronRight size={18} /> Apply for 2027-28
             </Link>
 
@@ -1116,14 +1116,14 @@ export default function BatchTimings() {
               <div className="bt-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="bt-btn bt-btn-primary"
+                  className="bt-btn bt-btn-primary free-trial-cta"
                 >
                   Book a free 2-week trial <ArrowRight size={19} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="bt-btn bt-btn-secondary"
+                  className="bt-btn bt-btn-secondary apply-2027-28-cta"
                 >
                   Apply for 2027-28 <ArrowRight size={19} />
                 </Link>
@@ -1131,7 +1131,7 @@ export default function BatchTimings() {
             </div>
 
             <img
-              src="/images/toddler-parent.jpg"
+              src="/assets/images/toddler-parent.jpg"
               alt="Parent and child participating in online learning"
               onError={(e) => {
                 e.currentTarget.style.display = "none";

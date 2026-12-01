@@ -155,13 +155,13 @@ const SeniorSchool = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-extrabold shadow-lg transition hover:-translate-y-1"
+                  className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-extrabold shadow-lg transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary inline-flex items-center justify-center rounded-full px-7 py-4 font-extrabold transition hover:-translate-y-1"
+                  className="btn-secondary inline-flex items-center justify-center rounded-full px-7 py-4 font-extrabold transition hover:-translate-y-1 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -173,7 +173,7 @@ const SeniorSchool = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-white shadow-2xl">
                 <img
-                  src="/images/path-indian.jpg"
+                  src="/assets/images/path-indian.jpg"
                   alt="Teenage student smiling while writing in a notebook"
                   className="h-[360px] w-full object-cover md:h-[470px]"
                 />
@@ -511,13 +511,13 @@ const SeniorSchool = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-6 py-4 font-extrabold text-slate-900 shadow-lg transition hover:-translate-y-1 hover:bg-amber-300"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-6 py-4 font-extrabold text-slate-900 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-white/70 px-6 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-900"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-white/70 px-6 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-900 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -526,7 +526,7 @@ const SeniorSchool = () => {
 
             <div className="relative min-h-[300px] lg:min-h-full">
               <img
-                src="/images/family-india.jpg"
+                src="/assets/images/family-india.jpg"
                 alt="Family at home with a laptop and drawing activities"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"

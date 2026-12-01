@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../components/AdmissionsCTA";
 import {
   ArrowRight,
   ChevronDown,
@@ -70,7 +71,7 @@ const Home = () => {
       number: "01",
       title: "Early Years",
       grades: "Nursery & Kindergarten",
-      image: "/images/stage-early.jpg",
+      image: "/assets/images/stage-early.jpg",
       alt: "Young child learning letters in an online class at home",
       details: [
         {
@@ -83,7 +84,7 @@ const Home = () => {
       number: "02",
       title: "Primary",
       grades: "Grades 1–5",
-      image: "/images/stage-primary.jpg",
+      image: "/assets/images/stage-primary.jpg",
       alt: "Primary student watching a lesson on a laptop",
       details: [
         { label: "British", text: "Edexcel Primary" },
@@ -94,7 +95,7 @@ const Home = () => {
       number: "03",
       title: "Lower Secondary / Middle",
       grades: "Grades 6–8",
-      image: "/images/stage-lower.jpg",
+      image: "/assets/images/stage-lower.jpg",
       alt: "Middle-school student learning on a tablet",
       details: [
         { label: "British", text: "Edexcel Lower Secondary" },
@@ -105,7 +106,7 @@ const Home = () => {
       number: "04",
       title: "Grades 9–10",
       grades: "Exam years",
-      image: "/images/stage-igcse.jpg",
+      image: "/assets/images/stage-igcse.jpg",
       alt: "Grade 10 student studying with a laptop and headphones",
       details: [
         { label: "British", text: "International GCSE" },
@@ -116,7 +117,7 @@ const Home = () => {
       number: "05",
       title: "Grades 11–12",
       grades: "Exam years",
-      image: "/images/stage-alevel.jpg",
+      image: "/assets/images/stage-alevel.jpg",
       alt: "Senior student studying online on a laptop",
       details: [
         { label: "British", text: "International A Level" },
@@ -187,7 +188,7 @@ const Home = () => {
           </span>
           <Link
             to="/fees"
-            className="font-extrabold text-yellow-300 underline underline-offset-2 hover:text-white"
+            className="home-admissions-banner-link font-extrabold underline underline-offset-2"
           >
             See fees and offers →
           </Link>
@@ -244,7 +245,7 @@ const Home = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 bg-[#ffc928] text-[#172554] px-5 py-3 rounded-full font-extrabold text-sm shadow-[0_4px_0_#d9a500] hover:-translate-y-0.5 transition"
+                  className="inline-flex items-center gap-2 bg-[#ffc928] text-[#172554] px-5 py-3 rounded-full font-extrabold text-sm shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={15} />
@@ -252,7 +253,7 @@ const Home = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center px-5 py-3 rounded-full border-[1.5px] border-blue-600 bg-white text-blue-700 font-extrabold text-sm hover:bg-blue-50 transition"
+                  className="inline-flex items-center justify-center px-5 py-3 rounded-full border-[1.5px] border-blue-600 bg-white text-blue-700 font-extrabold text-sm hover:bg-blue-50 transition apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -290,9 +291,9 @@ const Home = () => {
 
                     <div className="w-full h-full rounded-full overflow-hidden">
                       <img
-                        src="/images/home-hero.jpg"
+                        src="/assets/images/hero.jpg"
                         alt="Girl with headphones learning on a laptop in a colourful room"
-                        className="w-full h-full object-cover"
+                        className="home-hero-image w-full h-full object-cover"
                       />
                     </div>
 
@@ -382,7 +383,7 @@ const Home = () => {
               <div className="relative h-72 overflow-hidden">
 
                 <img
-                  src="/images/path-british.jpg"
+                  src="/assets/images/path-british.jpg"
                   alt="Girl waving to her teacher during an online class"
                   className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   loading="lazy"
@@ -446,11 +447,10 @@ const Home = () => {
               <div className="relative h-72 overflow-hidden">
 
                 <img
-                  src="/images/path-indian.jpg"
+                  src="/assets/images/path-indian.jpg"
                   alt="Teenage student smiling while writing in a notebook"
-                  className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  className="home-indian-pathway-image w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   loading="lazy"
-                  style={{ objectPosition: "50% 30%" }}
                 />
 
                 <div className="absolute top-5 left-5 bg-white/95 backdrop-blur px-4 py-2 rounded-full text-xs font-bold text-orange-700">
@@ -509,7 +509,7 @@ const Home = () => {
           <div className="mt-10 text-center">
             <Link
               to="/pathway"
-              className="inline-flex items-center gap-3 px-6 py-4 bg-slate-900 text-white rounded-2xl font-bold hover:bg-slate-800 transition"
+              className="home-compare-pathways-link inline-flex items-center gap-3 px-6 py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition"
             >
               Compare both pathways
               <ArrowRight size={18} />
@@ -618,7 +618,7 @@ const Home = () => {
                     src={stage.image}
                     alt={stage.alt}
                     loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                    className="home-stage-card-image w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   />
 
                   <div className="absolute top-4 left-4 bg-white rounded-xl px-3 py-2 text-sm font-extrabold text-blue-600 shadow-sm">
@@ -654,7 +654,7 @@ const Home = () => {
           <div className="text-center mt-10">
             <Link
               to="/programmes"
-              className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-4 rounded-2xl font-bold hover:bg-blue-700 transition"
+              className="home-programmes-link inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-4 rounded-2xl font-bold hover:bg-blue-700 transition"
             >
               Explore all programmes
               <ArrowRight size={18} />
@@ -697,7 +697,7 @@ const Home = () => {
 
               <Link
                 to="/fees"
-                className="inline-flex items-center gap-3 mt-8 bg-blue-600 text-white px-6 py-4 rounded-2xl font-bold hover:bg-blue-700 transition"
+                className="home-fees-link inline-flex items-center gap-3 mt-8 bg-blue-600 px-6 py-4 rounded-2xl font-bold hover:bg-blue-700 transition"
               >
                 See full fees
                 <ArrowRight size={18} />
@@ -711,7 +711,7 @@ const Home = () => {
                 <div className="text-sm text-blue-200 font-semibold">
                   ANNUAL TUITION · 2027–28
                 </div>
-                <h3 className="text-xl font-bold mt-2">
+                <h3 className="home-fees-highlight text-xl font-bold mt-2">
                   Founding families save 25% in year 1
                 </h3>
               </div>
@@ -760,12 +760,12 @@ const Home = () => {
             <div className="relative">
               <div className="absolute inset-4 bg-emerald-200 rounded-[2.5rem] rotate-3" />
 
-              <div className="relative rounded-[2.5rem] overflow-hidden border-[8px] border-white shadow-xl">
+              <div className="relative h-[416px] rounded-[2.5rem] overflow-hidden border-[8px] border-white shadow-xl">
                 <img
-                  src="/images/girls-wave.jpg"
+                  src="/assets/images/girls-wave.jpg"
                   alt="Two girls waving to their class on a laptop"
                   loading="lazy"
-                  className="w-full h-[400px] object-cover"
+                  className="home-trial-image w-full h-full object-cover"
                 />
               </div>
 
@@ -791,7 +791,7 @@ const Home = () => {
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-3 bg-emerald-600 text-white px-6 py-4 rounded-2xl font-bold hover:bg-emerald-700 transition"
+                  className="home-free-trial-link inline-flex items-center gap-3 bg-blue-600 px-6 py-4 rounded-2xl font-bold transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -904,75 +904,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ================= FINAL CTA ================= */}
-
-      <section className="py-16 lg:py-24">
-
-        <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
-
-          <div className="relative bg-blue-950 rounded-[2.5rem] overflow-hidden">
-
-            <div className="absolute top-0 right-0 w-80 h-80 bg-blue-500/20 blur-3xl rounded-full" />
-            <div className="absolute bottom-0 left-0 w-80 h-80 bg-yellow-400/10 blur-3xl rounded-full" />
-
-            <div className="grid lg:grid-cols-2 items-center relative z-10">
-
-              <div className="p-8 lg:p-14">
-
-                <span className="inline-flex items-center gap-2 text-yellow-300 text-sm font-bold uppercase tracking-[0.15em]">
-                  <Sparkles size={16} />
-                  Admissions open 2027–28
-                </span>
-
-                <h2 className="text-3xl lg:text-5xl font-extrabold text-white mt-5 leading-tight">
-                  Your child's next chapter starts here.
-                </h2>
-
-                <p className="text-blue-100 leading-7 mt-6">
-                  Try a free 2-week trial class with our teachers, experience online learning and apply when you are ready. The ₹999 / USD 12 registration fee is waived during our launch.
-                </p>
-
-                <p className="text-blue-100 mt-5 leading-7">
-                  Annual fees from <span className="text-white font-bold">₹71,000</span> (India) / <span className="text-white font-bold">USD 2,200</span> (international families).
-                  <Link to="/fees" className="text-yellow-300 font-bold hover:underline">
-                    {" "}See full fees →
-                  </Link>
-                </p>
-
-                <div className="flex flex-wrap gap-4 mt-8">
-                  <Link
-                    to="/apply-now#free-trial"
-                    className="inline-flex items-center gap-3 bg-blue-500 text-white px-6 py-4 rounded-2xl font-bold hover:bg-blue-400 transition"
-                  >
-                    Book a free trial
-                    <ArrowRight size={18} />
-                  </Link>
-
-                  <Link
-                    to="/apply-now#apply"
-                    className="inline-flex items-center gap-3 bg-white text-blue-950 px-6 py-4 rounded-2xl font-bold hover:bg-blue-50 transition"
-                  >
-                    Apply 2027–28
-                  </Link>
-                </div>
-
-              </div>
-
-              <div className="h-full min-h-[350px] lg:min-h-[550px]">
-                <img
-                  src="/images/cta.jpg"
-                  alt="Boy joining an online class from home on a laptop"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* ================= MOBILE STICKY CTA ================= */}
 
@@ -987,7 +919,7 @@ const Home = () => {
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm"
+          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm free-trial-cta free-trial-cta-blue trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

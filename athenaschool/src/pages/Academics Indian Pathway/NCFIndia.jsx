@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 
 import '../../Academics.css';
+import './NCFIndia.css';
 
 const NCFIndia = () => {
   const stages = [
@@ -176,7 +177,7 @@ const NCFIndia = () => {
               <div className="cta-row mt-8">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn btn-primary"
+                  className="btn btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={17} />
@@ -184,7 +185,7 @@ const NCFIndia = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn btn-secondary"
+                  className="btn btn-secondary apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -210,7 +211,7 @@ const NCFIndia = () => {
 
               <div className="photo">
                 <img
-                  src="/images/parent-help.jpg"
+                  src="/assets/images/parent-help.jpg"
                   alt="Mother helping her daughter with homework"
                 />
               </div>
@@ -562,7 +563,7 @@ const NCFIndia = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn btn-primary"
+                  className="btn btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={17} />
@@ -570,7 +571,7 @@ const NCFIndia = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn btn-light"
+                  className="btn btn-light apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -581,7 +582,7 @@ const NCFIndia = () => {
 
             <div className="band-img">
               <img
-                src="/images/family-india.jpg"
+                src="/assets/images/family-india.jpg"
                 alt="Family at home with a laptop and drawing activities"
                 loading="lazy"
               />
@@ -592,217 +593,6 @@ const NCFIndia = () => {
         </div>
 
       </section>
-
-      {/* Footer */}
-      <footer className="academics-footer">
-
-        <div className="container">
-
-          <div className="f-grid f5">
-
-            {/* Brand */}
-            <div>
-
-              <div className="logo">
-                <span className="logo-mark"></span>
-
-                <span className="logo-text">
-                  Edulectual K12
-                  <small>ONLINE SCHOOL</small>
-                </span>
-              </div>
-
-              <p>
-                Edulectual K12 Online School is a fully online school
-                for Nursery to Grade 12, teaching the Pearson Edexcel
-                British pathway and the Indian curriculum with NIOS
-                exams to families in India, the Gulf, the UK, North
-                America and Australia.
-              </p>
-
-            </div>
-
-            {/* Programmes */}
-            <div>
-              <h4>Programmes</h4>
-
-              <ul>
-                <li><Link to="/programmes/early-years">Early Years</Link></li>
-                <li><Link to="/programmes/british-primary">British Primary</Link></li>
-                <li><Link to="/academics/primary">Indian Primary</Link></li>
-                <li><Link to="/academics/middle">Middle School</Link></li>
-                <li><Link to="/programmes/igcse">IGCSE</Link></li>
-                <li><Link to="/programmes/a-levels">A Levels</Link></li>
-                <li><Link to="/academics/senior-school">NIOS Senior School</Link></li>
-              </ul>
-
-            </div>
-
-            {/* Admissions */}
-            <div>
-              <h4>Admissions</h4>
-
-              <ul>
-                <li><Link to="/fees">Fees 2027-28</Link></li>
-                <li><Link to="/apply-now">How to apply</Link></li>
-                <li><Link to="/batch-timings">Class timings</Link></li>
-                <li><Link to="/refer-a-parent">Refer a family</Link></li>
-                <li><Link to="/faq">FAQs</Link></li>
-              </ul>
-
-            </div>
-
-            {/* School */}
-            <div>
-              <h4>School</h4>
-
-              <ul>
-                <li><Link to="/about">About us</Link></li>
-                <li><Link to="/our-leaders">Our leaders</Link></li>
-                <li><Link to="/values-and-ethos">Our values</Link></li>
-                <li><Link to="/how-it-works">How it works</Link></li>
-                <li><Link to="/special-education">Special education</Link></li>
-                <li><Link to="/contact">Contact</Link></li>
-              </ul>
-
-            </div>
-
-            {/* Contact */}
-            <div>
-
-              <h4>Contact</h4>
-
-              <ul className="contact-list">
-
-                <li>
-                  Phone (India): +91 98117 73207
-                </li>
-
-                <li>
-                  Phone (USA): +1 (425) 400-9246
-                </li>
-
-                <li>
-                  Email:{' '}
-                  <a href="mailto:farah@lmsathena.com">
-                    farah@lmsathena.com
-                  </a>
-                </li>
-
-                <li>
-                  WhatsApp:{' '}
-                  <a
-                    href="https://wa.me/919811773207"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    +91 98117 73207
-                  </a>
-                </li>
-
-                <li>
-                  India office: GF-20, Omaxe Square, Jasola District
-                  Centre, New Delhi – 110025
-                </li>
-
-                <li>
-                  USA office: 600 1st Ave, Seattle, WA 98104
-                </li>
-
-              </ul>
-
-              <p className="office-note">
-                Edulectual K12 is a fully online school. Our offices
-                handle administration only.
-              </p>
-
-              <div className="socials">
-
-                <h4>Follow Us</h4>
-
-                <div className="soc-row">
-
-                  <a
-                    href="https://www.youtube.com/@edulectualk12"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
-                  >
-                    <PlayCircle size={19} />
-                  </a>
-
-                  <a
-                    href="https://www.linkedin.com/company/edulectual-k12/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
-                  >
-                    <Globe size={19} />
-                  </a>
-
-                  <span
-                    className="soc-off"
-                    title="Instagram link coming soon [PLACEHOLDER: Instagram URL]"
-                  >
-                    <Heart size={19} />
-                  </span>
-
-                </div>
-
-              </div>
-
-            </div>
-
-          </div>
-
-          {/* Footer Bottom */}
-          <div className="f-bottom">
-
-            <span>
-              © 2026 Edulectual K12 Online School. All rights reserved.
-              {' · '}
-              Privacy <span className="ph">[PLACEHOLDER: link]</span>
-              {' · '}
-              Terms <span className="ph">[PLACEHOLDER: link]</span>
-              {' · '}
-              Refunds <span className="ph">[PLACEHOLDER: link]</span>
-              {' · '}
-              Safeguarding <span className="ph">[PLACEHOLDER: link]</span>
-            </span>
-
-            <span>
-              Pearson Edexcel and NIOS qualifications are awarded by
-              those organisations.
-              {' '}
-              <span className="ph">
-                [PLACEHOLDER: registered legal entity name]
-              </span>
-            </span>
-
-          </div>
-
-        </div>
-
-      </footer>
-
-      {/* Mobile CTA */}
-      <div className="mcta">
-
-        <Link
-          to="/apply-now#apply"
-          className="btn btn-secondary"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="btn btn-primary"
-        >
-          Free 2-week trial
-        </Link>
-
-      </div>
 
     </div>
   );

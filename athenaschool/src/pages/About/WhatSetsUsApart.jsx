@@ -185,7 +185,7 @@ const WhatSetsUsApart = () => {
 
                 <Link
                   to="/admissions#free-trial"
-                  className="inline-flex items-center gap-3 bg-blue-950 text-white px-7 py-4 rounded-full font-bold hover:bg-blue-800 transition-all shadow-lg shadow-blue-950/20"
+                  className="inline-flex items-center gap-3 bg-blue-950 text-white px-7 py-4 rounded-full font-bold transition-all shadow-lg shadow-blue-950/20 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -193,7 +193,7 @@ const WhatSetsUsApart = () => {
 
                 <Link
                   to="/admissions#apply"
-                  className="inline-flex items-center bg-white border-2 border-blue-950 text-blue-950 px-7 py-4 rounded-full font-bold hover:bg-blue-950 hover:text-white transition-all"
+                  className="inline-flex items-center bg-white border-2 border-blue-950 text-blue-950 px-7 py-4 rounded-full font-bold hover:bg-blue-950 hover:text-white transition-all apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -243,7 +243,7 @@ const WhatSetsUsApart = () => {
               <div className="relative rounded-[3rem] overflow-hidden border-8 border-white shadow-2xl">
 
                 <img
-                  src="/images/boy-wave.jpg"
+                  src="/assets/images/boy-wave.jpg"
                   alt="Boy waving to his online class"
                   className="w-full h-[400px] md:h-[500px] object-cover"
                 />
@@ -612,7 +612,7 @@ const WhatSetsUsApart = () => {
 
                 <Link
                   to="/admissions#free-trial"
-                  className="inline-flex items-center gap-3 bg-white text-blue-950 px-7 py-4 rounded-full font-bold hover:bg-yellow-100 transition-all"
+                  className="inline-flex items-center gap-3 bg-white text-blue-950 px-7 py-4 rounded-full font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -620,7 +620,7 @@ const WhatSetsUsApart = () => {
 
                 <Link
                   to="/admissions#apply"
-                  className="inline-flex items-center bg-transparent border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-blue-950 transition-all"
+                  className="inline-flex items-center bg-transparent border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-blue-950 transition-all apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -632,7 +632,7 @@ const WhatSetsUsApart = () => {
             <div className="h-full min-h-[300px] lg:min-h-[500px]">
 
               <img
-                src="/images/family-india.jpg"
+                src="/assets/images/family-india.jpg"
                 alt="Family learning together at home"
                 loading="lazy"
                 className="w-full h-full object-cover"
@@ -953,14 +953,14 @@ const WhatSetsUsApart = () => {
 
         <Link
           to="/admissions#apply"
-          className="flex-1 text-center bg-white border-2 border-blue-950 text-blue-950 rounded-full py-3 font-bold text-sm"
+          className="flex-1 text-center bg-white border-2 border-blue-950 text-blue-950 rounded-full py-3 font-bold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/admissions#free-trial"
-          className="flex-1 text-center bg-blue-950 text-white rounded-full py-3 font-bold text-sm"
+          className="flex-1 text-center bg-blue-950 text-white rounded-full py-3 font-bold text-sm free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

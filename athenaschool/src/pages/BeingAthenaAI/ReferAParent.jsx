@@ -208,7 +208,7 @@ const ReferAParent = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl border-2 border-[#074D8D] bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] transition-all hover:bg-blue-50"
+                  className="inline-flex items-center gap-2 rounded-xl border-2 border-[#074D8D] bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                 </Link>
@@ -693,7 +693,7 @@ const ReferAParent = () => {
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-white"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight size={16} />
@@ -701,7 +701,7 @@ const ReferAParent = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-blue-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>

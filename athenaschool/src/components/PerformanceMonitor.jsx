@@ -46,7 +46,7 @@ const PerformanceMonitor = () => {
         });
 
         observers.push(observer);
-      } catch (error) {
+      } catch {
         if (isDevelopment) {
           console.warn(`${type} monitoring is not supported.`);
         }

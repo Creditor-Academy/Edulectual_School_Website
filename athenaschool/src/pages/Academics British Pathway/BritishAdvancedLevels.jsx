@@ -55,18 +55,7 @@ const BritishAdvancedLevels = () => {
             fontWeight: 700,
           }}
         >
-          Admissions for 2027-28 are open. Founding families save 25% when they
-          enrol by 31 March 2027.{" "}
-          <Link
-            to="/fees"
-            style={{
-              color: "#FFD166",
-              textDecoration: "underline",
-              marginLeft: "6px",
-            }}
-          >
-            See fees and offers →
-          </Link>
+         
         </div>
 
         {/* Hero Section */}
@@ -135,7 +124,7 @@ const BritishAdvancedLevels = () => {
                 <div className="cta-buttons" style={{ marginTop: "30px" }}>
                   <Link
                     to="/apply-now#free-trial"
-                    className="btn-primary"
+                    className="btn-primary free-trial-cta trial-cta-no-hover"
                     style={{
                       display: "inline-flex",
                       alignItems: "center",
@@ -148,7 +137,7 @@ const BritishAdvancedLevels = () => {
 
                   <Link
                     to="/apply-now#apply"
-                    className="btn-secondary"
+                    className="btn-secondary apply-2027-28-cta"
                     style={{ textDecoration: "none" }}
                   >
                     Apply for 2027-28
@@ -189,7 +178,7 @@ const BritishAdvancedLevels = () => {
                   }}
                 >
                   <img
-                    src="/images/stage-alevel.jpg"
+                    src="/assets/images/stage-alevel.jpg"
                     alt="Senior student studying online on a laptop"
                     style={{
                       width: "100%",
@@ -884,7 +873,7 @@ const BritishAdvancedLevels = () => {
                 <div className="cta-buttons">
                   <Link
                     to="/apply-now#free-trial"
-                    className="btn-primary"
+                    className="btn-primary free-trial-cta trial-cta-no-hover"
                     style={{
                       textDecoration: "none",
                       display: "inline-flex",
@@ -897,7 +886,7 @@ const BritishAdvancedLevels = () => {
 
                   <Link
                     to="/apply-now#apply"
-                    className="btn-secondary"
+                    className="btn-secondary apply-2027-28-cta"
                     style={{
                       background: "#fff",
                       color: "#14215B",
@@ -918,7 +907,7 @@ const BritishAdvancedLevels = () => {
                 }}
               >
                 <img
-                  src="/images/boy-wave.jpg"
+                  src="/assets/images/boy-wave.jpg"
                   alt="Boy waving to his online class"
                   loading="lazy"
                   style={{
@@ -945,7 +934,7 @@ const BritishAdvancedLevels = () => {
         >
           <Link
             to="/apply-now#apply"
-            className="btn-secondary"
+            className="btn-secondary apply-2027-28-cta"
             style={{ textDecoration: "none" }}
           >
             Apply 2027-28
@@ -953,7 +942,7 @@ const BritishAdvancedLevels = () => {
 
           <Link
             to="/apply-now#free-trial"
-            className="btn-primary"
+            className="btn-primary free-trial-cta trial-cta-no-hover"
             style={{ textDecoration: "none" }}
           >
             Free 2-week trial

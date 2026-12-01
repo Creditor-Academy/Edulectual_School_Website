@@ -42,7 +42,7 @@ const Footer = () => {
     <>
       {/* ================= FOOTER ================= */}
 
-      <footer className="bg-slate-950 text-white pt-16 pb-8">
+      <footer className="home-footer bg-slate-950 text-white pt-16 pb-8">
         <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
 
           {/* FOOTER CONTENT */}
@@ -60,7 +60,7 @@ const Footer = () => {
                 </span>
               </Link>
 
-              <p className="text-slate-300 text-sm leading-7">
+              <p className="home-footer-description text-slate-300 text-sm leading-7">
                 Edulectual K12 Online School is a fully online school for Nursery
                 to Grade 12, teaching the Pearson Edexcel British pathway and
                 the Indian curriculum with NIOS exams to families in India, the
@@ -165,7 +165,7 @@ const Footer = () => {
               </ul>
 
               {/* OFFICE DISCLAIMER */}
-              <p className="text-xs text-slate-400 mt-5 leading-6">
+              <p className="home-footer-disclaimer text-xs text-slate-400 mt-5 leading-6">
                 Edulectual K12 is a fully online school. Our offices handle
                 administration only.
               </p>
@@ -351,7 +351,7 @@ const Footer = () => {
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm hover:bg-yellow-300 transition"
+          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import "../../Academics.css";
+import "../ProgrammeDetailPages.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Baby,
   BookOpen,
@@ -175,7 +177,7 @@ const EarlyYears = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white text-gray-800 overflow-hidden">
+    <div className="academics-page programme-detail-page programme-detail-page--early min-h-screen bg-white text-gray-800 overflow-hidden">
       {/* Announcement Bar */}
       <div className="bg-blue-950 text-white text-center px-4 py-3 text-sm md:text-base">
         <span className="font-semibold">
@@ -191,7 +193,7 @@ const EarlyYears = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-white via-blue-100 to-blue-950">
+      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-white via-blue-100 to-blue-950">
         <div className="absolute top-0 right-0 w-96 h-96 bg-blue-300/30 rounded-full blur-3xl" />
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-400/20 rounded-full blur-3xl" />
         <div className="absolute top-32 left-10 text-yellow-400 opacity-60">
@@ -203,7 +205,7 @@ const EarlyYears = () => {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
           {/* Breadcrumb */}
-          <div className="text-sm text-gray-500 mb-10">
+          <div className="programme-detail-breadcrumb text-sm text-gray-500 mb-10">
             <a href="/" className="hover:text-blue-600 transition-colors">
               Home
             </a>
@@ -217,7 +219,7 @@ const EarlyYears = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-100 text-blue-800 border border-blue-200 text-sm font-semibold mb-6">
+              <span className="programme-detail-badge inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-100 text-blue-800 border border-blue-200 text-sm font-semibold mb-6">
                 <Sparkles size={16} />
                 Early Years | Nursery to Kindergarten
               </span>
@@ -241,7 +243,7 @@ const EarlyYears = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={handleTrialClick}
-                  className="bg-blue-700 text-white px-8 py-4 rounded-xl font-semibold hover:bg-blue-800 transition-all duration-300 shadow-lg flex items-center justify-center gap-2"
+                  className="bg-blue-700 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg flex items-center justify-center gap-2 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -249,7 +251,7 @@ const EarlyYears = () => {
 
                 <button
                   onClick={handleApplyClick}
-                  className="border border-blue-300 bg-white text-blue-900 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300"
+                  className="border border-blue-300 bg-white text-blue-900 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -275,11 +277,11 @@ const EarlyYears = () => {
             <div className="relative">
               <div className="absolute inset-0 bg-blue-300 rounded-[3rem] rotate-6 opacity-30" />
 
-              <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
+              <div className="programme-detail-hero-image-frame relative rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
                 <img
-                  src="/images/early-letters.jpg"
+                  src="/assets/images/early-letters.jpg"
                   alt="Young child holding a letter card in an online class"
-                  className="w-full h-[400px] md:h-[520px] object-cover"
+                  className="programme-detail-hero-image w-full h-[400px] md:h-[520px] object-cover"
                 />
               </div>
 
@@ -530,18 +532,18 @@ const EarlyYears = () => {
       </section>
 
       {/* Pathways */}
-      <section className="py-16 md:py-20 bg-gradient-to-br from-blue-950 to-indigo-950 text-white">
+      <section className="early-years-pathway-section py-16 md:py-20 bg-gradient-to-br from-blue-950 to-indigo-950 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-blue-300 uppercase tracking-wide text-sm font-semibold">
+            <span className="early-years-pathway-eyebrow text-yellow-300 uppercase tracking-wide text-sm font-semibold">
               Your Child's Learning Journey
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold mt-3 mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold mt-3 mb-4 text-white">
               Which Pathway?
             </h2>
 
-            <p className="text-blue-100 text-lg max-w-3xl mx-auto">
+            <p className="text-center text-white text-lg max-w-3xl mx-auto">
               Early Years is the starting point for both of our educational
               pathways, helping children develop the foundations for their
               primary school journey.
@@ -555,19 +557,19 @@ const EarlyYears = () => {
               return (
                 <div
                   key={index}
-                  className="bg-white/10 border border-white/20 rounded-2xl p-8 backdrop-blur-sm hover:bg-white/15 transition-all"
+                  className="early-years-pathway-card bg-white/10 border border-white/20 rounded-2xl p-8 text-center backdrop-blur-sm hover:bg-white/15 transition-all"
                 >
                   <div
-                    className={`${item.color} w-14 h-14 rounded-xl flex items-center justify-center mb-6`}
+                    className={`${item.color} mx-auto w-14 h-14 rounded-xl flex items-center justify-center mb-6`}
                   >
                     <Icon size={28} />
                   </div>
 
-                  <h3 className="text-2xl font-bold mb-4">
+                  <h3 className="text-2xl font-bold mb-4 text-yellow-300">
                     {item.title}
                   </h3>
 
-                  <p className="text-blue-100 leading-relaxed">
+                  <p className="text-white leading-relaxed">
                     {item.description}
                   </p>
                 </div>
@@ -576,7 +578,7 @@ const EarlyYears = () => {
           </div>
 
           <div className="mt-8 bg-white/10 border border-white/20 rounded-2xl p-6 text-center">
-            <p className="text-blue-100 leading-relaxed">
+            <p className="text-white leading-relaxed">
               Families looking for an Indian-style Nursery, LKG and UKG
               programme can also explore our Pre-Primary page.
             </p>
@@ -830,69 +832,7 @@ const EarlyYears = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="py-20 bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950 text-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-400/10 rounded-full blur-3xl" />
-
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-blue-200 text-sm mb-6">
-            <Sparkles size={16} />
-            Admissions Open
-          </span>
-
-          <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            Admissions for 2027-28 Are Open
-          </h2>
-
-          <p className="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-8 leading-relaxed">
-            Try a free 2-week trial class with our teachers, then apply when
-            you are ready. The ₹999 / USD 12 registration fee is waived during
-            our launch.
-          </p>
-
-          <p className="text-blue-200 mb-8">
-            Annual fees from{" "}
-            <span className="font-bold text-white">₹71,000</span> (India) /
-            <span className="font-bold text-white"> USD 2,200</span>{" "}
-            (international families).
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button
-              onClick={handleTrialClick}
-              className="bg-white text-blue-950 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 shadow-lg flex items-center justify-center gap-2"
-            >
-              Book a free 2-week trial
-              <ArrowRight size={18} />
-            </button>
-
-            <button
-              onClick={handleApplyClick}
-              className="border border-white/40 bg-white/10 text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300"
-            >
-              Apply for 2027-28
-            </button>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
-            <div className="bg-white/10 border border-white/10 rounded-2xl p-5">
-              <Heart className="mx-auto mb-3 text-pink-300" size={28} />
-              <p className="font-semibold">Play-Based Learning</p>
-            </div>
-
-            <div className="bg-white/10 border border-white/10 rounded-2xl p-5">
-              <Users className="mx-auto mb-3 text-blue-300" size={28} />
-              <p className="font-semibold">Parent Partnership</p>
-            </div>
-
-            <div className="bg-white/10 border border-white/10 rounded-2xl p-5">
-              <Shield className="mx-auto mb-3 text-green-300" size={28} />
-              <p className="font-semibold">Growing Confidence</p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
     </div>
   );
 };

@@ -500,7 +500,7 @@ function TabbedContent() {
 
             <a
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] transition hover:-translate-y-1 hover:bg-white"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free trial
               <ArrowRight size={17} />

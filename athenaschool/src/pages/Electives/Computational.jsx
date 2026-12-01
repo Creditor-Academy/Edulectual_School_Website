@@ -183,7 +183,7 @@ const Computational = () => {
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <a
                   href={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#2563EB] px-8 py-4 font-bold text-white shadow-lg shadow-blue-500/20 transition hover:-translate-y-1 hover:bg-[#1D4ED8]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#2563EB] px-8 py-4 font-bold text-white shadow-lg shadow-blue-500/20 transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight className="h-5 w-5" />
@@ -191,7 +191,7 @@ const Computational = () => {
 
                 <a
                   href={applyLink}
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white/70 px-8 py-4 font-bold text-[#14215B] transition hover:-translate-y-1 hover:bg-white"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white/70 px-8 py-4 font-bold text-[#14215B] transition hover:-translate-y-1 hover:bg-white apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </a>
@@ -224,7 +224,7 @@ const Computational = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-white shadow-2xl">
                 <img
-                  src="/images/coding.jpg"
+                  src="/assets/images/coding.jpg"
                   alt="Boy working on code at a computer"
                   className="h-[350px] w-full object-cover md:h-[450px]"
                 />
@@ -460,7 +460,7 @@ const Computational = () => {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <a
                   href={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-8 py-4 font-extrabold text-[#14215B] transition hover:-translate-y-1 hover:bg-[#FFE08A]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-8 py-4 font-extrabold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight className="h-5 w-5" />
@@ -468,7 +468,7 @@ const Computational = () => {
 
                 <a
                   href={applyLink}
-                  className="inline-flex items-center justify-center rounded-full border-2 border-white px-8 py-4 font-extrabold text-white transition hover:-translate-y-1 hover:bg-white hover:text-[#14215B]"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-white px-8 py-4 font-extrabold text-white transition hover:-translate-y-1 hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>
@@ -480,7 +480,7 @@ const Computational = () => {
 
               <div className="relative overflow-hidden rounded-[2rem] border-8 border-white shadow-xl">
                 <img
-                  src="/images/cta.jpg"
+                  src="/assets/images/boy-tablet.jpg"
                   alt="Boy joining an online class from home on a laptop"
                   loading="lazy"
                   className="h-[320px] w-full object-cover md:h-[400px]"

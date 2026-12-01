@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "../../Academics.css";
+import "../ProgrammeDetailPages.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Baby,
   BookOpen,
@@ -252,7 +254,7 @@ const PrePrimary = () => {
   };
 
   return (
-    <main className="min-h-screen overflow-hidden bg-white text-gray-800">
+    <main className="academics-page programme-detail-page programme-detail-page--pre-primary min-h-screen overflow-hidden bg-white text-gray-800">
       {/* Announcement Bar */}
       <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
         Admissions for 2027-28 are open. Founding families save 25% when they
@@ -266,7 +268,7 @@ const PrePrimary = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950 text-white">
+      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
         <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl" />
         <div className="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-indigo-400/20 blur-3xl" />
 
@@ -274,7 +276,7 @@ const PrePrimary = () => {
           {/* Breadcrumb */}
           <nav
             aria-label="Breadcrumb"
-            className="mb-10 flex flex-wrap items-center gap-2 text-sm text-blue-200"
+            className="programme-detail-breadcrumb mb-10 flex flex-wrap items-center gap-2 text-sm text-blue-200"
           >
             <Link to="/" className="transition hover:text-white">
               Home
@@ -291,7 +293,7 @@ const PrePrimary = () => {
 
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
-              <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
+              <span className="programme-detail-badge mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
                 <Sparkles size={17} />
                 Pre-Primary (Nursery, LKG, UKG)
               </span>
@@ -316,7 +318,7 @@ const PrePrimary = () => {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={19} />
@@ -324,7 +326,7 @@ const PrePrimary = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-7 py-4 font-bold text-white transition hover:bg-white/20"
+                  className="programme-detail-secondary-cta inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-7 py-4 font-bold text-white transition hover:bg-white/20 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -345,11 +347,11 @@ const PrePrimary = () => {
             <div className="relative mx-auto w-full max-w-xl">
               <div className="absolute inset-4 rotate-3 rounded-[2.5rem] bg-blue-300/20" />
 
-              <div className="relative overflow-hidden rounded-[2rem] border-8 border-white/10 bg-blue-100 shadow-2xl">
+              <div className="programme-detail-hero-image-frame relative overflow-hidden rounded-[2rem] border-8 border-white/10 bg-blue-100 shadow-2xl">
                 <img
-                  src="/images/alphabet.jpg"
+                  src="/assets/images/alphabet.jpg"
                   alt="Child pointing at an alphabet poster at home"
-                  className="h-[340px] w-full object-cover sm:h-[430px]"
+                  className="programme-detail-hero-image h-[340px] w-full object-cover sm:h-[430px]"
                 />
               </div>
 
@@ -704,18 +706,18 @@ const PrePrimary = () => {
       </section>
 
       {/* Moving to Grade 1 */}
-      <section className="bg-gradient-to-br from-blue-950 to-indigo-950 py-16 text-white md:py-20">
+      <section className="pre-primary-grade-transition bg-gradient-to-br from-blue-950 to-indigo-950 py-16 text-white md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
-            <span className="text-sm font-bold uppercase tracking-widest text-blue-300">
+            <span className="text-sm font-bold uppercase tracking-widest text-yellow-300">
               The Next Step
             </span>
 
-            <h2 className="mt-3 text-3xl font-bold md:text-4xl">
+            <h2 className="mt-3 text-3xl font-bold text-white md:text-4xl">
               Moving to Grade 1
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-blue-100">
+            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-white">
               After UKG, children move into our Indian curriculum Primary
               programme. Families who later prefer the British pathway can
               choose British Primary at the start of Grade 1.
@@ -723,16 +725,16 @@ const PrePrimary = () => {
           </div>
 
           <div className="grid gap-7 md:grid-cols-2">
-            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/20 text-blue-200">
+            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-sm">
+              <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-yellow-400/15 text-yellow-300">
                 <BookOpen size={29} />
               </div>
 
-              <h3 className="mb-4 text-2xl font-bold">
+              <h3 className="mb-4 text-2xl font-bold text-yellow-300">
                 Indian Curriculum Primary
               </h3>
 
-              <p className="leading-relaxed text-blue-100">
+              <p className="leading-relaxed text-white">
                 Children move into our Indian curriculum Primary programme
                 after UKG and continue their academic journey towards the NIOS
                 examination pathway in the senior years.
@@ -740,27 +742,29 @@ const PrePrimary = () => {
 
               <Link
                 to="/primary"
-                className="mt-6 inline-flex items-center gap-2 font-bold text-white hover:text-blue-200"
+                className="mt-6 inline-flex items-center justify-center gap-2 font-bold text-yellow-300 hover:text-yellow-100"
               >
                 Explore Indian Primary <ArrowRight size={18} />
               </Link>
             </article>
 
-            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-500/20 text-emerald-200">
+            <article className="rounded-3xl border border-white/20 bg-white/10 p-8 text-center backdrop-blur-sm">
+              <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-yellow-400/15 text-yellow-300">
                 <Globe size={29} />
               </div>
 
-              <h3 className="mb-4 text-2xl font-bold">British Primary</h3>
+              <h3 className="mb-4 text-2xl font-bold text-yellow-300">
+                British Primary
+              </h3>
 
-              <p className="leading-relaxed text-blue-100">
+              <p className="leading-relaxed text-white">
                 Families who later prefer the British pathway can move their
                 children to British Primary at the start of Grade 1.
               </p>
 
               <Link
                 to="/british-primary"
-                className="mt-6 inline-flex items-center gap-2 font-bold text-white hover:text-blue-200"
+                className="mt-6 inline-flex items-center justify-center gap-2 font-bold text-yellow-300 hover:text-yellow-100"
               >
                 Explore British Primary <ArrowRight size={18} />
               </Link>
@@ -841,83 +845,20 @@ const PrePrimary = () => {
         </div>
       </section>
 
-      {/* Final Admissions CTA */}
-      <section className="bg-white px-4 py-16 sm:px-6 md:py-20 lg:px-8">
-        <div className="relative mx-auto grid max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950 shadow-2xl lg:grid-cols-5">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/10 blur-3xl" />
-
-          <div className="relative z-10 px-7 py-12 sm:px-10 lg:col-span-3 lg:px-14 lg:py-16">
-            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-200">
-              <Sparkles size={17} />
-              Admissions Open
-            </span>
-
-            <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">
-              Admissions for 2027-28 are open
-            </h2>
-
-            <p className="mb-5 text-lg leading-relaxed text-blue-100">
-              Try a free 2-week trial class with our teachers, then apply when
-              you are ready. The{" "}
-              <strong className="text-white">₹999 / USD 12</strong> registration
-              fee is waived during our launch.
-            </p>
-
-            <p className="mb-8 text-base leading-relaxed text-blue-100">
-              Annual fees from{" "}
-              <strong className="text-white">₹71,000</strong> (India) /{" "}
-              <strong className="text-white">USD 2,200</strong> (international
-              families).
-              <Link
-                to="/fees"
-                className="ml-2 inline-flex items-center gap-1 font-bold text-yellow-300 hover:text-white"
-              >
-                See full fees <ArrowRight size={16} />
-              </Link>
-            </p>
-
-            <div className="flex flex-col gap-4 sm:flex-row">
-              <Link
-                to="/apply-now#free-trial"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
-              >
-                Book a free 2-week trial
-                <ArrowRight size={18} />
-              </Link>
-
-              <Link
-                to="/apply-now#apply"
-                className="inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-7 py-4 font-bold text-white transition hover:bg-white/20"
-              >
-                Apply for 2027-28
-              </Link>
-            </div>
-          </div>
-
-          <div className="relative min-h-[280px] lg:col-span-2 lg:min-h-full">
-            <img
-              src="/images/boy-wave.jpg"
-              alt="Boy waving to his online class"
-              loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-950/30 to-transparent lg:bg-gradient-to-l lg:from-transparent lg:to-blue-950/20" />
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Mobile Sticky CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-2xl backdrop-blur md:hidden">
         <Link
           to="/apply-now#apply"
-          className="flex-1 rounded-xl border border-blue-700 px-3 py-3 text-center text-sm font-bold text-blue-700"
+          className="flex-1 rounded-xl border border-blue-700 px-3 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 rounded-xl bg-blue-700 px-3 py-3 text-center text-sm font-bold text-white"
+          className="flex-1 rounded-xl bg-blue-700 px-3 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

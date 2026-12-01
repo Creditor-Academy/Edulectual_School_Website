@@ -14,10 +14,6 @@ import {
   Menu,
   X,
   ChevronDown,
-  Youtube,
-  Linkedin,
-  Instagram,
-  Facebook,
 } from "lucide-react";
 
 const About = () => {
@@ -145,8 +141,17 @@ const About = () => {
 
   // ================= REUSABLE COMPONENTS =================
   const Button = ({ href, children, variant = "primary" }) => {
-    const styles =
-      variant === "primary"
+    const isApplyCta =
+      typeof children === "string" &&
+      /^Apply(?: for)? 2027[-–]28$/.test(children.trim());
+    const isTrialCta = React.Children.toArray(children).some(
+      (child) =>
+        typeof child === "string" &&
+        /(?:Book a free (?:2-week )?trial|Free 2-week trial)/i.test(child),
+    );
+    const styles = isApplyCta || isTrialCta
+      ? "bg-blue-600 text-white hover:bg-blue-700 shadow-md"
+      : variant === "primary"
         ? "bg-[#2563EB] text-white hover:bg-[#1D4ED8] shadow-md"
         : variant === "light"
         ? "bg-white text-[#14215B] hover:bg-blue-50"
@@ -155,7 +160,7 @@ const About = () => {
     return (
       <a
         href={href}
-        className={`inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold transition-all duration-300 hover:-translate-y-0.5 ${styles}`}
+        className={`inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold transition-all duration-300 hover:-translate-y-0.5 ${styles} ${isApplyCta ? "apply-2027-28-cta apply-2027-28-cta-blue" : ""} ${isTrialCta ? "free-trial-cta free-trial-cta-blue" : ""}`}
       >
         {children}
       </a>
@@ -856,219 +861,18 @@ const About = () => {
         </div>
       </section>
 
-      {/* ================= FOOTER ================= */}
-      <footer className="bg-[#14215B] text-white pt-16 pb-28 md:pb-8">
-        <div className="max-w-7xl mx-auto px-6">
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-10">
-
-            {/* ABOUT */}
-            <div className="lg:col-span-1">
-              <a href="/" className="flex items-center gap-3 mb-5">
-                <div className="w-10 h-10 rounded-xl bg-blue-500 flex items-center justify-center">
-                  <GraduationCap size={24} />
-                </div>
-
-                <span className="font-[Fredoka] text-xl font-bold">
-                  Edulectual K12
-                </span>
-              </a>
-
-              <p className="text-blue-100 text-sm leading-7">
-                Edulectual K12 Online School is a fully online school for
-                Nursery to Grade 12, teaching the Pearson Edexcel British
-                pathway and the Indian curriculum with NIOS exams to families
-                in India, the Gulf, the UK, North America and Australia.
-              </p>
-            </div>
-
-            {/* PROGRAMMES */}
-            <div>
-              <h4 className="font-[Fredoka] text-lg font-bold mb-5">
-                Programmes
-              </h4>
-
-              <ul className="space-y-3 text-sm text-blue-100">
-                {[
-                  ["Early Years", "/early-years"],
-                  ["British Primary", "/british-primary"],
-                  ["Indian Primary", "/primary"],
-                  ["Middle School", "/middle"],
-                  ["IGCSE", "/british-upper-secondary"],
-                  ["A Levels", "/british-advanced-levels"],
-                  ["NIOS Senior School", "/senior-school"],
-                ].map(([text, link]) => (
-                  <li key={text}>
-                    <a href={link} className="hover:text-yellow-300 transition">
-                      {text}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* ADMISSIONS */}
-            <div>
-              <h4 className="font-[Fredoka] text-lg font-bold mb-5">
-                Admissions
-              </h4>
-
-              <ul className="space-y-3 text-sm text-blue-100">
-                {[
-                  ["Fees 2027-28", "/fees"],
-                  ["How to apply", "/apply-now"],
-                  ["Class timings", "/batch-timings"],
-                  ["Refer a family", "/refer-a-parent"],
-                  ["FAQs", "/faq"],
-                ].map(([text, link]) => (
-                  <li key={text}>
-                    <a href={link} className="hover:text-yellow-300 transition">
-                      {text}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* SCHOOL */}
-            <div>
-              <h4 className="font-[Fredoka] text-lg font-bold mb-5">
-                School
-              </h4>
-
-              <ul className="space-y-3 text-sm text-blue-100">
-                {[
-                  ["About us", "/about"],
-                  ["Our leaders", "/our-leaders"],
-                  ["Our values", "/values-and-ethos"],
-                  ["How it works", "/how-it-works"],
-                  ["Special education", "/special-education"],
-                  ["Contact", "/contact"],
-                ].map(([text, link]) => (
-                  <li key={text}>
-                    <a href={link} className="hover:text-yellow-300 transition">
-                      {text}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* CONTACT */}
-            <div>
-              <h4 className="font-[Fredoka] text-lg font-bold mb-5">
-                Contact
-              </h4>
-
-              <ul className="space-y-3 text-sm text-blue-100">
-                <li>Phone (India): +91 98117 73207</li>
-                <li>Phone (USA): +1 (425) 400-9246</li>
-
-                <li>
-                  Email:{" "}
-                  <a
-                    href="mailto:farah@lmsathena.com"
-                    className="underline hover:text-yellow-300"
-                  >
-                    farah@lmsathena.com
-                  </a>
-                </li>
-
-                <li>
-                  WhatsApp:{" "}
-                  <a
-                    href="https://wa.me/919811773207"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline hover:text-yellow-300"
-                  >
-                    +91 98117 73207
-                  </a>
-                </li>
-
-                <li>
-                  India Office: GF-20, Omaxe Square, Jasola District Centre,
-                  New Delhi – 110025
-                </li>
-
-                <li>USA Office: 600 1st Ave, Seattle, WA 98104</li>
-              </ul>
-
-              <p className="text-xs text-blue-200 mt-4">
-                Edulectual K12 is a fully online school. Our offices handle
-                administration only.
-              </p>
-
-              {/* SOCIAL LINKS */}
-              <div className="mt-6">
-                <h4 className="font-bold mb-3">Follow us</h4>
-
-                <div className="flex gap-3">
-                  <a
-                    href="https://www.youtube.com/@edulectualk12"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
-                    className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-red-500 transition"
-                  >
-                    <Youtube size={18} />
-                  </a>
-
-                  <a
-                    href="https://www.linkedin.com/company/edulectual-k12/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
-                    className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-400 transition"
-                  >
-                    <Linkedin size={18} />
-                  </a>
-
-                  <span
-                    title="Instagram link coming soon"
-                    className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center opacity-50"
-                  >
-                    <Instagram size={18} />
-                  </span>
-
-                  <span
-                    title="Facebook link coming soon"
-                    className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center opacity-50"
-                  >
-                    <Facebook size={18} />
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* FOOTER BOTTOM */}
-          <div className="border-t border-white/20 mt-12 pt-8 space-y-4 text-sm text-blue-100">
-            <p>
-              © 2026 Edulectual K12 Online School. All rights reserved. ·
-              Privacy · Terms · Refunds · Safeguarding
-            </p>
-
-            <p className="text-xs leading-relaxed">
-              Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations. [Registered legal entity name to be confirmed].
-            </p>
-          </div>
-        </div>
-      </footer>
-
       {/* ================= MOBILE STICKY CTA ================= */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white shadow-[0_-5px_20px_rgba(0,0,0,0.1)] p-3 flex gap-3">
         <a
           href="/apply-now#apply"
-          className="flex-1 text-center border-2 border-blue-600 text-blue-600 rounded-full py-3 font-bold text-sm"
+          className="flex-1 text-center border-2 border-blue-600 text-blue-600 rounded-full py-3 font-bold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </a>
 
         <a
           href="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white rounded-full py-3 font-bold text-sm"
+          className="flex-1 text-center bg-blue-600 text-white rounded-full py-3 font-bold text-sm free-trial-cta"
         >
           Free 2-week trial
         </a>

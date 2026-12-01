@@ -80,7 +80,7 @@ const pathways = [
     id: "british",
     type: "BRITISH · PEARSON EDEXCEL",
     title: "The Pearson Edexcel British pathway",
-    image: "/images/path-british.jpg",
+    image: "/assets/images/path-british.jpg",
     imageAlt: "Girl waving to her teacher during an online class on a laptop",
     color: "blue",
     description:
@@ -118,7 +118,7 @@ const pathways = [
     id: "indian",
     type: "INDIAN · NIOS",
     title: "The Indian curriculum pathway (NIOS)",
-    image: "/images/path-indian.jpg",
+    image: "/assets/images/path-indian.jpg",
     imageAlt: "Teenage student smiling while writing in a notebook",
     color: "orange",
     description:
@@ -184,7 +184,7 @@ const gradeStages = [
     number: "01",
     title: "Early Years",
     grades: "Nursery & Kindergarten",
-    image: "/images/stage-early.jpg",
+    image: "/assets/images/stage-early.jpg",
     alt: "Young child learning letters in an online class at home",
     content: [
       {
@@ -198,7 +198,7 @@ const gradeStages = [
     number: "02",
     title: "Primary",
     grades: "Grades 1–5",
-    image: "/images/stage-primary.jpg",
+    image: "/assets/images/stage-primary.jpg",
     alt: "Primary student watching a lesson on a laptop",
     content: [
       {
@@ -217,7 +217,7 @@ const gradeStages = [
     number: "03",
     title: "Lower Secondary / Middle",
     grades: "Grades 6–8",
-    image: "/images/stage-lower.jpg",
+    image: "/assets/images/stage-lower.jpg",
     alt: "Middle-school student learning on a tablet",
     content: [
       {
@@ -236,7 +236,7 @@ const gradeStages = [
     number: "04",
     title: "Grades 9–10",
     grades: "Exam years",
-    image: "/images/stage-igcse.jpg",
+    image: "/assets/images/stage-igcse.jpg",
     alt: "Grade 10 student studying with a laptop and headphones",
     content: [
       {
@@ -255,7 +255,7 @@ const gradeStages = [
     number: "05",
     title: "Grades 11–12",
     grades: "Exam years",
-    image: "/images/stage-alevel.jpg",
+    image: "/assets/images/stage-alevel.jpg",
     alt: "Senior student studying online on a laptop",
     content: [
       {
@@ -363,18 +363,7 @@ const PathwayPage = () => {
 
   return (
     <main className="w-full overflow-hidden bg-white font-sans text-[#10234F]">
-      {/* ANNOUNCEMENT BAR */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-bold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link
-          to="/fees"
-          className="ml-1 inline-flex items-center gap-1 font-extrabold text-[#FFD66B] underline underline-offset-4"
-        >
-          See fees and offers <ArrowUpRight size={14} />
-        </Link>
-      </div>
-
+    
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F0FAF7] via-[#F5F8FF] to-[#FFF7F0] pb-24 pt-12 md:pb-32 md:pt-16">
         <div className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#D8F3EA] opacity-70 blur-3xl" />
@@ -417,7 +406,7 @@ const PathwayPage = () => {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-3 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-blue-200 transition hover:-translate-y-1 hover:bg-[#1054BD]"
+                  className="inline-flex items-center justify-center gap-3 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-blue-200 transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -425,7 +414,7 @@ const PathwayPage = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-4 text-sm font-extrabold text-[#14215B] transition hover:bg-[#14215B] hover:text-white"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-4 text-sm font-extrabold text-[#14215B] transition hover:bg-[#14215B] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -457,7 +446,7 @@ const PathwayPage = () => {
               <div className="absolute -inset-5 rounded-[3rem] border-2 border-dashed border-blue-200" />
               <div className="relative overflow-hidden rounded-[2.5rem] bg-white p-3 shadow-2xl shadow-blue-100">
                 <img
-                  src="/images/hero.jpg"
+                  src="/assets/images/hero.jpg"
                   alt="Smiling girl wearing a headset, taking part in a live online class at home"
                   className="h-[350px] w-full rounded-[2rem] object-cover sm:h-[440px]"
                 />
@@ -828,7 +817,7 @@ const PathwayPage = () => {
             <div className="absolute -left-5 -top-5 h-40 w-40 rounded-full bg-[#DDF4EC]" />
             <div className="relative overflow-hidden rounded-[2rem] border-8 border-white shadow-2xl shadow-blue-100">
               <img
-                src="/images/live-teacher.jpg"
+                src="/assets/images/live-teacher.jpg"
                 alt="Student taking part in a live online lesson with classmates on screen"
                 loading="lazy"
                 className="h-[350px] w-full object-cover sm:h-[420px]"
@@ -841,7 +830,7 @@ const PathwayPage = () => {
 
             <div className="absolute -bottom-8 -right-2 w-40 overflow-hidden rounded-2xl border-4 border-white shadow-xl sm:-right-8 sm:w-52">
               <img
-                src="/images/live-student.jpg"
+                src="/assets/images/live-student.jpg"
                 alt="Student taking notes while a teacher speaks on screen"
                 loading="lazy"
                 className="h-44 w-full object-cover sm:h-52"
@@ -1067,7 +1056,7 @@ const PathwayPage = () => {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg transition hover:bg-blue-500"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -1075,7 +1064,7 @@ const PathwayPage = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full bg-white px-7 py-4 text-sm font-extrabold text-[#14215B] transition hover:bg-[#FFD66B]"
+                  className="inline-flex items-center justify-center rounded-full bg-white px-7 py-4 text-sm font-extrabold text-[#14215B] transition hover:bg-[#FFD66B] apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -1084,7 +1073,7 @@ const PathwayPage = () => {
 
             <div className="relative min-h-[280px] lg:min-h-full">
               <img
-                src="/images/cta.jpg"
+                src="/assets/images/boy-tablet.jpg"
                 alt="Boy joining an online class from home on a laptop"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"

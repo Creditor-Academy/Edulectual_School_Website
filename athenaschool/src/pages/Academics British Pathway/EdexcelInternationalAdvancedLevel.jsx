@@ -12,6 +12,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import "../../Academics.css";
+import "./EdexcelExamPages.css";
 
 const EdexcelInternationalAdvancedLevel = () => {
   const structureCards = [
@@ -101,11 +102,11 @@ const EdexcelInternationalAdvancedLevel = () => {
               </p>
 
               <div className="ial-cta-row">
-                <Link to="/apply-now#free-trial" className="ial-btn ial-btn-primary">
+                <Link to="/apply-now#free-trial" className="ial-btn ial-btn-primary free-trial-cta trial-cta-no-hover">
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
-                <Link to="/apply-now#apply" className="ial-btn ial-btn-secondary">
+                <Link to="/apply-now#apply" className="ial-btn ial-btn-secondary apply-2027-28-cta">
                   Apply for 2027-28
                 </Link>
               </div>
@@ -116,7 +117,7 @@ const EdexcelInternationalAdvancedLevel = () => {
 
               <div className="ial-hero-photo">
                 <img
-                  src="/images/girl-curly.jpg"
+                  src="/assets/images/girl-curly.jpg"
                   alt="Girl writing notes beside her laptop"
                 />
               </div>
@@ -178,7 +179,7 @@ const EdexcelInternationalAdvancedLevel = () => {
           <div className="ial-teaching-box">
             <div className="ial-teaching-image">
               <img
-                src="/images/girl-curly.jpg"
+                src="/assets/images/girl-curly.jpg"
                 alt="Student studying during an online lesson"
                 loading="lazy"
               />
@@ -295,14 +296,14 @@ const EdexcelInternationalAdvancedLevel = () => {
               <div className="ial-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="ial-btn ial-btn-primary"
+                  className="ial-btn ial-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="ial-btn ial-btn-light"
+                  className="ial-btn ial-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -311,7 +312,7 @@ const EdexcelInternationalAdvancedLevel = () => {
 
             <div className="ial-band-image">
               <img
-                src="/images/boy-wave.jpg"
+                src="/assets/images/boy-wave.jpg"
                 alt="Boy waving to his online class"
                 loading="lazy"
               />

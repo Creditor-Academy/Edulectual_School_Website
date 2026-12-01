@@ -367,14 +367,14 @@ const FlowwAdmissionsCTA = () => {
               <div className="flex flex-wrap gap-4">
                 <a
                   href="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center px-7 py-4 bg-yellow-400 text-gray-900 font-bold rounded-full hover:bg-yellow-300 transition-all"
+                  className="inline-flex items-center justify-center px-7 py-4 bg-yellow-400 text-gray-900 font-bold rounded-full transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial <span className="ml-2">→</span>
                 </a>
 
                 <a
                   href="/apply-now#apply"
-                  className="inline-flex items-center justify-center px-7 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white hover:text-blue-900 transition-all"
+                  className="inline-flex items-center justify-center px-7 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white hover:text-blue-900 transition-all apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>
@@ -390,7 +390,7 @@ const FlowwAdmissionsCTA = () => {
 
             <div className="relative">
               <img
-                src="/images/toddler-parent.jpg"
+                src="/assets/images/toddler-parent.jpg"
                 alt="Mother and toddler waving at a laptop"
                 loading="lazy"
                 className="w-full h-[350px] md:h-[450px] object-cover rounded-3xl shadow-2xl"

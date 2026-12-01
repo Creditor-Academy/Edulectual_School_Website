@@ -71,7 +71,7 @@ const Hero = memo(() => {
           <div className="ek-v2-hero-actions">
             <a
               href="/contact"
-              className="ek-v2-btn-primary"
+              className="ek-v2-btn-primary free-trial-cta trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={19} className="ek-v2-btn-arrow" />
@@ -79,7 +79,7 @@ const Hero = memo(() => {
 
             <a
               href="/apply-now"
-              className="ek-v2-btn-secondary"
+              className="ek-v2-btn-secondary apply-2027-28-cta"
             >
               Apply for 2027-28
               <ArrowRight size={19} className="ek-v2-btn-arrow" />

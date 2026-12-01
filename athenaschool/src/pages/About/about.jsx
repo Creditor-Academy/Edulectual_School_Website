@@ -113,7 +113,7 @@ const About = () => {
             <div className="flex flex-col gap-4 sm:flex-row">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F0BD42] px-7 py-3.5 font-bold text-[#14215B] transition-all duration-300 hover:bg-[#E3A921]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F0BD42] px-7 py-3.5 font-bold text-[#14215B] transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={18} />
@@ -567,7 +567,7 @@ const About = () => {
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F0BD42] px-8 py-4 font-bold text-[#14215B] transition-all duration-300 hover:bg-[#E3A921]"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F0BD42] px-8 py-4 font-bold text-[#14215B] transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={18} />

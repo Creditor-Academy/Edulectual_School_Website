@@ -109,7 +109,7 @@ const Contact = () => {
               <div className="flex flex-col sm:flex-row flex-wrap gap-4 mt-9">
                 <a
                   href="/apply-now#free-trial"
-                  className="inline-flex justify-center items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-7 py-4 rounded-full font-bold shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1"
+                  className="inline-flex justify-center items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-full font-bold shadow-lg shadow-blue-600/20 transition-all free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight className="w-5 h-5" />
@@ -590,7 +590,7 @@ const Contact = () => {
 
                 <a
                   href="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white rounded-full px-6 py-3 font-bold transition-colors"
+                  className="inline-flex items-center gap-2 bg-blue-600 text-white rounded-full px-6 py-3 font-bold transition-colors free-trial-cta trial-cta-no-hover"
                 >
                   Book a free trial
                   <ArrowRight className="w-4 h-4" />
@@ -707,7 +707,7 @@ const Contact = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 bg-sky-400 hover:bg-sky-300 text-blue-950 px-7 py-4 rounded-full font-bold transition-all hover:-translate-y-1"
+                  className="inline-flex items-center justify-center gap-2 bg-sky-400 text-blue-950 px-7 py-4 rounded-full font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight className="w-5 h-5" />
@@ -715,7 +715,7 @@ const Contact = () => {
 
                 <a
                   href="/apply-now#apply"
-                  className="inline-flex items-center justify-center gap-2 border-2 border-white/70 hover:bg-white hover:text-blue-950 px-7 py-4 rounded-full font-bold transition-all hover:-translate-y-1"
+                  className="inline-flex items-center justify-center gap-2 border-2 border-white/70 hover:bg-white hover:text-blue-950 px-7 py-4 rounded-full font-bold transition-all hover:-translate-y-1 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>

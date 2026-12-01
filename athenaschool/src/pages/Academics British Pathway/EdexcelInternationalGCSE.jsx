@@ -15,6 +15,7 @@ import {
   FileText,
 } from "lucide-react";
 import "../../Academics.css";
+import "./EdexcelExamPages.css";
 
 const EdexcelInternationalGCSE = () => {
   const qualificationCards = [
@@ -134,14 +135,14 @@ const EdexcelInternationalGCSE = () => {
               <div className="igcse-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="igcse-btn igcse-btn-primary"
+                  className="igcse-btn igcse-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="igcse-btn igcse-btn-secondary"
+                  className="igcse-btn igcse-btn-secondary apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
@@ -165,7 +166,7 @@ const EdexcelInternationalGCSE = () => {
 
               <div className="igcse-hero-photo">
                 <img
-                  src="/images/live-student.jpg"
+                  src="/assets/images/live-student.jpg"
                   alt="Student taking notes while a teacher speaks on screen"
                 />
               </div>
@@ -273,7 +274,7 @@ const EdexcelInternationalGCSE = () => {
           <div className="igcse-preparation-layout">
             <div className="igcse-preparation-image">
               <img
-                src="/images/live-student.jpg"
+                src="/assets/images/live-student.jpg"
                 alt="Student participating in an online lesson"
                 loading="lazy"
               />
@@ -382,14 +383,14 @@ const EdexcelInternationalGCSE = () => {
               <div className="igcse-cta-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="igcse-btn igcse-btn-primary"
+                  className="igcse-btn igcse-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="igcse-btn igcse-btn-light"
+                  className="igcse-btn igcse-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -398,7 +399,7 @@ const EdexcelInternationalGCSE = () => {
 
             <div className="igcse-admissions-image">
               <img
-                src="/images/toddler-parent.jpg"
+                src="/assets/images/toddler-parent.jpg"
                 alt="Mother and toddler waving at a laptop"
                 loading="lazy"
               />
@@ -409,12 +410,12 @@ const EdexcelInternationalGCSE = () => {
 
       {/* Mobile Sticky CTA */}
       <div className="igcse-mobile-cta">
-        <Link to="/apply-now#apply" className="igcse-btn igcse-btn-secondary">
+        <Link to="/apply-now#apply" className="igcse-btn igcse-btn-secondary apply-2027-28-cta">
           Apply 2027-28
         </Link>
         <Link
           to="/apply-now#free-trial"
-          className="igcse-btn igcse-btn-primary"
+          className="igcse-btn igcse-btn-primary free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

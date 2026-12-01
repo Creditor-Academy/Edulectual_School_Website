@@ -122,14 +122,14 @@ const BritishUpperSecondary = () => {
               <div className="flex flex-wrap gap-4 mt-8">
                 <a
                   href="/admissions#free-trial"
-                  className="btn-primary inline-flex items-center gap-2"
+                  className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </a>
 
                 <a
                   href="/admissions#apply"
-                  className="btn-secondary inline-flex items-center gap-2"
+                  className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>
@@ -157,7 +157,7 @@ const BritishUpperSecondary = () => {
 
               <div className="relative z-10 w-full max-w-lg">
                 <img
-                  src="/images/stage-igcse.jpg"
+                  src="/assets/images/stage-igcse.jpg"
                   alt="Student studying with a laptop and headphones"
                   className="w-full h-[400px] md:h-[480px] object-cover rounded-[2rem] shadow-2xl border-8 border-white/20"
                 />
@@ -589,14 +589,14 @@ const BritishUpperSecondary = () => {
                 <div className="flex flex-wrap gap-4">
                   <a
                     href="/admissions#free-trial"
-                    className="btn-primary inline-flex items-center gap-2"
+                    className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
                   >
                     Book a free 2-week trial <ArrowRight size={18} />
                   </a>
 
                   <a
                     href="/admissions#apply"
-                    className="btn-secondary inline-flex items-center gap-2"
+                    className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </a>
@@ -605,7 +605,7 @@ const BritishUpperSecondary = () => {
 
               <div className="h-full min-h-[320px] lg:min-h-[500px]">
                 <img
-                  src="/images/toddler-parent.jpg"
+                  src="/assets/images/toddler-parent.jpg"
                   alt="Mother and toddler waving at a laptop"
                   loading="lazy"
                   className="w-full h-full object-cover"

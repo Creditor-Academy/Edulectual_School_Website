@@ -108,13 +108,13 @@ const ValuesAndEthos = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-7 py-3.5 font-bold text-white shadow-lg transition hover:bg-blue-800"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-7 py-3.5 font-bold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="rounded-xl border-2 border-blue-700 px-7 py-3.5 font-bold text-blue-800 transition hover:bg-blue-700 hover:text-white"
+                  className="rounded-xl border-2 border-blue-700 px-7 py-3.5 font-bold text-blue-800 transition hover:bg-blue-700 hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -124,7 +124,7 @@ const ValuesAndEthos = () => {
             <div className="relative mx-auto w-full max-w-xl">
               <div className="absolute -inset-4 rounded-[2.5rem] bg-white/50" />
               <img
-                src="/images/girls-wave.jpg"
+                src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
                 className="relative h-[360px] w-full rounded-[2rem] object-cover shadow-xl md:h-[440px]"
               />
@@ -316,20 +316,20 @@ const ValuesAndEthos = () => {
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="rounded-xl bg-white px-7 py-3.5 font-bold text-blue-700 transition hover:bg-blue-50"
+                  className="rounded-xl bg-white px-7 py-3.5 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="rounded-xl border-2 border-white px-7 py-3.5 font-bold text-white transition hover:bg-white hover:text-blue-700"
+                  className="rounded-xl border-2 border-white px-7 py-3.5 font-bold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </Link>
               </div>
             </div>
             <img
-              src="/images/boy-wave.jpg"
+              src="/assets/images/boy-wave.jpg"
               alt="Boy waving to his online class"
               loading="lazy"
               className="h-64 w-full rounded-2xl object-cover shadow-xl md:h-80"

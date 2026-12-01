@@ -366,14 +366,14 @@ const FAQ = () => {
               <div className="faq-hero-buttons">
                 <Link
                   to="/apply-now#free-trial"
-                  className="faq-btn faq-btn-primary"
+                  className="faq-btn faq-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={17} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="faq-btn faq-btn-secondary"
+                  className="faq-btn faq-btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -385,7 +385,7 @@ const FAQ = () => {
 
               <div className="faq-hero-photo">
                 <img
-                  src="/images/boy-wave.jpg"
+                  src="/assets/images/boy-wave.jpg"
                   alt="Boy waving to his online class"
                 />
               </div>
@@ -597,7 +597,7 @@ const FAQ = () => {
               <div className="faq-cta-buttons">
                 <Link
                   to="/apply-now#free-trial"
-                  className="faq-btn faq-btn-primary"
+                  className="faq-btn faq-btn-primary free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={17} />
                 </Link>
@@ -610,7 +610,7 @@ const FAQ = () => {
 
             <div className="faq-cta-image">
               <img
-                src="/images/boy-wave.jpg"
+                src="/assets/images/boy-wave.jpg"
                 alt="Boy waving to his online class"
                 loading="lazy"
               />

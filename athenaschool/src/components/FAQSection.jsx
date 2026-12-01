@@ -242,7 +242,7 @@ const FAQSection = () => {
 
                 <a
                   href="/admissions"
-                  className="px-6 py-3 rounded-full border border-white/60 text-white font-bold text-sm hover:bg-white/10 transition"
+                  className="px-6 py-3 rounded-full border border-white/60 text-white font-bold text-sm hover:bg-white/10 transition apply-2027-28-cta"
                 >
                   Apply for 2027-28
                 </a>

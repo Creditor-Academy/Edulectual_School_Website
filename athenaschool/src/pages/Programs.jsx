@@ -30,7 +30,7 @@ const programmeStages = [
     title: "Early Years",
     subtitle: "Nursery to Kindergarten | Around ages 3–5",
     icon: Baby,
-    image: "/images/stage-early.jpg",
+    image: "/assets/images/stage-early.jpg",
     imageAlt: "Young child learning letters in an online class at home",
     color: "border-orange-400",
     description:
@@ -44,7 +44,7 @@ const programmeStages = [
     title: "Primary",
     subtitle: "Grades 1–5",
     icon: BookOpen,
-    image: "/images/stage-primary.jpg",
+    image: "/assets/images/stage-primary.jpg",
     imageAlt: "Primary student watching a lesson on a laptop",
     color: "border-yellow-400",
     description:
@@ -58,7 +58,7 @@ const programmeStages = [
     title: "Middle School / Lower Secondary",
     subtitle: "Grades 6–8",
     icon: School,
-    image: "/images/stage-lower.jpg",
+    image: "/assets/images/stage-lower.jpg",
     imageAlt: "Middle-school student learning on a tablet",
     color: "border-teal-400",
     description:
@@ -75,7 +75,7 @@ const programmeStages = [
     title: "Senior School",
     subtitle: "Grades 9–12",
     icon: GraduationCap,
-    image: "/images/stage-igcse.jpg",
+    image: "/assets/images/stage-igcse.jpg",
     imageAlt: "Student studying with a laptop and headphones",
     color: "border-blue-600",
     description:
@@ -92,7 +92,7 @@ const enrichmentPrograms = [
   {
     title: "Computational Thinking",
     icon: Code,
-    image: "/images/coding.jpg",
+    image: "/assets/images/coding.jpg",
     imageAlt: "Boy working on code at a computer",
     color: "border-blue-600",
     description: "Problem solving and coding concepts.",
@@ -101,7 +101,7 @@ const enrichmentPrograms = [
   {
     title: "Languages",
     icon: Languages,
-    image: "/images/early-letters.jpg",
+    image: "/assets/images/early-letters.jpg",
     imageAlt: "Young child holding a letter card in an online class",
     color: "border-teal-600",
     description: "Additional language choices alongside English.",
@@ -110,7 +110,7 @@ const enrichmentPrograms = [
   {
     title: "Music & Arts",
     icon: Palette,
-    image: "/images/art.jpg",
+    image: "/assets/images/art.jpg",
     imageAlt: "Smiling child painting with bright colours",
     color: "border-yellow-500",
     description: "Creative classes with partner academies.",
@@ -119,7 +119,7 @@ const enrichmentPrograms = [
   {
     title: "Learning Garage",
     icon: Lightbulb,
-    image: "/images/robotics.jpg",
+    image: "/assets/images/robotics.jpg",
     imageAlt: "Boy building a small robot car kit",
     color: "border-orange-500",
     description: "Hands-on robotics and design workshops.",
@@ -210,7 +210,7 @@ function Programs() {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -242,7 +242,7 @@ function Programs() {
 
               <div className="relative overflow-hidden rounded-[2rem] border-8 border-white/20 bg-white shadow-2xl">
                 <img
-                  src="/images/tablet-girl.jpg"
+                  src="/assets/images/tablet-girl.jpg"
                   alt="Girl learning on a tablet at home"
                   className="h-[360px] w-full object-cover sm:h-[440px]"
                 />
@@ -704,7 +704,7 @@ function Programs() {
 
                 <Link
                   to={trialLink}
-                  className="mt-8 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-bold text-white shadow-md transition hover:-translate-y-1 hover:bg-blue-700 hover:shadow-lg"
+                  className="mt-8 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-4 font-bold text-white shadow-md transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -713,7 +713,7 @@ function Programs() {
 
               <div className="relative h-72 lg:h-full lg:min-h-[390px]">
                 <img
-                  src="/images/family-india.jpg"
+                  src="/assets/images/family-india.jpg"
                   alt="Family at home with a laptop and drawing activities"
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover"
@@ -803,7 +803,7 @@ function Programs() {
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <Link
                   to={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -821,7 +821,7 @@ function Programs() {
             <div className="relative lg:col-span-2">
               <div className="absolute -inset-3 rotate-3 rounded-3xl bg-white/10" />
               <img
-                src="/images/family-india.jpg"
+                src="/assets/images/family-india.jpg"
                 alt="Family at home with a laptop and drawing activities"
                 loading="lazy"
                 className="relative h-64 w-full rounded-3xl object-cover shadow-xl md:h-80"

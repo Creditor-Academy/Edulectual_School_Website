@@ -161,14 +161,14 @@ const Languages = () => {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center rounded-full bg-[#2563EB] px-7 py-3.5 font-bold text-white shadow-lg transition hover:-translate-y-1 hover:bg-blue-700"
+                  className="inline-flex items-center justify-center rounded-full bg-[#2563EB] px-7 py-3.5 font-bold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
                 >
                   Book a free 2-week trial →
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-3.5 font-bold text-[#14215B] transition hover:-translate-y-1 hover:bg-[#14215B] hover:text-white"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-3.5 font-bold text-[#14215B] transition hover:-translate-y-1 hover:bg-[#14215B] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -199,7 +199,7 @@ const Languages = () => {
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
                 <img
-                  src="/images/early-letters.jpg"
+                  src="/assets/images/early-letters.jpg"
                   alt="Young child holding a letter card in an online class"
                   className="h-[350px] w-full object-cover md:h-[480px]"
                 />
@@ -430,14 +430,14 @@ const Languages = () => {
                 <div className="flex flex-wrap gap-4">
                   <Link
                     to="/apply-now#free-trial"
-                    className="rounded-full bg-white px-7 py-3.5 font-bold text-blue-700 shadow-lg transition hover:-translate-y-1 hover:bg-blue-50"
+                    className="rounded-full bg-white px-7 py-3.5 font-bold text-blue-700 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   >
                     Book a free 2-week trial →
                   </Link>
 
                   <Link
                     to="/apply-now#apply"
-                    className="rounded-full border-2 border-white/50 px-7 py-3.5 font-bold text-white transition hover:-translate-y-1 hover:bg-white/10"
+                    className="rounded-full border-2 border-white/50 px-7 py-3.5 font-bold text-white transition hover:-translate-y-1 hover:bg-white/10 apply-2027-28-cta"
                   >
                     Apply for 2027-28
                   </Link>
@@ -453,7 +453,7 @@ const Languages = () => {
 
               <div className="relative">
                 <img
-                  src="/images/girls-wave.jpg"
+                  src="/assets/images/girls-wave.jpg"
                   alt="Two girls waving to their class on a laptop"
                   loading="lazy"
                   className="h-[300px] w-full rounded-3xl border-4 border-white/20 object-cover shadow-xl md:h-[400px]"
@@ -709,14 +709,14 @@ const Languages = () => {
       <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-lg backdrop-blur md:hidden">
         <Link
           to="/apply-now#apply"
-          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B]"
+          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white"
+          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

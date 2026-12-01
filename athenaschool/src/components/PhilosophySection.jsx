@@ -144,7 +144,7 @@ const PhilosophySection = () => {
 
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-[#F5C842] px-6 py-3 text-sm font-bold text-[#10234F] shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#EFBF25]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F5C842] px-6 py-3 text-sm font-bold text-[#10234F] shadow-md transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={17} />
@@ -152,7 +152,7 @@ const PhilosophySection = () => {
 
               <a
                 href="/admissions"
-                className="rounded-full border-2 border-[#1768C5] bg-white px-6 py-3 text-sm font-bold text-[#1768C5] transition-all duration-300 hover:bg-[#1768C5] hover:text-white"
+                className="rounded-full border-2 border-[#1768C5] bg-white px-6 py-3 text-sm font-bold text-[#1768C5] transition-all duration-300 hover:bg-[#1768C5] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
               </a>
