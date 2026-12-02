@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import SEO from "../components/SEO";
 import AdmissionsCTA from "../components/AdmissionsCTA";
 import {
   ArrowRight,
@@ -178,6 +179,12 @@ const Home = () => {
 
   return (
     <main className="g-home overflow-hidden bg-white text-slate-800">
+      <SEO
+        title="Edulectual K12 Online School | Nursery to Grade 12"
+        description="Edulectual K12 is an online school offering live, teacher-led education from Nursery to Grade 12."
+        path="/"
+        noCanonical={true}
+      />
 
       {/* ================= ANNOUNCEMENT BAR ================= */}
 

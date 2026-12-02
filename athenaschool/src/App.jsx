@@ -5,6 +5,7 @@ import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
 import BlogComingSoon from "./pages/BeingAthenaAI/BlogCommingSoon";
+import NotFound from "./components/NotFound";
 
 import "./App.css";
 
@@ -186,9 +187,6 @@ const OurVision = lazy(
   () => import("./pages/About/OurVision")
 );
 
-// 404 Page
-const NotFound = lazy(() => import("./components/NotFound"));
-
 // ======================================================
 // SCROLL TO TOP
 // ======================================================
@@ -202,6 +200,27 @@ function ScrollToTopWrapper({ children }) {
       left: 0,
       behavior: "instant",
     });
+  }, [location.pathname]);
+
+  useEffect(() => {
+    const defaultCanonical = document.querySelector(
+      'link[rel="canonical"][data-default-canonical="true"]'
+    );
+
+    if (location.pathname === "/") {
+      if (!defaultCanonical) {
+        const canonical = document.createElement("link");
+        canonical.rel = "canonical";
+        canonical.href = "https://athenaschool.in/";
+        canonical.setAttribute("data-default-canonical", "true");
+        document.head.appendChild(canonical);
+      }
+    } else {
+      defaultCanonical?.remove();
+      document
+        .querySelectorAll('[data-default-seo="true"]')
+        .forEach((element) => element.remove());
+    }
   }, [location.pathname]);
 
   return children;
@@ -370,7 +389,11 @@ function App() {
             ================================================== */}
             <Route
               path="*"
-              element={<Page><NotFound /></Page>}
+              element={
+                <Page>
+                  <NotFound />
+                </Page>
+              }
             />
 
           </Routes>

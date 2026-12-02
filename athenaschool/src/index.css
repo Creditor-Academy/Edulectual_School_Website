@@ -1538,7 +1538,7 @@ select:focus-visible {
 .ek-dropdown-menu {
   position: absolute;
 
-  top: calc(100% + 8px);
+  top: 100%;
   left: 0;
 
   width: 280px;

@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import PathwayContent from '../components/PathwayContent';
+import SEO from '../components/SEO';
 
 function Pathway() {
   useEffect(() => {
@@ -34,30 +35,12 @@ function Pathway() {
       // Add critical performance meta tags
       const metaTags = [
         {
-          name: 'description',
-          content:
-            'Compare the British Pearson Edexcel and Indian NIOS online school pathways at Edulectual K12. Explore curriculum, qualifications, exams and admissions for 2027-28.'
-        },
-        {
           name: 'viewport',
           content: 'width=device-width, initial-scale=1'
         },
         {
           name: 'theme-color',
           content: '#0284c7'
-        },
-        {
-          property: 'og:title',
-          content: 'British vs Indian Curriculum Online | Edulectual K12'
-        },
-        {
-          property: 'og:description',
-          content:
-            'Explore the British Pearson Edexcel and Indian NIOS curriculum pathways at Edulectual K12 Online School.'
-        },
-        {
-          property: 'og:type',
-          content: 'website'
         }
       ];
 
@@ -83,7 +66,16 @@ function Pathway() {
     }
   }, []);
 
-  return <PathwayContent />;
+  return (
+    <>
+      <SEO
+        title="British vs Indian Curriculum | Edulectual K12"
+        description="Compare the British Pearson Edexcel and Indian NIOS online school pathways at Edulectual K12. Explore curricula, qualifications, exams and admissions for 2027-28."
+        path="/pathway"
+      />
+      <PathwayContent />
+    </>
+  );
 }
 
 export default React.memo(Pathway);

@@ -811,21 +811,22 @@ const About = () => {
                   Admissions Open 2027-28
                 </span>
 
-                <h2 className="font-[Fredoka] text-3xl md:text-5xl font-bold text-white leading-tight mb-6">
+                <h2 className="font-[Fredoka] text-3xl md:text-5xl font-bold !text-white leading-tight mb-6">
                   Give your child a school that moves with them.
                 </h2>
 
-                <p className="text-blue-100 leading-relaxed mb-6">
+                <p className="!text-white leading-relaxed mb-6">
                   Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The ₹999 / USD 12 registration fee is
-                  waived during our launch.
+                  when you are ready. The{" "}
+                  <span className="font-bold">₹999 / USD 12</span>{" "}
+                  registration fee is waived during our launch.
                 </p>
 
-                <p className="text-blue-100 mb-6">
+                <p className="!text-white mb-6">
                   Annual fees from{" "}
-                  <span className="font-bold text-white">₹71,000</span>{" "}
+                  <span className="font-bold">₹71,000</span>{" "}
                   (India) /{" "}
-                  <span className="font-bold text-white">USD 2,200</span>{" "}
+                  <span className="font-bold">USD 2,200</span>{" "}
                   (international families).
                 </p>
 

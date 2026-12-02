@@ -201,7 +201,7 @@ const Navigation = memo(() => {
                   className={`ek-nav-link ek-dropdown-trigger ${
                     activeDropdown === menu.title ? "active" : ""
                   }`}
-                  onClick={() => toggleDropdown(menu.title)}
+                  onClick={() => setActiveDropdown(menu.title)}
                   aria-expanded={activeDropdown === menu.title}
                 >
                   <span>{menu.title}</span>
