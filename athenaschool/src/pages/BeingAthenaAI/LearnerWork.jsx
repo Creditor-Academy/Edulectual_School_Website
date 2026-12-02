@@ -524,7 +524,7 @@ const LearnerWork = () => {
           <section className="border-t border-gray-100 bg-white p-7 md:p-10">
             <div className="mb-8 border-l-4 border-[#FFB400] pl-4">
               <h2 className="font-['Fredoka',sans-serif] text-2xl font-bold text-[#003366]">
-                #k12onlineschool Spotlight
+                #EdulectualK12 Spotlight
               </h2>
 
               <p className="mt-2 text-sm text-gray-500">
@@ -553,7 +553,7 @@ const LearnerWork = () => {
                     </div>
 
                     <div className="absolute left-0 top-0 bg-[#FFB400] px-3 py-1 text-[9px] font-black uppercase tracking-wider text-white">
-                      #k12onlineschool
+                      #EdulectualK12
                     </div>
                   </div>
 

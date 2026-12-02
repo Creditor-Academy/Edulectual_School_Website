@@ -5,21 +5,21 @@ const LearningGarageWho = () => {
     {
       icon: "🎒",
       title: "Learners aged 5–18",
-      description: "K-12 Learners from k12onlineschool & beyond."
+      description: "K-12 learners from Edulectual K12 Online School and beyond."
     },
     {
       icon: "🎓",
-      title: "k12onlineschool Learners",
-      description: "Special benefits for k12onlineschool Learners."
+      title: "Edulectual K12 Online School Learners",
+      description: "Special benefits for Edulectual K12 Online School Learners."
     },
     {
       icon: "🚀",
-      title: "Non-k12onlineschool Learners",
+      title: "Learners from other schools",
       description: "Everyone is welcome to join our garages."
     },
     {
       icon: "📜",
-      title: "k12onlineschool Alumni",
+      title: "Edulectual K12 Online School Alumni",
       description: "Our Alumni are welcome to join."
     }
   ];

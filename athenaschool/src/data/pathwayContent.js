@@ -2,60 +2,60 @@ export const pathwayContent = {
   hero: {
     title: "British and Indian Pathway",
     subtitle: "Excellence Delivered, Consistently",
-    schoolName: "k12onlineschool"
+    schoolName: "Edulectual K12 Online School"
   },
   
   academicCrew: {
     title: "Meet Our Academic Team",
-    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At k12onlineschool, an online school dedicated to excellence, our leadership and mentors are committed to guiding learners on their unique learning paths.",
+    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At Edulectual K12 Online School, our leadership and mentors are committed to guiding learners on their unique learning paths.",
     cta: "Meet The Team"
   },
 
   philosophy: {
     title: "Different Minds, Different Goals",
     subtitle: "One Tailored Path to Success",
-    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, k12onlineschool online learners have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
+    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, learners at Edulectual K12 Online School have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
   },
 
   faqs: [
     {
-      question: "Is k12onlineschool affiliated?",
-      answer: "Yes, k12onlineschool is accredited and recognized by leading educational bodies including Cambridge International, Pearson Edexcel, and NIOS.",
+      question: "Is Edulectual K12 Online School affiliated?",
+      answer: "Please contact admissions to confirm the school’s current affiliations and accreditation status.",
       category: "Accreditation"
     },
     {
       question: "Which is better: Indian Curriculum or the British Curriculum?",
-      answer: "Both curriculums have their strengths. The British Curriculum offers global recognition while the Indian Curriculum provides strong foundational knowledge. We help you choose based on your child's goals and future aspirations.",
+      answer: "Please contact admissions to discuss the available pathways and which may suit your child’s needs.",
       category: "Curriculum"
     },
     {
-      question: "How does k12onlineschool promote equal education?",
-      answer: "We provide inclusive education with personalized learning paths, ensuring every student gets equal opportunities regardless of their background or learning style through adaptive technologies and customized support.",
+      question: "How does Edulectual K12 Online School promote equal education?",
+      answer: "Please contact the school to discuss the learning support and inclusion arrangements currently available.",
       category: "Philosophy"
     },
     {
-      question: "How much does k12onlineschool cost?",
-      answer: "Our fee structure varies based on grade level, curriculum choice, and program selection. We offer transparent pricing and flexible payment plans. Contact our admissions team for a detailed fee breakdown.",
+      question: "How much does Edulectual K12 Online School cost?",
+      answer: "Please contact admissions for current fees for your child’s stage, pathway, and academic year.",
       category: "Admissions"
     },
     {
-      question: "How to enroll in k12onlineschool?",
-      answer: "Enroll through our streamlined online process: 1) Submit application form, 2) Provide academic records, 3) Attend orientation, 4) Complete onboarding. Our team guides you at every step.",
+      question: "How to enroll in Edulectual K12 Online School?",
+      answer: "Please contact admissions for the current application steps and requirements.",
       category: "Admissions"
     },
     {
-      question: "How does k12onlineschool work?",
-      answer: "We combine live interactive classes with recorded lessons, personalized learning plans, and continuous assessment through our advanced platform accessible 24/7 from any device.",
+      question: "How does Edulectual K12 Online School work?",
+      answer: "Please contact admissions for current information about class formats and the learning platform.",
       category: "Operations"
     },
     {
-      question: "How to pay k12onlineschool fees?",
-      answer: "Multiple secure options: online portal, bank transfer, UPI, or installment plans. We provide payment reminders and receipts through our parent portal.",
+      question: "How to pay Edulectual K12 Online School fees?",
+      answer: "Please contact admissions for the current payment methods and instalment options.",
       category: "Admissions"
     },
     {
-      question: "What are the benefits of choosing k12onlineschool?",
-      answer: "Global curriculum access, flexible scheduling, personalized attention, experienced faculty, comprehensive support, and preparation for international opportunities.",
+      question: "What are the benefits of choosing Edulectual K12 Online School?",
+      answer: "Please contact admissions for information about the programmes and support currently available to students.",
       category: "Benefits"
     }
   ],

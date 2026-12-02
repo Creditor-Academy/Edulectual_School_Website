@@ -11,8 +11,9 @@ function CTA() {
           <div className="ek-band-c">
             <h2>Ready to help your child find their path?</h2>
             <p>
-              We know choosing the best for your child is important to you. Speak to Athena AI
-              School counsellors to understand how online school can help you and your children.
+              We know choosing the best for your child is important to you. Speak to
+              Edulectual K12 Online School counsellors to understand how online
+              school can help you and your children.
             </p>
 
             <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>

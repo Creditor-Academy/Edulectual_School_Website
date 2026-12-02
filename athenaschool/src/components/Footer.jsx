@@ -344,7 +344,7 @@ const Footer = () => {
 
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center py-3 rounded-full border border-blue-200 text-blue-700 font-bold text-sm hover:bg-blue-50 transition"
+          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-black font-bold text-sm hover:bg-yellow-400 transition"
         >
           Apply 2027–28
         </Link>

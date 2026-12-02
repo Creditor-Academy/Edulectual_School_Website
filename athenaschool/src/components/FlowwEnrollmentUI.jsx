@@ -147,7 +147,7 @@ const FlowwEnrollmentUI = () => {
               </h2>
 
               <p className="text-slate-600 text-base leading-relaxed mb-8">
-                Whether they study with k12onlineschool or any other
+                Whether they study with Edulectual K12 Online School or any other
                 school, FLOWW complements formal schooling irrespective
                 of the curriculum or board. It helps children develop
                 future-ready skills and a deeper understanding of

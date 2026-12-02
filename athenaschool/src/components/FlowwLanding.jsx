@@ -78,7 +78,7 @@ const FlowwLanding = () => {
 
             {/* Heading */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-950 leading-tight mb-5">
-              The k12onlineschool{" "}
+              The Edulectual K12 Online School{" "}
               <span className="text-blue-600">
                 Difference
               </span>

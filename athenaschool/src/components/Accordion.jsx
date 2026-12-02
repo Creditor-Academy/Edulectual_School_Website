@@ -29,7 +29,7 @@ function Accordion() {
         {
           question: 'Which grades can join Edulectual K12?',
           answer:
-            'Our programmes cover Nursery to Grade 12. [PLACEHOLDER: confirm which grades are open for 2027-28 admission.]',
+            'Please contact admissions to confirm which grades are currently open for the 2027-28 academic year.',
         },
         {
           question: 'Which countries do you serve?',
@@ -76,7 +76,7 @@ function Accordion() {
         {
           question: 'Are classes live or recorded?',
           answer:
-            'Classes are taught live by teachers. [PLACEHOLDER: confirm whether recordings are available for revision.]',
+            'Please contact admissions to confirm whether class recordings are available for revision.',
         },
         {
           question: 'Can my child try a class before enrolling?',
@@ -86,7 +86,7 @@ function Accordion() {
         {
           question: 'How many hours a day will my child study online?',
           answer:
-            '[PLACEHOLDER: hours per day by stage.]',
+            'Please contact admissions for the daily class hours for your child’s stage.',
         },
         {
           question: 'Does a parent need to be present during classes?',
@@ -122,7 +122,7 @@ function Accordion() {
         {
           question: 'When does the 2027-28 academic year begin?',
           answer:
-            'Admissions are currently open for the 2027-28 academic year. [PLACEHOLDER: confirm academic year start date.]',
+            'Please contact admissions for the confirmed start date of the 2027-28 academic year.',
         },
       ],
     },

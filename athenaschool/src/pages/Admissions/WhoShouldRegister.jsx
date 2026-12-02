@@ -39,7 +39,7 @@ function WhoShouldRegister() {
     {
       question: "Can we switch back to a regular school later?",
       answer:
-        "Yes. Students earn recognised qualifications and receive reports and transfer documents. [PLACEHOLDER: Confirm transfer certificate process.]",
+        "Please contact admissions to confirm which reports or transfer documents can be provided and how to request them.",
     },
   ];
 

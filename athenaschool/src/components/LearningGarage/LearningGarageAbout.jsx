@@ -6,10 +6,10 @@ const LearningGarageAbout = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
-            What is k12onlineschool Learning Garage?
+            What is the Edulectual K12 Learning Garage?
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            k12onlineschool Learning Garage is a hands-on learning space where children learn by doing. 
+            The Edulectual K12 Learning Garage is a hands-on learning space where children learn by doing.
             Learners build real projects, explore new ideas, and gain confidence through guided, practical experiences.
           </p>
         </div>
@@ -49,7 +49,7 @@ const LearningGarageAbout = () => {
             </div>
             <div className="flex items-center gap-2">
               <span className="text-green-500">✓</span>
-              <span>Trusted by families from the k12onlineschool community and beyond</span>
+              <span>Trusted by families in the Edulectual K12 community and beyond</span>
             </div>
           </div>
         </div>

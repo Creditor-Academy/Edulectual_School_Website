@@ -342,7 +342,7 @@ export default function WhyOnlineOnly() {
             </div>
           </div>
 
-          {/* #Beingk12onlineschool Section */}
+          {/* #BeingEdulectualK12 Section */}
           <div className="bg-gray-100 rounded-xl p-8 mb-16">
             <h2 className="text-3xl font-bold text-gray-900 mb-8">
               Why We Are a Fully Online School With No Campus

@@ -9,7 +9,7 @@ const LearningGarageFAQ = () => {
     "How many sessions can my child attend in a day?",
     "How do certifications work?",
     "Are passes refundable or transferable?",
-    "Do k12onlineschool learners and alumni get benefits?"
+    "Do Edulectual K12 Online School students and alumni get benefits?"
   ];
 
   const toggleFAQ = (index) => {
@@ -50,7 +50,7 @@ const LearningGarageFAQ = () => {
               {openIndex === index && (
                 <div className="bg-blue-50 border border-blue-200 rounded-b-lg p-6 mt-1">
                   <p className="text-gray-700">
-                    This is placeholder content for the FAQ answer. The actual answer would provide detailed information about {faq.toLowerCase()}.
+                    Please contact the Learning Garage team for current information about this.
                   </p>
                 </div>
               )}

@@ -55,7 +55,7 @@ export default function SpecialEducation() {
     },
     {
       question: "Do you offer one-to-one support?",
-      answer: "[PLACEHOLDER: confirm one-to-one options and costs.]",
+      answer: "Please contact the inclusion team to confirm whether one-to-one support is available and what it costs.",
     },
     {
       question: "Can my child get extra time in board exams?",

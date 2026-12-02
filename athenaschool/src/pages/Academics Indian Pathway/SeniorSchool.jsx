@@ -53,7 +53,7 @@ const SeniorSchool = () => {
     },
     {
       question: 'Are NIOS exam fees included?',
-      answer: '[PLACEHOLDER: confirm.]',
+      answer: 'Please contact admissions to confirm whether NIOS registration and exam fees are included in tuition.',
     },
   ];
 

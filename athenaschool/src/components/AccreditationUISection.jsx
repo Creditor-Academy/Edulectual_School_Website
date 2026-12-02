@@ -32,12 +32,12 @@ function Accordion() {
         {
           question: 'Who leads the school?',
           answer:
-            'Edulectual K12 is led by co-founders PaulMichael Rowland and [PLACEHOLDER: second co-founder’s full name], who also co-founded Athena LMS. See our leadership page for more information.',
+            'Edulectual K12 Online School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page for more information.',
         },
         {
           question: 'Is the school recognised?',
           answer:
-            'Our students take qualifications issued by Pearson Edexcel (International GCSE and International A Level) and by NIOS (Secondary and Senior Secondary). [PLACEHOLDER: the school’s own accreditation status.]',
+            'Please contact admissions to confirm the school’s current accreditation status and the qualifications available for your child’s pathway.',
         },
         {
           question: 'Is there a campus?',
@@ -86,7 +86,7 @@ function Accordion() {
         {
           question: 'Do you offer second or foreign languages?',
           answer:
-            'Yes. [PLACEHOLDER: list of languages by stage.]',
+            'Please contact admissions for the confirmed language options available at each stage.',
         },
         {
           question: 'How are exams conducted?',
@@ -101,12 +101,12 @@ function Accordion() {
         {
           question: 'How is promotion to the next grade decided?',
           answer:
-            '[PLACEHOLDER: promotion criteria.]',
+            'Please contact admissions for the current grade-promotion criteria.',
         },
         {
           question: 'Is there homework?',
           answer:
-            'Yes. Students receive short practice tasks after lessons and longer projects each term. The amount of homework grows with age. [PLACEHOLDER: typical daily homework time per stage.]',
+            'Please contact admissions for the current homework expectations and typical time commitment by stage.',
         },
         {
           question: 'Will my child still write by hand?',
@@ -121,7 +121,7 @@ function Accordion() {
         {
           question: 'What if my child needs extra help?',
           answer:
-            'Teachers offer support in class, and our inclusion team provides learning support plans and small-group sessions. [PLACEHOLDER: remedial session details.]',
+            'Please contact admissions to discuss the learning support arrangements available for your child.',
         },
       ],
     },
@@ -134,17 +134,17 @@ function Accordion() {
         {
           question: 'Are classes live?',
           answer:
-            'Yes. Lessons are taught live by teachers. [PLACEHOLDER: whether recordings are available.]',
+            'Lessons are taught live by teachers. Please contact admissions to confirm whether recordings are available.',
         },
         {
           question: 'How many hours a day are live classes?',
           answer:
-            '[PLACEHOLDER: hours per day by stage.]',
+            'Please contact admissions for the daily live-class hours for your child’s stage.',
         },
         {
           question: 'How many students are in a class?',
           answer:
-            '[PLACEHOLDER: maximum class size.]',
+            'Please contact admissions for the current class-size information for your child’s programme.',
         },
         {
           question: 'What are the class timings?',
@@ -164,7 +164,7 @@ function Accordion() {
         {
           question: 'What if my child misses a class?',
           answer:
-            'Let the teacher know through the platform. Your child can catch up using the lesson materials and the teacher’s guidance. [PLACEHOLDER: recording policy.]',
+            'Please contact your child’s teacher to discuss how to catch up after an absence and whether a recording is available.',
         },
         {
           question: 'How do I report an absence?',
@@ -184,22 +184,22 @@ function Accordion() {
         {
           question: 'Is there a uniform?',
           answer:
-            '[PLACEHOLDER: dress code for live sessions.]',
+            'Please contact admissions for the current dress-code guidance for live sessions.',
         },
         {
           question: 'Do you celebrate festivals and events?',
           answer:
-            '[PLACEHOLDER: confirm online assemblies and celebrations.]',
+            'Please contact admissions for information about the school’s assemblies and celebrations.',
         },
         {
           question: 'Are teachers full-time?',
           answer:
-            '[PLACEHOLDER: confirm employment model.]',
+            'Please contact admissions for information about the teaching team and its employment arrangements.',
         },
         {
           question: 'Will there be parent–teacher meetings?',
           answer:
-            'Yes. Parent–teacher meetings take place online. [PLACEHOLDER: frequency.]',
+            'Please contact admissions for the current parent–teacher meeting schedule.',
         },
       ],
     },
@@ -217,7 +217,7 @@ function Accordion() {
         {
           question: 'Do I need a printer?',
           answer:
-            'Not necessarily. Most work is done in notebooks or online. [PLACEHOLDER: confirm.]',
+            'Please contact admissions for the current equipment and printing requirements.',
         },
         {
           question: 'Is the platform safe?',
@@ -227,7 +227,7 @@ function Accordion() {
         {
           question: 'Will my child’s data be protected?',
           answer:
-            'We handle personal data according to our privacy policy. [PLACEHOLDER: link and summary.]',
+            'Please contact the school for its current privacy policy and information about how student data is handled.',
         },
         {
           question: 'Can students see each other’s contact details?',
@@ -237,7 +237,7 @@ function Accordion() {
         {
           question: 'Is there a mobile app?',
           answer:
-            '[PLACEHOLDER: confirm.] The platform works in a modern browser on a laptop, desktop or tablet.',
+            'Please contact admissions to confirm whether a mobile app is currently available.',
         },
       ],
     },
@@ -260,12 +260,12 @@ function Accordion() {
         {
           question: 'Can my child join mid-year?',
           answer:
-            '[PLACEHOLDER: mid-year admission policy.]',
+            'Please contact admissions to confirm whether mid-year applications are currently available.',
         },
         {
           question: 'Can I enrol for only some subjects?',
           answer:
-            '[PLACEHOLDER: confirm.]',
+            'Please contact admissions to confirm whether subject-only enrolment is available.',
         },
         {
           question: 'Do twins or siblings need separate registrations?',
@@ -280,17 +280,17 @@ function Accordion() {
         {
           question: 'How can I pay?',
           answer:
-            '[PLACEHOLDER: payment methods and instalments.]',
+            'Please contact admissions for the current payment methods and instalment options.',
         },
         {
           question: 'Is the fee refundable?',
           answer:
-            '[PLACEHOLDER: refund policy.]',
+            'Please contact admissions for the current fee-refund policy.',
         },
         {
           question: 'Can my child move to a regular school later?',
           answer:
-            'Yes. We provide reports and a transfer certificate. [PLACEHOLDER: confirm the process.]',
+            'Please contact admissions to confirm which reports or transfer documents can be provided and how to request them.',
         },
       ],
     },
@@ -311,9 +311,9 @@ function Accordion() {
           </h2>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Here are clear answers to the questions parents ask us most often.
-            They are grouped by topic, and anything we are still confirming is
-            marked. If your question is not here, contact our admissions team.
+            Find answers to common questions about Edulectual K12 Online School.
+            For details that depend on your child’s programme or current
+            availability, contact our admissions team.
           </p>
 
           {/* TOP BUTTONS */}

@@ -24,7 +24,7 @@ const Awards = () => {
     {
       title: "Best Curriculum School Award",
       description:
-        "k12onlineschool has won Star Education Award 2024 in the Best Curriculum School Award category.",
+        "Edulectual K12 Online School has won Star Education Award 2024 in the Best Curriculum School Award category.",
     },
     {
       title: "HolonIQ South Asia EdTech 100",
@@ -49,7 +49,7 @@ const Awards = () => {
     {
       title: "Most Innovative School",
       description:
-        "k12onlineschool Awarded as the Most Innovative school in India.",
+        "Edulectual K12 Online School was awarded as the Most Innovative School in India.",
     },
   ];
 
@@ -105,7 +105,7 @@ const Awards = () => {
               <nav className="text-[11px] mb-8 flex items-center gap-2 font-bold uppercase tracking-widest text-gray-400">
                 <span>Home</span>
                 <span className="text-gray-300">&gt;</span>
-                <span className="text-gray-400">Being k12onlineschool</span>
+                <span className="text-gray-400">Being Edulectual K12</span>
                 <span className="text-gray-300">&gt;</span>
                 <span className="text-[#074D8D]">Awards</span>
               </nav>
@@ -144,7 +144,7 @@ const Awards = () => {
                   </h3>
                 </div>
                 <p className="text-gray-600 leading-relaxed mb-10 text-sm italic">
-                  k12onlineschool has been consistently recognized for
+                  Edulectual K12 Online School has been consistently recognized for
                   excellence in education innovation, curriculum development,
                   and student wellness.
                 </p>

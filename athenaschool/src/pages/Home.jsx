@@ -35,7 +35,7 @@ const Home = () => {
     {
       question: "Which grades can join?",
       answer:
-        "Our programmes cover Nursery to Grade 12. Admission availability depends on the programme and academic year. [PLACEHOLDER: confirm which grades are open for 2027-28 admission.]",
+        "Please contact admissions to confirm which grades are currently open for your child’s programme and the 2027-28 academic year.",
     },
     {
       question: "Which countries do you serve?",

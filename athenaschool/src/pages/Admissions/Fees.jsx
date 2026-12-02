@@ -159,8 +159,8 @@ function Fees() {
       a: 'Capstone Programs are specialized courses in Financial Literacy, AI, Public Speaking, and more. They help students develop essential 21st-century skills beyond traditional academics.',
     },
     {
-      q: 'Who can enroll in k12onlineschool Learning?',
-      a: 'k12onlineschool Learning programs are open to all students - both k12onlineschool students and non-k12onlineschool learners who want to enhance their skills and knowledge.',
+      q: 'Who can enroll in Edulectual K12 Learning programmes?',
+      a: 'Edulectual K12 Learning programmes are open to all students - both Edulectual K12 Online School students and learners from other schools who want to enhance their skills and knowledge.',
     },
     {
       q: 'How does One-on-One Tutoring work?',
@@ -171,8 +171,8 @@ function Fees() {
       a: 'Yes! You can enroll in multiple programs simultaneously. Many students combine Capstone Programs with Language courses or Mastery Pathway for comprehensive learning.',
     },
     {
-      q: 'What are k12onlineschool Learning programmes?',
-      a: 'k12onlineschool Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
+      q: 'What are Edulectual K12 Learning programmes?',
+      a: 'Edulectual K12 Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
     },
     {
       q: 'How do Mastery Pathway help learners improve academically?',
@@ -192,7 +192,7 @@ function Fees() {
     },
     {
       q: 'Do these programmes run alongside regular school learning?',
-      a: 'Yes, all k12onlineschool Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
+      a: 'Yes, all Edulectual K12 Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
     },
   ];
 
