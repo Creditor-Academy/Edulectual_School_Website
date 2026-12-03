@@ -15,12 +15,12 @@ import {
   GraduationCap,
   CheckCircle2,
   Star,
-  CalendarDays,
   ChevronDown,
   Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import "../../Academics.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const Middle = () => {
   const [openFaq, setOpenFaq] = useState(0);
@@ -528,74 +528,7 @@ const Middle = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="bg-white px-5 pb-20 md:px-8">
-        <div className="relative mx-auto grid max-w-7xl overflow-hidden rounded-[2.5rem] bg-[#14215B] shadow-2xl md:grid-cols-2">
-          <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-[#526BCB]/40 blur-3xl" />
-
-          <div className="relative z-10 px-7 py-12 md:px-12 md:py-16">
-            <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-[#FFE08A]">
-              <CalendarDays size={16} />
-              Admissions open
-            </span>
-
-            <h2 className="mb-5 text-3xl font-extrabold leading-tight text-white md:text-4xl">
-              Admissions for 2027–28 are open
-            </h2>
-
-            <p className="leading-8 text-blue-100">
-              Try a free 2-week trial class with our teachers, then apply when
-              you are ready. The{" "}
-              <strong className="text-white">₹999 / USD 12</strong>{" "}
-              registration fee is waived during our launch.
-            </p>
-
-            <p className="mt-5 leading-8 text-blue-100">
-              Annual fees from{" "}
-              <strong className="text-xl font-extrabold text-white">
-                ₹71,000
-              </strong>{" "}
-              (India) /{" "}
-              <strong className="text-xl font-extrabold text-white">
-                USD 2,200
-              </strong>{" "}
-              (international families).{" "}
-              <Link
-                to="/fees"
-                className="font-extrabold text-[#FFE08A] hover:underline"
-              >
-                See full fees →
-              </Link>
-            </p>
-
-            <div className="mt-8 flex flex-wrap gap-4">
-              <Link
-                to={trialLink}
-                className="inline-flex items-center gap-2 rounded-full bg-[#F6C85F] px-6 py-4 font-extrabold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-              >
-                Book a free 2-week trial <ArrowRight size={18} />
-              </Link>
-
-              <Link
-                to={applyLink}
-                className="inline-flex items-center justify-center rounded-full border-2 border-white/50 px-6 py-4 font-extrabold text-white transition hover:bg-white hover:text-[#14215B]"
-              >
-                Apply for 2027–28
-              </Link>
-            </div>
-          </div>
-
-          <div className="relative min-h-[280px] md:min-h-full">
-            <img
-              src="/assets/images/girls-wave.jpg"
-              alt="Two girls waving to their class on a laptop"
-              loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#14215B]/30 to-transparent" />
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Social Highlights */}
       <section className="bg-[#F3F8FF] py-16">

@@ -317,9 +317,11 @@ function App() {
             <Route path="/british-primary" element={<Page><BritishPrimary /></Page>} />
             <Route path="/british-lower-secondary" element={<Page><BritishLowerSecondary /></Page>} />
             <Route path="/british-upper-secondary" element={<Page><BritishUpperSecondary /></Page>} />
+            <Route path="/igcse" element={<Page><BritishUpperSecondary /></Page>} />
             <Route path="/cambridge-igcse" element={<Page><CambridgeIGCSE /></Page>} />
             <Route path="/edexcel-international-gcse" element={<Page><EdexcelInternationalGCSE /></Page>} />
             <Route path="/british-advanced-levels" element={<Page><BritishAdvancedLevels /></Page>} />
+            <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
             <Route path="/cambridge-advanced-level" element={<Page><CambridgeAdvancedLevel /></Page>} />
             <Route path="/edexcel-international-advanced-level" element={<Page><EdexcelInternationalAdvancedLevel /></Page>} />
 

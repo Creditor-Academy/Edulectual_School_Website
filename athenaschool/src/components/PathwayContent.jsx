@@ -1,5 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "./AdmissionsCTA";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -1012,77 +1013,10 @@ const PathwayPage = () => {
         <FAQSection />
       </LazySection>
 
-      {/* ADMISSIONS CTA */}
-      <section className="bg-white py-20 md:py-24">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="relative grid overflow-hidden rounded-[2.5rem] bg-[#14215B] shadow-2xl shadow-blue-200 lg:grid-cols-[1.2fr_.8fr]">
-            <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-blue-500/20 blur-3xl" />
-
-            <div className="relative z-10 px-7 py-12 sm:px-12 sm:py-16">
-              <span className="rounded-full bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-blue-100">
-                Admissions open
-              </span>
-
-              <h2 className="mt-6 font-[Fredoka,sans-serif] text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl">
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p className="mt-5 max-w-2xl text-sm leading-7 text-blue-100 sm:text-base">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The ₹999 / USD 12 registration fee is
-                waived during our launch.
-              </p>
-
-              <p className="mt-6 text-sm font-semibold leading-7 text-white">
-                Annual fees from{" "}
-                <span className="text-xl font-black text-[#FFD66B]">
-                  ₹71,000
-                </span>{" "}
-                (India) /{" "}
-                <span className="text-xl font-black text-[#FFD66B]">
-                  USD 2,200
-                </span>{" "}
-                (international families)
-              </p>
-
-              <Link
-                to="/fees"
-                className="mt-2 inline-flex items-center gap-2 text-sm font-extrabold text-[#FFD66B] underline underline-offset-4 transition hover:text-white"
-              >
-                See full fees
-                <ArrowRight size={16} />
-              </Link>
-
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full bg-white px-7 py-4 text-sm font-extrabold text-[#14215B] transition hover:bg-[#FFD66B] apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="relative min-h-[280px] lg:min-h-full">
-              <img
-                src="/assets/images/boy-tablet.jpg"
-                alt="Boy joining an online class from home on a laptop"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#14215B]/40 to-transparent lg:bg-gradient-to-l lg:from-transparent lg:to-[#14215B]/20" />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-tablet.jpg"
+        imageAlt="Boy joining an online class from home on a laptop"
+      />
 
       {/* CONTACT STRIP */}
       <section className="border-t border-slate-100 bg-[#F8FAFF] py-8">

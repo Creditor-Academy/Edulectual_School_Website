@@ -19,9 +19,9 @@ import {
   Globe,
   Clock,
   HelpCircle,
-  Sparkles,
   ChevronDown,
 } from 'lucide-react';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const SeniorSchool = () => {
   const [openFaq, setOpenFaq] = useState(0);
@@ -471,71 +471,10 @@ const SeniorSchool = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="bg-white px-5 py-16 md:py-20">
-        <div className="academics-content mx-auto max-w-7xl">
-          <div className="relative grid overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-800 via-indigo-800 to-purple-900 shadow-2xl lg:grid-cols-2">
-            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-2xl" />
-
-            <div className="relative z-10 p-8 text-white md:p-12 lg:p-14">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-extrabold">
-                <Sparkles size={16} /> Admissions open
-              </span>
-
-              <h2 className="mb-5 text-3xl font-extrabold leading-tight md:text-4xl">
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p className="leading-8 text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{' '}
-                <strong className="text-white">₹999</strong> /{' '}
-                <strong className="text-white">USD 12</strong> registration fee
-                is waived during our launch.
-              </p>
-
-              <p className="mt-5 leading-8 text-blue-100">
-                Annual fees from{' '}
-                <strong className="text-white">₹71,000</strong> (India) /{' '}
-                <strong className="text-white">USD 2,200</strong>{' '}
-                (international families).
-              </p>
-
-              <Link
-                to="/fees"
-                className="mt-2 inline-flex items-center gap-2 font-extrabold text-white underline underline-offset-4"
-              >
-                See full fees <ArrowRight size={17} />
-              </Link>
-
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-6 py-4 font-extrabold text-slate-900 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-white/70 px-6 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-900 apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="relative min-h-[300px] lg:min-h-full">
-              <img
-                src="/assets/images/family-india.jpg"
-                alt="Family at home with a laptop and drawing activities"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-indigo-950/30 to-transparent lg:bg-gradient-to-r lg:from-indigo-900/20 lg:to-transparent" />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/family-india.jpg"
+        imageAlt="Family at home with a laptop and drawing activities"
+      />
 
       {/* Social Highlights */}
       <section className="bg-sky-50 py-14">

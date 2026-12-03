@@ -18,6 +18,7 @@ import {
   RefreshCw,
   Compass,
 } from 'lucide-react';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const HabitsOfMind = () => {
   const categories = [
@@ -520,85 +521,10 @@ const HabitsOfMind = () => {
           </div>
         </section>
 
-        {/* Admissions CTA */}
-        <section className="py-20 bg-white">
-          <div className="container mx-auto px-6 md:px-12">
-
-            <div className="relative overflow-hidden rounded-[2.5rem] bg-blue-950 text-white shadow-2xl">
-              <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-blue-400/10 blur-3xl" />
-
-              <div className="grid lg:grid-cols-12 items-center relative z-10">
-
-                {/* CTA Content */}
-                <div className="lg:col-span-7 p-8 md:p-12 lg:p-16">
-                  <span className="inline-flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full text-blue-200 text-sm font-bold mb-6">
-                    <GraduationCap size={18} />
-                    Admissions Open
-                  </span>
-
-                  <h2 className="text-3xl md:text-4xl font-extrabold mb-6">
-                    Admissions for 2027-28 are open
-                  </h2>
-
-                  <p className="text-lg text-blue-100 leading-relaxed mb-5">
-                    Try a free 2-week trial class with our teachers, then
-                    apply when you are ready. The{' '}
-                    <span className="font-bold text-white">₹999</span> /{' '}
-                    <span className="font-bold text-white">USD 12</span>{' '}
-                    registration fee is waived during our launch.
-                  </p>
-
-                  <p className="text-blue-100 mb-8">
-                    Annual fees from{' '}
-                    <span className="font-extrabold text-white">
-                      ₹71,000
-                    </span>{' '}
-                    (India) /{' '}
-                    <span className="font-extrabold text-white">
-                      USD 2,200
-                    </span>{' '}
-                    (international families).
-                    <Link
-                      to="/fees"
-                      className="inline-block ml-2 text-blue-200 font-bold underline underline-offset-4 hover:text-white"
-                    >
-                      See full fees →
-                    </Link>
-                  </p>
-
-                  <div className="flex flex-col sm:flex-row gap-4">
-                    <Link
-                      to="/apply-now#free-trial"
-                      className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white text-blue-950 rounded-xl font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                    >
-                      Book a free 2-week trial
-                      <ArrowRight size={18} />
-                    </Link>
-
-                    <Link
-                      to="/apply-now#apply"
-                      className="inline-flex items-center justify-center px-8 py-4 border border-white/30 text-white rounded-xl font-bold hover:bg-white/10 transition-all apply-2027-28-cta"
-                    >
-                      Apply for 2027-28
-                    </Link>
-                  </div>
-                </div>
-
-                {/* CTA Image */}
-                <div className="lg:col-span-5 h-full min-h-[300px] lg:min-h-[500px]">
-                  <img
-                    src="/assets/images/family-gulf.jpg"
-                    alt="Father and son looking at a laptop together at home"
-                    loading="lazy"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-
-              </div>
-            </div>
-
-          </div>
-        </section>
+        <AdmissionsCTA
+          imageSrc="/assets/images/family-gulf.jpg"
+          imageAlt="Father and son looking at a laptop together at home"
+        />
 
       </main>
     </div>

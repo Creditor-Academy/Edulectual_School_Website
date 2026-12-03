@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import BrandLogo from "./BrandLogo";
 
 const Footer = () => {
   const programmes = [
@@ -42,7 +43,7 @@ const Footer = () => {
     <>
       {/* ================= FOOTER ================= */}
 
-      <footer className="home-footer bg-slate-950 text-white pt-16 pb-8">
+      <footer className="home-footer text-white pt-16 pb-8">
         <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
 
           {/* FOOTER CONTENT */}
@@ -50,15 +51,7 @@ const Footer = () => {
 
             {/* BRAND */}
             <div className="lg:col-span-1">
-              <Link to="/" className="flex items-center gap-3 mb-6 group">
-                <div className="w-12 h-12 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-600/20 group-hover:scale-105 transition-transform">
-                  E
-                </div>
-
-                <span className="text-xl font-extrabold text-white">
-                  Edulectual K12
-                </span>
-              </Link>
+              <BrandLogo variant="footer" className="mb-6" />
 
               <p className="home-footer-description text-slate-300 text-sm leading-7">
                 Edulectual K12 Online School is a fully online school for Nursery
@@ -303,36 +296,25 @@ const Footer = () => {
           </div>
 
           {/* FOOTER BOTTOM */}
-          <div className="border-t border-white/10 pt-8 flex flex-col gap-5 text-xs text-slate-400">
+          <div className="home-footer-bottom pt-8 flex flex-col gap-5 text-xs text-slate-400">
 
             <div className="flex flex-col lg:flex-row lg:justify-between gap-4">
               <span className="leading-7">
                 © 2026 Edulectual K12 Online School. All rights reserved.
-                {" · "}Privacy{" "}
-                <span className="text-slate-500">
-                  [PLACEHOLDER: link]
-                </span>
-                {" · "}Terms{" "}
-                <span className="text-slate-500">
-                  [PLACEHOLDER: link]
-                </span>
-                {" · "}Refunds{" "}
-                <span className="text-slate-500">
-                  [PLACEHOLDER: link]
-                </span>
-                {" · "}Safeguarding{" "}
-                <span className="text-slate-500">
-                  [PLACEHOLDER: link]
-                </span>
+                <span aria-hidden="true"> · </span>
+                <Link to="/privacy" className="home-footer-link">Privacy</Link>
+                <span aria-hidden="true"> · </span>
+                <Link to="/terms" className="home-footer-link">Terms</Link>
+                <span aria-hidden="true"> · </span>
+                <Link to="/refunds" className="home-footer-link">Refunds</Link>
+                <span aria-hidden="true"> · </span>
+                <Link to="/safeguarding" className="home-footer-link">Safeguarding</Link>
               </span>
             </div>
 
             <p className="leading-6">
               Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations.{" "}
-              <span className="text-slate-500">
-                [PLACEHOLDER: registered legal entity name]
-              </span>
+              organisations.
             </p>
           </div>
         </div>
@@ -344,7 +326,7 @@ const Footer = () => {
 
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center py-3 rounded-full border border-blue-200 text-blue-700 font-bold text-sm hover:bg-blue-50 transition"
+          className="flex-1 text-center py-3 rounded-full border-0 bg-[#ffc928] text-[#172554] font-bold text-sm transition"
         >
           Apply 2027–28
         </Link>

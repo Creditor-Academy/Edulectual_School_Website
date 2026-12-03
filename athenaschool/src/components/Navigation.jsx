@@ -1,6 +1,7 @@
 import { useState, useEffect, memo, useCallback } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown } from "lucide-react";
+import BrandLogo from "./BrandLogo";
 
 const Navigation = memo(() => {
   const [isOpen, setIsOpen] = useState(false);
@@ -160,21 +161,7 @@ const Navigation = memo(() => {
 
           {/* LOGO - UPDATED TO MATCH CODE 1 */}
 
-          <Link to="/" className="flex items-center gap-2.5 shrink-0" aria-label="Edulectual K12 Home">
-            <div className="w-9 h-9 rounded-xl border-[3px] border-blue-600 flex items-center justify-center text-blue-700 font-extrabold text-lg bg-yellow-50">
-              E
-            </div>
-
-            <div className="leading-tight">
-              <div className="text-[15px] font-extrabold tracking-tight text-[#172554]">
-                Edulectual K12
-              </div>
-
-              <div className="text-[8px] tracking-[0.18em] font-extrabold text-teal-600">
-                ONLINE SCHOOL
-              </div>
-            </div>
-          </Link>
+          <BrandLogo variant="header" />
 
           {/* ================= DESKTOP MENU ================= */}
 
