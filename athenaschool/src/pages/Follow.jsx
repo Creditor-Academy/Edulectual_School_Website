@@ -249,7 +249,7 @@ const FlowwIntegration = () => {
             </h3>
 
             <p className="text-gray-600 leading-relaxed">
-              For Edulectual K12 learners, FLOWW can run alongside regular
+              For Athena AI School learners, FLOWW can run alongside regular
               lessons as targeted support or extension, coordinated with the
               class teacher so that practice matches what is being taught. For
               children from other schools, FLOWW can be taken on its own as a

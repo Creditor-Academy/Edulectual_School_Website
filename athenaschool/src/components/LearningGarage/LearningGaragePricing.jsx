@@ -48,11 +48,11 @@ const LearningGaragePricing = () => {
           <h3 className="text-2xl font-bold text-blue-900 mb-6 text-center">Per-Session Pricing (90 mins)</h3>
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
             <div className="bg-white rounded-lg p-6 border border-gray-200">
-              <h4 className="text-lg font-bold text-gray-700 mb-2">Non-k12onlineschool Learners</h4>
+              <h4 className="text-lg font-bold text-gray-700 mb-2">Learners from other schools</h4>
               <p className="text-2xl font-bold text-blue-900">₹400 + 18% GST</p>
             </div>
             <div className="bg-blue-50 rounded-lg p-6 border border-blue-200">
-              <h4 className="text-lg font-bold text-blue-900 mb-2">k12onlineschool Learners & Alumni</h4>
+              <h4 className="text-lg font-bold text-blue-900 mb-2">Athena AI School Learners & Alumni</h4>
               <p className="text-2xl font-bold text-blue-900">₹320 + 18% GST</p>
             </div>
           </div>
@@ -73,8 +73,8 @@ const LearningGaragePricing = () => {
                 <tr>
                   <th className="px-6 py-4 text-left">Pass</th>
                   <th className="px-6 py-4 text-left">Validity</th>
-                  <th className="px-6 py-4 text-left">Non-k12onlineschool</th>
-                  <th className="px-6 py-4 text-left">k12onlineschool & Alumni</th>
+                  <th className="px-6 py-4 text-left">Learners from other schools</th>
+                  <th className="px-6 py-4 text-left">Athena AI School & Alumni</th>
                 </tr>
               </thead>
               <tbody>

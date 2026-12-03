@@ -234,7 +234,7 @@ const EarlyYears = () => {
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-10">
                 Our Early Years programme is for children roughly 3 to 5 years
                 old, in Nursery and Kindergarten. At this age, learning should
-                feel like play. Sessions at Edulectual K12 are short, lively
+                feel like play. Sessions at Athena AI School are short, lively
                 and hands-on, and a parent or carer stays close by to help.
                 Children build the early skills that make starting Grade 1 feel
                 easy.
@@ -338,7 +338,7 @@ const EarlyYears = () => {
               </p>
 
               <p className="text-gray-600 leading-relaxed">
-                Sessions at Edulectual K12 are short, lively and hands-on.
+                Sessions at Athena AI School are short, lively and hands-on.
                 Children are encouraged to participate, express themselves,
                 explore activities and develop the skills needed for their next
                 stage of learning.
@@ -534,7 +534,7 @@ const EarlyYears = () => {
       {/* Pathways */}
       <section className="early-years-pathway-section py-16 md:py-20 bg-gradient-to-br from-blue-950 to-indigo-950 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="early-years-pathway-heading text-center mb-12">
             <span className="early-years-pathway-eyebrow text-yellow-300 uppercase tracking-wide text-sm font-semibold">
               Your Child's Learning Journey
             </span>
@@ -597,7 +597,7 @@ const EarlyYears = () => {
       {/* Fees */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="early-years-fees-heading text-center mb-12">
             <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
               Tuition & Planning
             </span>
@@ -711,7 +711,7 @@ const EarlyYears = () => {
       {/* Typical Session */}
       <section className="py-16 md:py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="early-years-session-heading text-center mb-12">
             <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
               A Peek Into the Classroom
             </span>

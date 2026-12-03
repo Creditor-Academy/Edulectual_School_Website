@@ -137,7 +137,7 @@ const exploreLinks = [
     href: "/computational-thinking",
   },
   {
-    label: "Edulectual K12 school and skills",
+    label: "Athena AI School school and skills",
     href: "/about",
   },
   {

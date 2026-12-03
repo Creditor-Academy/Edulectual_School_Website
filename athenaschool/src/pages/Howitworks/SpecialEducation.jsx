@@ -55,7 +55,7 @@ export default function SpecialEducation() {
     },
     {
       question: "Do you offer one-to-one support?",
-      answer: "[PLACEHOLDER: confirm one-to-one options and costs.]",
+      answer: "Please contact the inclusion team to confirm whether one-to-one support is available and what it costs.",
     },
     {
       question: "Can my child get extra time in board exams?",
@@ -88,7 +88,7 @@ export default function SpecialEducation() {
               </h1>
               <p className="text-lg leading-relaxed text-gray-700">
                 Every child deserves to be taught in a way that works for them.
-                At Edulectual K12 Online School, our inclusion team works with
+                At Athena AI School, our inclusion team works with
                 families, teachers and, where needed, outside specialists to
                 support children with special educational needs (SEN) and other
                 learning differences. For some children, learning online at home

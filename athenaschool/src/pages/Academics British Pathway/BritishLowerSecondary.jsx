@@ -19,6 +19,7 @@ import {
   Target,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const BritishLowerSecondary = () => {
   const subjects = [
@@ -214,7 +215,7 @@ const BritishLowerSecondary = () => {
                   color: "#334155",
                 }}
               >
-                British Lower Secondary at Edulectual K12 covers Grades 6–8,
+                British Lower Secondary at Athena AI School covers Grades 6–8,
                 roughly ages 11 to 14. These are the years when students move
                 from learning the basics to thinking like a scientist, a
                 historian or a writer. Our Pearson Edexcel-based curriculum
@@ -856,112 +857,7 @@ const BritishLowerSecondary = () => {
         </div>
       </section>
 
-      {/* Admissions Banner */}
-      <section
-        style={{
-          padding: "60px 20px 80px",
-          background: "#fff",
-        }}
-      >
-        <div
-          className="container mx-auto max-w-7xl"
-          style={{
-            position: "relative",
-            overflow: "hidden",
-            background: "linear-gradient(135deg, #14215B, #0B6F6B)",
-            borderRadius: "35px",
-            color: "#fff",
-          }}
-        >
-          <div
-            className="grid grid-cols-1 md:grid-cols-2 items-center"
-            style={{ position: "relative", zIndex: 1 }}
-          >
-            {/* Banner Text */}
-            <div style={{ padding: "45px" }}>
-              <h2
-                style={{
-                  fontFamily: "Fredoka, sans-serif",
-                  fontSize: "clamp(30px, 4vw, 42px)",
-                  lineHeight: 1.2,
-                  marginBottom: "20px",
-                }}
-              >
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p style={{ lineHeight: 1.8, marginBottom: "20px" }}>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <strong>₹999 / USD 12</strong> registration fee is waived
-                during our launch.
-              </p>
-
-              <p style={{ lineHeight: 1.8, marginBottom: "25px" }}>
-                Annual fees from <strong>₹71,000</strong> (India) /{" "}
-                <strong>USD 2,200</strong> (international families).{" "}
-                <Link
-                  to="/fees"
-                  style={{
-                    color: "#FFD166",
-                    textDecoration: "underline",
-                  }}
-                >
-                  See full fees →
-                </Link>
-              </p>
-
-              <div className="cta-buttons">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="btn-primary free-trial-cta trial-cta-no-hover"
-                  style={{
-                    textDecoration: "none",
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "10px",
-                  }}
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="btn-secondary apply-2027-28-cta"
-                  style={{
-                    background: "#fff",
-                    color: "#14215B",
-                    textDecoration: "none",
-                  }}
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            {/* Banner Image */}
-            <div
-              style={{
-                height: "100%",
-                minHeight: "350px",
-                overflow: "hidden",
-              }}
-            >
-              <img
-                src="/assets/images/family-gulf.jpg"
-                alt="Father and son looking at a laptop together at home"
-                loading="lazy"
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  minHeight: "350px",
-                  objectFit: "cover",
-                }}
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Highlights */}
       <section
@@ -1020,32 +916,6 @@ const BritishLowerSecondary = () => {
         </div>
       </section>
 
-      {/* Mobile CTA */}
-      <div
-        className="mcta"
-        style={{
-          display: "flex",
-          gap: "10px",
-          justifyContent: "center",
-          padding: "15px",
-        }}
-      >
-        <Link
-          to="/apply-now#apply"
-          className="btn-secondary apply-2027-28-cta"
-          style={{ textDecoration: "none" }}
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="btn-primary free-trial-cta trial-cta-no-hover"
-          style={{ textDecoration: "none" }}
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </div>
   );
 };

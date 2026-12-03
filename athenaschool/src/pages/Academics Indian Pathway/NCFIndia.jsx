@@ -530,7 +530,7 @@ const NCFIndia = () => {
 
               <span className="eyebrow">
                 <Sparkles size={16} />
-                Join Edulectual K12
+                Join Athena AI School
               </span>
 
               <h2>

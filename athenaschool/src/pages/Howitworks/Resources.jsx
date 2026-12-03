@@ -41,7 +41,7 @@ function Resources() {
     hero: {
       title: 'Help and Support for Online School Families',
       description:
-        "This page is the starting point for current Edulectual K12 families who need help. It covers your child's learning, the platform and everyday life as an online school family. Prospective parents will find most answers on our FAQ page.",
+        "This page is the starting point for current Athena AI School families who need help. It covers your child's learning, the platform and everyday life as an online school family. Prospective parents will find most answers on our FAQ page.",
     },
 
     quickActions: [

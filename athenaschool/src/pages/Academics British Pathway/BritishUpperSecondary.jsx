@@ -110,7 +110,7 @@ const BritishUpperSecondary = () => {
               </h1>
 
               <p className="text-lg md:text-xl leading-relaxed text-white/90">
-                British Upper Secondary at Edulectual K12 covers Grades 9 and
+                British Upper Secondary at Athena AI School covers Grades 9 and
                 10, when students study for International GCSE qualifications.
                 These are the first formal qualifications on the British
                 pathway. Universities, sixth forms and employers look at them
@@ -510,7 +510,7 @@ const BritishUpperSecondary = () => {
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wider">
-              The Edulectual Advantage
+              The Athena Advantage
             </span>
 
             <h2 className="text-3xl md:text-4xl font-bold text-blue-950 mt-3">

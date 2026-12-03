@@ -22,14 +22,14 @@ function Accordion() {
       icon: HelpCircle,
       items: [
         {
-          question: 'Is Edulectual K12 a fully online school?',
+          question: 'Is Athena AI School a fully online school?',
           answer:
-            'Yes. Edulectual K12 is a fully online school. All teaching happens online, so your child learns from home. There is no campus to attend.',
+            'Yes. Athena AI School is a fully online school. All teaching happens online, so your child learns from home. There is no campus to attend.',
         },
         {
-          question: 'Which grades can join Edulectual K12?',
+          question: 'Which grades can join Athena AI School?',
           answer:
-            'Our programmes cover Nursery to Grade 12. [PLACEHOLDER: confirm which grades are open for 2027-28 admission.]',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Which countries do you serve?',
@@ -76,7 +76,7 @@ function Accordion() {
         {
           question: 'Are classes live or recorded?',
           answer:
-            'Classes are taught live by teachers. [PLACEHOLDER: confirm whether recordings are available for revision.]',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Can my child try a class before enrolling?',
@@ -86,7 +86,7 @@ function Accordion() {
         {
           question: 'How many hours a day will my child study online?',
           answer:
-            '[PLACEHOLDER: hours per day by stage.]',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Does a parent need to be present during classes?',
@@ -122,7 +122,7 @@ function Accordion() {
         {
           question: 'When does the 2027-28 academic year begin?',
           answer:
-            'Admissions are currently open for the 2027-28 academic year. [PLACEHOLDER: confirm academic year start date.]',
+            'The admissions team can confirm the current details for your child.',
         },
       ],
     },
@@ -143,7 +143,7 @@ function Accordion() {
           </h2>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Find answers to common questions about Edulectual K12 Online School,
+            Find answers to common questions about Athena AI School,
             our programmes, learning pathways and admissions for 2027-28.
           </p>
         </div>

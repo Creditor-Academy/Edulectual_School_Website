@@ -471,31 +471,29 @@ const BritishPrimary = () => {
               </div>
             </div>
 
-            <div className="relative bg-gradient-to-br from-[#14215B] via-indigo-700 to-blue-800 rounded-[2.5rem] p-8 md:p-10 text-white shadow-xl overflow-hidden">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-white/10 rounded-full blur-3xl" />
-              <div className="absolute bottom-0 left-0 w-40 h-40 bg-blue-300/20 rounded-full blur-3xl" />
+            <div className="relative bg-blue-700 rounded-[2.5rem] p-8 md:p-10 text-white shadow-xl overflow-hidden">
 
               <div className="relative z-10">
-                <div className="w-14 h-14 bg-white/15 rounded-2xl flex items-center justify-center mb-6">
+                <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
                   <Laptop className="w-7 h-7 text-white" />
                 </div>
 
-                <h3 className="text-2xl md:text-3xl font-bold mb-8">
+                <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
                   A Balanced Learning Experience
                 </h3>
 
                 <div className="space-y-6">
                   {learningExperience.map((item, index) => (
                     <div key={index} className="flex gap-4 items-start">
-                      <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                      <div className="w-10 h-10 rounded-full bg-white/25 flex items-center justify-center shrink-0">
                         <Star className="w-5 h-5 text-yellow-300 fill-yellow-300" />
                       </div>
 
                       <div>
-                        <h4 className="font-bold text-lg mb-1">
+                        <h4 className="font-bold text-lg text-white mb-1">
                           {item.title}
                         </h4>
-                        <p className="text-blue-100 text-sm leading-relaxed">
+                        <p className="text-white text-sm leading-relaxed">
                           {item.description}
                         </p>
                       </div>
@@ -513,7 +511,7 @@ const BritishPrimary = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wide text-sm">
-              The Edulectual Experience
+              The Athena Experience
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-[#14215B] mt-4 mb-5">
               Learning Beyond the Screen
@@ -532,7 +530,7 @@ const BritishPrimary = () => {
               return (
                 <div
                   key={index}
-                  className="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl border border-blue-100 transition-all duration-300 hover:-translate-y-1"
+                  className="bg-blue-100 rounded-2xl p-7 shadow-sm hover:shadow-xl border border-blue-200 transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-5">
                     <Icon className="w-7 h-7 text-white" />
@@ -542,7 +540,7 @@ const BritishPrimary = () => {
                     {feature.title}
                   </h3>
 
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-slate-700 leading-relaxed">
                     {feature.description}
                   </p>
                 </div>
@@ -578,7 +576,7 @@ const BritishPrimary = () => {
               return (
                 <div
                   key={index}
-                  className="bg-white p-8 rounded-3xl shadow-md border border-blue-100 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+                  className="bg-blue-100 p-8 rounded-3xl shadow-md border border-blue-200 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-5">
                     <Icon className="w-8 h-8 text-white" />
@@ -588,7 +586,7 @@ const BritishPrimary = () => {
                     {item.title}
                   </h3>
 
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-slate-700 leading-relaxed">
                     {item.description}
                   </p>
                 </div>
@@ -608,20 +606,18 @@ const BritishPrimary = () => {
       {/* Progression */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <div className="relative overflow-hidden bg-gradient-to-br from-blue-700 via-indigo-700 to-[#14215B] rounded-[2.5rem] p-8 md:p-12 text-white shadow-xl">
-            <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-white/10 blur-3xl" />
-            <div className="absolute -bottom-20 -left-20 w-72 h-72 rounded-full bg-blue-300/20 blur-3xl" />
+          <div className="relative overflow-hidden bg-blue-700 rounded-[2.5rem] p-8 md:p-12 text-white shadow-xl">
 
             <div className="relative z-10 max-w-4xl mx-auto text-center">
               <div className="w-16 h-16 mx-auto bg-white/20 rounded-2xl flex items-center justify-center mb-6">
                 <GraduationCap className="w-8 h-8 text-white" />
               </div>
 
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
                 Moving On to Lower Secondary
               </h2>
 
-              <p className="text-blue-100 text-lg leading-relaxed mb-8">
+              <p className="text-white text-lg leading-relaxed mb-8">
                 At the end of Grade 5, children move up to our British Lower
                 Secondary programme for Grades 6–8 without changing school.
                 This transition helps learners continue building academic

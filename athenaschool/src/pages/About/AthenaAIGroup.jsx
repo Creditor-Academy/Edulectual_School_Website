@@ -43,7 +43,7 @@ const K12OnlineSchoolGroup = () => {
     {
       question: "Is a K12 online school a real school?",
       answer:
-        "At Edulectual K12, students are enrolled full-time and work towards Pearson Edexcel or NIOS qualifications.",
+        "At Athena AI School, students are enrolled full-time and work towards Pearson Edexcel or NIOS qualifications.",
     },
   ];
 
@@ -96,7 +96,7 @@ const K12OnlineSchoolGroup = () => {
               </p>
 
               <p className="text-sm md:text-base leading-relaxed text-slate-600 mb-8">
-                Edulectual K12 Online School is a K12 online school with
+                Athena AI School is a K12 online school with
                 two complete pathways and one consistent curriculum for
                 every country we serve.
               </p>

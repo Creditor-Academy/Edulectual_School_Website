@@ -45,7 +45,7 @@ const HeroSection = () => {
 
             {/* Description */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mb-5">
-              Edulectual K12 Online School is a fully online school for children
+              Athena AI School is a fully online school for children
               from Nursery to Grade 12. Your child learns from home with
               qualified teachers in live online classes, follows one clear
               curriculum and works towards recognised qualifications.

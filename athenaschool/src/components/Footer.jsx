@@ -56,12 +56,12 @@ const Footer = () => {
                 </div>
 
                 <span className="text-xl font-extrabold text-white">
-                  Edulectual K12
+                  Athena AI School
                 </span>
               </Link>
 
               <p className="home-footer-description text-slate-300 text-sm leading-7">
-                Edulectual K12 Online School is a fully online school for Nursery
+                Athena AI School is a fully online school for Nursery
                 to Grade 12, teaching the Pearson Edexcel British pathway and
                 the Indian curriculum with NIOS exams to families in India, the
                 Gulf, the UK, North America and Australia.
@@ -166,7 +166,7 @@ const Footer = () => {
 
               {/* OFFICE DISCLAIMER */}
               <p className="home-footer-disclaimer text-xs text-slate-400 mt-5 leading-6">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only.
               </p>
 
@@ -184,7 +184,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className={socialButton}
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                   >
                     <svg
                       viewBox="0 0 24 24"
@@ -205,7 +205,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className={socialButton}
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                   >
                     <svg
                       viewBox="0 0 24 24"
@@ -307,7 +307,7 @@ const Footer = () => {
 
             <div className="flex flex-col lg:flex-row lg:justify-between gap-4">
               <span className="leading-7">
-                © 2026 Edulectual K12 Online School. All rights reserved.
+                © 2026 Athena AI School. All rights reserved.
                 {" · "}Privacy{" "}
                 <span className="text-slate-500">
                   [PLACEHOLDER: link]
@@ -344,7 +344,7 @@ const Footer = () => {
 
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center py-3 rounded-full border border-blue-200 text-blue-700 font-bold text-sm hover:bg-blue-50 transition"
+          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-black font-bold text-sm hover:bg-yellow-400 transition"
         >
           Apply 2027–28
         </Link>

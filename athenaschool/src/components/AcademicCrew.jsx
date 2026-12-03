@@ -37,7 +37,7 @@ const AcademicCrew = () => {
             </h2>
 
             <p className="text-slate-600 text-lg leading-relaxed mb-8">
-              Teachers make a school. At Edulectual K12 Online School,
+              Teachers make a school. At Athena AI School,
               every class is taught live by a teacher who knows the
               curriculum and knows how to teach well online.
             </p>
@@ -413,7 +413,7 @@ const AcademicCrew = () => {
           </h2>
 
           <p className="max-w-2xl mx-auto text-blue-100 text-lg leading-relaxed mb-8">
-            Interested in teaching with Edulectual K12 Online School?
+            Interested in teaching with Athena AI School?
             We welcome educators who are passionate about teaching
             online and helping learners succeed.
           </p>

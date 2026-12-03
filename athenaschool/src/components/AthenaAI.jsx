@@ -186,7 +186,7 @@ const K12OnlineSchoolPage = () => {
 
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-[#142B59] sm:text-5xl md:text-6xl lg:text-7xl">
 
-              Edulectual
+              Athena
 
               <span className="block text-blue-600">
                 K12 Online School
@@ -199,7 +199,7 @@ const K12OnlineSchoolPage = () => {
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
-              Edulectual K12 Online School is a fully online school for
+              Athena AI School is a fully online school for
               children from Nursery to Grade 12. Your child learns from
               home with qualified teachers in live online classes,
               follows one clear curriculum and works towards recognised
@@ -358,7 +358,7 @@ const K12OnlineSchoolPage = () => {
           <div>
 
             <span className="inline-block rounded-full bg-blue-50 px-4 py-2 text-sm font-bold uppercase tracking-wider text-blue-600">
-              About Edulectual
+              About Athena
             </span>
 
             <h2 className="mt-6 text-3xl font-extrabold leading-tight text-[#142B59] md:text-5xl">
@@ -371,7 +371,7 @@ const K12OnlineSchoolPage = () => {
             </h2>
 
             <p className="mt-7 text-lg leading-8 text-slate-600">
-              Edulectual K12 is a fully online school for children from
+              Athena AI School is a fully online school for children from
               Nursery to Grade 12. We offer two pathways, the Pearson
               Edexcel British curriculum and the Indian curriculum
               with NIOS examinations.
@@ -537,7 +537,7 @@ const K12OnlineSchoolPage = () => {
           <div className="mb-14 text-center">
 
             <span className="rounded-full bg-yellow-100 px-5 py-2 text-sm font-bold uppercase tracking-wider text-yellow-700">
-              Why Edulectual
+              Why Athena
             </span>
 
             <h2 className="mt-6 text-3xl font-extrabold text-[#142B59] md:text-5xl">
@@ -780,7 +780,7 @@ const K12OnlineSchoolPage = () => {
 
             <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
               Explore our fee structure and special offers for
-              families joining Edulectual K12.
+              families joining Athena AI School.
             </p>
 
           </div>

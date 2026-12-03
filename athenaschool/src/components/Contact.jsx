@@ -91,7 +91,7 @@ const Contact = () => {
               </span>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-blue-950 leading-tight tracking-tight">
-                Contact Edulectual{" "}
+                Contact Athena{" "}
                 <span className="text-sky-500">K12 Online School</span>
               </h1>
 
@@ -277,7 +277,7 @@ const Contact = () => {
               </h3>
 
               <p className="text-slate-600 leading-relaxed mb-6">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only and are not teaching campuses.
               </p>
 

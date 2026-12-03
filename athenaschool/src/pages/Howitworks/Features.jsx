@@ -286,12 +286,12 @@ const Features = () => {
               <h1 className="mb-6 text-4xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-6xl">
                 Online School Features:
                 <span className="mt-2 block text-blue-600">
-                  What's Included at Edulectual K12
+                  What's Included at Athena AI School
                 </span>
               </h1>
 
               <p className="max-w-xl text-lg leading-relaxed text-slate-700 md:text-xl">
-                When you enrol with Edulectual K12 Online School, your child
+                When you enrol with Athena AI School, your child
                 gets a complete school experience delivered online. This page
                 lists what is included so you can compare like with like.
               </p>
@@ -540,7 +540,7 @@ const Features = () => {
               </h2>
 
               <p className="mb-6 text-lg leading-relaxed text-slate-700">
-                Every Edulectual K12 class, assignment and report lives on one
+                Every Athena AI School class, assignment and report lives on one
                 learning platform. We built it with Athena LMS, a
                 learning-technology company [PLACEHOLDER: Farah to confirm
                 this wording], so that children, teachers and parents each

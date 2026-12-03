@@ -165,7 +165,7 @@ const FlowwTemplate = () => {
                   <div className="flex flex-wrap gap-2">
                     {programme.links.map((link, linkIndex) => (
                       <a
-                        href="#"
+                        href="/apply-now"
                         key={linkIndex}
                         className="px-4 py-2 rounded-full bg-blue-50 text-blue-700 text-xs font-bold hover:bg-blue-600 hover:text-white transition-all"
                       >
@@ -301,7 +301,7 @@ const FlowwTemplate = () => {
                 </p>
 
                 <a
-                  href="#"
+                  href="/fees"
                   className="inline-flex items-center gap-2 mt-4 text-sm font-bold text-blue-700 hover:text-blue-900"
                 >
                   View fees
@@ -349,7 +349,7 @@ const FlowwTemplate = () => {
           <div className="flex flex-wrap gap-3">
             {exploreLinks.map((link, index) => (
               <a
-                href="#"
+                href="/fees"
                 key={index}
                 className="inline-flex items-center gap-2 bg-white px-5 py-3 rounded-full shadow-sm border border-slate-100 text-sm font-semibold text-[#14234f] hover:bg-blue-600 hover:text-white transition-all duration-300"
               >

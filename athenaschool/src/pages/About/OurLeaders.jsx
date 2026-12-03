@@ -38,7 +38,7 @@ const OurLeaders = () => {
       description:
         "PaulMichael is a visionary leader with over 15 years of experience in educational technology. He is passionate about creating learning solutions that transform lives and bridge the gap between traditional and digital education. He is also a co-founder of Athena LMS, the learning platform company behind our technology.",
       image: "/assets/images/founder-paulmichael.jpg",
-      alt: "PaulMichael Rowland, Co-Founder of Edulectual K12 Online School",
+      alt: "PaulMichael Rowland, Co-Founder of Athena AI School",
     },
     {
       name: "Javed Irshad",
@@ -47,7 +47,7 @@ const OurLeaders = () => {
       description:
         "An education specialist with 25 years of experience, including 8 years in e-learning and content writing. An expert in designing engaging learning experiences that captivate and educate, and a co-founder of Athena LMS.",
       image: "/assets/images/founder-javed.jpg",
-      alt: "Javed Irshad, Co-Founder of Edulectual K12 Online School",
+      alt: "Javed Irshad, Co-Founder of Athena AI School",
     },
   ];
 
@@ -78,7 +78,7 @@ const OurLeaders = () => {
 
   const exploreLinks = [
     {
-      title: "About Edulectual K12 Online School",
+      title: "About Athena AI School",
       link: "/about",
     },
     {
@@ -126,7 +126,7 @@ const OurLeaders = () => {
                 Our Leaders
               </span>
 
-              <h1>Edulectual K12 Leadership Team</h1>
+              <h1>Athena AI School Leadership Team</h1>
 
               <p className="lead" style={{ marginTop: "22px" }}>
                 Our leaders bring together long experience in education
@@ -268,7 +268,7 @@ const OurLeaders = () => {
             </h2>
 
             <p>
-              Meet the people behind Edulectual K12 and the vision
+              Meet the people behind Athena AI School and the vision
               shaping our approach to online education.
             </p>
 
@@ -582,13 +582,13 @@ const OurLeaders = () => {
                 <span className="logo-mark"></span>
 
                 <span className="logo-text">
-                  Edulectual K12
+                  Athena AI School
                   <small>ONLINE SCHOOL</small>
                 </span>
               </div>
 
               <p style={{ fontSize: "14.5px" }}>
-                Edulectual K12 Online School is a fully online school
+                Athena AI School is a fully online school
                 for Nursery to Grade 12, teaching the Pearson Edexcel
                 British pathway and the Indian curriculum with NIOS
                 exams to families in India, the Gulf, the UK, North
@@ -694,7 +694,7 @@ const OurLeaders = () => {
               </ul>
 
               <p style={{ fontSize: "13px", marginTop: "8px" }}>
-                Edulectual K12 is a fully online school. Our offices
+                Athena AI School is a fully online school. Our offices
                 handle administration only.
               </p>
 
@@ -712,7 +712,7 @@ const OurLeaders = () => {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                   >
                     <PlayCircle size={19} />
                   </a>
@@ -722,7 +722,7 @@ const OurLeaders = () => {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                   >
                     <Globe size={19} />
                   </a>
@@ -763,7 +763,7 @@ const OurLeaders = () => {
           {/* <div className="f-bottom">
 
             <span>
-              © 2026 Edulectual K12 Online School. All rights reserved.
+              © 2026 Athena AI School. All rights reserved.
               {" · "}
               Privacy <span className="ph">[PLACEHOLDER: link]</span>
               {" · "}
