@@ -147,9 +147,9 @@ const K12OnlineSchoolPage = () => {
         "K12 refers to the complete school education journey, from Kindergarten through Grade 12.",
     },
     {
-      question: "Is Edulectual K12 a full-time school?",
+      question: "Is Athena AI School a full-time school?",
       answer:
-        "Yes. Edulectual K12 is designed as a full-time online school, not just tuition or an after-school course. Students follow structured learning programmes and work towards their chosen academic pathway.",
+        "Yes. Athena AI School is designed as a full-time online school, not just tuition or an after-school course. Students follow structured learning programmes and work towards their chosen academic pathway.",
     },
     {
       question: "What curriculum pathways are available?",
@@ -229,7 +229,7 @@ const K12OnlineSchoolPage = () => {
               "K12" means the whole of school, from Kindergarten through to
               Grade 12. A K12 online school teaches all of those years online
               as a full-time school, not as tuition or an after-school course.
-              Edulectual K12 Online School is a K12 online school with two
+              Athena AI School is a K12 online school with two
               complete pathways and one consistent curriculum for every country
               we serve.
             </p>
@@ -703,7 +703,7 @@ const K12OnlineSchoolPage = () => {
 
                 <div>
                   <h3 className="text-white text-xl font-extrabold">
-                    Edulectual K12
+                    Athena AI School
                   </h3>
                   <p className="text-xs tracking-widest text-blue-300">
                     ONLINE SCHOOL
@@ -712,7 +712,7 @@ const K12OnlineSchoolPage = () => {
               </div>
 
               <p className="text-sm leading-relaxed">
-                Edulectual K12 Online School is a fully online school for
+                Athena AI School is a fully online school for
                 Nursery to Grade 12, teaching the Pearson Edexcel British
                 pathway and the Indian curriculum with NIOS exams to families in
                 India, the Gulf, the UK, North America and Australia.
@@ -858,7 +858,7 @@ const K12OnlineSchoolPage = () => {
               </ul>
 
               <p className="text-xs text-slate-400 mt-5 leading-relaxed">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only.
               </p>
             </div>
@@ -894,7 +894,7 @@ const K12OnlineSchoolPage = () => {
           {/* FOOTER BOTTOM */}
           <div className="border-t border-slate-800 mt-8 pt-8 flex flex-col gap-4 text-xs text-slate-400">
             <p>
-              © 2026 Edulectual K12 Online School. All rights reserved. ·
+              © 2026 Athena AI School. All rights reserved. ·
               Privacy [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
               [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
             </p>

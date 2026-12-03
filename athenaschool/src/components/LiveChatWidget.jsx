@@ -6,7 +6,7 @@ function LiveChatWidget() {
   const [messages, setMessages] = useState([
     {
       id: 1,
-      text: "Hello! 👋 Welcome to Edulectual K12. How can we help you today?",
+      text: "Hello! 👋 Welcome to Athena AI School. How can we help you today?",
       sender: 'bot',
       timestamp: new Date(),
     },
@@ -52,7 +52,7 @@ function LiveChatWidget() {
       {!isOpen && (
         <button
           onClick={toggleChat}
-          aria-label="Open Edulectual support chat"
+          aria-label="Open Athena support chat"
           className="group relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-[#172554] text-white rounded-full shadow-xl hover:bg-[#253B80] transition-all duration-300 hover:scale-105"
         >
           <MessageCircle size={26} />
@@ -77,7 +77,7 @@ function LiveChatWidget() {
 
               <div>
                 <h3 className="font-bold text-sm">
-                  Edulectual K12
+                  Athena AI School
                 </h3>
 
                 <div className="flex items-center gap-1.5 text-xs text-blue-100 mt-1">

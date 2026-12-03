@@ -2,7 +2,10 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Sparkles } from "lucide-react";
 
-const AdmissionsCTA = () => (
+const AdmissionsCTA = ({
+  imageSrc = "/assets/images/boy-tablet.jpg",
+  imageAlt = "Boy joining an online class from home on a laptop",
+}) => (
   <section className="py-16 lg:py-24">
     <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
       <div className="home-admissions-cta relative overflow-hidden rounded-[2.5rem] bg-blue-950">
@@ -59,8 +62,8 @@ const AdmissionsCTA = () => (
 
           <div className="h-full min-h-[350px] lg:min-h-[550px]">
             <img
-              src="/assets/images/boy-tablet.jpg"
-              alt="Boy joining an online class from home on a laptop"
+              src={imageSrc}
+              alt={imageAlt}
               loading="lazy"
               className="home-admissions-image h-full w-full object-cover"
             />

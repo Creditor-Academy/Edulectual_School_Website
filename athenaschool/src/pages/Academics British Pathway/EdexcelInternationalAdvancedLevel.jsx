@@ -232,7 +232,7 @@ const EdexcelInternationalAdvancedLevel = () => {
                 Edexcel International GCSE
               </Link>
               <Link to="/edexcel-uk">
-                Pearson Edexcel at Edulectual K12
+                Pearson Edexcel at Athena AI School
               </Link>
               <Link to="/fees">Fees for 2027-28</Link>
             </div>
@@ -275,7 +275,7 @@ const EdexcelInternationalAdvancedLevel = () => {
             <div className="ial-band-content">
               <span className="ial-eyebrow">
                 <GraduationCap size={18} />
-                Join Edulectual K12
+                Join Athena AI School
               </span>
 
               <h2>Admissions for 2027-28 are open</h2>

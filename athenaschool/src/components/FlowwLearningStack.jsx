@@ -73,7 +73,7 @@ const FlowwLearningStack = () => {
       icon: GraduationCap,
       title: 'How FLOWW fits with school',
       description:
-        'For Edulectual K12 learners, FLOWW can support regular lessons or targeted support or revision. Families outside the school can join for specific needs, without replacing their school curriculum. FLOWW is designed to fit alongside school, not become another full-time timetable.',
+        'For Athena AI School learners, FLOWW can support regular lessons or targeted support or revision. Families outside the school can join for specific needs, without replacing their school curriculum. FLOWW is designed to fit alongside school, not become another full-time timetable.',
       color: 'blue',
     },
     {
@@ -279,7 +279,7 @@ const FlowwLearningStack = () => {
           <div className="flex flex-wrap gap-3">
             {exploreLinks.map((link, index) => (
               <a
-                href="#"
+                href={["/learning-garage", "/floww", "/languages", "/how-it-works", "/fees"][index]}
                 key={index}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-slate-100 shadow-sm text-sm font-semibold text-[#14234f] hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all duration-300"
               >

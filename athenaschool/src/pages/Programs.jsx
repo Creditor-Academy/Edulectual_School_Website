@@ -199,7 +199,7 @@ function Programs() {
               </h1>
 
               <p className="mb-9 max-w-2xl text-lg leading-relaxed text-blue-100 md:text-xl">
-                This page brings together every programme at Edulectual K12
+                This page brings together every programme at Athena AI School
                 Online School. Start with your child's age or grade, then
                 choose the pathway that fits your plans: the Pearson Edexcel
                 British pathway or the Indian curriculum pathway with NIOS
@@ -210,7 +210,7 @@ function Programs() {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-white shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -803,7 +803,7 @@ function Programs() {
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <Link
                   to={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-white shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />

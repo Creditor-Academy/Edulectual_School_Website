@@ -9,7 +9,7 @@ const LearningGarageFAQ = () => {
     "How many sessions can my child attend in a day?",
     "How do certifications work?",
     "Are passes refundable or transferable?",
-    "Do Edulectual K12 Online School students and alumni get benefits?"
+    "Do Athena AI School students and alumni get benefits?"
   ];
 
   const toggleFAQ = (index) => {

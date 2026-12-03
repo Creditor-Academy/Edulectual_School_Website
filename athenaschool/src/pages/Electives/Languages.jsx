@@ -147,11 +147,11 @@ const Languages = () => {
               </span>
 
               <h1 className="mb-6 font-['Fredoka',sans-serif] text-4xl font-bold leading-tight text-[#14215B] md:text-5xl lg:text-6xl">
-                Online Language Classes for Kids at Edulectual K12
+                Online Language Classes for Kids at Athena AI School
               </h1>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                English is the main language of teaching at Edulectual K12
+                English is the main language of teaching at Athena AI School
                 Online School on both pathways. Learning another language as
                 well helps children think flexibly, connect with their heritage
                 and open doors for study and work later. This page explains our
@@ -476,7 +476,7 @@ const Languages = () => {
             <div>
               <div className="mb-5">
                 <h3 className="font-['Fredoka',sans-serif] text-2xl font-bold">
-                  Edulectual K12
+                  Athena AI School
                 </h3>
                 <p className="text-xs tracking-widest text-blue-200">
                   ONLINE SCHOOL
@@ -484,7 +484,7 @@ const Languages = () => {
               </div>
 
               <p className="text-sm leading-relaxed text-blue-100">
-                Edulectual K12 Online School is a fully online school for
+                Athena AI School is a fully online school for
                 Nursery to Grade 12, teaching the Pearson Edexcel British
                 pathway and the Indian curriculum with NIOS exams to families
                 in India, the Gulf, the UK, North America and Australia.
@@ -642,7 +642,7 @@ const Languages = () => {
                   <strong>USA office:</strong> 600 1st Ave, Seattle, WA 98104
                 </p>
                 <p className="mt-3 text-xs text-blue-200">
-                  Edulectual K12 is a fully online school. Our offices handle
+                  Athena AI School is a fully online school. Our offices handle
                   administration only.
                 </p>
               </div>
@@ -655,7 +655,7 @@ const Languages = () => {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-red-500"
                   >
                     ▶
@@ -665,7 +665,7 @@ const Languages = () => {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-blue-500"
                   >
                     in
@@ -692,7 +692,7 @@ const Languages = () => {
           {/* Footer Bottom */}
           <div className="mt-12 border-t border-white/10 pt-6 text-sm text-blue-200">
             <p className="mb-3">
-              © 2026 Edulectual K12 Online School. All rights reserved. · Privacy
+              © 2026 Athena AI School. All rights reserved. · Privacy
               [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
               [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
             </p>

@@ -40,7 +40,7 @@ const ReferAParent = () => {
       number: "01",
       title: "Get your referral code",
       description:
-        "Current Edulectual K12 families can find their personal referral code on the parent dashboard or request one from the admissions team.",
+        "Current Athena AI School families can find their personal referral code on the parent dashboard or request one from the admissions team.",
       icon: Gift,
       color: "bg-blue-100 text-[#074D8D]",
     },
@@ -71,7 +71,7 @@ const ReferAParent = () => {
   ];
 
   const terms = [
-    "The referred family must be new to Edulectual K12 Online School.",
+    "The referred family must be new to Athena AI School.",
     "The referral code must be provided during the application process to qualify for the programme.",
     "The referral is complete once the referred child's place is confirmed and their first fee payment is made.",
     "Both families receive a ₹5,000 / USD 60 tuition fee credit.",
@@ -100,7 +100,7 @@ const ReferAParent = () => {
     {
       question: "Who can refer a family?",
       answer:
-        "Any parent or guardian of a current Edulectual K12 learner can refer another family.",
+        "Any parent or guardian of a current Athena AI School learner can refer another family.",
     },
     {
       question: "Can the referral credit be exchanged for cash?",
@@ -171,7 +171,7 @@ const ReferAParent = () => {
 
               <p className="mb-9 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
                 If you know a family looking for a flexible, well-structured
-                school, introduce them to Edulectual K12 Online School. When
+                school, introduce them to Athena AI School. When
                 their child joins, both families receive a fee credit of{" "}
                 <strong className="text-[#074D8D]">₹5,000 / USD 60</strong>.
                 It is our way of thanking you for spreading the word.
@@ -271,7 +271,7 @@ const ReferAParent = () => {
             </h2>
 
             <p className="mb-6 max-w-xl text-base leading-8 text-gray-500">
-              Current Edulectual K12 families can find their personal referral
+              Current Athena AI School families can find their personal referral
               code on the parent dashboard or request one from the admissions
               team.
             </p>
@@ -310,7 +310,7 @@ const ReferAParent = () => {
               </h3>
 
               <p className="mb-7 text-sm leading-6 text-gray-500">
-                Enter the email address registered with Edulectual K12.
+                Enter the email address registered with Athena AI School.
               </p>
 
               <form onSubmit={handleSubmit}>
@@ -452,11 +452,11 @@ const ReferAParent = () => {
             <h2 className="mb-7 text-3xl font-black leading-tight text-[#074D8D] sm:text-4xl">
               Who Can <span className="text-[#FFC107]">Refer?</span>
               <br />
-              Our Edulectual K12 Families.
+              Our Athena AI School Families.
             </h2>
 
             <p className="text-base leading-8 text-gray-500">
-              Any parent or guardian of a current Edulectual K12 learner can
+              Any parent or guardian of a current Athena AI School learner can
               refer another family. If you know someone who could benefit from
               flexible, structured online learning, share your referral code
               with them.
@@ -501,7 +501,7 @@ const ReferAParent = () => {
               </p>
 
               <p>
-                If Edulectual K12 has been the right choice for your family,
+                If Athena AI School has been the right choice for your family,
                 your recommendation can help another family discover a learning
                 environment that fits their needs.
               </p>
@@ -518,7 +518,7 @@ const ReferAParent = () => {
           <div className="order-1 md:order-2">
             <img
               src={RewardImg}
-              alt="Edulectual K12 referral programme reward"
+              alt="Athena AI School referral programme reward"
               loading="lazy"
               className="h-[320px] w-full rounded-[2.5rem] object-cover shadow-2xl sm:h-[420px]"
             />
@@ -631,7 +631,7 @@ const ReferAParent = () => {
           </h2>
 
           <p className="mb-8 text-sm text-gray-500">
-            Explore more about Edulectual K12 and our admissions process.
+            Explore more about Athena AI School and our admissions process.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3">
@@ -719,7 +719,7 @@ const ReferAParent = () => {
                 </h3>
 
                 <p className="text-sm leading-7 text-blue-100">
-                  Introduce a family to Edulectual K12 and help them discover
+                  Introduce a family to Athena AI School and help them discover
                   flexible online learning.
                 </p>
 

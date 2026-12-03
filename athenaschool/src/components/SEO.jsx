@@ -4,10 +4,10 @@ import { Helmet } from "react-helmet-async";
 const SITE_URL = "https://athenaschool.in";
 
 const SEO = ({
-  title = "Edulectual K12 Online School | Nursery to Grade 12",
+  title = "Athena AI School | Nursery to Grade 12",
 
   description = 
-    "Explore Edulectual K12 Online School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
+    "Explore Athena AI School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
 
   path = "/",
 

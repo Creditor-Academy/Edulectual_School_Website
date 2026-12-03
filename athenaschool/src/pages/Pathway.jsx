@@ -69,8 +69,8 @@ function Pathway() {
   return (
     <>
       <SEO
-        title="British vs Indian Curriculum | Edulectual K12"
-        description="Compare the British Pearson Edexcel and Indian NIOS online school pathways at Edulectual K12. Explore curricula, qualifications, exams and admissions for 2027-28."
+        title="British vs Indian Curriculum | Athena AI School"
+        description="Compare the British Pearson Edexcel and Indian NIOS online school pathways at Athena AI School. Explore curricula, qualifications, exams and admissions for 2027-28."
         path="/pathway"
       />
       <PathwayContent />

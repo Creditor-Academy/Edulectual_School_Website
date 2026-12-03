@@ -134,7 +134,7 @@ const steps = [
     number: 5,
     title: "Get Set Up",
     description:
-      "Receive your login details for the Edulectual K12 learning platform and your timetable according to your region.",
+      "Receive your login details for the Athena AI School learning platform and your timetable according to your region.",
     icon: Laptop,
     color: "#7C5CE0",
   },
@@ -142,7 +142,7 @@ const steps = [
     number: 6,
     title: "First Day of Class",
     description:
-      "Your child joins their online class, meets their teacher and begins their learning journey with Edulectual K12 Online School.",
+      "Your child joins their online class, meets their teacher and begins their learning journey with Athena AI School.",
     icon: GraduationCap,
     color: "#B4237A",
   },
@@ -268,7 +268,7 @@ const ApplyNow = () => {
             </div>
             <div>
               <span className="block text-lg font-bold text-[#14215B]">
-                Edulectual K12
+                Athena AI School
               </span>
               <span className="block text-[10px] font-bold tracking-[3px] text-blue-600">
                 ONLINE SCHOOL
@@ -463,7 +463,7 @@ const ApplyNow = () => {
                 </h1>
 
                 <p className="mt-6 text-lg leading-8 text-slate-600">
-                  Admissions for the 2027-28 academic year at Edulectual K12
+                  Admissions for the 2027-28 academic year at Athena AI School
                   Online School are open now. You can apply from India, the UAE,
                   Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or
                   Canada, and the process is the same everywhere. It takes a few
@@ -678,7 +678,7 @@ const ApplyNow = () => {
               </h2>
 
               <p className="mx-auto mt-4 max-w-3xl leading-7 text-slate-600">
-                Our admission process is designed to make joining Edulectual K12
+                Our admission process is designed to make joining Athena AI School
                 Online School simple, convenient and seamless for families
                 everywhere.
               </p>
@@ -1048,7 +1048,7 @@ const ApplyNow = () => {
                   <GraduationCap size={26} />
                 </div>
                 <div>
-                  <span className="block font-bold">Edulectual K12</span>
+                  <span className="block font-bold">Athena AI School</span>
                   <span className="text-[10px] tracking-[2px] text-blue-200">
                     ONLINE SCHOOL
                   </span>
@@ -1056,7 +1056,7 @@ const ApplyNow = () => {
               </a>
 
               <p className="text-sm leading-7 text-blue-100">
-                Edulectual K12 Online School is a fully online school for Nursery
+                Athena AI School is a fully online school for Nursery
                 to Grade 12, teaching the Pearson Edexcel British pathway and
                 the Indian curriculum with NIOS exams to families in India, the
                 Gulf, the UK, North America and Australia.
@@ -1139,7 +1139,7 @@ const ApplyNow = () => {
               </ul>
 
               <p className="mt-4 text-xs leading-6 text-blue-200">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only.
               </p>
 
@@ -1177,7 +1177,7 @@ const ApplyNow = () => {
           <div className="mt-12 border-t border-white/10 pt-8">
             <div className="flex flex-col gap-5 text-xs leading-6 text-blue-200 md:flex-row md:justify-between">
               <p>
-                © 2026 Edulectual K12 Online School. All rights reserved.
+                © 2026 Athena AI School. All rights reserved.
               </p>
 
               <div className="flex flex-wrap gap-4">

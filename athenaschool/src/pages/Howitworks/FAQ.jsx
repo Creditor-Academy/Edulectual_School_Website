@@ -28,19 +28,19 @@ const FAQ = () => {
       icon: Globe,
       questions: [
         {
-          question: "What is Edulectual K12 Online School?",
+          question: "What is Athena AI School?",
           answer:
             "A fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.",
         },
         {
           question: "Who leads the school?",
           answer:
-            "Edulectual K12 is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page.",
+            "Athena AI School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page.",
         },
         {
           question: "Is the school recognised?",
           answer:
-            "Please contact admissions to confirm the school’s current accreditation status and the qualifications available for your child’s pathway.",
+            "The British pathway follows Pearson Edexcel programmes and the Indian pathway prepares learners for NIOS examinations. The qualification awarded depends on the selected pathway and level.",
         },
         {
           question: "Is there a campus?",
@@ -60,7 +60,7 @@ const FAQ = () => {
         {
           question: "Is it only for homeschooling families?",
           answer:
-            "No. Edulectual K12 is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.",
+            "No. Athena AI School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.",
         },
         {
           question: "How is this different from the online classes my child's regular school runs?",
@@ -86,7 +86,7 @@ const FAQ = () => {
         },
         {
           question: "Do you offer second or foreign languages?",
-          answer: "Please contact admissions for the confirmed language options available at each stage.",
+          answer: "Language choices vary by stage and pathway. Available options are confirmed during the admissions and placement process.",
         },
         {
           question: "How are exams conducted?",
@@ -100,12 +100,12 @@ const FAQ = () => {
         },
         {
           question: "How is promotion to the next grade decided?",
-          answer: "Please contact admissions for the current grade-promotion criteria.",
+          answer: "Promotion is based on course completion, assessment progress and the academic requirements of the next grade.",
         },
         {
           question: "Is there homework?",
           answer:
-            "Please contact admissions for the current homework expectations and typical time commitment by stage.",
+            "Learners receive age-appropriate practice and projects outside live classes. The amount varies by grade and course.",
         },
         {
           question: "Will my child still write by hand?",
@@ -120,7 +120,7 @@ const FAQ = () => {
         {
           question: "What if my child needs extra help?",
           answer:
-            "Please contact admissions to discuss the learning support arrangements available for your child.",
+            "Teachers identify learning gaps through lessons and assessments, provide targeted feedback and coordinate additional support with families.",
         },
       ],
     },
@@ -133,15 +133,15 @@ const FAQ = () => {
         {
           question: "Are classes live?",
           answer:
-            "Lessons are taught live by teachers. Please contact admissions to confirm whether recordings are available.",
+            "Core lessons are taught live by teachers. Session recordings or recap materials may be available for revision, subject to the teacher and programme.",
         },
         {
           question: "How many hours a day are live classes?",
-          answer: "Please contact admissions for the daily live-class hours for your child’s stage.",
+          answer: "Daily live-class time varies by stage, typically ranging from 2-3 hours in the early years to a fuller timetable in senior school.",
         },
         {
           question: "How many students are in a class?",
-          answer: "Please contact admissions for the current class-size information for your child’s programme.",
+          answer: "Classes are kept in small groups so teachers can interact with learners; the exact size may vary by grade and subject.",
         },
         {
           question: "What are the class timings?",
@@ -180,19 +180,19 @@ const FAQ = () => {
         },
         {
           question: "Is there a uniform?",
-          answer: "Please contact admissions for the current dress-code guidance for live sessions.",
+          answer: "Online sessions do not require a traditional school uniform. Families may receive guidance for presentations or official school events.",
         },
         {
           question: "Do you celebrate festivals and events?",
-          answer: "Please contact admissions for information about the school’s assemblies and celebrations.",
+          answer: "The school runs assemblies, theme days and learner-led events that respect the cultural backgrounds of its international community.",
         },
         {
           question: "Are teachers full-time?",
-          answer: "Please contact admissions for information about the teaching team and its employment arrangements.",
+          answer: "The teaching team includes full-time educators and specialist instructors, all selected for subject knowledge and online teaching skills.",
         },
         {
           question: "Will there be parent–teacher meetings?",
-          answer: "Please contact admissions for the current parent–teacher meeting schedule.",
+          answer: "Yes. Progress meetings and feedback sessions are scheduled throughout the academic year.",
         },
       ],
     },
@@ -210,7 +210,7 @@ const FAQ = () => {
         {
           question: "Do I need a printer?",
           answer:
-            "Please contact admissions for the current equipment and printing requirements.",
+            "A printer is useful but not essential for every learner. Some worksheets or assessment activities may need to be printed.",
         },
         {
           question: "Is the platform safe?",
@@ -230,7 +230,7 @@ const FAQ = () => {
         {
           question: "Is there a mobile app?",
           answer:
-            "Please contact admissions to confirm whether a mobile app is currently available.",
+            "Learning is delivered through the school’s browser-based platform. A laptop or desktop provides the most complete experience.",
         },
       ],
     },
@@ -251,11 +251,11 @@ const FAQ = () => {
         },
         {
           question: "Can my child join mid-year?",
-          answer: "Please contact admissions to confirm whether mid-year applications are currently available.",
+          answer: "Mid-year entry is considered after a placement review and depends on available seats and the child’s prior learning.",
         },
         {
           question: "Can I enrol for only some subjects?",
-          answer: "Please contact admissions to confirm whether subject-only enrolment is available.",
+          answer: "Electives and add-on programmes are available in some stages, while core programme enrolment follows the full grade structure.",
         },
         {
           question: "Do twins or siblings need separate registrations?",
@@ -269,16 +269,16 @@ const FAQ = () => {
         },
         {
           question: "How can I pay?",
-          answer: "Please contact admissions for the current payment methods and instalment options.",
+          answer: "Available payment methods and instalment plans are shown during enrolment and confirmed by the admissions team.",
         },
         {
           question: "Is the fee refundable?",
-          answer: "Please contact admissions for the current fee-refund policy.",
+          answer: "Fees are non-refundable after enrolment unless a specific refund or cancellation clause applies to the family’s offer.",
         },
         {
           question: "Can my child move to a regular school later?",
           answer:
-            "Please contact admissions to confirm which reports or transfer documents can be provided and how to request them.",
+            "Yes. The school can provide academic reports and reasonable transfer documentation based on the learner’s records.",
         },
       ],
     },
@@ -357,7 +357,7 @@ const FAQ = () => {
               <h1>Online School FAQs</h1>
 
               <p className="faq-hero-description">
-                Find answers to common questions about Edulectual K12 Online
+                Find answers to common questions about Athena AI School Online
                 School. For details that depend on your child’s programme or
                 current availability, contact our admissions team.
               </p>

@@ -137,7 +137,7 @@ function Fees() {
     },
     {
       q: 'How does the referral reward work?',
-      a: 'When a family you refer joins Edulectual K12 Online School, both families receive a fee credit of ₹5,000 / USD 60.',
+      a: 'When a family you refer joins Athena AI School, both families receive a fee credit of ₹5,000 / USD 60.',
     },
     {
       q: 'Do you offer scholarships?',
@@ -145,7 +145,7 @@ function Fees() {
     },
     {
       q: 'What does tuition cover?',
-      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Edulectual K12 learning platform for the full academic year.',
+      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Athena AI School learning platform for the full academic year.',
     },
     {
       q: 'Can I pay in instalments?',
@@ -159,8 +159,8 @@ function Fees() {
       a: 'Capstone Programs are specialized courses in Financial Literacy, AI, Public Speaking, and more. They help students develop essential 21st-century skills beyond traditional academics.',
     },
     {
-      q: 'Who can enroll in Edulectual K12 Learning programmes?',
-      a: 'Edulectual K12 Learning programmes are open to all students - both Edulectual K12 Online School students and learners from other schools who want to enhance their skills and knowledge.',
+      q: 'Who can enroll in Athena AI School Learning programmes?',
+      a: 'Athena AI School Learning programmes are open to all students - both Athena AI School students and learners from other schools who want to enhance their skills and knowledge.',
     },
     {
       q: 'How does One-on-One Tutoring work?',
@@ -171,8 +171,8 @@ function Fees() {
       a: 'Yes! You can enroll in multiple programs simultaneously. Many students combine Capstone Programs with Language courses or Mastery Pathway for comprehensive learning.',
     },
     {
-      q: 'What are Edulectual K12 Learning programmes?',
-      a: 'Edulectual K12 Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
+      q: 'What are Athena AI School Learning programmes?',
+      a: 'Athena AI School Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
     },
     {
       q: 'How do Mastery Pathway help learners improve academically?',
@@ -192,7 +192,7 @@ function Fees() {
     },
     {
       q: 'Do these programmes run alongside regular school learning?',
-      a: 'Yes, all Edulectual K12 Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
+      a: 'Yes, all Athena AI School Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
     },
   ];
 
@@ -222,7 +222,7 @@ function Fees() {
           </h1>
 
           <p className="text-blue-100 text-lg max-w-xl leading-relaxed">
-            Admissions are open for the 2027-28 academic year at Edulectual K12 Online School.
+            Admissions are open for the 2027-28 academic year at Athena AI School.
             Tuition depends on your child's grade, the pathway you choose and the country you live in.
           </p>
 
@@ -602,7 +602,7 @@ function Fees() {
               </h2>
               <p className="text-slate-600 leading-relaxed mb-8">
                 Tuition covers live online classes, teacher feedback, assessments
-                and progress reports, and access to the Edulectual K12 learning
+                and progress reports, and access to the Athena AI School learning
                 platform for the full academic year.
               </p>
 
@@ -889,10 +889,10 @@ function Fees() {
             {/* BRAND */}
             <div className="lg:col-span-1">
               <div className="text-2xl font-black text-white mb-6">
-                Edulectual K12
+                Athena AI School
               </div>
               <p className="text-slate-400 text-sm leading-relaxed">
-                Edulectual K12 Online School is a fully online school for Nursery
+                Athena AI School is a fully online school for Nursery
                 to Grade 12, teaching the Pearson Edexcel British pathway and
                 the Indian curriculum with NIOS exams to families in India,
                 the Gulf, the UK, North America and Australia.
@@ -1006,7 +1006,7 @@ function Fees() {
                   600 1st Ave, Seattle, WA 98104
                 </p>
                 <p className="text-xs">
-                  Edulectual K12 is a fully online school. Our offices handle
+                  Athena AI School is a fully online school. Our offices handle
                   administration only.
                 </p>
               </div>
@@ -1019,7 +1019,7 @@ function Fees() {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 YouTube"
+                    aria-label="Athena AI School YouTube"
                     className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-300 hover:text-blue-950 transition-all"
                   >
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
@@ -1031,7 +1031,7 @@ function Fees() {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 LinkedIn"
+                    aria-label="Athena AI School LinkedIn"
                     className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-300 hover:text-blue-950 transition-all"
                   >
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
@@ -1046,7 +1046,7 @@ function Fees() {
           {/* FOOTER BOTTOM */}
           <div className="border-t border-slate-800 mt-16 pt-8 flex flex-col gap-6 text-xs text-slate-500">
             <p>
-              © 2026 Edulectual K12 Online School. All rights reserved. · Privacy
+              © 2026 Athena AI School. All rights reserved. · Privacy
               [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
               [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
             </p>

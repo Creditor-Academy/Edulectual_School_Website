@@ -6,8 +6,8 @@ const AboutPage = () => {
   return (
     <>
       <SEO
-        title="About Edulectual K12 | Our Vision and Values"
-        description="Discover Edulectual K12's vision, values and approach to flexible, teacher-led online education for learners from Nursery to Grade 12."
+        title="About Athena AI School | Our Vision and Values"
+        description="Discover Athena AI School's vision, values and approach to flexible, teacher-led online education for learners from Nursery to Grade 12."
         path="/about"
       />
       <div className="pt-16 bg-white">

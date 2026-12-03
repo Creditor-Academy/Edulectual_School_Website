@@ -5,12 +5,12 @@ const LearningGarageWho = () => {
     {
       icon: "🎒",
       title: "Learners aged 5–18",
-      description: "K-12 learners from Edulectual K12 Online School and beyond."
+      description: "K-12 learners from Athena AI School and beyond."
     },
     {
       icon: "🎓",
-      title: "Edulectual K12 Online School Learners",
-      description: "Special benefits for Edulectual K12 Online School Learners."
+      title: "Athena AI School Learners",
+      description: "Special benefits for Athena AI School Learners."
     },
     {
       icon: "🚀",
@@ -19,7 +19,7 @@ const LearningGarageWho = () => {
     },
     {
       icon: "📜",
-      title: "Edulectual K12 Online School Alumni",
+      title: "Athena AI School Alumni",
       description: "Our Alumni are welcome to join."
     }
   ];

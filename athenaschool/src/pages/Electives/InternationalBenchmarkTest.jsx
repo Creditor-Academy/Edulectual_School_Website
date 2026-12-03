@@ -44,7 +44,7 @@ const InternationalBenchmarkTest = () => {
           {/* Introduction */}
           <div className="text-center mb-12">
             <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto mb-6">
-              Edulectual K12 Online School has adopted the International Benchmark Test (IBT) conducted by one of the world's leading educational research centres, Australian Council for Educational Research (ACER), to diagnose, analyse and compare learner learning against global bench-marks.
+              Athena AI School has adopted the International Benchmark Test (IBT) conducted by one of the world's leading educational research centres, Australian Council for Educational Research (ACER), to diagnose, analyse and compare learner learning against global bench-marks.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto mb-6">
@@ -138,22 +138,22 @@ const InternationalBenchmarkTest = () => {
             </div>
           </div>
 
-          {/* #EdulectualK12 Section */}
+          {/* #AthenaK12 Section */}
           <div className="mb-12">
-            <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">#EdulectualK12</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">#AthenaK12</h2>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-gradient-to-br from-orange-100 to-orange-200 p-6 rounded-xl hover:shadow-lg transition-shadow">
-                <h3 className="text-xl font-semibold text-orange-900 mb-2">#EdulectualK12</h3>
+                <h3 className="text-xl font-semibold text-orange-900 mb-2">#AthenaK12</h3>
                 <p className="text-gray-700">Times are changing...</p>
               </div>
 
               <div className="bg-gradient-to-br from-pink-100 to-pink-200 p-6 rounded-xl hover:shadow-lg transition-shadow">
-                <h3 className="text-xl font-semibold text-pink-900 mb-2">#EdulectualK12</h3>
+                <h3 className="text-xl font-semibold text-pink-900 mb-2">#AthenaK12</h3>
                 <p className="text-gray-700">Why did you choose an online school? (Mrs Seemple Sunela)</p>
               </div>
 
               <div className="bg-gradient-to-br from-indigo-100 to-indigo-200 p-6 rounded-xl hover:shadow-lg transition-shadow">
-                <h3 className="text-xl font-semibold text-indigo-900 mb-2">#EdulectualK12</h3>
+                <h3 className="text-xl font-semibold text-indigo-900 mb-2">#AthenaK12</h3>
                 <p className="text-gray-700">Dhanush has something to say and we all should listen</p>
               </div>
             </div>

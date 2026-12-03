@@ -72,7 +72,7 @@ function EnquiryForm() {
 
             <h3 className="text-2xl font-bold text-white leading-tight">
               Leap ahead with
-              <span className="text-[#F4C542]"> Edulectual K12</span>
+              <span className="text-[#F4C542]"> Athena AI School</span>
             </h3>
 
             <p className="text-white/75 text-sm mt-2 leading-relaxed">
@@ -217,7 +217,7 @@ function EnquiryForm() {
               />
 
               <span>
-                By submitting this form, I agree to Edulectual K12's
+                By submitting this form, I agree to Athena AI School's
                 terms, privacy policy and data usage policy.
               </span>
             </label>

@@ -239,11 +239,11 @@ export default function HowItWorks() {
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-blue-950 leading-tight mb-6">
                 How Online School Works at{" "}
-                <span className="text-blue-600">Edulectual K12</span>
+                <span className="text-blue-600">Athena AI School</span>
               </h1>
 
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-8">
-                Online school at Edulectual K12 works much like a good school
+                Online school at Athena AI School works much like a good school
                 day, only your child logs in from home instead of travelling to
                 a campus. There is a fixed timetable, a class, a teacher who
                 knows your child and a clear plan for each term. This page
@@ -328,7 +328,7 @@ export default function HowItWorks() {
               </h2>
 
               <p className="text-gray-700 leading-relaxed mb-4">
-                Classes are taught live by our teachers on the Edulectual K12
+                Classes are taught live by our teachers on the Athena AI School
                 learning platform. Your child joins at set times, takes part in
                 discussion, answers questions and works with classmates in
                 small groups.
@@ -698,7 +698,7 @@ export default function HowItWorks() {
 
               <p className="text-gray-600 mb-6">
                 Still deciding? Explore more about learning online at
-                Edulectual K12.
+                Athena AI School.
               </p>
 
               <div className="flex flex-wrap gap-3">

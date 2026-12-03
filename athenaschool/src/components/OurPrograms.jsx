@@ -89,7 +89,7 @@ const StageCard = ({ image, title, description, links, accent }) => {
         <div className="flex flex-wrap gap-2">
           {links.map((link, index) => (
             <a
-              href="#"
+              href={["/primary", "/how-it-works", "/why-online-school", "/fees", "/contact"][index]}
               key={index}
               className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-blue-50 text-blue-800 text-xs font-medium hover:bg-blue-100 transition-colors"
             >
@@ -244,7 +244,7 @@ const OurPrograms = () => {
               </h1>
 
               <p className="text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mb-8">
-                This page brings together every programme at Edulectual K12
+                This page brings together every programme at Athena AI School
                 Online School. Start with your child's age or grade, then
                 choose the pathway that fits your plans: the Pearson Edexcel
                 British pathway or the Indian curriculum pathway with NIOS.
@@ -418,7 +418,7 @@ const OurPrograms = () => {
               </p>
 
               <a
-                href="#"
+                href="/fees"
                 className="inline-flex items-center gap-2 mt-4 font-bold text-blue-700 hover:text-blue-900"
               >
                 See all fees
@@ -475,7 +475,7 @@ const OurPrograms = () => {
             ].map((item, index) => (
               <a
                 key={index}
-                href="#"
+                href="/fees"
                 className="px-5 py-3 bg-white rounded-full text-sm font-medium text-[#14245B] shadow-sm hover:shadow-md hover:bg-blue-50 transition-all"
               >
                 {item}

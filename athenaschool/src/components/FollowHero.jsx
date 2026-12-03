@@ -24,7 +24,7 @@ const FollowHero = () => {
 
             {/* Heading */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.1] text-[#14234f] mb-6">
-              Edulectual K12 Online School
+              Athena AI School
               <span className="block text-blue-600 mt-2">
                 Learning FLOWW
               </span>
@@ -38,7 +38,7 @@ const FollowHero = () => {
             {/* Description */}
             <p className="text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl mb-8">
               Foundational and future skills for learners who want to grow
-              beyond the classroom. Edulectual K12 Online School FLOWW prepares children
+              beyond the classroom. Athena AI School FLOWW prepares children
               with strong foundational and future skills without requiring
               them to leave the comfort of their existing schools.
             </p>

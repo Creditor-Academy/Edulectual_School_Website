@@ -6,7 +6,7 @@ const testimonials = [
     id: 1,
     name: "Sadiq Khan",
     location: "Parent of Zoya · Class 3 · Gurgaon",
-    text: "Edulectual K12 Online School has been an incredible journey for my daughter. The flexibility of online learning combined with high-tech AI tools has helped her excel beyond traditional methods.",
+    text: "Athena AI School has been an incredible journey for my daughter. The flexibility of online learning combined with high-tech AI tools has helped her excel beyond traditional methods.",
     rating: 5,
     accent: "border-[#2463EB]",
     bg: "bg-[#EFF6FF]",
@@ -15,7 +15,7 @@ const testimonials = [
     id: 2,
     name: "Anita Sharma",
     location: "Parent of Aryan · Class 7 · Mumbai",
-    text: "The personalized attention Aryan receives is unmatched. Edulectual K12 Online School's curriculum is forward-thinking, and the transition to virtual classrooms was completely seamless.",
+    text: "The personalized attention Aryan receives is unmatched. Athena AI School's curriculum is forward-thinking, and the transition to virtual classrooms was completely seamless.",
     rating: 5,
     accent: "border-[#0F766E]",
     bg: "bg-[#EFFBF8]",
@@ -109,7 +109,7 @@ const ParentTestimonials = () => {
           <p className="text-[#64748B] text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
             Discover how families are experiencing flexible learning,
             personalised teaching and a better online school journey
-            with Edulectual K12.
+            with Athena AI School.
           </p>
         </div>
 

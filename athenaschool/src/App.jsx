@@ -364,6 +364,18 @@ function App() {
 
             <Route path="/k12-online-school" element={<Page><AthenaAISchool /></Page>} />
             <Route path="/wisdom-ai-school" element={<Page><AthenaAISchool /></Page>} />
+            <Route path="/igcse" element={<Page><CambridgeIGCSE /></Page>} />
+            <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
+            <Route path="/music-arts" element={<Page><MusicArtsPartner /></Page>} />
+            <Route path="/book-trial" element={<Page><ApplyNow /></Page>} />
+            <Route path="/apply" element={<Page><ApplyNow /></Page>} />
+            <Route path="/academics/ncf-india" element={<Page><NCFIndia /></Page>} />
+            <Route path="/academics/learning-culture" element={<Page><LearningCulture /></Page>} />
+            <Route path="/academics/pre-primary" element={<Page><PrePrimary /></Page>} />
+            <Route path="/academics/primary" element={<Page><Primary /></Page>} />
+            <Route path="/academics/middle" element={<Page><Middle /></Page>} />
+            <Route path="/academics/senior-school" element={<Page><SeniorSchool /></Page>} />
+            <Route path="/academics/music-arts-partner" element={<Page><MusicArtsPartner /></Page>} />
 
             <Route path="/our-vision" element={<Page><OurVision /></Page>} />
             <Route path="/mission-bridge" element={<Page><MissionBridge /></Page>} />

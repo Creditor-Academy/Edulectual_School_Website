@@ -30,11 +30,11 @@ const Press = () => {
 
   const sections = [
     {
-      title: "Edulectual K12 Online School",
+      title: "Athena AI School",
       items: ["Daily Hunt", "Edu Times", "Social Nama", "The Print"],
     },
     {
-      title: "Stride + Edulectual K12 Online School",
+      title: "Stride + Athena AI School",
       items: [
         "Live Mint",
         "Indian Express",
@@ -100,7 +100,7 @@ const Press = () => {
               <nav className="text-[11px] mb-8 flex items-center gap-2 font-bold uppercase tracking-widest text-gray-400">
                 <span>Home</span>
                 <span className="text-gray-300"> &gt; </span>
-                <span className="text-gray-400">Being Edulectual K12</span>
+                <span className="text-gray-400">Being Athena AI School</span>
                 <span className="text-gray-300"> &gt; </span>
                 <span className="text-[#074D8D]">Press</span>
               </nav>

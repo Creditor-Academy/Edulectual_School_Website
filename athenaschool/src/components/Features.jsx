@@ -386,7 +386,7 @@ const ProgramHighlight = () => {
             ].map((link, index) => (
               <a
                 key={index}
-                href="#"
+                href={["/how-it-works", "/technology", "/why-online-school", "/special-education", "/resources"][index]}
                 className="bg-white px-5 py-3 rounded-full text-xs font-semibold text-blue-950 shadow-sm hover:bg-blue-50 hover:text-blue-700 transition-all"
               >
                 {link}

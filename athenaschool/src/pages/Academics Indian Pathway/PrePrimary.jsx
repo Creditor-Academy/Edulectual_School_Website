@@ -306,7 +306,7 @@ const PrePrimary = () => {
               </h1>
 
               <p className="mb-9 max-w-2xl text-lg leading-relaxed text-blue-100 md:text-xl">
-                Pre-Primary at Edulectual K12 is the Indian curriculum start to
+                Pre-Primary at Athena AI School is the Indian curriculum start to
                 school: Nursery, LKG (Lower Kindergarten) and UKG (Upper
                 Kindergarten). Children learn through play, songs, stories and
                 activities, in short live online sessions designed for little
@@ -398,7 +398,7 @@ const PrePrimary = () => {
             </h2>
 
             <p className="mt-6 text-lg leading-relaxed text-gray-600">
-              Pre-Primary at Edulectual K12 is the Indian curriculum starting
+              Pre-Primary at Athena AI School is the Indian curriculum starting
               point for young learners. It includes Nursery, LKG (Lower
               Kindergarten) and UKG (Upper Kindergarten).
             </p>
@@ -444,7 +444,7 @@ const PrePrimary = () => {
       {/* The Three Years */}
       <section className="bg-sky-50 py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-12 text-center">
+          <div className="pre-primary-progression-heading mb-12 text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
               Learning Progression
             </span>

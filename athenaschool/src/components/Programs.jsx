@@ -141,8 +141,8 @@ const Programs = () => {
   return (
     <main className="programmes-page w-full overflow-hidden bg-white font-sans text-[#172554]">
       <SEO
-        title="Online School Programs | Edulectual K12"
-        description="Explore Edulectual K12 online school programs from Nursery to Grade 12, including Early Years, Primary, Middle School and Senior School."
+        title="Online School Programs | Athena AI School"
+        description="Explore Athena AI School online school programs from Nursery to Grade 12, including Early Years, Primary, Middle School and Senior School."
         path="/programs"
       />
 
@@ -181,7 +181,7 @@ const Programs = () => {
             <div className="flex flex-wrap gap-4">
               <a
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] shadow-md transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-white shadow-md transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={17} />
@@ -562,7 +562,8 @@ const Programs = () => {
 
             <a
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#1769AA] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#12548B]"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#1769AA] px-6 py-3 text-sm font-bold text-white"
+              style={{ color: "#ffffff" }}
             >
               Book your trial <ArrowRight size={16} />
             </a>

@@ -6,8 +6,8 @@ const ContactPage = () => {
   return (
     <>
       <SEO
-        title="Contact Edulectual K12 Online School"
-        description="Contact Edulectual K12 Online School for admissions, program information, trial classes and support."
+        title="Contact Athena AI School"
+        description="Contact Athena AI School for admissions, program information, trial classes and support."
         path="/contact"
       />
       <div className="pt-16 bg-white">

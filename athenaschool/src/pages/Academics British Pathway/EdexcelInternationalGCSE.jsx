@@ -35,7 +35,7 @@ const EdexcelInternationalGCSE = () => {
           series they enter.
           <br />
           <span className="igcse-placeholder">
-            [PLACEHOLDER: Confirm which series Edulectual K12 students usually
+            [PLACEHOLDER: Confirm which series Athena AI School students usually
             enter.]
           </span>
         </>
@@ -232,7 +232,7 @@ const EdexcelInternationalGCSE = () => {
             <span className="igcse-eyebrow">Exam guidance</span>
             <h2>Exam Centres and Entries for Online Students</h2>
             <p>
-              Because Edulectual K12 is an online school, students sit their
+              Because Athena AI School is an online school, students sit their
               exams in person at a Pearson-approved exam centre, often a local
               school or British Council office that accepts external candidates.
               We will:
@@ -332,7 +332,7 @@ const EdexcelInternationalGCSE = () => {
                 Edexcel International A Level
               </Link>
               <Link to="/edexcel-uk">
-                Pearson Edexcel at Edulectual K12
+                Pearson Edexcel at Athena AI School
               </Link>
               <Link to="/fees">Online school fees</Link>
             </div>

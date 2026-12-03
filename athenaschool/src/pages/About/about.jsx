@@ -88,7 +88,7 @@ const About = () => {
           <div>
             <span className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#FFEBC5] px-4 py-2 text-sm font-semibold text-[#73521A]">
               <Sparkles size={16} />
-              About Edulectual K12
+              About Athena AI School
             </span>
 
             <h1 className="mb-6 text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
@@ -98,7 +98,7 @@ const About = () => {
             </h1>
 
             <p className="mb-6 text-lg leading-relaxed text-gray-600">
-              Edulectual K12 Online School provides structured online education
+              Athena AI School provides structured online education
               for children from Nursery to Grade 12, combining live teaching,
               thoughtful learning experiences and recognised examination
               pathways.
@@ -227,7 +227,7 @@ const About = () => {
             </p>
 
             <p>
-              We built Edulectual K12 for them: a structured school day
+              We built Athena AI School for them: a structured school day
               delivered online, with real teachers, a clear curriculum and
               recognised exams at the end of it.
             </p>
@@ -313,7 +313,7 @@ const About = () => {
               </h2>
 
               <p className="mb-6 text-lg leading-relaxed text-gray-600">
-                Edulectual K12 is fully online. Every class, assessment and
+                Athena AI School is fully online. Every class, assessment and
                 parent meeting takes place online, allowing learners to
                 participate from home while following a structured academic
                 routine.
@@ -559,7 +559,7 @@ const About = () => {
           </h2>
 
           <p className="mx-auto mb-8 max-w-3xl text-lg leading-relaxed text-blue-100">
-            Explore Edulectual K12 and see how a structured online school,
+            Explore Athena AI School and see how a structured online school,
             thoughtful teaching and flexible learning can support your child's
             education.
           </p>

@@ -216,7 +216,7 @@ const About = () => {
 
               <div>
                 <span className="font-[Fredoka] text-xl md:text-2xl font-bold text-[#14215B]">
-                  Edulectual K12
+                  Athena AI School
                 </span>
                 <span className="block text-[10px] tracking-[3px] font-bold text-[#2563EB]">
                   ONLINE SCHOOL
@@ -370,12 +370,12 @@ const About = () => {
               </span>
 
               <h1 className="font-[Fredoka] text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-6 text-[#14215B]">
-                About Edulectual K12{" "}
+                About Athena AI School{" "}
                 <span className="text-[#2563EB]">Online School</span>
               </h1>
 
               <p className="text-lg text-gray-600 leading-relaxed mt-6">
-                Edulectual K12 Online School is an online school for children
+                Athena AI School is an online school for children
                 from Nursery to Grade 12. We teach two pathways, the Pearson
                 Edexcel British curriculum and the Indian curriculum with NIOS
                 examinations, and each one follows the same curriculum in every
@@ -507,7 +507,7 @@ const About = () => {
             </p>
 
             <p className="text-gray-600 leading-8 mb-5">
-              We built Edulectual K12 for them: a structured school day
+              We built Athena AI School for them: a structured school day
               delivered online, with real teachers, a clear curriculum and
               recognised exams at the end of it.
             </p>
@@ -527,9 +527,9 @@ const About = () => {
         <div className="max-w-7xl mx-auto">
 
           <SectionHeading
-            eyebrow="The People Behind Edulectual"
+            eyebrow="The People Behind Athena"
             title="Our Founders"
-            description="Edulectual K12 Online School is led by the co-founders of Athena LMS, the learning platform company behind our technology."
+            description="Athena AI School is led by the co-founders of Athena LMS, the learning platform company behind our technology."
           />
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -540,7 +540,7 @@ const About = () => {
                 <div className="overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-paulmichael.jpg"
-                    alt="PaulMichael Rowland, Co-Founder of Edulectual K12 Online School"
+                    alt="PaulMichael Rowland, Co-Founder of Athena AI School"
                     loading="lazy"
                     className="w-full h-80 object-cover"
                   />
@@ -571,7 +571,7 @@ const About = () => {
                 <div className="overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-javed.jpg"
-                    alt="Javed Irshad, Co-Founder of Edulectual K12 Online School"
+                    alt="Javed Irshad, Co-Founder of Athena AI School"
                     loading="lazy"
                     className="w-full h-80 object-cover"
                   />
@@ -661,7 +661,7 @@ const About = () => {
                 </h2>
 
                 <p className="text-gray-600 leading-8">
-                  Edulectual K12 is fully online, and we do not run a physical
+                  Athena AI School is fully online, and we do not run a physical
                   campus. Our team is reachable through our India and USA
                   offices{" "}
                   <span className="text-orange-600 font-semibold">
@@ -680,7 +680,7 @@ const About = () => {
       <section className="py-20 md:py-24 px-6 bg-[#F1F8F4]">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
-            eyebrow="Edulectual K12"
+            eyebrow="Athena AI School"
             title="Facts at a glance"
           />
 
@@ -727,7 +727,7 @@ const About = () => {
             </h2>
 
             <p className="text-gray-600 leading-relaxed mb-8">
-              Still deciding? Explore more about Edulectual K12 and find
+              Still deciding? Explore more about Athena AI School and find
               answers to common questions.
             </p>
 
@@ -751,7 +751,7 @@ const About = () => {
               className="group border border-gray-200 rounded-2xl p-6 hover:border-blue-200 transition"
             >
               <summary className="font-bold text-[#14215B] cursor-pointer list-none flex items-center justify-between gap-4">
-                Does Edulectual K12 have a campus?
+                Does Athena AI School have a campus?
                 <span className="text-blue-600 text-xl group-open:rotate-45 transition-transform">
                   +
                 </span>
@@ -765,7 +765,7 @@ const About = () => {
 
             <details className="group border border-gray-200 rounded-2xl p-6 hover:border-blue-200 transition">
               <summary className="font-bold text-[#14215B] cursor-pointer list-none flex items-center justify-between gap-4">
-                Who founded Edulectual K12 Online School?
+                Who founded Athena AI School?
                 <span className="text-blue-600 text-xl group-open:rotate-45 transition-transform">
                   +
                 </span>
@@ -884,7 +884,7 @@ const About = () => {
         href="https://wa.me/919811773207"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contact Edulectual K12 on WhatsApp"
+        aria-label="Contact Athena AI School on WhatsApp"
         className="fixed bottom-24 md:bottom-6 right-5 bg-green-500 text-white p-4 rounded-full shadow-xl hover:bg-green-600 hover:scale-110 transition-all duration-300 z-50"
       >
         <MessageCircle size={28} />

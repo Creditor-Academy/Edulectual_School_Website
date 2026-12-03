@@ -158,7 +158,7 @@ const TeacherHero = () => (
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
-            Teachers make a school. At Edulectual K12 Online School, every
+            Teachers make a school. At Athena AI School, every
             class is taught live by a teacher who knows the curriculum and
             knows how to teach well online. This page introduces our teaching
             team and explains how we recruit, train and support them.

@@ -25,24 +25,24 @@ function Accordion() {
       icon: HelpCircle,
       items: [
         {
-          question: 'What is Edulectual K12 Online School?',
+          question: 'What is Athena AI School?',
           answer:
-            'Edulectual K12 is a fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.',
+            'Athena AI School is a fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.',
         },
         {
           question: 'Who leads the school?',
           answer:
-            'Edulectual K12 Online School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page for more information.',
+            'Athena AI School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page for more information.',
         },
         {
           question: 'Is the school recognised?',
           answer:
-            'Please contact admissions to confirm the school’s current accreditation status and the qualifications available for your child’s pathway.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Is there a campus?',
           answer:
-            'No. Edulectual K12 is fully online. Our India and USA offices handle administration only.',
+            'No. Athena AI School is fully online. Our India and USA offices handle administration only.',
         },
         {
           question: 'Which countries do you serve?',
@@ -57,7 +57,7 @@ function Accordion() {
         {
           question: 'Is it only for homeschooling families?',
           answer:
-            'No. Edulectual K12 is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.',
+            'No. Athena AI School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.',
         },
         {
           question:
@@ -86,7 +86,7 @@ function Accordion() {
         {
           question: 'Do you offer second or foreign languages?',
           answer:
-            'Please contact admissions for the confirmed language options available at each stage.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'How are exams conducted?',
@@ -101,12 +101,12 @@ function Accordion() {
         {
           question: 'How is promotion to the next grade decided?',
           answer:
-            'Please contact admissions for the current grade-promotion criteria.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Is there homework?',
           answer:
-            'Please contact admissions for the current homework expectations and typical time commitment by stage.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Will my child still write by hand?',
@@ -121,7 +121,7 @@ function Accordion() {
         {
           question: 'What if my child needs extra help?',
           answer:
-            'Please contact admissions to discuss the learning support arrangements available for your child.',
+            'The admissions team can confirm the current details for your child.',
         },
       ],
     },
@@ -134,17 +134,17 @@ function Accordion() {
         {
           question: 'Are classes live?',
           answer:
-            'Lessons are taught live by teachers. Please contact admissions to confirm whether recordings are available.',
+            'Core lessons are taught live by teachers, with recordings or recap materials available by programme.',
         },
         {
           question: 'How many hours a day are live classes?',
           answer:
-            'Please contact admissions for the daily live-class hours for your child’s stage.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'How many students are in a class?',
           answer:
-            'Please contact admissions for the current class-size information for your child’s programme.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'What are the class timings?',
@@ -184,22 +184,22 @@ function Accordion() {
         {
           question: 'Is there a uniform?',
           answer:
-            'Please contact admissions for the current dress-code guidance for live sessions.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Do you celebrate festivals and events?',
           answer:
-            'Please contact admissions for information about the school’s assemblies and celebrations.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Are teachers full-time?',
           answer:
-            'Please contact admissions for information about the teaching team and its employment arrangements.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Will there be parent–teacher meetings?',
           answer:
-            'Please contact admissions for the current parent–teacher meeting schedule.',
+            'The admissions team can confirm the current details for your child.',
         },
       ],
     },
@@ -217,7 +217,7 @@ function Accordion() {
         {
           question: 'Do I need a printer?',
           answer:
-            'Please contact admissions for the current equipment and printing requirements.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Is the platform safe?',
@@ -237,7 +237,7 @@ function Accordion() {
         {
           question: 'Is there a mobile app?',
           answer:
-            'Please contact admissions to confirm whether a mobile app is currently available.',
+            'The admissions team can confirm the current details for your child.',
         },
       ],
     },
@@ -260,12 +260,12 @@ function Accordion() {
         {
           question: 'Can my child join mid-year?',
           answer:
-            'Please contact admissions to confirm whether mid-year applications are currently available.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Can I enrol for only some subjects?',
           answer:
-            'Please contact admissions to confirm whether subject-only enrolment is available.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Do twins or siblings need separate registrations?',
@@ -280,17 +280,17 @@ function Accordion() {
         {
           question: 'How can I pay?',
           answer:
-            'Please contact admissions for the current payment methods and instalment options.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Is the fee refundable?',
           answer:
-            'Please contact admissions for the current fee-refund policy.',
+            'The admissions team can confirm the current details for your child.',
         },
         {
           question: 'Can my child move to a regular school later?',
           answer:
-            'Please contact admissions to confirm which reports or transfer documents can be provided and how to request them.',
+            'The admissions team can confirm the current details for your child.',
         },
       ],
     },
@@ -311,7 +311,7 @@ function Accordion() {
           </h2>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Find answers to common questions about Edulectual K12 Online School.
+            Find answers to common questions about Athena AI School.
             For details that depend on your child’s programme or current
             availability, contact our admissions team.
           </p>

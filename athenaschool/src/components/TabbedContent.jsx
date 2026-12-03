@@ -379,7 +379,7 @@ function TabbedContent() {
           </span>
 
           <h2 className="mt-5 text-3xl font-extrabold text-[#172554] md:text-4xl">
-            What Students Get at Edulectual K12
+            What Students Get at Athena AI School
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600 md:text-base">
@@ -489,7 +489,7 @@ function TabbedContent() {
               </div>
 
               <h3 className="mt-3 text-2xl font-extrabold md:text-3xl">
-                Ready to explore Edulectual K12?
+                Ready to explore Athena AI School?
               </h3>
 
               <p className="mt-3 max-w-xl text-sm leading-7 text-white/85">

@@ -6,9 +6,9 @@ const NotFound = () => {
   const { pathname } = useLocation();
 
   useLayoutEffect(() => {
-    const title = "404 Page Not Found | Edulectual K12";
+    const title = "404 Page Not Found | Athena AI School";
     const description =
-      "The page you are looking for could not be found. Visit Edulectual K12 Online School to explore our online learning programmes.";
+      "The page you are looking for could not be found. Visit Athena AI School to explore our online learning programmes.";
 
     document.title = title;
 
@@ -34,7 +34,7 @@ const NotFound = () => {
       document
         .querySelectorAll('[data-not-found-seo="true"]')
         .forEach((element) => element.remove());
-      document.title = "Edulectual K12 Online School | Nursery to Grade 12";
+      document.title = "Athena AI School | Nursery to Grade 12";
     };
   }, [pathname]);
 
@@ -66,7 +66,7 @@ const NotFound = () => {
           {/* Brand Label */}
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-[#EFFAF6] rounded-full text-[#0F766E] text-sm font-bold mb-8">
             <BookOpen size={16} aria-hidden="true" />
-            Edulectual K12 Online School
+            Athena AI School
           </div>
 
           {/* 404 */}
