@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -13,7 +14,6 @@ import {
   PlayCircle,
   Heart,
   CheckCircle,
-  Sparkles,
   BookOpen,
   Mail,
   Phone,
@@ -496,77 +496,7 @@ const OurLeaders = () => {
 
       </section>
 
-      {/* Admissions CTA */}
-      <section className="sec admissions-cta-section">
-
-        <div className="container">
-
-          <div className="band">
-
-            <span className="blob b5"></span>
-
-            <div className="band-c">
-
-              <span className="eyebrow">
-                <Sparkles size={16} />
-                Admissions Now Open
-              </span>
-
-              <h2>Admissions for 2027-28 are open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then
-                apply when you are ready. The{" "}
-                <span className="money">₹999</span> /{" "}
-                <span className="money">USD 12</span> registration fee
-                is waived during our launch.
-              </p>
-
-              <p className="band-fees">
-                Annual fees from{" "}
-                <span className="money">₹71,000</span> (India) /{" "}
-                <span className="money">USD 2,200</span> (international
-                families).
-
-                <Link to="/fees" className="band-link">
-                  See full fees <ArrowRight size={15} />
-                </Link>
-              </p>
-
-              <div className="cta-row">
-
-                <Link
-                  to="/apply-now#free-trial"
-                  className="btn btn-primary free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={17} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="btn btn-light apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-
-              </div>
-
-            </div>
-
-            <div className="band-img">
-              <img
-                src="/assets/images/girls-wave.jpg"
-                alt="Two girls waving to their class on a laptop"
-                loading="lazy"
-              />
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
+      <AdmissionsCTA />
 
       {/* Footer */}
       {/* <footer className="academics-footer">

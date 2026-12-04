@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Download,
   FileText,
@@ -14,7 +15,6 @@ import {
   Monitor,
   Clock,
   Star,
-  CheckCircle,
   GraduationCap,
 } from "lucide-react";
 
@@ -530,80 +530,7 @@ const ResourcesDownloads = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="bg-white px-4 py-16 md:py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-700 shadow-2xl">
-          <div className="absolute -right-20 -top-24 h-80 w-80 rounded-full bg-white/10 blur-2xl" />
-          <div className="absolute -bottom-28 left-1/3 h-80 w-80 rounded-full bg-cyan-300/10 blur-2xl" />
-
-          <div className="relative grid items-center gap-10 p-8 md:p-12 lg:grid-cols-5 lg:p-16">
-            <div className="lg:col-span-3">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-bold text-white">
-                <CheckCircle className="h-4 w-4" />
-                Admissions Open
-              </span>
-
-              <h2 className="mb-5 font-['Fredoka'] text-3xl font-bold text-white md:text-4xl lg:text-5xl">
-                Admissions for 2027-28 Are Open
-              </h2>
-
-              <p className="mb-5 max-w-2xl text-base leading-8 text-blue-100 md:text-lg">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <span className="font-extrabold text-yellow-300">₹999</span> /{" "}
-                <span className="font-extrabold text-yellow-300">USD 12</span>{" "}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="mb-8 text-sm font-semibold text-blue-100 md:text-base">
-                Annual fees from{" "}
-                <span className="font-extrabold text-yellow-300">
-                  ₹71,000
-                </span>{" "}
-                (India) /{" "}
-                <span className="font-extrabold text-yellow-300">
-                  USD 2,200
-                </span>{" "}
-                (international families).{" "}
-                <Link
-                  to="/fees"
-                  className="inline-flex items-center gap-1 font-extrabold text-white underline underline-offset-4 hover:text-yellow-300"
-                >
-                  See full fees <ArrowRight className="h-4 w-4" />
-                </Link>
-              </p>
-
-              <div className="flex flex-col gap-4 sm:flex-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-extrabold text-slate-900 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a Free 2-Week Trial
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-2">
-              <div className="overflow-hidden rounded-3xl border-4 border-white/20 shadow-2xl">
-                <img
-                  src="/assets/images/boy-tablet.jpg"
-                  alt="Boy joining an online class from home on a laptop"
-                  loading="lazy"
-                  className="h-64 w-full object-cover md:h-80"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
     </main>
   );
 };

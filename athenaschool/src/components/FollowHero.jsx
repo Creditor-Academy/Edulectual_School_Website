@@ -80,19 +80,11 @@ const FollowHero = () => {
 
               {/* FLOWW Illustration Placeholder */}
               <div className="relative z-10 text-center px-6">
-                <div className="w-20 h-20 sm:w-24 sm:h-24 mx-auto rounded-3xl bg-blue-600 flex items-center justify-center shadow-lg mb-5">
-                  <span className="text-white text-3xl sm:text-4xl font-black">
-                    F
-                  </span>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-[#14234f]">
-                  Learn
-                </h3>
-
-                <p className="text-sm sm:text-base text-slate-500 mt-2">
-                  Grow · Explore · Master
-                </p>
+                <img
+                  src="/assets/images/child.webp"
+                  alt="A child learning with an AI robot"
+                  className="w-40 h-40 sm:w-120 sm:h-90 mx-auto rounded-full border-4 border-teal-600 object-cover shadow-lg"
+                />
               </div>
             </div>
 

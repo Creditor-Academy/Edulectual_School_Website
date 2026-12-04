@@ -35,21 +35,22 @@ const LearningGarageBenefits = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-white">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-[#f5f8fc] px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Why it works</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Why Learning Garage Matters
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {benefits.map((benefit, index) => (
-            <div key={index} className="flex items-start gap-4">
-              <div className="text-3xl flex-shrink-0">{benefit.icon}</div>
+            <div key={index} className="flex items-start gap-4 rounded-[1.5rem] border border-slate-100 bg-white p-6 shadow-sm">
+              <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-blue-50 text-2xl">{benefit.icon}</div>
               <div>
-                <h3 className="text-xl font-bold text-blue-900 mb-2">{benefit.title}</h3>
-                <p className="text-gray-600">{benefit.description}</p>
+                <h3 className="mb-2 text-lg font-extrabold text-slate-900">{benefit.title}</h3>
+                <p className="text-sm leading-6 text-slate-600">{benefit.description}</p>
               </div>
             </div>
           ))}
@@ -66,16 +67,6 @@ const LearningGarageBenefits = () => {
           </div>
         </div>
 
-        <div className="mt-8 bg-gray-100 rounded-lg p-6 text-center">
-          <h3 className="text-xl font-bold text-gray-800 mb-2">Workspace for Parents:</h3>
-          <p className="text-gray-700">Free Wi-Fi workspaces for parents to relax or work while their child learns, explores, and creates.</p>
-        </div>
-
-        <div className="mt-8 text-center">
-          <button className="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition-colors">
-            Register Now
-          </button>
-        </div>
       </div>
     </section>
   );

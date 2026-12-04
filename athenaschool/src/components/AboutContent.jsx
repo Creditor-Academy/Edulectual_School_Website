@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import AdmissionsCTA from "./AdmissionsCTA";
 import {
   GraduationCap,
   BookOpen,
@@ -782,73 +783,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* ================= ADMISSIONS CTA ================= */}
-      <section className="py-20 px-6 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="relative bg-[#14215B] rounded-[32px] overflow-hidden">
-
-            {/* DECORATIONS */}
-            <div className="absolute top-0 right-0 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-400/20 rounded-full blur-3xl" />
-
-            <div className="grid lg:grid-cols-2 items-center relative z-10">
-
-              {/* CTA CONTENT */}
-              <div className="p-8 md:p-12 lg:p-16">
-                <span className="inline-block bg-white/10 text-yellow-300 px-4 py-2 rounded-full text-sm font-bold mb-6">
-                  Admissions Open 2027-28
-                </span>
-
-                <h2 className="font-[Fredoka] text-3xl md:text-5xl font-bold !text-white leading-tight mb-6">
-                  Give your child a school that moves with them.
-                </h2>
-
-                <p className="!text-white leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The{" "}
-                  <span className="font-bold">₹999 / USD 12</span>{" "}
-                  registration fee is waived during our launch.
-                </p>
-
-                <p className="!text-white mb-6">
-                  Annual fees from{" "}
-                  <span className="font-bold">₹71,000</span>{" "}
-                  (India) /{" "}
-                  <span className="font-bold">USD 2,200</span>{" "}
-                  (international families).
-                </p>
-
-                <a
-                  href="/fees"
-                  className="inline-flex items-center text-yellow-300 font-bold underline underline-offset-4 mb-8 hover:text-yellow-200"
-                >
-                  See full fees <ArrowRight size={16} className="ml-2" />
-                </a>
-
-                <div className="flex flex-wrap gap-4">
-                  <Button href="/apply-now#free-trial">
-                    Book a free 2-week trial
-                  </Button>
-
-                  <Button href="/apply-now#apply" variant="light">
-                    Apply for 2027-28
-                  </Button>
-                </div>
-              </div>
-
-              {/* CTA IMAGE */}
-              <div className="h-full min-h-[350px] lg:min-h-[550px]">
-                <img
-                  src="/assets/images/family-gulf.jpg"
-                  alt="Father and son looking at a laptop together at home"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* ================= MOBILE STICKY CTA ================= */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white shadow-[0_-5px_20px_rgba(0,0,0,0.1)] p-3 flex gap-3">

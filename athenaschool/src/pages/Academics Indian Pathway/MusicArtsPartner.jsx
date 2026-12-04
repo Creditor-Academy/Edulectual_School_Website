@@ -1,5 +1,6 @@
 import React from 'react';
 import '../../Academics.css';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const MusicArtsPartner = () => {
   const activities = [
@@ -413,59 +414,7 @@ const MusicArtsPartner = () => {
           </div>
         </section>
 
-        {/* ADMISSIONS CTA */}
-        <section id="contact" className="my-20 pb-10">
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-950 p-8 text-center shadow-xl md:p-14">
-            <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-blue-400/20 blur-3xl" />
-            <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-yellow-300/20 blur-3xl" />
-
-            <div className="relative z-10 mx-auto max-w-4xl">
-              <span className="mb-6 inline-block rounded-full border border-white/30 bg-white/10 px-5 py-2 text-sm font-extrabold uppercase tracking-widest text-yellow-200">
-                Admissions 2027–28
-              </span>
-
-              <h2 className="mb-6 text-3xl font-extrabold text-white md:text-4xl lg:text-5xl">
-                Admissions for 2027–28 Are Open
-              </h2>
-
-              <p className="mx-auto max-w-3xl text-base leading-relaxed text-blue-100 md:text-lg">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{' '}
-                <strong className="text-white">₹999 / USD 12</strong>{' '}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="mt-5 text-sm font-semibold text-blue-100 md:text-base">
-                Annual fees from{' '}
-                <strong className="text-yellow-300">₹71,000</strong> (India) /{' '}
-                <strong className="text-yellow-300">USD 2,200</strong>{' '}
-                (international families).
-                <a
-                  href="/fees"
-                  className="ml-2 inline-block font-extrabold text-white underline underline-offset-4 hover:text-yellow-200"
-                >
-                  See full fees →
-                </a>
-              </p>
-
-              <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
-                <a
-                  href="/apply-now#free-trial"
-                  className="rounded-xl bg-yellow-400 px-8 py-4 font-extrabold text-blue-950 shadow-lg transition-all duration-300 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial →
-                </a>
-
-                <a
-                  href="/apply-now#apply"
-                  className="rounded-xl border border-white/40 bg-white px-8 py-4 font-extrabold text-blue-950 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-50"
-                >
-                  Apply for 2027–28
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
+        <div id="contact"><AdmissionsCTA /></div>
       </div>
     </div>
   );

@@ -25,20 +25,21 @@ const LearningGarageWho = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-white px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Who it is for</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Who Can Join?
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {whoCanJoin.map((item, index) => (
-            <div key={index} className="bg-white rounded-lg shadow-lg p-6 text-center hover:shadow-xl transition-shadow">
-              <div className="text-5xl mb-4">{item.icon}</div>
-              <h3 className="text-xl font-bold text-blue-900 mb-3">{item.title}</h3>
-              <p className="text-gray-600">{item.description}</p>
+            <div key={index} className="rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7 text-center transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-3xl shadow-sm">{item.icon}</div>
+              <h3 className="mb-3 text-lg font-extrabold text-slate-900">{item.title}</h3>
+              <p className="text-sm leading-6 text-slate-600">{item.description}</p>
             </div>
           ))}
         </div>

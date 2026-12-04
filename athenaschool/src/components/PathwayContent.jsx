@@ -18,7 +18,6 @@ import {
   IndianRupee,
   ChevronDown,
 } from "lucide-react";
-import AdmissionsCTA from "./AdmissionsCTA";
 
 // Lazy-loaded FAQ section
 const FAQSection = lazy(() => import("./FAQSection"));

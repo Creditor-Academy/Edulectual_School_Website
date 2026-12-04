@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../../Academics.css';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const LearningCulture = () => {
   const [activeValue, setActiveValue] = useState(null);
@@ -86,74 +86,69 @@ const LearningCulture = () => {
   ];
 
   return (
-    <>
-      <div className="academics-page">
+    
+      <div className="min-h-screen bg-white text-slate-700">
 
-        {/* Hero Section */}
-        <div className="relative h-[60vh] min-h-[400px] bg-gradient-to-br from-white via-blue-400 to-blue-950 flex items-center justify-center text-center overflow-hidden">
-          <div className="relative z-10 px-8 max-w-3xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
-              Learning Culture
-            </h1>
-            <p className="text-lg md:text-xl font-light opacity-90">
-              Building curious, confident, respectful and collaborative learners
-            </p>
-
-            <div className="cta-buttons mt-8">
-              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
-                Book a free 2-week trial
-              </a>
-              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
-                Apply for 2027-28
-              </a>
+        {/* Hero */}
+        <section className="bg-[#f5f8fc] px-5 py-16 lg:px-10 lg:py-24">
+          <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
+            <div className="max-w-xl">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-teal-700 shadow-sm">
+                <span className="h-2 w-2 rounded-full bg-teal-500" />
+                Learning at Athena
+              </span>
+              <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-[#172554] sm:text-5xl lg:text-[3.5rem]">
+                Learning Culture
+                <span className="mt-2 block text-blue-600">Curious. Confident. Connected.</span>
+              </h1>
+              <p className="mt-5 text-base leading-7 text-slate-600 sm:text-lg">
+                Building curious, confident, respectful and collaborative learners through thoughtful teaching and a supportive online community.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
+                  Book a free 2-week trial
+                </a>
+                <a href="/apply-now#application" className="inline-flex items-center justify-center rounded-full border border-blue-200 bg-white px-6 py-3.5 text-sm font-extrabold text-blue-700 apply-2027-28-cta">
+                  Apply for 2027-28
+                </a>
+              </div>
+            </div>
+            <div className="relative mx-auto w-full max-w-[560px]">
+              <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#cdeee6]" />
+              <img src="/assets/images/teacher-home.jpg" alt="A teacher supporting a learner during an online lesson" className="relative h-[320px] w-full rounded-[1.75rem] object-cover shadow-xl sm:h-[420px]" />
             </div>
           </div>
+        </section>
 
-          <div className="absolute inset-0 bg-black/30"></div>
-        </div>
-
-        {/* Main Content */}
-        <div className="academics-content">
-
-          {/* Breadcrumb */}
-          <div className="academics-breadcrumb">
-            <a href="/">Home</a> &gt; Learning Culture
-          </div>
-
-          {/* Navigation */}
-          <div className="academics-nav">
-            <a href="/academics/learning-culture" className="nav-link active">
-              Learning Culture
-            </a>
-            <a href="/academics/primary" className="nav-link">
-              Primary
-            </a>
-            <a href="/academics/pre-primary" className="nav-link">
-              Pre Primary
-            </a>
-            <a href="/academics/middle" className="nav-link">
-              Middle
-            </a>
-            <a href="/academics/senior-school" className="nav-link">
-              Senior School
-            </a>
-            <a href="/academics/our-partners" className="nav-link">
-              Our Partners
-            </a>
-            <a href="/academics/music-arts-partner" className="nav-link">
-              Music & Arts Partner
-            </a>
+        <main>
+          <div className="mx-auto max-w-[1200px] px-5 pt-8 lg:px-10">
+            <p className="text-sm font-semibold text-slate-500"><a href="/" className="text-blue-600 hover:underline">Home</a><span className="mx-2">/</span>Learning Culture</p>
+            <nav aria-label="Indian pathway pages" className="mt-5 flex flex-wrap gap-2">
+              {[
+                ['Learning Culture', '/academics/learning-culture'],
+                ['Primary', '/academics/primary'],
+                ['Pre Primary', '/academics/pre-primary'],
+                ['Middle', '/academics/middle'],
+                ['Senior School', '/academics/senior-school'],
+                ['Our Partners', '/academics/our-partners'],
+                ['Music & Arts Partner', '/academics/music-arts-partner'],
+              ].map(([label, href]) => (
+                <a key={label} href={href} className={`rounded-full border px-4 py-2 text-sm font-bold transition ${label === 'Learning Culture' ? 'border-blue-600 bg-blue-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700'}`}>
+                  {label}
+                </a>
+              ))}
+            </nav>
           </div>
 
           {/* Introduction */}
-          <div className="academics-section">
-            <h2>Our Online School Learning Culture</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Our Online School Learning Culture</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               A culture of curiosity, kindness, confidence and collaboration
             </p>
 
-            <p className="section-text">
+            <p className="max-w-4xl text-base leading-7 text-slate-600">
               Culture is what happens in a school when nobody is making a speech
               about it. At Athena AI School, it is the way teachers
               greet children at the start of a session, how classmates respond
@@ -162,21 +157,21 @@ const LearningCulture = () => {
               online class.
             </p>
 
-            <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
-              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
+              <a href="/apply-now#application" className="inline-flex items-center justify-center rounded-full border border-blue-200 bg-white px-6 py-3.5 text-sm font-extrabold text-blue-700 apply-2027-28-cta">
                 Apply for 2027-28
               </a>
             </div>
           </div>
 
           {/* Values */}
-          <div className="academics-section">
-            <h2>Four Things We Value in Class</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Four Things We Value in Class</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               The principles that shape how we learn, communicate and grow
               together.
             </p>
@@ -188,33 +183,25 @@ const LearningCulture = () => {
                   onClick={() =>
                     setActiveValue(activeValue === index ? null : index)
                   }
-                  className={`highlight-card cursor-pointer transition-all duration-300 hover:scale-[1.02] ${
-                    activeValue === index
-                      ? 'blue shadow-xl'
-                      : index % 4 === 1
-                      ? 'green'
-                      : index % 4 === 2
-                      ? 'purple'
-                      : 'blue'
-                  }`}
+                  className="cursor-pointer rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7 text-slate-700 transition duration-300 hover:-translate-y-1 hover:shadow-xl"
                 >
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-lg font-extrabold text-blue-700">
                       {value.icon}
                     </div>
 
-                    <h3 className="text-xl font-bold">{value.title}</h3>
+                    <h3 className="text-xl font-extrabold text-[#172554]">{value.title}</h3>
                   </div>
 
-                  <p>{value.description}</p>
+                  <p className="leading-7 text-slate-600">{value.description}</p>
 
                   {activeValue === index && (
-                    <div className="mt-4 pt-4 border-t border-white/30 animate-fade-in">
-                      <p className="font-medium">{value.detail}</p>
+                    <div className="mt-4 border-t border-slate-200 pt-4 animate-fade-in">
+                      <p className="font-medium leading-7 text-slate-600">{value.detail}</p>
                     </div>
                   )}
 
-                  <div className="mt-4 text-sm font-semibold opacity-80">
+                  <div className="mt-4 text-sm font-bold text-blue-700">
                     {activeValue === index
                       ? '− Click to close'
                       : '+ Explore this value'}
@@ -225,10 +212,10 @@ const LearningCulture = () => {
           </div>
 
           {/* Routines */}
-          <div className="academics-section">
-            <h2>Routines That Make It Work</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Routines That Make It Work</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               Small daily routines make online learning structured, engaging and
               meaningful.
             </p>
@@ -237,27 +224,27 @@ const LearningCulture = () => {
               {routines.map((routine, index) => (
                 <div
                   key={index}
-                  className="highlight-card blue cursor-pointer transition-all duration-300 hover:shadow-xl"
+                  className="cursor-pointer rounded-[1.75rem] border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
                   onClick={() =>
                     setActiveRoutine(activeRoutine === index ? null : index)
                   }
                 >
                   <div className="flex items-center gap-4">
-                    <span className="text-3xl font-bold">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-lg font-extrabold text-blue-700">
                       0{index + 1}
                     </span>
-                    <h3 className="text-xl font-bold">{routine.title}</h3>
+                    <h3 className="text-xl font-extrabold text-[#172554]">{routine.title}</h3>
                   </div>
 
-                  <p className="mt-3">{routine.description}</p>
+                  <p className="mt-3 leading-7 text-slate-600">{routine.description}</p>
 
                   {activeRoutine === index && (
-                    <div className="mt-4 p-4 rounded-lg bg-white/20 animate-fade-in">
-                      <p>{routine.detail}</p>
+                    <div className="mt-4 rounded-2xl bg-blue-50 p-4 animate-fade-in">
+                      <p className="leading-7 text-slate-600">{routine.detail}</p>
                     </div>
                   )}
 
-                  <p className="mt-4 text-sm font-semibold">
+                  <p className="mt-4 text-sm font-bold text-blue-700">
                     {activeRoutine === index
                       ? '− Show less'
                       : '+ Learn more'}
@@ -268,39 +255,39 @@ const LearningCulture = () => {
           </div>
 
           {/* Beyond Lessons */}
-          <div className="academics-section">
-            <h2>Beyond Lessons</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Beyond Lessons</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               Learning, leadership and friendship beyond the classroom.
             </p>
 
-            <p className="section-text">
+            <p className="max-w-4xl text-base leading-7 text-slate-600">
               Learners lead a student council, produce a student podcast and run
               clubs. These give children a voice and help them form friendships
               beyond their class.
             </p>
 
-            <div className="social-highlights">
-              <div className="highlight-card blue">
-                <h3>Student Council</h3>
-                <p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7">
+                <h3 className="mb-3 text-xl font-extrabold text-[#172554]">Student Council</h3>
+                <p className="leading-7 text-slate-600">
                   Learners have opportunities to share ideas, contribute to
                   their school community and develop leadership skills.
                 </p>
               </div>
 
-              <div className="highlight-card green">
-                <h3>Student Podcast</h3>
-                <p>
+              <div className="rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7">
+                <h3 className="mb-3 text-xl font-extrabold text-[#172554]">Student Podcast</h3>
+                <p className="leading-7 text-slate-600">
                   Learners express ideas, share stories, explore topics and
                   practise communication through podcasting.
                 </p>
               </div>
 
-              <div className="highlight-card purple">
-                <h3>Student Clubs</h3>
-                <p>
+              <div className="rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7">
+                <h3 className="mb-3 text-xl font-extrabold text-[#172554]">Student Clubs</h3>
+                <p className="leading-7 text-slate-600">
                   Clubs encourage learners to discover shared interests,
                   collaborate, explore hobbies and connect with classmates.
                 </p>
@@ -309,21 +296,21 @@ const LearningCulture = () => {
           </div>
 
           {/* Parents as Partners */}
-          <div className="academics-section">
-            <h2>Parents as Partners</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Parents as Partners</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               Learning works best when school and home work together.
             </p>
 
-            <div className="academics-quote">
-              <p className="quote-text">
+            <div className="rounded-[1.75rem] border border-blue-100 bg-[#f5f8fc] p-7 sm:p-10">
+              <p className="text-xl font-semibold leading-8 text-[#172554] sm:text-2xl">
                 We share what children are learning and how to support it at
                 home, so school and home pull in the same direction.
               </p>
             </div>
 
-            <p className="section-text">
+            <p className="max-w-4xl text-base leading-7 text-slate-600">
               Parents are an important part of the learning journey. By keeping
               families informed about learning goals, progress and classroom
               routines, we help create a supportive environment where children
@@ -332,10 +319,10 @@ const LearningCulture = () => {
           </div>
 
           {/* Interactive Culture Section */}
-          <div className="academics-section">
-            <h2>How Culture Is Built Online</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">How Culture Is Built Online</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               Our culture is built through shared expectations, positive
               encouragement and thoughtful communication.
             </p>
@@ -345,25 +332,17 @@ const LearningCulture = () => {
                 <button
                   key={index}
                   onClick={() => setActiveRoutine(index + 10)}
-                  className={`highlight-card text-left transition-all duration-300 hover:scale-[1.02] ${
-                    activeRoutine === index + 10
-                      ? 'blue shadow-xl'
-                      : index === 1
-                      ? 'green'
-                      : index === 2
-                      ? 'purple'
-                      : 'blue'
-                  }`}
+                  className={`rounded-[1.5rem] border p-6 text-left transition duration-300 hover:-translate-y-1 hover:shadow-lg ${activeRoutine === index + 10 ? 'border-blue-300 bg-blue-50' : 'border-slate-100 bg-white'}`}
                 >
-                  <h3 className="text-xl font-bold">{tab.title}</h3>
+                  <h3 className="text-xl font-extrabold text-[#172554]">{tab.title}</h3>
 
-                  <p className="mt-3">
+                  <p className="mt-3 leading-7 text-slate-600">
                     {activeRoutine === index + 10
                       ? tab.content
                       : 'Click to explore how we put this into practice.'}
                   </p>
 
-                  <span className="block mt-4 text-sm font-semibold">
+                  <span className="mt-4 block text-sm font-bold text-blue-700">
                     {activeRoutine === index + 10
                       ? '− Selected'
                       : '+ Explore'}
@@ -372,7 +351,7 @@ const LearningCulture = () => {
               ))}
             </div>
 
-            <p className="section-text mt-8">
+            <p className="mt-8 max-w-4xl text-base leading-7 text-slate-600">
               Teachers set expectations together with each class at the start of
               the year and revisit them each term. Positive behaviour is
               recognised publicly, and any problems are dealt with privately
@@ -381,52 +360,29 @@ const LearningCulture = () => {
           </div>
 
           {/* Trial */}
-          <div className="academics-section">
-            <h2>See It for Yourself</h2>
+          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">See It for Yourself</h2>
 
-            <p className="section-description">
+            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
               Experience our learning culture firsthand.
             </p>
 
-            <p className="section-text">
+            <p className="max-w-4xl text-base leading-7 text-slate-600">
               The best way to understand our culture is to join a lesson. Book a
               free 2-week trial class and watch how teachers and students work
               together.
             </p>
 
-            <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
                 Book a free 2-week trial
               </a>
             </div>
           </div>
 
-          {/* Admissions CTA */}
-          <div className="academics-quote">
-            <h2 className="text-3xl font-bold mb-4">
-              Admissions for 2027-28 Are Open
-            </h2>
-
-            <p className="quote-text">
-              Try a free 2-week trial class with our teachers, then apply when
-              you are ready. The ₹999 registration fee is waived during our
-              launch.
-            </p>
-
-            <div className="cta-buttons mt-6">
-              <a href="/trial" className="btn-primary free-trial-cta trial-cta-no-hover">
-                Book a free 2-week trial
-              </a>
-
-              <a href="/admissions" className="btn-secondary apply-2027-28-cta">
-                Apply for 2027-28
-              </a>
-            </div>
-          </div>
-
-        </div>
+          <AdmissionsCTA />
+        </main>
       </div>
-    </>
   );
 };
 

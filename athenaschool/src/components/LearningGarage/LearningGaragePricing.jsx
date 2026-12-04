@@ -27,31 +27,31 @@ const LearningGaragePricing = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-[#f5f8fc] px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Plan your visit</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Access & Pricing
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
-            How Learning Garage Works: 1 session = 90 minutes. Max 2 sessions per day.
-            Attend any Garage, at any available slot. Certificates earned through outcomes.
-          </p>
+          <p className="mx-auto mt-4 mb-8 max-w-3xl text-left text-sm leading-7 text-slate-600 sm:text-base">
+  How Learning Garage Works: 1 session = 90 minutes. Max 2 sessions per day. Attend any Garage, at any available slot. Certificates earned through outcomes.
+</p>
           
-          <div className="bg-yellow-400 text-blue-900 rounded-lg p-6 max-w-2xl mx-auto">
-            <h3 className="text-xl font-bold mb-2">Special Offer</h3>
+          <div className="mx-auto max-w-2xl rounded-[1.5rem] bg-[#fff4d5] p-6 text-[#14215B]">
+            <h3 className="mb-2 text-xl font-extrabold">Special offer</h3>
             <p className="font-medium">Register with us now! and get 12 sessions for free until 31st Jan</p>
           </div>
         </div>
 
         <div className="mb-12">
-          <h3 className="text-2xl font-bold text-blue-900 mb-6 text-center">Per-Session Pricing (90 mins)</h3>
+          <h3 className="mb-6 text-center text-2xl font-extrabold text-slate-900">Per-session pricing (90 mins)</h3>
           <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
-            <div className="bg-white rounded-lg p-6 border border-gray-200">
+            <div className="rounded-[1.5rem] border border-slate-100 bg-white p-6">
               <h4 className="text-lg font-bold text-gray-700 mb-2">Learners from other schools</h4>
               <p className="text-2xl font-bold text-blue-900">₹400 + 18% GST</p>
             </div>
-            <div className="bg-blue-50 rounded-lg p-6 border border-blue-200">
+            <div className="rounded-[1.5rem] border border-blue-100 bg-blue-50 p-6">
               <h4 className="text-lg font-bold text-blue-900 mb-2">Athena AI School Learners & Alumni</h4>
               <p className="text-2xl font-bold text-blue-900">₹320 + 18% GST</p>
             </div>
@@ -59,16 +59,15 @@ const LearningGaragePricing = () => {
         </div>
 
         <div className="mb-8">
-          <h3 className="text-xl font-bold text-gray-700 mb-4 text-center">Day Pass</h3>
+          <h3 className="mb-4 text-center text-xl font-extrabold text-slate-900">Day pass</h3>
           <p className="text-center text-gray-600">Learners can also block a Day Pass for 1–2 sessions (subject to availability).</p>
         </div>
 
         <div className="mb-12">
-          <h3 className="text-2xl font-bold text-blue-900 mb-6 text-center">Coming Soon</h3>
-          <h3 className="text-xl font-bold text-gray-700 mb-6 text-center">Learning Passes</h3>
+          <h3 className="mb-6 text-center text-2xl font-extrabold text-slate-900">Learning passes <span className="text-base font-semibold text-slate-500">(coming soon)</span></h3>
           
           <div className="overflow-x-auto">
-            <table className="w-full max-w-4xl mx-auto bg-white rounded-lg overflow-hidden">
+            <table className="mx-auto w-full max-w-4xl overflow-hidden rounded-2xl bg-white">
               <thead className="bg-blue-900 text-white">
                 <tr>
                   <th className="px-6 py-4 text-left">Pass</th>
