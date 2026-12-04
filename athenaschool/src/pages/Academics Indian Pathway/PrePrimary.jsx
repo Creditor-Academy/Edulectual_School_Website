@@ -255,17 +255,7 @@ const PrePrimary = () => {
 
   return (
     <main className="academics-page programme-detail-page programme-detail-page--pre-primary min-h-screen overflow-hidden bg-white text-gray-800">
-      {/* Announcement Bar */}
-      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 inline-flex items-center gap-1 font-bold text-yellow-300 hover:text-white"
-        >
-          See fees and offers <ArrowRight size={15} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">

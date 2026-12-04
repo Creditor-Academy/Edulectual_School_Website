@@ -204,17 +204,7 @@ const ResourcesDownloads = () => {
 
   return (
     <main className="min-h-screen overflow-hidden bg-white font-['Nunito']">
-      {/* Announcement */}
-      <div className="bg-gradient-to-r from-blue-700 to-indigo-700 px-4 py-3 text-center text-sm font-bold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link
-          to="/fees"
-          className="ml-1 inline-flex items-center gap-1 underline underline-offset-4 transition hover:text-yellow-300"
-        >
-          See fees and offers <ArrowRight className="h-3 w-3" />
-        </Link>
-      </div>
+
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-100 py-16 md:py-24">

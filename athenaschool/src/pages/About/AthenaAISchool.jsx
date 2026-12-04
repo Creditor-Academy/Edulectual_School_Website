@@ -188,17 +188,7 @@ const K12OnlineSchoolPage = () => {
 
   return (
     <div className="bg-white text-slate-800 font-sans overflow-hidden">
-      {/* ANNOUNCEMENT */}
-      <div className="bg-blue-900 text-white text-center px-4 py-3 text-sm font-semibold">
-        Admissions for 2027–28 are open! Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 text-yellow-300 underline underline-offset-4"
-        >
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-yellow-50 py-20 md:py-28">

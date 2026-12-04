@@ -199,14 +199,7 @@ function Fees() {
   return (
     <div className="min-h-screen bg-white font-sans text-slate-900">
 
-      {/* ANNOUNCEMENT BAR */}
-      <div className="bg-blue-950 text-white px-4 py-3 text-center text-sm font-semibold">
-        <span className="text-blue-300">Admissions for 2027-28 are open!</span>
-        {' '}Founding families save 25% when they enrol by 31 March 2027.
-        <a href="#fees" className="underline underline-offset-4 ml-2 text-white">
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* HERO */}
       <section className="relative flex flex-col lg:flex-row min-h-[650px] overflow-hidden bg-blue-950">

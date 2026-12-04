@@ -872,12 +872,7 @@ export default function BatchTimings() {
         }
       `}</style>
 
-      {/* Announcement */}
-      <div className="bt-announcement">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link to="/fees">See fees and offers →</Link>
-      </div>
+
 
       {/* Hero */}
       <section className="bt-hero">

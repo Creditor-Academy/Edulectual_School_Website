@@ -67,14 +67,7 @@ export default function SpecialEducation() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white text-gray-800">
-      {/* Announcement */}
-      <div className="bg-blue-700 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link to="/fees" className="underline underline-offset-2">
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-r from-blue-100 via-sky-100 to-blue-200 py-16 md:py-20">

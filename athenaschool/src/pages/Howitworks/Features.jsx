@@ -246,17 +246,7 @@ const Features = () => {
   return (
     <div className="min-h-screen overflow-hidden bg-white font-sans text-slate-800">
 
-      {/* Announcement */}
-      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 inline-block font-bold text-yellow-300 underline underline-offset-4"
-        >
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-20 md:py-28">

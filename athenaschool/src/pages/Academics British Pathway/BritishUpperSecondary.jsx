@@ -74,17 +74,7 @@ const BritishUpperSecondary = () => {
 
   return (
     <div className="academics-page">
-      {/* Announcement Banner */}
-      <div className="bg-blue-900 text-white text-center py-3 px-4 text-sm md:text-base">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <a
-          href="/fees"
-          className="ml-2 font-bold underline underline-offset-4"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative min-h-[600px] overflow-hidden bg-gradient-to-br from-blue-50 via-blue-400 to-blue-950 flex items-center">

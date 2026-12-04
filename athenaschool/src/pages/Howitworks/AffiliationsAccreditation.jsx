@@ -41,19 +41,7 @@ const AffiliationsAccreditation = () => {
   return (
     <div className="min-h-screen bg-white text-[#14215B] font-['Nunito',sans-serif]">
 
-      {/* Announcement Banner */}
-      <div className="bg-[#14215B] text-white text-center px-4 py-3 text-sm">
-        <p>
-          Admissions for 2027-28 are open. Founding families save 25%
-          when they enrol by 31 March 2027.{" "}
-          <a
-            href="/fees"
-            className="font-bold underline underline-offset-4 ml-1"
-          >
-            See fees and offers →
-          </a>
-        </p>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-[#FFF9F2] pt-10 pb-24 md:pt-16 md:pb-28">

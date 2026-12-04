@@ -82,14 +82,7 @@ export default function EssentialRequirements() {
 
   return (
     <div className="essential-page">
-      {/* Announcement Bar */}
-      <div className="essential-announcement">
-        <span>
-          Admissions for 2027-28 are open. Founding families save 25% when they
-          enrol by 31 March 2027.
-        </span>
-        <Link to="/fees">See fees and offers →</Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="essential-hero">

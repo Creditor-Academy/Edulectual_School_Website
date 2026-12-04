@@ -62,14 +62,7 @@ const EdexcelInternationalAdvancedLevel = () => {
   return (
     <div className="academics-page ial-page">
 
-      {/* Announcement Bar */}
-      <div className="ial-announcement">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link to="/fees">
-          See fees and offers <ArrowRight size={15} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="ial-hero">

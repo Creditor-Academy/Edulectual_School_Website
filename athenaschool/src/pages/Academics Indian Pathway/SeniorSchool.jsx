@@ -67,19 +67,7 @@ const SeniorSchool = () => {
 
   return (
     <div className="academics-page senior-school-page">
-      {/* Admissions announcement */}
-      <div className="bg-gradient-to-r from-blue-700 to-indigo-700 px-4 py-3 text-center text-sm font-semibold text-white">
-        <span>
-          Admissions for 2027-28 are open. Founding families save 25% when they
-          enrol by 31 March 2027.
-        </span>{' '}
-        <Link
-          to="/fees"
-          className="ml-2 inline-flex items-center gap-1 font-extrabold underline underline-offset-4"
-        >
-          See fees and offers <ArrowRight size={15} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-blue-100 to-indigo-200 py-16 md:py-24">

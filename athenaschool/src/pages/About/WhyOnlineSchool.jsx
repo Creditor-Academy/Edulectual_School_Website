@@ -221,20 +221,7 @@ const WhyOnlineSchool = () => {
   return (
     <div className="why-online-school-page min-h-screen bg-white font-sans text-slate-900">
 
-      {/* ================= ANNOUNCEMENT ================= */}
 
-      <div className="bg-blue-950 text-white px-4 py-3 text-center text-sm md:text-base">
-        <span className="font-semibold">
-          Admissions for 2027-28 are open.
-        </span>{" "}
-        Founding families save 25% when they enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="inline-flex items-center ml-2 font-bold text-blue-200 hover:text-white transition"
-        >
-          See fees and offers <ArrowRight size={15} className="ml-1" />
-        </Link>
-      </div>
 
       {/* ================= HERO ================= */}
 

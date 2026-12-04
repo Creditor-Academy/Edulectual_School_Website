@@ -99,19 +99,7 @@ function WhoShouldRegister() {
   return (
     <div className="min-h-screen bg-white text-gray-800">
 
-      {/* Announcement Banner */}
-      <div className="bg-blue-900 text-white text-center px-4 py-3 text-sm sm:text-base">
-        <span className="font-semibold">
-          Admissions for 2027-28 are open!
-        </span>{" "}
-        Founding families save 25% when they enrol by 31 March 2027.{" "}
-        <Link
-          to="/fees"
-          className="underline underline-offset-4 font-bold hover:text-yellow-300"
-        >
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-rose-50 py-16 md:py-24">

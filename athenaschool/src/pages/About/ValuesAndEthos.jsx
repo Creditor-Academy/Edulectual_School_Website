@@ -69,14 +69,7 @@ const ValuesAndEthos = () => {
 
   return (
     <div className="min-h-screen bg-white font-sans text-slate-900">
-      {/* Announcement banner */}
-      <div className="bg-blue-700 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link to="/fees" className="underline underline-offset-2 hover:text-blue-100">
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 px-6 py-16 md:px-8 md:py-20">

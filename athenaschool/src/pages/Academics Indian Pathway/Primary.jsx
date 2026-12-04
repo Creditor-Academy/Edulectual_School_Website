@@ -154,17 +154,7 @@ const Primary = () => {
 
   return (
     <div className="academics-page">
-      {/* Admissions Announcement */}
-      <div className="bg-gradient-to-r from-blue-900 to-blue-700 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 inline-flex items-center gap-1 font-bold underline underline-offset-4"
-        >
-          See fees and offers <ArrowRight size={14} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-16 md:py-24">

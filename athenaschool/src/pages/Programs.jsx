@@ -146,17 +146,7 @@ function Programs() {
 
   return (
     <div className="min-h-screen overflow-hidden bg-gradient-to-b from-white to-blue-50">
-      {/* Admissions Announcement */}
-      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027–28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 inline-flex items-center gap-1 font-bold text-yellow-300 underline underline-offset-4 hover:text-yellow-200"
-        >
-          See fees and offers <ArrowRight size={14} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950 text-white">
