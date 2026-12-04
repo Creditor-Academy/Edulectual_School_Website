@@ -128,19 +128,7 @@ const Computational = () => {
 
   return (
     <div className="min-h-screen overflow-hidden bg-[#F8FBFF] text-[#14215B]">
-      {/* Announcement Bar */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-semibold text-white">
-        <span>
-          Admissions for 2027-28 are open. Founding families save 25% when they
-          enrol by 31 March 2027.
-        </span>{" "}
-        <a
-          href="/fees"
-          className="ml-1 inline-block font-bold text-[#FFD166] hover:underline"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#EAF5FF] via-[#D9ECFF] to-[#B8D8FF] px-4 py-16 md:py-24">

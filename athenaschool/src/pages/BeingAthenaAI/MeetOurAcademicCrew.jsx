@@ -101,25 +101,7 @@ const exploreLinks = [
   },
 ];
 
-/* =========================================================
-   ANNOUNCEMENT BAR
-========================================================= */
 
-const AnnouncementBar = () => (
-  <div className="flex flex-col items-center justify-center gap-1 bg-[#14215B] px-4 py-3 text-center text-sm font-semibold text-white sm:flex-row sm:gap-2">
-    <span>
-      Admissions for 2027-28 are open. Founding families save 25% when they
-      enrol by 31 March 2027.
-    </span>
-
-    <Link
-      to="/fees"
-      className="inline-flex items-center gap-1 font-extrabold text-[#FFD166] transition hover:text-white"
-    >
-      See fees and offers <ArrowRight size={15} />
-    </Link>
-  </div>
-);
 
 /* =========================================================
    TEACHER HERO
@@ -553,8 +535,6 @@ const AdmissionsCTA = () => (
 const AcademicCrewPage = () => {
   return (
     <div className="min-h-screen overflow-hidden bg-white font-['Nunito'] text-[#26324B]">
-      <AnnouncementBar />
-
       <main>
         <TeacherHero />
 

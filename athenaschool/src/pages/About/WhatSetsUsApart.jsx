@@ -120,19 +120,7 @@ const WhatSetsUsApart = () => {
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans">
 
-      {/* ================= ANNOUNCEMENT ================= */}
-      <div className="bg-blue-950 text-white text-center px-4 py-3 text-sm">
-        <p>
-          Admissions for 2027-28 are open. Founding families save 25% when
-          they enrol by 31 March 2027.
-          <Link
-            to="/fees"
-            className="ml-2 font-bold text-yellow-300 hover:text-white underline underline-offset-4"
-          >
-            See fees and offers →
-          </Link>
-        </p>
-      </div>
+
 
       {/* ================= HERO ================= */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50 py-16 md:py-24">

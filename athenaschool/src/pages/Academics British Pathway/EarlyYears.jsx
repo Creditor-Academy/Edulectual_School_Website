@@ -178,19 +178,7 @@ const EarlyYears = () => {
 
   return (
     <div className="academics-page programme-detail-page programme-detail-page--early min-h-screen bg-white text-gray-800 overflow-hidden">
-      {/* Announcement Bar */}
-      <div className="bg-blue-950 text-white text-center px-4 py-3 text-sm md:text-base">
-        <span className="font-semibold">
-          Admissions for 2027-28 are open!
-        </span>{" "}
-        Founding families save 25% when they enrol by 31 March 2027.
-        <a
-          href="/fees"
-          className="inline-block ml-2 text-yellow-300 font-semibold hover:text-yellow-100 transition"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* Hero Section */}
       <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-white via-blue-100 to-blue-950">

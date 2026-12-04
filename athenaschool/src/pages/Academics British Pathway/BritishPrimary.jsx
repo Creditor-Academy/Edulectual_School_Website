@@ -213,19 +213,7 @@ const BritishPrimary = () => {
 
   return (
     <div className="academics-page programme-detail-page programme-detail-page--british-primary bg-white overflow-hidden">
-      {/* Announcement */}
-      <div className="bg-[#14215B] text-white px-4 py-3 text-center text-sm md:text-base">
-        <p>
-          <span className="font-bold">Admissions for 2027-28 are open!</span>{" "}
-          Founding families save 25% when they enrol by 31 March 2027.
-          <a
-            href="/fees"
-            className="ml-2 text-yellow-300 font-bold hover:underline"
-          >
-            See fees and offers →
-          </a>
-        </p>
-      </div>
+
 
       {/* Hero */}
       <section className="relative min-h-[600px] lg:min-h-[680px] bg-gradient-to-br from-[#EAF5FF] via-[#93C5FD] to-[#14215B] overflow-hidden flex items-center">

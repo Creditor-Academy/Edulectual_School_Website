@@ -128,17 +128,7 @@ const Middle = () => {
 
   return (
     <div className="academics-page min-h-screen overflow-hidden bg-white font-sans text-[#26345F]">
-      {/* Announcement */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027–28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{" "}
-        <Link
-          to="/fees"
-          className="ml-1 inline-flex items-center gap-1 font-extrabold text-[#FFE08A] hover:underline"
-        >
-          See fees and offers <ArrowRight size={14} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F8FBFF] via-[#EAF3FF] to-[#DCE8FF] py-16 md:py-24">

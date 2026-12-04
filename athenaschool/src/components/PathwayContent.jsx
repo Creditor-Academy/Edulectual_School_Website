@@ -365,7 +365,7 @@ const PathwayPage = () => {
 
   return (
     <main className="w-full overflow-hidden bg-white font-sans text-[#10234F]">
-    
+
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F0FAF7] via-[#F5F8FF] to-[#FFF7F0] pb-24 pt-12 md:pb-32 md:pt-16">
         <div className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#D8F3EA] opacity-70 blur-3xl" />

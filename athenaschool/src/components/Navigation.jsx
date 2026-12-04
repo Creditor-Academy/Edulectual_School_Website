@@ -154,12 +154,30 @@ const Navigation = memo(() => {
 
   return (
     <>
+      {/* ================= ANNOUNCEMENT BAR ================= */}
+
+      <div className="bg-gradient-to-r from-blue-600 via-blue-700 to-teal-700 text-white text-[11px] sm:text-xs py-2 px-4 text-center">
+        <div className="flex flex-wrap items-center justify-center gap-1.5">
+          <span>
+            Admissions for 2027–28 are open. Founding families save 25% when
+            they enrol by 31 March 2027.
+          </span>
+
+          <Link
+            to="/fees"
+            className="home-admissions-banner-link font-extrabold underline underline-offset-2"
+          >
+            See fees and offers →
+          </Link>
+        </div>
+      </div>
+
       {/* ================= MAIN NAVIGATION ================= */}
 
       <nav className={`ek-navbar ${scrolled ? "is-scrolled" : ""}`}>
         <div className="ek-navbar-container">
 
-          {/* LOGO - UPDATED TO MATCH CODE 1 */}
+          {/* LOGO */}
 
           <BrandLogo variant="header" />
 
@@ -222,7 +240,10 @@ const Navigation = memo(() => {
           {/* ================= CTA BUTTONS ================= */}
 
           <div className="ek-nav-cta">
-            <Link to="/contact" className="ek-btn ek-btn-outline free-trial-cta trial-cta-no-hover">
+            <Link
+              to="/contact"
+              className="ek-btn ek-btn-outline free-trial-cta trial-cta-no-hover"
+            >
               Book a free 2-week trial
             </Link>
 

@@ -186,21 +186,7 @@ const Home = () => {
         noCanonical={true}
       />
 
-      {/* ================= ANNOUNCEMENT BAR ================= */}
 
-      <div className="bg-gradient-to-r from-blue-600 via-blue-700 to-teal-700 text-white text-[11px] sm:text-xs py-2 px-4 text-center">
-        <div className="flex flex-wrap items-center justify-center gap-1.5">
-          <span>
-            Admissions for 2027–28 are open. Founding families save 25% when they enrol by 31 March 2027.
-          </span>
-          <Link
-            to="/fees"
-            className="home-admissions-banner-link font-extrabold underline underline-offset-2"
-          >
-            See fees and offers →
-          </Link>
-        </div>
-      </div>
 
       {/* ================= HERO ================= */}
 
@@ -532,7 +518,7 @@ const Home = () => {
 
         <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
 
-          <div className="max-w-3xl mb-14">
+          <div className="max-w-3xl mx-auto mb-14 text-center">
 
             <span className="text-blue-600 text-sm font-bold uppercase tracking-[0.15em]">
               Why Athena
@@ -597,20 +583,18 @@ const Home = () => {
 
         <div className="max-w-[1200px] mx-auto px-5 lg:px-10">
 
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto">
 
-            <span className="text-blue-600 text-sm font-bold uppercase tracking-[0.15em]">
+            <span className="block text-center text-blue-600 text-sm font-bold uppercase tracking-[0.15em]">
               Grade by grade
             </span>
 
-            <h2 className="text-3xl lg:text-4xl font-extrabold text-slate-900 mt-4">
+            <h2 className="text-center text-3xl lg:text-4xl font-extrabold text-slate-900 mt-4">
               Growing through every stage of learning.
             </h2>
-
-            <p className="text-slate-600 leading-7 mt-5">
+            <p className="text-left text-slate-600 leading-7 mt-5">
               Early Years (Nursery and Kindergarten) builds language, number sense and confidence through short, playful sessions. Primary (Grades 1–5) develops strong reading, writing and maths. Lower Secondary or Middle School (Grades 6–8) broadens into science, humanities, languages and computing. In Grades 9–12, students prepare for International GCSE and A Level, or for NIOS Secondary and Senior Secondary exams.
             </p>
-
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-12">

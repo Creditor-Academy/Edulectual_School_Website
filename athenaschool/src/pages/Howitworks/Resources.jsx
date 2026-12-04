@@ -218,17 +218,7 @@ function Resources() {
 
   return (
     <div className="help-support-page min-h-screen overflow-hidden bg-white font-sans text-blue-950">
-      {/* ANNOUNCEMENT */}
-      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.{' '}
-        <Link
-          to="/fees"
-          className="ml-1 inline-flex items-center font-bold text-amber-300 hover:text-white"
-        >
-          See fees and offers <ArrowRight className="ml-1 h-4 w-4" />
-        </Link>
-      </div>
+
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-rose-50 py-16 md:py-24">

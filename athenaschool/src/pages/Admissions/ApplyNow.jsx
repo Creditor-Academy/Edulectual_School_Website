@@ -245,17 +245,7 @@ const ApplyNow = () => {
   return (
     <div className="min-h-screen overflow-hidden bg-white text-slate-700">
 
-      {/* Announcement Bar */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <a
-          href="/fees"
-          className="ml-2 inline-block underline underline-offset-4 transition hover:text-blue-200"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-blue-100 bg-white/95 shadow-sm backdrop-blur-lg">

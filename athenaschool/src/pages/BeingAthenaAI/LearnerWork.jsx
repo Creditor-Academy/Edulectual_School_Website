@@ -150,17 +150,7 @@ const LearnerWork = () => {
 
   return (
     <div className="min-h-screen bg-[#FDFDFD] font-['Nunito',sans-serif] text-[#333]">
-      {/* Announcement Bar */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-bold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <a
-          href="/fees"
-          className="ml-2 inline-block text-[#FFD166] hover:underline"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* Hero Banner */}
       <section className="relative mt-14 flex min-h-[420px] w-full items-center justify-center overflow-hidden md:min-h-[500px]">

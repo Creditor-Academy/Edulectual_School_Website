@@ -189,19 +189,7 @@ const About = () => {
   return (
     <div className="font-[Nunito] text-[#14215B] overflow-x-hidden">
 
-      {/* ================= ANNOUNCEMENT BAR ================= */}
-      <div className="bg-[#14215B] text-white px-4 py-3 text-center text-sm md:text-base">
-        <span className="font-bold">
-          Admissions for 2027-28 are open.
-        </span>{" "}
-        Founding families save 25% when they enrol by 31 March 2027.{" "}
-        <a
-          href="/fees"
-          className="text-[#FFE082] font-bold underline underline-offset-4 ml-1"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* ================= HEADER ================= */}
       <header className="bg-white sticky top-0 z-40 shadow-sm">

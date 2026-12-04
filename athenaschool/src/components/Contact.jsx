@@ -49,21 +49,7 @@ const Contact = () => {
 
   return (
     <section className="relative w-full overflow-hidden bg-white">
-      {/* Announcement Banner */}
-      <div className="relative z-20 bg-blue-950 text-white px-4 py-3 text-center text-sm">
-        <span className="font-semibold">
-          Admissions for 2027-28 are open.
-        </span>{" "}
-        <span className="text-sky-200">
-          Founding families save 25% when they enrol by 31 March 2027.
-        </span>{" "}
-        <a
-          href="/fees"
-          className="inline-block font-bold text-yellow-300 hover:text-white ml-2 transition-colors"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* HERO SECTION */}
       <section className="relative bg-gradient-to-br from-sky-50 via-white to-blue-100 py-16 sm:py-20 lg:py-24 overflow-hidden">

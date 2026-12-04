@@ -88,18 +88,7 @@ const EdexcelInternationalGCSE = () => {
 
   return (
     <div className="academics-page igcse-page">
-      {/* Announcement Banner */}
-      <div className="igcse-announcement">
-        <div className="igcse-container">
-          <p>
-            Admissions for 2027-28 are open. Founding families save 25% when
-            they enrol by 31 March 2027.
-          </p>
-          <Link to="/fees">
-            See fees and offers <ArrowRight size={15} />
-          </Link>
-        </div>
-      </div>
+
 
       {/* Hero Section */}
       <section className="igcse-hero">

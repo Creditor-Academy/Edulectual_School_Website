@@ -322,16 +322,7 @@ const FAQ = () => {
 
   return (
     <div className="faq-page">
-      {/* Announcement */}
-      <div className="faq-announce">
-        <span>
-          Admissions for 2027-28 are open. Founding families save 25% when they
-          enrol by 31 March 2027.
-        </span>
-        <Link to="/fees">
-          See fees and offers <ArrowRight size={14} />
-        </Link>
-      </div>
+
 
       {/* Hero */}
       <section className="faq-hero">

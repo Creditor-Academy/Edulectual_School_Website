@@ -112,17 +112,7 @@ const Languages = () => {
 
   return (
     <div className="min-h-screen bg-white font-['Nunito',sans-serif] text-[#24304D]">
-      {/* Announcement Banner */}
-      <div className="bg-[#14215B] px-4 py-3 text-center text-sm font-bold text-white">
-        Admissions for 2027-28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <Link
-          to="/fees"
-          className="ml-2 inline-block text-[#FFD166] hover:underline"
-        >
-          See fees and offers →
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F0F7FF] via-white to-[#FFF5E9] px-4 pb-20 pt-24 md:pb-28">

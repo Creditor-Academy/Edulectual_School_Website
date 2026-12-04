@@ -45,19 +45,7 @@ const BritishAdvancedLevels = () => {
   return (
     <>
       <div className="academics-page">
-        {/* Announcement Bar */}
-        <div
-          style={{
-            background: "#14215B",
-            color: "#fff",
-            padding: "12px 20px",
-            textAlign: "center",
-            fontSize: "14px",
-            fontWeight: 700,
-          }}
-        >
-         
-        </div>
+
 
         {/* Hero Section */}
         <section

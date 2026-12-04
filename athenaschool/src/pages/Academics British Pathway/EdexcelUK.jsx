@@ -136,18 +136,7 @@ const EdexcelUK = () => {
 
   return (
     <div className="academics-page edexcel-page">
-      {/* Announcement Banner */}
-      <div className="edx-announcement">
-        <div className="edx-container edx-announcement-inner">
-          <p>
-            Admissions for 2027-28 are open. Founding families save 25% when
-            they enrol by 31 March 2027.
-          </p>
-          <Link to="/fees">
-            See fees and offers <ArrowRight size={15} />
-          </Link>
-        </div>
-      </div>
+
 
       {/* Hero Section */}
       <section className="edx-hero">

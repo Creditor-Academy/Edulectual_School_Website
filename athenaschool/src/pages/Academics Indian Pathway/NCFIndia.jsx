@@ -114,14 +114,7 @@ const NCFIndia = () => {
   return (
     <div className="academics-page ncf-india-page">
 
-      {/* Announcement Bar */}
-      <div className="announce">
-        Admissions for 2027-28 are open. Founding families save 25% when
-        they enrol by 31 March 2027.
-        <Link to="/fees">
-          See fees and offers <ArrowRight size={14} />
-        </Link>
-      </div>
+
 
       {/* Hero Section */}
       <section className="hero page relative overflow-hidden">

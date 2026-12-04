@@ -90,17 +90,7 @@ const MusicArtsPartner = () => {
   return (
     <div className="academics-page min-h-screen bg-[#FDFDFD] text-slate-800">
 
-      {/* ANNOUNCEMENT BAR */}
-      <div className="bg-blue-950 px-4 py-3 text-center text-sm font-semibold text-white">
-        Admissions for 2027–28 are open. Founding families save 25% when they
-        enrol by 31 March 2027.
-        <a
-          href="/fees"
-          className="ml-2 inline-block font-extrabold text-yellow-300 underline underline-offset-4 hover:text-white"
-        >
-          See fees and offers →
-        </a>
-      </div>
+
 
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-blue-100 to-indigo-100 px-5 py-16 md:py-24">
