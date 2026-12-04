@@ -17,10 +17,11 @@ const LearningGarageFAQ = () => {
   };
 
   return (
-    <section className="py-16 px-4 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-[#f5f8fc] px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Answers</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             FAQs
           </h2>
         </div>
@@ -30,7 +31,7 @@ const LearningGarageFAQ = () => {
             <div key={index} className="mb-4">
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full bg-white rounded-lg p-6 text-left border border-gray-200 hover:border-blue-300 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full rounded-2xl border border-slate-100 bg-white p-6 text-left transition hover:border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
               >
                 <div className="flex justify-between items-center">
                   <h3 className="text-lg font-semibold text-gray-800">{faq}</h3>

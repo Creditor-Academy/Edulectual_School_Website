@@ -328,81 +328,6 @@ const FlowwExplore = () => {
   );
 };
 
-// Admissions CTA Section
-const FlowwAdmissionsCTA = () => {
-  return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-700 via-blue-600 to-indigo-900 text-white p-8 md:p-14">
-          {/* Decorative circles */}
-          <div className="absolute -top-20 -right-20 w-72 h-72 bg-white/10 rounded-full blur-2xl"></div>
-          <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-yellow-400/20 rounded-full blur-2xl"></div>
-
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <div>
-              <span className="inline-block bg-white/10 border border-white/20 px-4 py-2 rounded-full text-sm font-bold mb-5">
-                Admissions 2027–28
-              </span>
-
-              <h2 className="text-3xl md:text-5xl font-bold mb-6">
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p className="text-lg text-blue-100 leading-relaxed mb-5">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{' '}
-                <span className="font-bold text-yellow-300">₹999</span> /{' '}
-                <span className="font-bold text-yellow-300">USD 12</span>{' '}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="text-blue-100 mb-8">
-                Annual fees from{' '}
-                <span className="font-bold text-yellow-300">₹71,000</span>{' '}
-                (India) /{' '}
-                <span className="font-bold text-yellow-300">USD 2,200</span>{' '}
-                (international families).
-              </p>
-
-              <div className="flex flex-wrap gap-4">
-                <a
-                  href="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center px-7 py-4 bg-yellow-400 text-gray-900 font-bold rounded-full transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <span className="ml-2">→</span>
-                </a>
-
-                <a
-                  href="/apply-now#apply"
-                  className="inline-flex items-center justify-center px-7 py-4 border-2 border-white text-white font-bold rounded-full hover:bg-white hover:text-blue-900 transition-all apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </a>
-
-                <a
-                  href="/fees"
-                  className="inline-flex items-center justify-center px-5 py-3 text-white underline underline-offset-4 font-semibold"
-                >
-                  See full fees
-                </a>
-              </div>
-            </div>
-
-            <div className="relative">
-              <img
-                src="/assets/images/toddler-parent.jpg"
-                alt="Mother and toddler waving at a laptop"
-                loading="lazy"
-                className="w-full h-[350px] md:h-[450px] object-cover rounded-3xl shadow-2xl"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
-
 // Main FLOWW Page
 export default function Follow() {
   const { visibleSections, registerSection } = useProgressiveLoading();
@@ -477,8 +402,6 @@ export default function Follow() {
       {/* Explore More */}
       <FlowwExplore />
 
-      {/* Admissions CTA */}
-      <FlowwAdmissionsCTA />
     </div>
   );
 }

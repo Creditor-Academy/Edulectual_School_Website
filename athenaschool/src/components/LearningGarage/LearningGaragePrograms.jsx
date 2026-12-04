@@ -41,40 +41,34 @@ const LearningGaragePrograms = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-gray-50">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-white px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Hands-on learning</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             What We Offer
           </h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
             Learners choose Garages based on their interests. Each Garage delivers clear skills, real outcomes, and visible progress.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <div className="mb-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {programs.map((program, index) => (
-            <div key={index} className="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow">
-              <div className="text-4xl mb-4 text-center">{program.icon}</div>
-              <h3 className="text-xl font-bold text-blue-900 mb-3">{program.title}</h3>
-              <p className="text-gray-600 mb-4">{program.description}</p>
-              <div className="border-t pt-4">
-                <h4 className="font-semibold text-blue-900 mb-2">Outcomes</h4>
-                <p className="text-gray-600">{program.outcomes}</p>
+            <div key={index} className="rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-3xl shadow-sm">{program.icon}</div>
+              <h3 className="mb-3 text-xl font-extrabold text-slate-900">{program.title}</h3>
+              <p className="mb-5 leading-7 text-slate-600">{program.description}</p>
+              <div className="border-t border-slate-200 pt-4">
+                <h4 className="mb-2 text-sm font-extrabold text-blue-700">What learners gain</h4>
+                <p className="text-sm leading-6 text-slate-600">{program.outcomes}</p>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="bg-blue-900 text-white rounded-lg p-8 text-center">
-          <h3 className="text-2xl font-bold mb-4">Parent payoff</h3>
-          <p className="text-lg">Every visit ends with something your child can build, explain, or proudly show you.</p>
-        </div>
-
-        <div className="mt-8 text-center">
-          <button className="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition-colors">
-            View All Pricing
-          </button>
+        <div className="rounded-[1.75rem] bg-[#14215B] px-6 py-8 text-center text-white sm:px-10">
+          <p className="text-lg font-bold">Every visit ends with something your child can build, explain, or proudly show you.</p>
         </div>
       </div>
     </section>

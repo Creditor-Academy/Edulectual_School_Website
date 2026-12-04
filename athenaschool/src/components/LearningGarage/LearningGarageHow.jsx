@@ -25,30 +25,27 @@ const LearningGarageHow = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-white">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-[#f5f8fc] px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Simple steps</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             How It Works
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-4 gap-8 mb-12">
+        <div className="mb-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((step, index) => (
-            <div key={index} className="text-center">
-              <div className="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+            <div key={index} className="rounded-[1.75rem] border border-slate-100 bg-white p-6 text-center shadow-sm">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-xl font-extrabold text-white">
                 {step.number}
               </div>
-              <h3 className="text-xl font-bold text-blue-900 mb-2">{step.title}</h3>
-              <p className="text-gray-600">{step.description}</p>
+              <h3 className="mb-2 text-lg font-extrabold text-slate-900">{step.title}</h3>
+              <p className="text-sm leading-6 text-slate-600">{step.description}</p>
             </div>
           ))}
         </div>
 
-        <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-6 text-center">
-          <h3 className="text-xl font-bold text-yellow-800 mb-2">Safety first:</h3>
-          <p className="text-gray-700">Sessions are fully supervised with controlled access, age-appropriate tools, and clear safety protocols.</p>
-        </div>
       </div>
     </section>
   );

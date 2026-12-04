@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   BookOpen,
   Users,
@@ -28,7 +29,6 @@ import {
   Sparkles,
   UserRound,
   Trophy,
-  CalendarCheck,
 } from "lucide-react";
 
 const Features = () => {
@@ -759,77 +759,7 @@ const Features = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="px-5 py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-blue-600 via-blue-700 to-blue-950 p-8 text-white shadow-2xl md:p-14">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-yellow-300/20 blur-3xl" />
-          <div className="absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-pink-300/20 blur-3xl" />
-
-          <div className="relative grid items-center gap-12 lg:grid-cols-2">
-            <div>
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold">
-                <CalendarCheck size={17} />
-                Admissions 2027-28
-              </div>
-
-              <h2 className="mb-6 text-3xl font-extrabold md:text-5xl">
-                Admissions for 2027-28 are open!
-              </h2>
-
-              <p className="mb-5 text-lg leading-relaxed text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <span className="font-bold text-yellow-300">₹999</span> /{" "}
-                <span className="font-bold text-yellow-300">USD 12</span>{" "}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="mb-8 text-lg font-semibold text-white">
-                Annual fees from{" "}
-                <span className="text-yellow-300">₹71,000</span> (India) /{" "}
-                <span className="text-yellow-300">USD 2,200</span>{" "}
-                (international families).
-              </p>
-
-              <Link
-                to="/fees"
-                className="mb-8 inline-block font-bold text-yellow-300 underline underline-offset-4 hover:text-yellow-100"
-              >
-                See full fees →
-              </Link>
-
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-yellow-400 px-7 py-4 font-bold text-blue-950 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="rounded-xl border-2 border-white px-7 py-4 font-bold text-white transition hover:bg-white hover:text-blue-950 apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="relative">
-              <div className="absolute -inset-4 rounded-3xl bg-white/10 blur-xl" />
-              <div className="relative overflow-hidden rounded-3xl border-4 border-white/20 shadow-xl">
-                <img
-                  src="/assets/images/girls-wave.jpg"
-                  alt="Two girls waving to their class on a laptop"
-                  loading="lazy"
-                  className="h-[400px] w-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
     </div>
   );

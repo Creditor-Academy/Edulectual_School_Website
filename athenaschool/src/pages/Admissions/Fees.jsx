@@ -27,6 +27,7 @@ import {
   BadgePercent,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 function Fees() {
   const [selectedLearner, setSelectedLearner] = useState('indian');
@@ -202,47 +203,48 @@ function Fees() {
 
 
       {/* HERO */}
-      <section className="relative flex flex-col lg:flex-row min-h-[650px] overflow-hidden bg-blue-950">
-        <div className="w-full lg:w-1/2 p-8 md:p-16 lg:p-24 flex flex-col justify-center text-white relative z-10">
-          <div className="inline-flex items-center gap-2 text-blue-300 font-bold tracking-widest uppercase mb-6 text-sm">
+      <section className="bg-[#f5f8fc] px-5 py-16 lg:px-10 lg:py-24">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="relative z-10 flex w-full max-w-xl flex-col justify-center">
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-blue-700 shadow-sm">
             <Star size={18} />
             Fees 2027-28
           </div>
 
-          <h1 className="text-5xl md:text-6xl xl:text-7xl font-extrabold leading-tight mb-8">
+          <h1 className="mb-5 text-4xl font-extrabold leading-tight tracking-tight text-[#172554] sm:text-5xl lg:text-[3.5rem]">
             Online School
-            <span className="text-blue-300 block">Fees 2027-28</span>
+            <span className="mt-2 block text-blue-600">Fees 2027-28</span>
           </h1>
 
-          <p className="text-blue-100 text-lg max-w-xl leading-relaxed">
+          <p className="max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
             Admissions are open for the 2027-28 academic year at Athena AI School.
             Tuition depends on your child's grade, the pathway you choose and the country you live in.
           </p>
 
-          <p className="text-blue-100 mt-5 text-lg leading-relaxed">
+          <p className="mt-4 text-base leading-7 text-slate-600 sm:text-lg">
             Annual tuition starts from{' '}
-            <strong className="text-white">₹71,000</strong> in India and{' '}
-            <strong className="text-white">USD 2,200</strong> for international families.
+            <strong className="text-blue-700">₹71,000</strong> in India and{' '}
+            <strong className="text-blue-700">USD 2,200</strong> for international families.
           </p>
 
-          <div className="flex flex-wrap gap-4 mt-10">
+          <div className="mt-7 flex flex-wrap gap-3">
             <a
               href="/apply-now#free-trial"
-              className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-3 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+              className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={20} />
             </a>
 
             <a
-              href="/apply-now#apply"
-              className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all apply-2027-28-cta"
+              href="/apply-now#application"
+              className="inline-flex items-center justify-center rounded-full border border-blue-600 bg-blue-600 px-6 py-3.5 text-sm font-extrabold text-white transition hover:bg-blue-700 apply-2027-28-cta"
             >
               Apply for 2027-28
             </a>
           </div>
 
-          <div className="flex flex-wrap gap-6 mt-10 text-sm text-blue-200">
+          <div className="mt-7 flex flex-wrap gap-6 text-sm font-semibold text-slate-600">
             <div className="flex items-center gap-2">
               <Monitor size={18} />
               Live online classes
@@ -254,14 +256,14 @@ function Fees() {
           </div>
         </div>
 
-        <div className="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-auto">
+        <div className="relative min-h-[360px] w-full max-w-[560px] overflow-hidden rounded-[1.75rem] shadow-xl sm:min-h-[460px] lg:ml-auto">
           <img
             src="/assets/images/family-gulf.jpg"
             alt="Father and son looking at a laptop together at home"
             className="absolute inset-0 w-full h-full object-cover"
           />
 
-          <div className="absolute inset-0 bg-blue-950/25"></div>
+          <div className="absolute inset-0 bg-blue-950/10"></div>
 
           <div className="absolute bottom-8 left-8 right-8 md:left-auto md:right-10 md:max-w-sm">
             <div className="bg-white rounded-2xl p-6 shadow-2xl">
@@ -283,22 +285,23 @@ function Fees() {
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       {/* STATS */}
-      <section className="py-20 bg-white border-b border-slate-100">
-        <div className="container mx-auto px-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <section className="bg-white px-5 py-14 lg:px-10">
+        <div className="mx-auto max-w-[1200px]">
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             {[
               { n: '01', label: 'Pathways', val: '2' },
               { n: '02', label: 'Scholarship Opportunities', val: '50%' },
               { n: '03', label: 'Grade Levels', val: '12+' },
               { n: '04', label: 'Global Reach', val: 'Worldwide' },
             ].map((stat) => (
-              <div key={stat.n} className="border-t-2 border-blue-950 pt-6">
-                <span className="text-blue-300 font-bold block mb-2">{stat.n}</span>
-                <div className="text-4xl font-black text-blue-950 mb-1">{stat.val}</div>
-                <div className="text-slate-500 uppercase text-xs font-bold tracking-widest">
+              <div key={stat.n} className="rounded-[1.5rem] border border-slate-100 bg-[#f5f8fc] p-5 sm:p-6">
+                <span className="mb-2 block text-xs font-extrabold text-blue-600">{stat.n}</span>
+                <div className="mb-1 text-3xl font-extrabold text-[#172554] sm:text-4xl">{stat.val}</div>
+                <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
                   {stat.label}
                 </div>
               </div>
@@ -308,16 +311,16 @@ function Fees() {
       </section>
 
       {/* ANNUAL FEES */}
-      <section id="fees" className="py-24 bg-white">
-        <div className="container mx-auto px-6 max-w-7xl">
+      <section id="fees" className="bg-[#f5f8fc] px-5 py-20 lg:px-10">
+        <div className="mx-auto max-w-[1200px]">
           <div className="mb-12 text-center">
-            <span className="inline-block text-blue-400 font-bold uppercase tracking-widest text-sm mb-4">
+            <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">
               Tuition in ₹ and $
             </span>
-            <h2 className="text-4xl md:text-5xl font-black text-blue-950">
+            <h2 className="text-3xl font-extrabold text-[#172554] lg:text-4xl">
               Annual Tuition 2027-28
             </h2>
-            <p className="text-slate-500 mt-6 max-w-3xl mx-auto">
+            <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
               Transparent annual tuition for Indian and international families.
               Choose the pathway that best suits your child's educational goals.
             </p>
@@ -421,8 +424,8 @@ function Fees() {
       </section>
 
       {/* FOUNDING FAMILY OFFER */}
-      <section id="offers" className="py-24 bg-amber-50">
-        <div className="container mx-auto px-6 max-w-7xl">
+      <section id="offers" className="bg-white px-5 py-20 lg:px-10">
+          <div className="mx-auto max-w-[1200px]">
           <div className="bg-blue-950 rounded-[2rem] overflow-hidden shadow-2xl">
             <div className="p-8 md:p-12 text-white">
               <div className="inline-flex items-center gap-2 bg-blue-300 text-blue-950 px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest mb-6">
@@ -572,7 +575,7 @@ function Fees() {
                 <ArrowRight size={20} />
               </a>
               <a
-                href="/apply-now#apply"
+                href="/apply-now#application"
                 className="border border-blue-950 text-blue-950 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition-all apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027-28
@@ -809,259 +812,19 @@ function Fees() {
         </div>
       </section>
 
-      {/* ADMISSIONS CTA */}
-      <section className="py-20 px-6">
-        <div className="container mx-auto max-w-7xl">
-          <div className="relative bg-blue-950 rounded-[2rem] overflow-hidden">
-            <div className="grid lg:grid-cols-2">
-              <div className="p-8 md:p-16 relative z-10 text-white">
-                <span className="text-blue-300 font-bold uppercase tracking-widest text-sm">
-                  Admissions 2027-28
-                </span>
-
-                <h2 className="text-4xl md:text-5xl font-black mt-4 mb-6">
-                  Start Your Child's Learning Journey
-                </h2>
-
-                <p className="text-blue-100 leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The ₹999 / USD 12 registration fee is
-                  waived during our launch.
-                </p>
-
-                <div className="bg-blue-900/50 rounded-xl p-5 mb-8">
-                  <div className="font-bold text-blue-300 mb-2">Annual fees from</div>
-                  <div className="text-2xl font-black">
-                    ₹71,000 <span className="text-blue-300 text-lg">India</span>
-                  </div>
-                  <div className="text-2xl font-black mt-2">
-                    USD 2,200{' '}
-                    <span className="text-blue-300 text-lg">International</span>
-                  </div>
-                  <a href="#fees" className="underline mt-4 inline-block">
-                    See full fees →
-                  </a>
-                </div>
-
-                <div className="flex flex-wrap gap-4">
-                  <a
-                    href="/apply-now#free-trial"
-                    className="bg-blue-300 text-blue-950 px-8 py-4 rounded-xl font-bold transition-all flex items-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial
-                    <ArrowRight size={20} />
-                  </a>
-
-                  <a
-                    href="/apply-now#apply"
-                    className="border border-white/30 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-950 transition-all apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </a>
-                </div>
-              </div>
-
-              <div className="relative min-h-[350px]">
-                <img
-                  src="/assets/images/family-india.jpg"
-                  alt="Family at home with a laptop and drawing activities"
-                  className="absolute inset-0 w-full h-full object-cover"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-blue-950/20"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SCHOOL FOOTER */}
-      <footer className="bg-slate-950 text-white pt-20 pb-10">
-        <div className="container mx-auto px-6 max-w-7xl">
-          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
-            {/* BRAND */}
-            <div className="lg:col-span-1">
-              <div className="text-2xl font-black text-white mb-6">
-                Athena AI School
-              </div>
-              <p className="text-slate-400 text-sm leading-relaxed">
-                Athena AI School is a fully online school for Nursery
-                to Grade 12, teaching the Pearson Edexcel British pathway and
-                the Indian curriculum with NIOS exams to families in India,
-                the Gulf, the UK, North America and Australia.
-              </p>
-            </div>
-
-            {/* PROGRAMMES */}
-            <div>
-              <h4 className="font-black text-white mb-6">Programmes</h4>
-              <ul className="space-y-3 text-sm text-slate-400">
-                {[
-                  ['Early Years', '/early-years'],
-                  ['British Primary', '/british-primary'],
-                  ['Indian Primary', '/primary'],
-                  ['Middle School', '/middle'],
-                  ['IGCSE', '/british-upper-secondary'],
-                  ['A Levels', '/british-advanced-levels'],
-                  ['NIOS Senior School', '/senior-school'],
-                ].map(([label, href]) => (
-                  <li key={label}>
-                    <a href={href} className="hover:text-blue-300 transition-colors">
-                      {label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* ADMISSIONS */}
-            <div>
-              <h4 className="font-black text-white mb-6">Admissions</h4>
-              <ul className="space-y-3 text-sm text-slate-400">
-                {[
-                  ['Fees 2027-28', '/fees'],
-                  ['How to apply', '/apply-now'],
-                  ['Class timings', '/batch-timings'],
-                  ['Refer a family', '/refer-a-parent'],
-                  ['FAQs', '/faq'],
-                ].map(([label, href]) => (
-                  <li key={label}>
-                    <a href={href} className="hover:text-blue-300 transition-colors">
-                      {label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* SCHOOL */}
-            <div>
-              <h4 className="font-black text-white mb-6">School</h4>
-              <ul className="space-y-3 text-sm text-slate-400">
-                {[
-                  ['About us', '/about'],
-                  ['Our leaders', '/our-leaders'],
-                  ['Our values', '/values-and-ethos'],
-                  ['How it works', '/how-it-works'],
-                  ['Special education', '/special-education'],
-                  ['Contact', '/contact'],
-                ].map(([label, href]) => (
-                  <li key={label}>
-                    <a href={href} className="hover:text-blue-300 transition-colors">
-                      {label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* CONTACT */}
-            <div>
-              <h4 className="font-black text-white mb-6">Contact</h4>
-              <ul className="space-y-4 text-sm text-slate-400">
-                <li>
-                  <a href="tel:+919811773207" className="hover:text-blue-300">
-                    Phone (India): +91 98117 73207
-                  </a>
-                </li>
-                <li>
-                  <a href="tel:+14254009246" className="hover:text-blue-300">
-                    Phone (USA): +1 (425) 400-9246
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:farah@lmsathena.com" className="hover:text-blue-300">
-                    farah@lmsathena.com
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://wa.me/919811773207"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-blue-300"
-                  >
-                    WhatsApp: +91 98117 73207
-                  </a>
-                </li>
-              </ul>
-
-              <div className="mt-6 text-sm text-slate-400 space-y-4">
-                <p>
-                  <strong className="text-white">India Office:</strong>
-                  <br />
-                  GF-20, Omaxe Square, Jasola District Centre,
-                  New Delhi – 110025
-                </p>
-                <p>
-                  <strong className="text-white">USA Office:</strong>
-                  <br />
-                  600 1st Ave, Seattle, WA 98104
-                </p>
-                <p className="text-xs">
-                  Athena AI School is a fully online school. Our offices handle
-                  administration only.
-                </p>
-              </div>
-
-              {/* SOCIAL LINKS */}
-              <div className="mt-8">
-                <h4 className="font-black text-white mb-4">Follow Us</h4>
-                <div className="flex gap-4">
-                  <a
-                    href="https://www.youtube.com/@edulectualk12"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School YouTube"
-                    className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-300 hover:text-blue-950 transition-all"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                      <path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z" />
-                    </svg>
-                  </a>
-
-                  <a
-                    href="https://www.linkedin.com/company/edulectual-k12/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School LinkedIn"
-                    className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-300 hover:text-blue-950 transition-all"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                      <path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* FOOTER BOTTOM */}
-          <div className="border-t border-slate-800 mt-16 pt-8 flex flex-col gap-6 text-xs text-slate-500">
-            <p>
-              © 2026 Athena AI School. All rights reserved. · Privacy
-              [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
-              [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
-            </p>
-            <p>
-              Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations. [PLACEHOLDER: registered legal entity name]
-            </p>
-          </div>
-        </div>
-      </footer>
+      <AdmissionsCTA />
 
       {/* MOBILE STICKY CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 shadow-2xl">
         <a
-          href="/apply-now#apply"
-          className="flex-1 py-3 rounded-xl border border-blue-950 text-blue-950 text-center font-bold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
+          href="/apply-now#application"
+          className="flex-1 rounded-full border border-blue-200 bg-white py-3 text-center text-sm font-extrabold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </a>
         <a
           href="/apply-now#free-trial"
-          className="flex-1 py-3 rounded-xl bg-blue-950 text-white text-center font-bold text-sm free-trial-cta trial-cta-no-hover"
+          className="flex-1 rounded-full bg-[#ffc928] py-3 text-center text-sm font-extrabold text-[#172554] free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </a>

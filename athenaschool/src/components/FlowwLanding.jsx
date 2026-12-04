@@ -9,6 +9,7 @@ import {
   Sparkles,
   CheckCircle2,
 } from "lucide-react";
+import AdmissionsCTA from "./AdmissionsCTA";
 
 const FlowwLanding = () => {
   const features = [
@@ -68,7 +69,7 @@ const FlowwLanding = () => {
       <section className="bg-[#F1F6FF] px-6 py-16 md:px-10 lg:py-24">
         <div className="max-w-7xl mx-auto">
 
-          <div className="max-w-3xl">
+          <div className="max-w-3xl mx-auto text-center">
 
             {/* Label */}
             <span className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-blue-700 text-xs font-bold uppercase tracking-widest shadow-sm mb-5">
@@ -89,8 +90,8 @@ const FlowwLanding = () => {
             </h2>
 
             {/* Description */}
-            <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl">
-              FLOWW is not a collection of courses. It is a coherent
+            <p className="text-slate-600 text-base ">
+                    FLOWW is not a collection of courses. It is a coherent
               learning system designed to deliver multi-dimensional
               success at scale.
             </p>
@@ -309,6 +310,8 @@ const FlowwLanding = () => {
 
         </div>
       </section>
+
+      <AdmissionsCTA />
 
     </section>
   );

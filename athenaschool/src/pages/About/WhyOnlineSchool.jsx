@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   ArrowRight,
   Globe,
@@ -13,7 +14,6 @@ import {
   ShieldCheck,
   GraduationCap,
   ChevronRight,
-  Heart,
   Activity,
   Monitor,
 } from "lucide-react";
@@ -877,104 +877,9 @@ const WhyOnlineSchool = () => {
         </div>
       </section>
 
-      {/* ================= ADMISSIONS CTA ================= */}
+      <AdmissionsCTA />
 
-      <section className="py-20 bg-blue-50">
-        <div className="container mx-auto px-6">
 
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-950 shadow-2xl">
-
-            {/* Decorations */}
-
-            <div className="absolute top-0 right-0 w-80 h-80 bg-blue-400/20 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 left-0 w-64 h-64 bg-sky-300/10 rounded-full blur-3xl" />
-
-            <div className="relative z-10 grid lg:grid-cols-2 items-center">
-
-              {/* CTA Content */}
-
-              <div className="p-8 md:p-12 lg:p-16">
-
-                <span className="inline-block px-4 py-2 rounded-full bg-blue-700 text-blue-100 text-sm font-bold mb-6">
-                  Admissions open
-                </span>
-
-                <h2 className="text-3xl md:text-4xl font-black text-white mb-6">
-                  Admissions for 2027-28 are open
-                </h2>
-
-                <p className="why-online-school-admissions-copy text-white leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers, then
-                  apply when you are ready. The{" "}
-                  <span className="font-black text-white">
-                    ₹999
-                  </span>{" "}
-                  /{" "}
-                  <span className="font-black text-white">
-                    USD 12
-                  </span>{" "}
-                  registration fee is waived during our launch.
-                </p>
-
-                <p className="why-online-school-admissions-copy text-white mb-6 leading-relaxed">
-                  Annual fees from{" "}
-                  <span className="font-black text-white">
-                    ₹71,000
-                  </span>{" "}
-                  (India) /{" "}
-                  <span className="font-black text-white">
-                    USD 2,200
-                  </span>{" "}
-                  (international families).
-                </p>
-
-                <Link
-                  to="/fees"
-                  className="inline-flex items-center gap-2 text-blue-200 font-bold mb-8 hover:text-white"
-                >
-                  See full fees <ArrowRight size={18} />
-                </Link>
-
-                <div className="flex flex-wrap gap-4">
-
-                  <Link
-                    to="/apply-now#free-trial"
-                    className="inline-flex items-center gap-2 bg-white text-blue-950 font-bold px-6 py-4 rounded-xl transition-all trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial
-                    <ArrowRight size={18} />
-                  </Link>
-
-                  <Link
-                    to="/apply-now#apply"
-                    className="inline-flex items-center justify-center border border-white/50 text-white hover:bg-white hover:text-blue-950 font-bold px-6 py-4 rounded-xl transition-all apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </Link>
-
-                </div>
-
-              </div>
-
-              {/* CTA Image */}
-
-              <div className="h-[300px] lg:h-[400px] max-w-lg mx-auto">
-
-                <img
-                  src="/assets/images/family-gulf.jpg"
-                  alt="Father and son looking at a laptop together at home"
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                />
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-      </section>
 
       {/* ================= FOOTER ================= */}
 

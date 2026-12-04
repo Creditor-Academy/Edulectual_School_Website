@@ -33,22 +33,23 @@ const LearningGarageLocations = () => {
   ];
 
   return (
-    <section className="py-16 px-4 bg-white">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-white px-5 py-20 lg:px-10">
+      <div className="mx-auto max-w-[1200px]">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+          <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Visit us</span>
+          <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Where to Find Our Learning Garages
           </h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
             Our Learning Garages are vibrant, safe, and purpose-built spaces designed for hands-on learning and collaboration.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {locations.map((location, index) => (
-            <div key={index} className="bg-gray-50 rounded-lg p-6 border border-gray-200">
-              <div className="flex items-center justify-between mb-4">
-                <h3 className="text-xl font-bold text-blue-900">{location.name}</h3>
+            <div key={index} className="flex h-full min-h-[350px] flex-col items-center rounded-[1.75rem] border border-slate-100 bg-[#f5f8fc] p-6 text-center">
+              <div className="mb-5 flex w-full flex-col items-center gap-3">
+                <h3 className="text-xl font-extrabold text-slate-900">{location.name}</h3>
                 <span className={`px-3 py-1 rounded-full text-sm font-medium ${
                   location.status === "Open Now" 
                     ? "bg-green-100 text-green-800" 
@@ -59,19 +60,19 @@ const LearningGarageLocations = () => {
               </div>
               
               <div className="mb-4">
-                <p className="text-gray-600 whitespace-pre-line text-sm">
+                <p className="whitespace-pre-line text-center text-sm leading-6 text-slate-600">
                   {location.address}
                 </p>
               </div>
               
               <div className="mb-6">
-                <p className="text-gray-600 whitespace-pre-line text-sm">
+                <p className="whitespace-pre-line text-center text-sm leading-6 text-slate-600">
                   {location.hours}
                 </p>
               </div>
               
               <button 
-                className={`w-full py-2 px-4 rounded-full font-medium transition-colors ${
+                className={`mt-auto w-full rounded-full px-4 py-3 font-extrabold transition-colors ${
                   location.status === "Open Now"
                     ? "bg-blue-600 text-white hover:bg-blue-700"
                     : "bg-gray-300 text-gray-500 cursor-not-allowed"

@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 const AdmissionsCTA = ({
   imageSrc = "/assets/images/boy-tablet.jpg",
   imageAlt = "Boy joining an online class from home on a laptop",
+  applyHref = "/apply-now#application",
 }) => (
   <section className="home-admissions-section py-16 lg:py-24">
     <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
@@ -44,7 +45,7 @@ const AdmissionsCTA = ({
               </Link>
 
               <Link
-                to="/apply-now#apply"
+                to={applyHref}
                 className="home-admissions-apply-link inline-flex items-center rounded-[18px] border-2 border-white/90 bg-transparent px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-[#174b68]"
               >
                 Apply 2027–28
