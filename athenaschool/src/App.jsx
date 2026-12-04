@@ -5,6 +5,7 @@ import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
 import BlogComingSoon from "./pages/BeingAthenaAI/BlogCommingSoon";
+import NotFound from "./components/NotFound";
 
 import "./App.css";
 
@@ -186,9 +187,6 @@ const OurVision = lazy(
   () => import("./pages/About/OurVision")
 );
 
-// 404 Page
-const NotFound = lazy(() => import("./components/NotFound"));
-
 // ======================================================
 // SCROLL TO TOP
 // ======================================================
@@ -202,6 +200,27 @@ function ScrollToTopWrapper({ children }) {
       left: 0,
       behavior: "instant",
     });
+  }, [location.pathname]);
+
+  useEffect(() => {
+    const defaultCanonical = document.querySelector(
+      'link[rel="canonical"][data-default-canonical="true"]'
+    );
+
+    if (location.pathname === "/") {
+      if (!defaultCanonical) {
+        const canonical = document.createElement("link");
+        canonical.rel = "canonical";
+        canonical.href = "https://athenaschool.in/";
+        canonical.setAttribute("data-default-canonical", "true");
+        document.head.appendChild(canonical);
+      }
+    } else {
+      defaultCanonical?.remove();
+      document
+        .querySelectorAll('[data-default-seo="true"]')
+        .forEach((element) => element.remove());
+    }
   }, [location.pathname]);
 
   return children;
@@ -347,6 +366,18 @@ function App() {
 
             <Route path="/k12-online-school" element={<Page><AthenaAISchool /></Page>} />
             <Route path="/wisdom-ai-school" element={<Page><AthenaAISchool /></Page>} />
+            <Route path="/igcse" element={<Page><CambridgeIGCSE /></Page>} />
+            <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
+            <Route path="/music-arts" element={<Page><MusicArtsPartner /></Page>} />
+            <Route path="/book-trial" element={<Page><ApplyNow /></Page>} />
+            <Route path="/apply" element={<Page><ApplyNow /></Page>} />
+            <Route path="/academics/ncf-india" element={<Page><NCFIndia /></Page>} />
+            <Route path="/academics/learning-culture" element={<Page><LearningCulture /></Page>} />
+            <Route path="/academics/pre-primary" element={<Page><PrePrimary /></Page>} />
+            <Route path="/academics/primary" element={<Page><Primary /></Page>} />
+            <Route path="/academics/middle" element={<Page><Middle /></Page>} />
+            <Route path="/academics/senior-school" element={<Page><SeniorSchool /></Page>} />
+            <Route path="/academics/music-arts-partner" element={<Page><MusicArtsPartner /></Page>} />
 
             <Route path="/our-vision" element={<Page><OurVision /></Page>} />
             <Route path="/mission-bridge" element={<Page><MissionBridge /></Page>} />
@@ -372,7 +403,11 @@ function App() {
             ================================================== */}
             <Route
               path="*"
-              element={<Page><NotFound /></Page>}
+              element={
+                <Page>
+                  <NotFound />
+                </Page>
+              }
             />
 
           </Routes>

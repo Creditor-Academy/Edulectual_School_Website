@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import SEO from "../components/SEO";
 import AdmissionsCTA from "../components/AdmissionsCTA";
 import {
   ArrowRight,
@@ -22,7 +23,7 @@ const Home = () => {
 
   const faqs = [
     {
-      question: "Is Edulectual K12 a fully online school?",
+      question: "Is Athena AI School a fully online school?",
       answer:
         "Yes. All teaching happens online, so your child learns from home with qualified teachers in live online classes. There is no campus to attend.",
     },
@@ -34,7 +35,7 @@ const Home = () => {
     {
       question: "Which grades can join?",
       answer:
-        "Our programmes cover Nursery to Grade 12. Admission availability depends on the programme and academic year. [PLACEHOLDER: confirm which grades are open for 2027-28 admission.]",
+        "Admissions are open for 2027-28, subject to available seats. Our team confirms grade eligibility and pathway placement for each child.",
     },
     {
       question: "Which countries do you serve?",
@@ -178,6 +179,12 @@ const Home = () => {
 
   return (
     <main className="g-home overflow-hidden bg-white text-slate-800">
+      <SEO
+        title="Athena AI School | Nursery to Grade 12"
+        description="Athena AI School is an online school offering live, teacher-led education from Nursery to Grade 12."
+        path="/"
+        noCanonical={true}
+      />
 
       {/* ================= ANNOUNCEMENT BAR ================= */}
 
@@ -232,7 +239,7 @@ const Home = () => {
               </h1>
 
               <p className="text-[14px] leading-[1.85] text-slate-600 mt-5">
-                Edulectual K12 Online School is a fully online school for children from Nursery to Grade 12. Your child learns from home with qualified teachers in live online classes, follows one clear curriculum and works towards recognised qualifications. Admissions are now open for the 2027–28 academic year.
+                Athena AI School is a fully online school for children from Nursery to Grade 12. Your child learns from home with qualified teachers in live online classes, follows one clear curriculum and works towards recognised qualifications. Admissions are now open for the 2027–28 academic year.
               </p>
 
               <p className="text-[13px] leading-[1.85] text-slate-600 mt-3">
@@ -528,7 +535,7 @@ const Home = () => {
           <div className="max-w-3xl mb-14">
 
             <span className="text-blue-600 text-sm font-bold uppercase tracking-[0.15em]">
-              Why Edulectual
+              Why Athena
             </span>
 
             <h2 className="text-3xl lg:text-4xl font-extrabold text-slate-900 mt-4">

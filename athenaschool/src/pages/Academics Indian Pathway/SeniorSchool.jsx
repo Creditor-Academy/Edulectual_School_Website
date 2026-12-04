@@ -53,7 +53,7 @@ const SeniorSchool = () => {
     },
     {
       question: 'Are NIOS exam fees included?',
-      answer: '[PLACEHOLDER: confirm.]',
+      answer: 'NIOS registration and examination fees are separate from tuition and are confirmed in the family’s fee offer.',
     },
   ];
 
@@ -141,7 +141,7 @@ const SeniorSchool = () => {
               </h1>
 
               <p className="text-lg leading-8 text-slate-700">
-                Senior School on the Edulectual K12 Indian pathway covers
+                Senior School on the Athena AI School Indian pathway covers
                 Grades 9 to 12. Students study for the National Institute of
                 Open Schooling (NIOS) Secondary examination in Class 10 and the
                 Senior Secondary examination in Class 12. NIOS is the open
@@ -251,7 +251,7 @@ const SeniorSchool = () => {
               <p className="leading-8 text-slate-700">
                 <strong>Subjects offered:</strong>{' '}
                 <span className="rounded-lg bg-amber-50 px-2 py-1 font-semibold text-amber-900">
-                  [PLACEHOLDER: confirm the NIOS subjects Edulectual K12 teaches
+                  [PLACEHOLDER: confirm the NIOS subjects Athena AI School teaches
                   at Secondary and Senior Secondary, e.g. English, Hindi,
                   Mathematics, Science and Technology, Social Science, Physics,
                   Chemistry, Biology, Accountancy, Business Studies, Economics,
@@ -313,7 +313,7 @@ const SeniorSchool = () => {
             </p>
             <p className="mt-4 rounded-xl bg-amber-50 p-4 text-sm font-semibold leading-7 text-amber-900">
               [PLACEHOLDER: confirm whether NIOS registration and exam fees are
-              paid separately, and whether Edulectual K12 is a NIOS study
+              paid separately, and whether Athena AI School is a NIOS study
               centre.]
             </p>
           </div>
@@ -484,7 +484,7 @@ const SeniorSchool = () => {
               <BookOpen size={24} />
             </div>
             <h3 className="text-xl font-extrabold text-blue-950">
-              #Being Edulectual K12
+              #Being Athena AI School
             </h3>
             <p className="mt-2 text-blue-900">
               Flexible learning, meaningful progress.
@@ -496,7 +496,7 @@ const SeniorSchool = () => {
               <Globe size={24} />
             </div>
             <h3 className="text-xl font-extrabold text-emerald-950">
-              #Being Edulectual K12
+              #Being Athena AI School
             </h3>
             <p className="mt-2 text-emerald-900">
               Learning beyond the classroom.
@@ -508,7 +508,7 @@ const SeniorSchool = () => {
               <Users size={24} />
             </div>
             <h3 className="text-xl font-extrabold text-purple-950">
-              #Being Edulectual K12
+              #Being Athena AI School
             </h3>
             <p className="mt-2 text-purple-900">
               Supporting every learner's journey.

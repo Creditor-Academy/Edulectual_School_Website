@@ -171,13 +171,13 @@ const WhatSetsUsApart = () => {
               <h1 className="text-4xl md:text-6xl font-black leading-tight text-slate-950 mb-6">
                 Why Choose{" "}
                 <span className="text-blue-950">
-                  Edulectual K12 Online School?
+                  Athena AI School?
                 </span>
               </h1>
 
               <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-xl">
                 There are many ways to learn online. Here is what is specific
-                to Edulectual K12 Online School, so you can compare us fairly
+                to Athena AI School, so you can compare us fairly
                 with other options.
               </p>
 
@@ -313,7 +313,7 @@ const WhatSetsUsApart = () => {
             </h2>
 
             <p className="text-slate-600 leading-relaxed">
-              At Edulectual K12 Online School, we combine recognised
+              At Athena AI School, we combine recognised
               curricula, live teaching, flexible regional timetables and
               technology to create a learning experience designed around
               children and families.
@@ -384,7 +384,7 @@ const WhatSetsUsApart = () => {
             </span>
 
             <h2 className="text-3xl md:text-5xl font-bold text-slate-950">
-              What Makes Edulectual Different?
+              What Makes Athena Different?
             </h2>
 
             <p className="text-slate-500 max-w-2xl mx-auto mt-5 leading-relaxed">
@@ -657,11 +657,11 @@ const WhatSetsUsApart = () => {
             <div>
 
               <h3 className="text-2xl font-black mb-4">
-                Edulectual K12
+                Athena AI School
               </h3>
 
               <p className="text-slate-400 text-sm leading-relaxed">
-                Edulectual K12 Online School is a fully online school
+                Athena AI School is a fully online school
                 for Nursery to Grade 12, teaching the Pearson Edexcel
                 British pathway and the Indian curriculum with NIOS exams
                 to families in India, the Gulf, the UK, North America
@@ -865,7 +865,7 @@ const WhatSetsUsApart = () => {
               </ul>
 
               <p className="text-xs text-slate-500 mt-5 leading-relaxed">
-                Edulectual K12 is a fully online school. Our offices
+                Athena AI School is a fully online school. Our offices
                 handle administration only.
               </p>
 
@@ -929,7 +929,7 @@ const WhatSetsUsApart = () => {
           <div className="border-t border-slate-800 mt-10 pt-8 flex flex-col gap-5 text-xs text-slate-500">
 
             <p>
-              © 2026 Edulectual K12 Online School. All rights reserved.
+              © 2026 Athena AI School. All rights reserved.
               {" "}· Privacy [PLACEHOLDER: link]
               {" "}· Terms [PLACEHOLDER: link]
               {" "}· Refunds [PLACEHOLDER: link]

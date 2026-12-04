@@ -2,60 +2,60 @@ export const pathwayContent = {
   hero: {
     title: "British and Indian Pathway",
     subtitle: "Excellence Delivered, Consistently",
-    schoolName: "k12onlineschool"
+    schoolName: "Athena AI School"
   },
   
   academicCrew: {
     title: "Meet Our Academic Team",
-    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At k12onlineschool, an online school dedicated to excellence, our leadership and mentors are committed to guiding learners on their unique learning paths.",
+    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At Athena AI School, our leadership and mentors are committed to guiding learners on their unique learning paths.",
     cta: "Meet The Team"
   },
 
   philosophy: {
     title: "Different Minds, Different Goals",
     subtitle: "One Tailored Path to Success",
-    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, k12onlineschool online learners have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
+    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, learners at Athena AI School have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
   },
 
   faqs: [
     {
-      question: "Is k12onlineschool affiliated?",
-      answer: "Yes, k12onlineschool is accredited and recognized by leading educational bodies including Cambridge International, Pearson Edexcel, and NIOS.",
+      question: "Is Athena AI School affiliated?",
+      answer: "The British pathway follows Pearson Edexcel programmes and the Indian pathway prepares learners for NIOS examinations.",
       category: "Accreditation"
     },
     {
       question: "Which is better: Indian Curriculum or the British Curriculum?",
-      answer: "Both curriculums have their strengths. The British Curriculum offers global recognition while the Indian Curriculum provides strong foundational knowledge. We help you choose based on your child's goals and future aspirations.",
+      answer: "Our admissions team recommends a pathway after reviewing your child’s age, prior school record and educational goals.",
       category: "Curriculum"
     },
     {
-      question: "How does k12onlineschool promote equal education?",
-      answer: "We provide inclusive education with personalized learning paths, ensuring every student gets equal opportunities regardless of their background or learning style through adaptive technologies and customized support.",
+      question: "How does Athena AI School promote equal education?",
+      answer: "Please contact the school to discuss the learning support and inclusion arrangements currently available.",
       category: "Philosophy"
     },
     {
-      question: "How much does k12onlineschool cost?",
-      answer: "Our fee structure varies based on grade level, curriculum choice, and program selection. We offer transparent pricing and flexible payment plans. Contact our admissions team for a detailed fee breakdown.",
+      question: "How much does Athena AI School cost?",
+      answer: "Tuition varies by grade and pathway. The fees page lists the 2027-28 annual fees and available offers.",
       category: "Admissions"
     },
     {
-      question: "How to enroll in k12onlineschool?",
-      answer: "Enroll through our streamlined online process: 1) Submit application form, 2) Provide academic records, 3) Attend orientation, 4) Complete onboarding. Our team guides you at every step.",
+      question: "How to enroll in Athena AI School?",
+      answer: "Book a trial or apply online, complete the placement process, review the offer and confirm enrolment.",
       category: "Admissions"
     },
     {
-      question: "How does k12onlineschool work?",
-      answer: "We combine live interactive classes with recorded lessons, personalized learning plans, and continuous assessment through our advanced platform accessible 24/7 from any device.",
+      question: "How does Athena AI School work?",
+      answer: "Learners attend live online classes on the school platform and complete guided work, assessments and projects.",
       category: "Operations"
     },
     {
-      question: "How to pay k12onlineschool fees?",
-      answer: "Multiple secure options: online portal, bank transfer, UPI, or installment plans. We provide payment reminders and receipts through our parent portal.",
+      question: "How to pay Athena AI School fees?",
+      answer: "Payment methods and instalment options are shown during enrolment and confirmed in the family’s fee offer.",
       category: "Admissions"
     },
     {
-      question: "What are the benefits of choosing k12onlineschool?",
-      answer: "Global curriculum access, flexible scheduling, personalized attention, experienced faculty, comprehensive support, and preparation for international opportunities.",
+      question: "What are the benefits of choosing Athena AI School?",
+      answer: "Every programme combines live teaching, structured learning materials, assessments and learner support.",
       category: "Benefits"
     }
   ],

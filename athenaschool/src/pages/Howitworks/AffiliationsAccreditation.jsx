@@ -19,7 +19,7 @@ const AffiliationsAccreditation = () => {
 
   const faqs = [
     {
-      question: "Is Edulectual K12 Online School recognised?",
+      question: "Is Athena AI School recognised?",
       answer:
         "Our students take qualifications from Pearson Edexcel and NIOS, and those certificates are issued by the boards themselves. The school's own accreditation status and affiliations will be published here once confirmed and supported by evidence.",
     },
@@ -93,7 +93,7 @@ const AffiliationsAccreditation = () => {
 
               <p className="text-lg text-[#526078] leading-relaxed">
                 Parents rightly ask whether an online school's
-                qualifications are recognised. At Edulectual K12 the
+                qualifications are recognised. At Athena AI School the
                 answer rests on the exam boards our students sit, so
                 this page sets out exactly how each pathway leads to
                 a recognised certificate. We only list affiliations
@@ -210,7 +210,7 @@ const AffiliationsAccreditation = () => {
             </h2>
 
             <p className="text-lg text-[#526078] leading-relaxed mb-4">
-              At Edulectual K12 Online School, our academic pathways
+              At Athena AI School, our academic pathways
               are built around recognised examination boards. Students
               follow their chosen curriculum and work towards
               qualifications issued by the respective examination
@@ -286,7 +286,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Edulectual K12's Pearson centre
+                  [PLACEHOLDER: Athena AI School's Pearson centre
                   or partner status, with reference number.]
                 </p>
 
@@ -351,7 +351,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Edulectual K12's NIOS accredited
+                  [PLACEHOLDER: Athena AI School's NIOS accredited
                   institution status and code, if any.]
                 </p>
 

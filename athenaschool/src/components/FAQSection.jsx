@@ -20,7 +20,7 @@ const FAQSection = () => {
       icon: HelpCircle,
       color: "bg-blue-600",
       faqs: [
-        "What is Edulectual K12 Online School?",
+        "What is Athena AI School?",
         "Who leads the school?",
         "Is this a full-time school?",
         "Is there a campus?",
@@ -111,7 +111,7 @@ const FAQSection = () => {
 
     return (
       existingFaq?.answer ||
-      "Please contact the Edulectual K12 admissions team for more information about this question."
+      "Please contact the Athena AI School admissions team for more information about this question."
     );
   };
 
@@ -202,7 +202,7 @@ const FAQSection = () => {
 
           <div className="flex flex-wrap gap-3">
             {[
-              "About Edulectual K12",
+              "About Athena AI School",
               "Our programmes",
               "Fees and admissions",
               "Online learning",
@@ -210,7 +210,7 @@ const FAQSection = () => {
             ].map((item, index) => (
               <a
                 key={index}
-                href="#"
+                href={["/about", "/programmes", "/fees", "/how-it-works", "/contact"][index]}
                 className="px-5 py-2 bg-white rounded-full text-xs font-semibold text-blue-950 shadow-sm hover:bg-blue-50 hover:text-blue-600 transition"
               >
                 {item}

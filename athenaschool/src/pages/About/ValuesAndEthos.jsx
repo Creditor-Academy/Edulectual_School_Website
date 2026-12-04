@@ -101,7 +101,7 @@ const ValuesAndEthos = () => {
               </h1>
               <p className="text-lg leading-relaxed text-slate-700">
                 A school's values only matter if you can see them in its classes.
-                This page sets out what Edulectual K12 Online School is trying to
+                This page sets out what Athena AI School is trying to
                 do and the principles we use when we make decisions about
                 teaching, timetables, fees and support.
               </p>
@@ -276,7 +276,7 @@ const ValuesAndEthos = () => {
           <h2 className="mb-6 text-2xl font-bold text-blue-950">Explore more</h2>
           <div className="flex flex-wrap gap-3">
             {[
-              ["About Edulectual K12", "/about"],
+              ["About Athena AI School", "/about"],
               ["Our leadership team", "/our-leaders"],
               ["Learning culture in our classes", "/learning-culture"],
               ["Inclusive and special education", "/special-education"],

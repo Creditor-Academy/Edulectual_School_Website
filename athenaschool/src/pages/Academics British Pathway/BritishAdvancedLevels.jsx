@@ -114,7 +114,7 @@ const BritishAdvancedLevels = () => {
                     maxWidth: "700px",
                   }}
                 >
-                  Grades 11 and 12 at Edulectual K12 are our online sixth form.
+                  Grades 11 and 12 at Athena AI School are our online sixth form.
                   Students specialise in three or four subjects at International
                   A Level on the Pearson Edexcel British pathway. A Levels are
                   the main entry qualification for universities in the UK and are

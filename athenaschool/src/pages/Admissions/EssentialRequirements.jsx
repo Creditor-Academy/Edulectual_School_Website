@@ -116,7 +116,7 @@ export default function EssentialRequirements() {
               <p className="essential-hero-description">
                 You do not need special equipment for online school, but a little
                 preparation makes a big difference. This checklist covers what
-                your child needs before the first day at Edulectual K12 Online
+                your child needs before the first day at Athena AI School Online
                 School.{" "}
                 <span className="essential-placeholder">
                   [PLACEHOLDER: Farah to confirm minimum specifications.]

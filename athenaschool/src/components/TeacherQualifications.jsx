@@ -107,7 +107,7 @@ const TeacherQualifications = () => {
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-gray-600 md:text-lg">
-              Teachers make a school. At Edulectual K12 Online School,
+              Teachers make a school. At Athena AI School,
               every class starts with a teacher who knows the curriculum
               and knows how to teach well online. This page introduces
               our teaching team and explains how we recruit, train and
@@ -328,7 +328,7 @@ const TeacherQualifications = () => {
               "Book a trial class",
             ].map((item, index) => (
               <a
-                href="#"
+                href={["/our-leaders", "/how-it-works", "/learning-culture", "/apply-now#free-trial"][index]}
                 key={index}
                 className="rounded-full border border-gray-100 bg-white px-5 py-3 text-sm font-semibold text-gray-700 shadow-sm transition hover:bg-[#1769AA] hover:text-white"
               >

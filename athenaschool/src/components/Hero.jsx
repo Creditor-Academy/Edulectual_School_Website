@@ -53,7 +53,7 @@ const Hero = memo(() => {
 
           {/* Main Description */}
           <p className="ek-v2-hero-lead">
-            A world of learning, right from home. Edulectual K12 Online
+            A world of learning, right from home. Athena AI School Online
             School brings qualified teachers, live online classes and
             recognised learning pathways to your child's screen.
           </p>

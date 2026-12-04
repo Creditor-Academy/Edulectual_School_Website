@@ -54,7 +54,7 @@ const Footer = () => {
               <BrandLogo variant="footer" className="mb-6" />
 
               <p className="home-footer-description text-slate-300 text-sm leading-7">
-                Edulectual K12 Online School is a fully online school for Nursery
+                Athena AI School is a fully online school for Nursery
                 to Grade 12, teaching the Pearson Edexcel British pathway and
                 the Indian curriculum with NIOS exams to families in India, the
                 Gulf, the UK, North America and Australia.
@@ -159,7 +159,7 @@ const Footer = () => {
 
               {/* OFFICE DISCLAIMER */}
               <p className="home-footer-disclaimer text-xs text-slate-400 mt-5 leading-6">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only.
               </p>
 
@@ -177,7 +177,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className={socialButton}
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                   >
                     <svg
                       viewBox="0 0 24 24"
@@ -198,7 +198,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className={socialButton}
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                   >
                     <svg
                       viewBox="0 0 24 24"

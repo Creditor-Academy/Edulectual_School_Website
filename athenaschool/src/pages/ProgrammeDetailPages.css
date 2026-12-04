@@ -66,6 +66,38 @@
   color: #fff;
 }
 
+#root .early-years-pathway-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#root .early-years-fees-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#root .early-years-session-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#root .pre-primary-progression-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
 #root .early-years-pathway-section .early-years-pathway-eyebrow,
 #root .early-years-pathway-section h3,
 #root .early-years-pathway-section a {

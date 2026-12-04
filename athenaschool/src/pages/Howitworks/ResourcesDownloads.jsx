@@ -23,7 +23,7 @@ const ResourcesDownloads = () => {
     {
       title: "Prospectus 2027-28",
       description:
-        "Explore Edulectual K12 Online School, our curriculum pathways, learning stages, online classes, fees, offers and admissions process.",
+        "Explore Athena AI School, our curriculum pathways, learning stages, online classes, fees, offers and admissions process.",
       icon: BookOpen,
       color: "bg-blue-500",
       file: null,
@@ -95,7 +95,7 @@ const ResourcesDownloads = () => {
     {
       title: "Parent Handbook",
       description:
-        "Access helpful information, guidance and expectations for families enrolled at Edulectual K12 Online School.",
+        "Access helpful information, guidance and expectations for families enrolled at Athena AI School.",
       icon: BookOpen,
       color: "bg-orange-500",
       placeholder: "[PLACEHOLDER: link]",
@@ -106,11 +106,11 @@ const ResourcesDownloads = () => {
     {
       title: "Certificates",
       description:
-        "View certificates and registrations held by Edulectual K12 Online School, with issuing organisations and certificate details.",
+        "View certificates and registrations held by Athena AI School, with issuing organisations and certificate details.",
       icon: Award,
       color: "bg-blue-500",
       placeholder:
-        "[PLACEHOLDER: only certificates Edulectual K12 actually holds, e.g. exam-board registration, with issuer and number.]",
+        "[PLACEHOLDER: only certificates Athena AI School actually holds, e.g. exam-board registration, with issuer and number.]",
     },
     {
       title: "Can't Find What You Need?",
@@ -122,7 +122,7 @@ const ResourcesDownloads = () => {
     {
       title: "Using the Prospectus",
       description:
-        "The prospectus gives a full overview of Edulectual K12 Online School: our two pathways, the stages from Nursery to Grade 12, how online classes work, fees and offers for 2027-28 and how to apply. It is a useful document to share with other family members who are part of the decision.",
+        "The prospectus gives a full overview of Athena AI School: our two pathways, the stages from Nursery to Grade 12, how online classes work, fees and offers for 2027-28 and how to apply. It is a useful document to share with other family members who are part of the decision.",
       icon: BookOpen,
       color: "bg-purple-500",
     },
@@ -251,7 +251,7 @@ const ResourcesDownloads = () => {
               </h1>
 
               <p className="max-w-xl text-lg leading-8 text-slate-600">
-                Download the documents you need to learn about Edulectual K12
+                Download the documents you need to learn about Athena AI School
                 Online School or to complete your child's admission. All files
                 are PDFs unless stated, and we update them for each academic
                 year.
@@ -411,7 +411,7 @@ const ResourcesDownloads = () => {
             </h2>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
               Helpful documents and forms for families who are already part of
-              the Edulectual K12 community.
+              the Athena AI School community.
             </p>
           </div>
 

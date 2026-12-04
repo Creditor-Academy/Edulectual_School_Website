@@ -513,7 +513,7 @@ const WhyOnlineSchool = () => {
                     </th>
 
                     <th className="p-5 text-left">
-                      Online school (Edulectual K12)
+                      Online school (Athena AI School)
                     </th>
 
                     <th className="p-5 text-left">
@@ -573,7 +573,7 @@ const WhyOnlineSchool = () => {
             <div>
 
               <h2 className="text-2xl md:text-3xl font-black text-blue-950 mb-4">
-                How Edulectual K12 handles the trade-offs
+                How Athena AI School handles the trade-offs
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
@@ -628,7 +628,7 @@ const WhyOnlineSchool = () => {
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
-                Edulectual K12 Online School has no campus, and that is by
+                Athena AI School has no campus, and that is by
                 design. Every class, assessment and parent meeting happens
                 online. This page explains why we chose to be fully online
                 rather than adding online classes to a physical school.
@@ -1009,7 +1009,7 @@ const WhyOnlineSchool = () => {
 
                 <div>
                   <p className="font-black text-lg">
-                    Edulectual K12
+                    Athena AI School
                   </p>
 
                   <p className="text-xs text-blue-300 tracking-widest">
@@ -1020,7 +1020,7 @@ const WhyOnlineSchool = () => {
               </div>
 
               <p className="text-sm text-blue-200 leading-relaxed">
-                Edulectual K12 Online School is a fully online school for
+                Athena AI School is a fully online school for
                 Nursery to Grade 12, teaching the Pearson Edexcel British
                 pathway and the Indian curriculum with NIOS exams to families
                 in India, the Gulf, the UK, North America and Australia.
@@ -1124,7 +1124,7 @@ const WhyOnlineSchool = () => {
               </ul>
 
               <p className="text-xs text-blue-300 mt-5 leading-relaxed">
-                Edulectual K12 is a fully online school. Our offices handle
+                Athena AI School is a fully online school. Our offices handle
                 administration only.
               </p>
 
@@ -1144,7 +1144,7 @@ const WhyOnlineSchool = () => {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                     className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center hover:scale-110 transition"
                   >
                     <svg
@@ -1164,7 +1164,7 @@ const WhyOnlineSchool = () => {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                     className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center hover:scale-110 transition"
                   >
                     <svg
@@ -1193,7 +1193,7 @@ const WhyOnlineSchool = () => {
             <div className="flex flex-col md:flex-row justify-between gap-4">
 
               <p>
-                © 2026 Edulectual K12 Online School. All rights reserved.
+                © 2026 Athena AI School. All rights reserved.
               </p>
 
               <p>

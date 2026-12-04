@@ -96,7 +96,7 @@ function EnquireTab() {
 
             <div>
               <p className="text-[#F4C542] text-xs font-semibold uppercase tracking-wider">
-                Edulectual K12
+                Athena AI School
               </p>
 
               <h2 className="text-white text-lg font-bold mt-1">

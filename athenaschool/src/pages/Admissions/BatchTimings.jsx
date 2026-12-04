@@ -901,7 +901,7 @@ export default function BatchTimings() {
               </h1>
 
               <p className="bt-lead">
-                Because Edulectual K12 Online School teaches families from India
+                Because Athena AI School teaches families from India
                 to Canada, we run live classes in batches arranged by time zone.
                 Your child joins the batch that fits your local day, so lessons
                 never fall in the middle of the night. Each pathway follows the

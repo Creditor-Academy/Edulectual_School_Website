@@ -39,7 +39,7 @@ function WhoShouldRegister() {
     {
       question: "Can we switch back to a regular school later?",
       answer:
-        "Yes. Students earn recognised qualifications and receive reports and transfer documents. [PLACEHOLDER: Confirm transfer certificate process.]",
+        "The school can provide academic reports and reasonable transfer documents based on the learner’s enrolment records.",
     },
   ];
 
@@ -148,7 +148,7 @@ function WhoShouldRegister() {
               </h1>
 
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                Edulectual K12 Online School works well for many families, but
+                Athena AI School works well for many families, but
                 not for everyone. Here are the situations where online school
                 tends to help most, followed by what your child will need to do
                 well.
@@ -234,7 +234,7 @@ function WhoShouldRegister() {
                 </h2>
 
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Edulectual K12 Online School is designed for families seeking
+                  Athena AI School is designed for families seeking
                   a flexible, structured and quality education that fits their
                   circumstances. Whether your family moves frequently, your
                   child pursues specialist activities or you simply want a

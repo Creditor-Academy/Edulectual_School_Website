@@ -64,7 +64,7 @@ const EdexcelUK = () => {
       text: (
         <>
           <span className="edx-placeholder">
-            [PLACEHOLDER: Farah to confirm Edulectual K12's status with Pearson,
+            [PLACEHOLDER: Farah to confirm Athena AI School's status with Pearson,
             e.g. approved centre number or partner status. Do not publish any
             logo or claim until this is confirmed.]
           </span>{" "}
@@ -78,7 +78,7 @@ const EdexcelUK = () => {
     {
       icon: <Globe size={26} />,
       title: "Same Curriculum in Every Country",
-      text: "Whether your family lives in the UAE, India, Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or Canada, the Edexcel pathway at Edulectual K12 follows the same curriculum and standards. If you move, your child keeps the same school and the same teachers.",
+      text: "Whether your family lives in the UAE, India, Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or Canada, the Edexcel pathway at Athena AI School follows the same curriculum and standards. If you move, your child keeps the same school and the same teachers.",
       color: "edx-card-two",
     },
     {
@@ -176,7 +176,7 @@ const EdexcelUK = () => {
               </h1>
 
               <p className="edx-lead">
-                Edulectual K12 Online School builds its British pathway on
+                Athena AI School builds its British pathway on
                 Pearson Edexcel, a UK awarding organisation that offers
                 qualifications to schools around the world. This page explains
                 why we chose Edexcel and how the pathway fits together from

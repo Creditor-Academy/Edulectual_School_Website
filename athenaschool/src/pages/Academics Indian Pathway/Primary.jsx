@@ -22,6 +22,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import '../../Academics.css';
+import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const Primary = () => {
   const subjects = [
@@ -313,7 +314,10 @@ const Primary = () => {
             <Link to="/apply-now#free-trial" className="btn-primary free-trial-cta trial-cta-no-hover">
               Book a free 2-week trial
             </Link>
-            <Link to="/apply-now#apply" className="btn-secondary apply-2027-28-cta">
+            <Link
+              to="/apply-now#apply"
+              className="inline-flex items-center rounded-xl bg-yellow-400 px-7 py-3 font-extrabold text-blue-950 shadow-sm transition hover:bg-yellow-300 apply-2027-28-cta"
+            >
               Apply for 2027-28
             </Link>
           </div>
@@ -323,7 +327,7 @@ const Primary = () => {
       {/* Subjects */}
       <section className="bg-sky-50 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-12 text-center">
+          <div className="mb-12 flex w-full flex-col items-center text-center">
             <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-800">
               What children learn
             </span>
@@ -360,7 +364,7 @@ const Primary = () => {
       {/* Learning Stages and Assessment */}
       <section className="bg-emerald-50 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-12 text-center">
+          <div className="mb-12 flex w-full flex-col items-center text-center">
             <span className="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-2 text-sm font-bold text-emerald-800">
               Learning journey
             </span>
@@ -550,68 +554,7 @@ const Primary = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="bg-white px-5 pb-16 pt-8 md:pb-20">
-        <div className="mx-auto max-w-7xl">
-          <div className="relative grid overflow-hidden rounded-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-indigo-800 text-white shadow-2xl lg:grid-cols-2">
-            <div className="relative z-10 p-8 md:p-12 lg:p-14">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-bold">
-                <Star size={16} className="fill-yellow-400 text-yellow-400" />
-                Admissions open
-              </span>
-
-              <h2 className="mb-5 text-3xl font-extrabold md:text-4xl">
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p className="mb-5 leading-relaxed text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{' '}
-                <strong className="text-white">₹999 / USD 12</strong>{' '}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="mb-8 leading-relaxed text-blue-100">
-                Annual fees from{' '}
-                <strong className="text-white">₹71,000</strong> (India) /{' '}
-                <strong className="text-white">USD 2,200</strong>{' '}
-                (international families).
-                <Link
-                  to="/fees"
-                  className="ml-2 font-extrabold text-yellow-300 underline underline-offset-4"
-                >
-                  See full fees
-                </Link>
-              </p>
-
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-                <Link
-                  to="/apply-now#apply"
-                  className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="relative min-h-[280px] lg:min-h-full">
-              <img
-                src="/assets/images/boy-tablet.jpg"
-                alt="Boy joining an online class from home on a laptop"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-blue-900/60 via-blue-900/10 to-transparent lg:bg-gradient-to-l" />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Social Highlights */}
       <section className="bg-sky-50 px-5 py-16">

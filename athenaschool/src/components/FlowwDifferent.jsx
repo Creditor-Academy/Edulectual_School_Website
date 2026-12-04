@@ -21,7 +21,7 @@ const FlowwDifferent = () => {
       iconColor: "text-teal-700",
     },
     {
-      title: "k12onlineschool's Unique Pedagogy",
+      title: "Athena AI School's Unique Pedagogy",
       desc: "Proven teaching methods designed for deep understanding and application.",
       icon: BookOpen,
       color: "bg-[#FFF4D9]",
@@ -95,7 +95,7 @@ const FlowwDifferent = () => {
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
-            FLOWW leverages k12onlineschool's unique pedagogy,
+            FLOWW leverages Athena AI School's unique pedagogy,
             technology and human connections to nurture deep
             understanding and meaningful learning experiences.
           </p>

@@ -18,6 +18,7 @@ import {
   IndianRupee,
   ChevronDown,
 } from "lucide-react";
+import AdmissionsCTA from "./AdmissionsCTA";
 
 // Lazy-loaded FAQ section
 const FAQSection = lazy(() => import("./FAQSection"));
@@ -397,7 +398,7 @@ const PathwayPage = () => {
               </h1>
 
               <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
-                Edulectual K12 Online School teaches two complete pathways.
+                Athena AI School teaches two complete pathways.
                 Both are taught live online by our teachers, and both follow
                 the same curriculum whichever country you live in. The right
                 choice depends on where your child is likely to study next and
@@ -849,7 +850,7 @@ const PathwayPage = () => {
             </h2>
 
             <p className="mt-5 text-base leading-8 text-slate-600">
-              Classes are taught live by our teachers on the Edulectual K12
+              Classes are taught live by our teachers on the Athena AI School
               learning platform. Your child joins at set times, takes part in
               discussion, answers questions and works with classmates in
               small groups. Timetables are arranged by region so lessons fall
@@ -904,7 +905,7 @@ const PathwayPage = () => {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <span className="rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-orange-700">
-              Why Edulectual K12
+              Why Athena AI School
             </span>
             <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl md:text-5xl">
               Whichever pathway you choose

@@ -133,7 +133,7 @@ const MusicArtsPartner = () => {
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 md:text-lg">
                 Creative subjects help children express themselves, build
                 discipline and enjoy learning. Alongside the school timetable,
-                Edulectual K12 Online School gives learners access to music,
+                Athena AI School gives learners access to music,
                 dance and art classes through partner academies. Families
                 choose the activity, and classes are scheduled around the
                 school day.
@@ -322,7 +322,7 @@ const MusicArtsPartner = () => {
               </h2>
 
               <p className="text-base leading-relaxed text-slate-700 md:text-lg">
-                Edulectual K12 connects families with partner academies offering
+                Athena AI School connects families with partner academies offering
                 creative learning opportunities. Families can explore
                 activities and learn more about available classes as
                 partnerships are confirmed.

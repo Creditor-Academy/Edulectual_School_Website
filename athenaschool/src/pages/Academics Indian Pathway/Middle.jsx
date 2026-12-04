@@ -173,7 +173,7 @@ const Middle = () => {
 
               <p className="max-w-2xl text-base leading-8 text-[#596887] md:text-lg">
                 Middle school is where children start to study subjects in
-                depth. On the Edulectual K12 Indian curriculum pathway, Grades
+                depth. On the Athena AI School Indian curriculum pathway, Grades
                 6, 7 and 8 bring separate science and social science topics,
                 more demanding maths and more independent work. The programme
                 is taught live online and prepares students for Grades 9–12,

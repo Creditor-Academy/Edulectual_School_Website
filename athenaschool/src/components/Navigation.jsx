@@ -106,11 +106,11 @@ const Navigation = memo(() => {
     {
       title: "About",
       links: [
-        { text: "About Edulectual K12", href: "/about" },
+        { text: "About Athena AI School", href: "/about" },
         { text: "Our Leaders", href: "/our-leaders" },
         { text: "Our Teachers", href: "/meet-our-academic-crew" },
         { text: "Mission, Vision and Values", href: "/values-and-ethos" },
-        { text: "Why Choose Edulectual", href: "/what-sets-us-apart" },
+        { text: "Why Choose Athena", href: "/what-sets-us-apart" },
         { text: "K12 Online School", href: "/k12-online-school" },
         { text: "Accreditation", href: "/affiliations-accreditation" },
       ],
@@ -188,7 +188,7 @@ const Navigation = memo(() => {
                   className={`ek-nav-link ek-dropdown-trigger ${
                     activeDropdown === menu.title ? "active" : ""
                   }`}
-                  onClick={() => toggleDropdown(menu.title)}
+                  onClick={() => setActiveDropdown(menu.title)}
                   aria-expanded={activeDropdown === menu.title}
                 >
                   <span>{menu.title}</span>

@@ -87,7 +87,7 @@ function TrustElements() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mb-5">
             <Shield className="w-4 h-4" />
-            The Edulectual Experience
+            The Athena Experience
           </span>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#172554] mb-6 leading-tight">
@@ -145,7 +145,7 @@ function TrustElements() {
             </h3>
 
             <p className="text-gray-600 leading-relaxed mb-8">
-              Edulectual K12 brings together teachers, structured learning
+              Athena AI School brings together teachers, structured learning
               and student support to create an online school experience
               that goes beyond individual lessons.
             </p>
@@ -220,7 +220,7 @@ function TrustElements() {
         {/* Bottom CTA */}
         <div className="mt-20 text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-[#172554] mb-5">
-            Discover the Edulectual K12 Experience
+            Discover the Athena AI School Experience
           </h3>
 
           <p className="text-gray-600 max-w-2xl mx-auto mb-8">

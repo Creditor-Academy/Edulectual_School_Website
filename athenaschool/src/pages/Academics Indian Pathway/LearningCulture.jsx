@@ -155,7 +155,7 @@ const LearningCulture = () => {
 
             <p className="section-text">
               Culture is what happens in a school when nobody is making a speech
-              about it. At Edulectual K12 Online School, it is the way teachers
+              about it. At Athena AI School, it is the way teachers
               greet children at the start of a session, how classmates respond
               to a wrong answer and how families are treated when they ask for
               help. This page describes the culture we work to build in every

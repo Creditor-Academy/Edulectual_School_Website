@@ -195,7 +195,7 @@ const HabitsOfMind = () => {
                   habits for when they do not know the answer yet: keeping going,
                   thinking flexibly, asking good questions and listening to
                   others. Educators Arthur Costa and Bena Kallick described a set
-                  of such "habits of mind", and at Edulectual K12 Online School
+                  of such "habits of mind", and at Athena AI School
                   we use the idea to shape how children approach learning.
                 </p>
 
@@ -352,7 +352,7 @@ const HabitsOfMind = () => {
 
                   {index === 2 && (
                     <p className="text-sm text-slate-500 mt-4 italic">
-                      [PLACEHOLDER: only if Edulectual K12 holds any formal
+                      [PLACEHOLDER: only if Athena AI School holds any formal
                       certification, add its name and issuer here; otherwise
                       leave this section without certification claims.]
                     </p>

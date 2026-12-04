@@ -98,7 +98,7 @@ const PhilosophySection = () => {
 
   // Explore more links
   const exploreLinks = [
-    "About Edulectual K12",
+    "About Athena AI School",
     "Our leadership team",
     "Learning culture in our classes",
     "Inclusive and special education",
@@ -135,7 +135,7 @@ const PhilosophySection = () => {
 
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 md:text-lg">
               A school's values only matter if you can see them in its
-              choices. This page sets out what Edulectual K12 Online
+              choices. This page sets out what Athena AI School Online
               School is trying to do and the principles we use when we
               make decisions about teaching, timetables, fees and support.
             </p>
@@ -273,7 +273,7 @@ const PhilosophySection = () => {
 
             <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600 md:text-base">
               The principles behind every learning experience,
-              relationship and decision at Edulectual K12 Online School.
+              relationship and decision at Athena AI School.
             </p>
 
           </div>

@@ -187,7 +187,7 @@ const LearnerWork = () => {
 
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-white/90 md:text-lg">
             Culture is what happens in a school when nobody is making a speech
-            about it. At Edulectual K12 Online School, it is the way teachers
+            about it. At Athena AI School, it is the way teachers
             greet children at the start of a session, how classmates respond to
             a wrong answer and how families are treated when they ask for help.
             This page describes the culture we work to build in every online
@@ -231,7 +231,7 @@ const LearnerWork = () => {
             {/* Sidebar */}
             <aside className="w-full border-b border-gray-100 bg-[#F4F7F9] p-6 lg:w-72 lg:shrink-0 lg:border-b-0 lg:border-r lg:p-8">
               <h3 className="mb-5 text-xs font-extrabold uppercase tracking-[2px] text-gray-400">
-                Explore Edulectual
+                Explore Athena
               </h3>
 
               <ul className="space-y-1">
@@ -524,7 +524,7 @@ const LearnerWork = () => {
           <section className="border-t border-gray-100 bg-white p-7 md:p-10">
             <div className="mb-8 border-l-4 border-[#FFB400] pl-4">
               <h2 className="font-['Fredoka',sans-serif] text-2xl font-bold text-[#003366]">
-                #k12onlineschool Spotlight
+                #AthenaK12 Spotlight
               </h2>
 
               <p className="mt-2 text-sm text-gray-500">
@@ -553,7 +553,7 @@ const LearnerWork = () => {
                     </div>
 
                     <div className="absolute left-0 top-0 bg-[#FFB400] px-3 py-1 text-[9px] font-black uppercase tracking-wider text-white">
-                      #k12onlineschool
+                      #AthenaK12
                     </div>
                   </div>
 
@@ -648,7 +648,7 @@ const LearnerWork = () => {
             <div>
               <div className="mb-5">
                 <h3 className="font-['Fredoka',sans-serif] text-2xl font-bold">
-                  Edulectual K12
+                  Athena AI School
                 </h3>
                 <p className="text-xs tracking-widest text-blue-200">
                   ONLINE SCHOOL
@@ -656,7 +656,7 @@ const LearnerWork = () => {
               </div>
 
               <p className="text-sm leading-relaxed text-blue-100">
-                Edulectual K12 Online School is a fully online school for
+                Athena AI School is a fully online school for
                 Nursery to Grade 12, teaching the Pearson Edexcel British
                 pathway and the Indian curriculum with NIOS exams to families
                 in India, the Gulf, the UK, North America and Australia.
@@ -766,7 +766,7 @@ const LearnerWork = () => {
                 </p>
 
                 <p className="mt-3 text-xs text-blue-200">
-                  Edulectual K12 is a fully online school. Our offices handle
+                  Athena AI School is a fully online school. Our offices handle
                   administration only.
                 </p>
               </div>
@@ -780,7 +780,7 @@ const LearnerWork = () => {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on YouTube"
+                    aria-label="Athena AI School on YouTube"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-red-500"
                   >
                     <Play size={17} />
@@ -790,7 +790,7 @@ const LearnerWork = () => {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Edulectual K12 on LinkedIn"
+                    aria-label="Athena AI School on LinkedIn"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-sm font-bold transition hover:bg-blue-500"
                   >
                     in
@@ -817,7 +817,7 @@ const LearnerWork = () => {
           {/* Footer Bottom */}
           <div className="mt-12 border-t border-white/10 pt-6 text-sm text-blue-200">
             <p className="mb-3">
-              © 2026 Edulectual K12 Online School. All rights reserved. ·
+              © 2026 Athena AI School. All rights reserved. ·
               Privacy [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
               [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
             </p>

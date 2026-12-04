@@ -105,7 +105,7 @@ const Testimonials = () => {
               <div className="relative z-10">
                 <img
                   src={successStoryImage}
-                  alt="Online learning at Edulectual K12"
+                  alt="Online learning at Athena AI School"
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 1024px) 90vw, 50vw"

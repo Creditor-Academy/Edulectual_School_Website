@@ -176,7 +176,7 @@ const Computational = () => {
               <p className="max-w-2xl text-lg leading-8 text-[#445577] md:text-xl">
                 Computational thinking is a way of solving problems that computer
                 scientists use, but it is useful everywhere: in maths, science,
-                writing and everyday life. At Edulectual K12 Online School,
+                writing and everyday life. At Athena AI School,
                 children learn it step by step, first through puzzles and games
                 and later through real programming.
               </p>
