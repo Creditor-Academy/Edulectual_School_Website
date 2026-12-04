@@ -13,13 +13,13 @@ import {
   Lightbulb,
   Users,
   MessageCircle,
-  Sparkles,
   Award,
   CheckCircle2,
   Globe,
   Laptop,
 } from "lucide-react";
 import "../../Academics.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const BritishUpperSecondary = () => {
   const [openFaq, setOpenFaq] = useState(0);
@@ -541,80 +541,10 @@ const BritishUpperSecondary = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="py-20 bg-gradient-to-br from-blue-100 via-white to-orange-100">
-        <div className="container mx-auto px-6">
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-r from-blue-900 via-blue-800 to-blue-950 shadow-2xl">
-            <div className="absolute top-0 right-0 w-64 h-64 bg-orange-400/20 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-400/20 rounded-full blur-3xl" />
-
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 items-center">
-              <div className="p-8 md:p-12 lg:p-14 text-white">
-                <span className="inline-flex items-center gap-2 bg-white/15 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-                  <Sparkles size={16} />
-                  Admissions 2027-28
-                </span>
-
-                <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                  Admissions for 2027-28 Are Open
-                </h2>
-
-                <p className="text-white/90 leading-relaxed mb-5">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The{" "}
-                  <span className="font-bold text-yellow-300">
-                    ₹999 / USD 12
-                  </span>{" "}
-                  registration fee is waived during our launch.
-                </p>
-
-                <p className="text-white/90 mb-8">
-                  Annual fees from{" "}
-                  <span className="font-bold text-yellow-300">
-                    ₹71,000
-                  </span>{" "}
-                  (India) /{" "}
-                  <span className="font-bold text-yellow-300">
-                    USD 2,200
-                  </span>{" "}
-                  (international families).
-                  <a
-                    href="/fees"
-                    className="ml-2 text-yellow-300 underline underline-offset-4 font-bold"
-                  >
-                    See full fees →
-                  </a>
-                </p>
-
-                <div className="flex flex-wrap gap-4">
-                  <a
-                    href="/admissions#free-trial"
-                    className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial <ArrowRight size={18} />
-                  </a>
-
-                  <a
-                    href="/admissions#apply"
-                    className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </a>
-                </div>
-              </div>
-
-              <div className="h-full min-h-[320px] lg:min-h-[500px]">
-                <img
-                  src="/assets/images/toddler-parent.jpg"
-                  alt="Mother and toddler waving at a laptop"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/toddler-parent.jpg"
+        imageAlt="Mother and toddler waving at a laptop"
+      />
     </div>
   );
 };

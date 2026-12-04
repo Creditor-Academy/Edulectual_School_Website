@@ -15,6 +15,7 @@ import {
   Star,
   Monitor,
 } from "lucide-react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const Computational = () => {
   const coreIdeas = [
@@ -414,98 +415,10 @@ const Computational = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="px-4 py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#14215B] via-[#2563EB] to-[#60A5FA] p-8 text-white shadow-2xl md:p-12 lg:p-16">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-3xl" />
-          <div className="absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-[#FFD166]/20 blur-3xl" />
-
-          <div className="relative grid items-center gap-10 lg:grid-cols-2">
-            <div>
-              <span className="mb-4 inline-block rounded-full bg-white/20 px-5 py-2 text-sm font-bold">
-                Admissions open
-              </span>
-
-              <h2 className="mb-6 text-3xl font-extrabold md:text-4xl lg:text-5xl">
-                Admissions for 2027-28 are open
-              </h2>
-
-              <p className="mb-6 text-lg leading-8 text-white/90">
-                Try a free 2-week trial class with our teachers, then apply when
-                you are ready. The{" "}
-                <span className="font-extrabold text-[#FFD166]">
-                  ₹999 / USD 12
-                </span>{" "}
-                registration fee is waived during our launch.
-              </p>
-
-              <p className="mb-8 text-lg font-semibold text-white/90">
-                Annual fees from{" "}
-                <span className="font-extrabold text-[#FFD166]">
-                  ₹71,000
-                </span>{" "}
-                (India) /{" "}
-                <span className="font-extrabold text-[#FFD166]">
-                  USD 2,200
-                </span>{" "}
-                (international families).
-                <a
-                  href="/fees"
-                  className="ml-2 font-extrabold text-[#FFD166] underline underline-offset-4 hover:text-white"
-                >
-                  See full fees →
-                </a>
-              </p>
-
-              <div className="flex flex-col gap-4 sm:flex-row">
-                <a
-                  href={trialLink}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-8 py-4 font-extrabold text-[#14215B] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight className="h-5 w-5" />
-                </a>
-
-                <a
-                  href={applyLink}
-                  className="inline-flex items-center justify-center rounded-full border-2 border-white px-8 py-4 font-extrabold text-white transition hover:-translate-y-1 hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </a>
-              </div>
-            </div>
-
-            <div className="relative">
-              <div className="absolute -inset-4 rotate-3 rounded-[2rem] bg-[#FFD166]" />
-
-              <div className="relative overflow-hidden rounded-[2rem] border-8 border-white shadow-xl">
-                <img
-                  src="/assets/images/boy-tablet.jpg"
-                  alt="Boy joining an online class from home on a laptop"
-                  loading="lazy"
-                  className="h-[320px] w-full object-cover md:h-[400px]"
-                />
-              </div>
-
-              <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-4 shadow-xl">
-                <div className="flex items-center gap-3">
-                  <div className="rounded-xl bg-[#E0F2FE] p-3">
-                    <Sparkles className="h-6 w-6 text-[#2563EB]" />
-                  </div>
-                  <div>
-                    <p className="font-extrabold text-[#14215B]">
-                      Learn. Build. Explore.
-                    </p>
-                    <p className="text-sm text-gray-500">
-                      Learning without limits
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-tablet.jpg"
+        imageAlt="Boy joining an online class from home on a laptop"
+      />
     </div>
   );
 };

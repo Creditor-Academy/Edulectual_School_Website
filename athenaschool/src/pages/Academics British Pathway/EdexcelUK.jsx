@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import "../../Academics.css";
 import "./EdexcelUK.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const EdexcelUK = () => {
   const whyEdexcel = [
@@ -402,64 +403,10 @@ const EdexcelUK = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="edx-admissions-section">
-        <div className="edx-container">
-          <div className="edx-admissions-band">
-            <span className="edx-admissions-blob" />
-
-            <div className="edx-band-content">
-              <span className="edx-eyebrow edx-band-eyebrow">
-                Admissions open
-              </span>
-
-              <h2>Admissions for 2027-28 Are Open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <span className="edx-money">₹999</span> /{" "}
-                <span className="edx-money">USD 12</span> registration fee
-                is waived during our launch.
-              </p>
-
-              <p className="edx-band-fees">
-                Annual fees from{" "}
-                <span className="edx-money">₹71,000</span> (India) /{" "}
-                <span className="edx-money">USD 2,200</span> (international
-                families)
-                <Link to="/fees" className="edx-band-link">
-                  See full fees <ArrowRight size={16} />
-                </Link>
-              </p>
-
-              <div className="edx-cta-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="edx-btn edx-btn-primary free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="edx-btn edx-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="edx-band-image">
-              <img
-                src="/assets/images/girls-wave.jpg"
-                alt="Two girls waving to their class on a laptop"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/girls-wave.jpg"
+        imageAlt="Two girls waving to their class on a laptop"
+      />
 
       {/* Mobile Sticky CTA */}
       <div className="edx-mobile-cta">

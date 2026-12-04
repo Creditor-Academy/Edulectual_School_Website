@@ -15,7 +15,6 @@ import {
   GraduationCap,
   CheckCircle2,
   Star,
-  CalendarDays,
   ChevronDown,
   Sparkles,
 } from "lucide-react";

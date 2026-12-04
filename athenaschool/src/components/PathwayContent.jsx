@@ -1,5 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "./AdmissionsCTA";
 import {
   ArrowRight,
   ArrowUpRight,

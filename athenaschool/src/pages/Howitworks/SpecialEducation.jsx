@@ -11,6 +11,7 @@ import {
   Monitor,
   Users,
 } from "lucide-react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 export default function SpecialEducation() {
   const supportSteps = [
@@ -303,49 +304,10 @@ export default function SpecialEducation() {
             </div>
           </section>
 
-          {/* Admissions CTA */}
-          <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600 to-sky-500 p-8 text-white md:p-12">
-            <div className="grid items-center gap-8 lg:grid-cols-2">
-              <div>
-                <h2 className="mb-5 text-3xl font-bold md:text-4xl">
-                  Admissions for 2027-28 are open
-                </h2>
-                <p className="mb-4 text-lg leading-relaxed text-blue-50">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The{" "}
-                  <strong>₹999 / USD 12</strong> registration fee is waived
-                  during our launch.
-                </p>
-                <p className="mb-7 font-semibold">
-                  Annual fees from ₹71,000 (India) / USD 2,200 (international
-                  families).{" "}
-                  <Link to="/fees" className="underline underline-offset-2">
-                    See full fees →
-                  </Link>
-                </p>
-                <div className="flex flex-wrap gap-4">
-                  <Link
-                    to="/apply-now#free-trial"
-                    className="rounded-xl bg-white px-7 py-3 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial
-                  </Link>
-                  <Link
-                    to="/apply-now#apply"
-                    className="rounded-xl border-2 border-white px-7 py-3 font-bold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </Link>
-                </div>
-              </div>
-              <img
-                src="/assets/images/boy-tablet.jpg"
-                alt="Boy joining an online class from home on a laptop"
-                loading="lazy"
-                className="h-64 w-full rounded-2xl object-cover shadow-xl md:h-80"
-              />
-            </div>
-          </section>
+          <AdmissionsCTA
+            imageSrc="/assets/images/boy-tablet.jpg"
+            imageAlt="Boy joining an online class from home on a laptop"
+          />
         </div>
       </main>
 

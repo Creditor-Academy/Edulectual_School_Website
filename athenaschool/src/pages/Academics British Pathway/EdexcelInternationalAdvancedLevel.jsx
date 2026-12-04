@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import "../../Academics.css";
 import "./EdexcelExamPages.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const EdexcelInternationalAdvancedLevel = () => {
   const structureCards = [
@@ -266,60 +267,10 @@ const EdexcelInternationalAdvancedLevel = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="ial-admissions-section">
-        <div className="ial-container">
-          <div className="ial-admissions-band">
-            <div className="ial-band-decor" />
-
-            <div className="ial-band-content">
-              <span className="ial-eyebrow">
-                <GraduationCap size={18} />
-                Join Athena AI School
-              </span>
-
-              <h2>Admissions for 2027-28 are open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <strong>₹999 / USD 12</strong> registration fee is waived
-                during our launch.
-              </p>
-
-              <p className="ial-fees-text">
-                Annual fees from <strong>₹71,000</strong> (India) /{" "}
-                <strong>USD 2,200</strong> (international families).
-                <Link to="/fees">See full fees →</Link>
-              </p>
-
-              <div className="ial-cta-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="ial-btn ial-btn-primary free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="ial-btn ial-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="ial-band-image">
-              <img
-                src="/assets/images/boy-wave.jpg"
-                alt="Boy waving to his online class"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-wave.jpg"
+        imageAlt="Boy waving to his online class"
+      />
 
     </div>
   );

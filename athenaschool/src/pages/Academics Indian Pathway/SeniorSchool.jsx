@@ -19,7 +19,6 @@ import {
   Globe,
   Clock,
   HelpCircle,
-  Sparkles,
   ChevronDown,
 } from 'lucide-react';
 import AdmissionsCTA from '../../components/AdmissionsCTA';

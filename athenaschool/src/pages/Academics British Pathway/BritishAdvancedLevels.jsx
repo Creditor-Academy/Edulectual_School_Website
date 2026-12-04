@@ -817,6 +817,7 @@ const BritishAdvancedLevels = () => {
           imageSrc="/assets/images/boy-wave.jpg"
           imageAlt="Boy waving to his online class"
         />
+
       </div>
     </>
   );
