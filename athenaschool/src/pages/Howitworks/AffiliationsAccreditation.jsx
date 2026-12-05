@@ -1,5 +1,6 @@
 
 import React, { useState } from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Award,
   CheckCircle,
@@ -641,88 +642,9 @@ const AffiliationsAccreditation = () => {
         </div>
 
       </section>
+      <AdmissionsCTA />
 
-      {/* Admissions CTA */}
-      <section className="py-16 md:py-24 bg-white">
-
-        <div className="max-w-7xl mx-auto px-5 md:px-10">
-
-          <div className="relative overflow-hidden rounded-[2.5rem] bg-[#14215B] text-white">
-
-            {/* Decorative elements */}
-            <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#60A5FA] rounded-full opacity-20" />
-            <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-[#F9A8D4] rounded-full opacity-20" />
-
-            <div className="relative z-10 grid lg:grid-cols-2 items-center">
-
-              {/* CTA Content */}
-              <div className="p-8 md:p-14 lg:p-16">
-
-                <span className="inline-block bg-white/10 text-blue-200 px-5 py-2 rounded-full font-bold text-sm mb-6">
-                  Admissions Open
-                </span>
-
-                <h2 className="font-['Fredoka',sans-serif] text-3xl md:text-5xl font-bold leading-tight mb-6">
-                  Admissions for 2027-28 Are Open
-                </h2>
-
-                <p className="text-blue-100 text-lg leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers,
-                  then apply when you are ready. The ₹999 / USD 12
-                  registration fee is waived during our launch.
-                </p>
-
-                <p className="text-blue-200 leading-relaxed mb-8">
-                  Annual fees from ₹71,000 (India) / USD 2,200
-                  (international families).
-                </p>
-
-                <div className="flex flex-col sm:flex-row gap-4">
-
-                  <button
-                    onClick={handleTrialClick}
-                    className="bg-white text-[#14215B] px-7 py-4 rounded-full font-bold transition flex items-center justify-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial
-                    <ArrowRight size={18} />
-                  </button>
-
-                  <button
-                    onClick={handleApplyClick}
-                    className="border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-[#14215B] transition apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </button>
-
-                </div>
-
-                <a
-                  href="/fees"
-                  className="inline-block mt-6 text-blue-200 font-bold underline underline-offset-4 hover:text-white"
-                >
-                  See full fees →
-                </a>
-
-              </div>
-
-              {/* CTA Image */}
-              <div className="h-full min-h-[300px] lg:min-h-[550px]">
-
-                <img
-                  src="/assets/images/family-gulf.jpg"
-                  alt="Family learning together at home"
-                  className="w-full h-full object-cover"
-                />
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
+    
 
     </div>
   );

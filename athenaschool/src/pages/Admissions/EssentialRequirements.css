@@ -1,0 +1,509 @@
+.essential-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background: #fff;
+  color: #334155;
+  font-family: 'Nunito', Arial, sans-serif;
+}
+
+.essential-page h1,
+.essential-page h2,
+.essential-page h3,
+.essential-page h4 {
+  color: #172554;
+  font-family: 'Fredoka', 'Nunito', sans-serif;
+}
+
+.essential-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 0 100px;
+  background: linear-gradient(135deg, #eef3ff 0%, #f8f1ff 52%, #fff2e8 100%);
+}
+
+.essential-hero::before,
+.essential-hero::after {
+  position: absolute;
+  z-index: 0;
+  content: '';
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.essential-hero::before {
+  top: -95px;
+  right: -110px;
+  width: 380px;
+  height: 380px;
+  background: #ffe9c8;
+}
+
+.essential-hero::after {
+  bottom: -70px;
+  left: -80px;
+  width: 260px;
+  height: 260px;
+  background: #ccefe9;
+}
+
+.essential-hero-container,
+.essential-container {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+}
+
+.essential-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.essential-breadcrumb a {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.essential-hero-grid,
+.essential-device-layout,
+.essential-study-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.essential-hero-content {
+  max-width: 580px;
+}
+
+.essential-eyebrow,
+.essential-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.essential-eyebrow {
+  margin-bottom: 20px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .9);
+  box-shadow: 0 2px 8px rgba(23, 37, 84, .08);
+}
+
+.essential-hero h1 {
+  margin: 0 0 20px;
+  color: #172554;
+  font-size: clamp(36px, 4.2vw, 50px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+
+.essential-hero-description,
+.essential-device-content > p,
+.essential-section-intro > p,
+.essential-callout-content > p,
+.essential-study-content > p,
+.essential-troubleshooting p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.essential-placeholder {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.essential-hero-buttons,
+.essential-hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.essential-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.essential-btn-primary {
+  background: #ffc928;
+  color: #172554;
+  box-shadow: 0 4px 0 #d9a500;
+}
+
+.essential-btn-secondary {
+  border: 1.5px solid #2563eb;
+  background: #fff;
+  color: #1d4ed8;
+}
+
+.essential-highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 180px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .85);
+  padding: 12px;
+  box-shadow: 0 3px 12px rgba(23, 37, 84, .08);
+}
+
+.essential-highlight-icon,
+.essential-float-icon,
+.essential-card-icon,
+.essential-callout-icon,
+.essential-checklist-header-icon,
+.essential-important-icon,
+.essential-troubleshooting-icon {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #eaf1ff;
+  color: #2563eb;
+}
+
+.essential-highlight-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.essential-highlight strong,
+.essential-floating-card strong {
+  display: block;
+  color: #172554;
+  font-size: 13px;
+}
+
+.essential-highlight span,
+.essential-floating-card small {
+  display: block;
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.essential-hero-art {
+  position: relative;
+  width: min(100%, 520px);
+  margin-inline: auto;
+}
+
+.essential-hero-ring {
+  position: relative;
+  width: min(100%, 460px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border: 10px solid transparent;
+  border-radius: 50%;
+  background: linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(135deg, #0878a8, #236fa5, #91c84c) border-box;
+  box-shadow: 0 12px 35px rgba(23, 37, 84, .16);
+}
+
+.essential-hero-image,
+.essential-hero-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.essential-hero-image {
+  position: absolute;
+  inset: 16px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.essential-hero-image img {
+  display: block;
+  object-fit: cover;
+}
+
+.essential-floating-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 16px;
+  background: #fff;
+  padding: 12px 14px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, .16);
+}
+
+.essential-float-one { top: 16%; left: -10px; }
+.essential-float-two { right: -8px; bottom: 15%; }
+.essential-float-icon { width: 40px; height: 40px; }
+.essential-float-pink { background: #fce7f3; color: #db2777; }
+.essential-float-yellow { background: #fef3c7; color: #ca8a04; }
+.essential-live-dot { width: 10px; height: 10px; border-radius: 50%; background: #10b981; }
+
+.essential-wave {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 42px;
+}
+
+.essential-section {
+  padding: 80px 0;
+}
+
+.essential-bg-sky,
+.essential-bg-mint,
+.essential-bg-lemon,
+.essential-bg-peach {
+  background: #f5f8fc;
+}
+
+.essential-bg-white { background: #fff; }
+
+.essential-section-intro {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.essential-section h2,
+.essential-section-intro h2 {
+  margin: 12px 0 16px;
+  color: #172554;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.essential-requirements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.essential-requirement-card,
+.essential-checklist-card,
+.essential-important-box,
+.essential-callout,
+.essential-troubleshooting {
+  border: 1px solid #e8edf5;
+  border-radius: 28px;
+  background: #fff;
+  padding: 28px;
+  box-shadow: 0 4px 18px rgba(23, 37, 84, .05);
+}
+
+.essential-requirement-card h3,
+.essential-checklist-card h3,
+.essential-important-box h3 {
+  margin: 16px 0 10px;
+  color: #172554;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.essential-requirement-card p,
+.essential-tick-list,
+.essential-checklist-item,
+.essential-important-content li {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.essential-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+}
+
+.essential-device-layout,
+.essential-study-layout {
+  gap: 64px;
+}
+
+.essential-device-visual,
+.essential-study-visual {
+  display: flex;
+  min-height: 330px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 32px;
+  background: linear-gradient(135deg, #eaf1ff, #f8f1ff);
+}
+
+.essential-device-illustration {
+  position: relative;
+  display: grid;
+  width: 190px;
+  height: 150px;
+  place-items: center;
+  border: 8px solid #172554;
+  border-radius: 22px;
+  background: #fff;
+  color: #2563eb;
+  box-shadow: 0 20px 35px rgba(23, 37, 84, .14);
+}
+
+.essential-device-badge {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 16px;
+  background: #d1fae5;
+  color: #059669;
+}
+
+.essential-device-content > p,
+.essential-study-content > p { margin: 16px 0 22px; }
+
+.essential-tick-list,
+.essential-important-content ul {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.essential-tick-list li,
+.essential-important-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.essential-tick-list svg,
+.essential-important-content li svg { flex: 0 0 auto; color: #10b981; margin-top: 3px; }
+
+.essential-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  max-width: 1000px;
+  margin-inline: auto;
+  background: #f5f8fc;
+}
+
+.essential-callout-icon,
+.essential-important-icon,
+.essential-troubleshooting-icon {
+  width: 58px;
+  height: 58px;
+}
+
+.essential-callout-content { flex: 1; }
+.essential-callout-content p { margin: 12px 0 18px; }
+
+.essential-callout-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.essential-callout-tags span { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; background: #fff; padding: 8px 12px; color: #334155; font-size: 13px; font-weight: 700; }
+
+.essential-study-icon-card {
+  max-width: 340px;
+  padding: 32px;
+  border-radius: 28px;
+  background: #fff;
+  text-align: center;
+  color: #2563eb;
+  box-shadow: 0 16px 35px rgba(23, 37, 84, .1);
+}
+
+.essential-study-icon-card h3 { margin: 14px 0 8px; color: #172554; font-size: 21px; }
+.essential-study-icon-card p { color: #64748b; line-height: 1.6; }
+
+.essential-callout-yellow { background: #fff9e8; }
+
+.essential-checklist-card { max-width: 1000px; margin-inline: auto; padding: 32px; }
+.essential-checklist-header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+.essential-checklist-header-icon { width: 54px; height: 54px; background: #d1fae5; color: #059669; }
+.essential-checklist-header h3 { margin: 0 0 4px; }
+.essential-checklist-header p { color: #64748b; }
+.essential-checklist-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.essential-checklist-group { border-radius: 20px; background: #f8fafc; padding: 22px; }
+.essential-checklist-group h4 { display: flex; align-items: center; gap: 9px; margin: 0 0 16px; color: #172554; font-size: 17px; }
+.essential-checklist-group h4 svg { color: #2563eb; }
+.essential-checklist-item { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; cursor: pointer; }
+.essential-checklist-item input { margin-top: 5px; accent-color: #2563eb; }
+
+.essential-important-box { display: flex; gap: 20px; background: #fff; }
+.essential-important-icon { background: #fff7ed; color: #ea580c; }
+.essential-important-content { flex: 1; }
+.essential-important-content h3 { margin-top: 0; }
+
+.essential-troubleshooting { display: flex; align-items: flex-start; gap: 20px; background: #f5f8fc; }
+.essential-troubleshooting-icon { background: #d1fae5; color: #059669; }
+.essential-troubleshooting h2 { margin-top: 10px; }
+.essential-troubleshooting p { margin: 0; }
+
+.essential-explore-section { background: #fff; }
+.essential-explore-section h2 { margin: 0 0 26px; }
+.essential-explore-grid { display: flex; flex-wrap: wrap; gap: 14px; }
+.essential-explore-link { display: inline-flex; align-items: center; gap: 10px; border: 1px solid #e2e8f0; border-radius: 999px; background: #fff; padding: 14px 18px; color: #172554; font-size: 14px; font-weight: 700; box-shadow: 0 2px 6px rgba(23, 37, 84, .06); }
+.essential-explore-link:hover { background: #172554; color: #fff; }
+
+@media (max-width: 900px) {
+  .essential-hero-grid,
+  .essential-device-layout,
+  .essential-study-layout { grid-template-columns: 1fr; gap: 40px; }
+  .essential-hero-art { grid-row: 1; max-width: 460px; }
+  .essential-hero-content { max-width: 720px; }
+  .essential-requirements-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .essential-hero { padding: 28px 0 76px; }
+  .essential-hero-container,
+  .essential-container { width: min(100% - 32px, 1200px); }
+  .essential-breadcrumb { margin-bottom: 24px; font-size: 10px; }
+  .essential-hero h1 { font-size: 36px; }
+  .essential-hero-description,
+  .essential-device-content > p,
+  .essential-section-intro > p,
+  .essential-callout-content > p,
+  .essential-study-content > p,
+  .essential-troubleshooting p { font-size: 15px; }
+  .essential-floating-card { gap: 7px; padding: 9px; }
+  .essential-float-one { left: -4px; }
+  .essential-float-two { right: -4px; }
+  .essential-section { padding: 60px 0; }
+  .essential-requirements-grid,
+  .essential-checklist-columns { grid-template-columns: 1fr; }
+  .essential-requirement-card,
+  .essential-checklist-card,
+  .essential-important-box,
+  .essential-callout,
+  .essential-troubleshooting { padding: 22px; border-radius: 22px; }
+  .essential-callout,
+  .essential-important-box,
+  .essential-troubleshooting { flex-direction: column; }
+  .essential-device-visual,
+  .essential-study-visual { min-height: 260px; }
+  .essential-explore-link { width: 100%; justify-content: space-between; }
+}

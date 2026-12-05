@@ -1,4 +1,5 @@
 import React from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Clock,
   Users,
@@ -128,7 +129,7 @@ export default function BatchTimings() {
         }
 
         .bt-container {
-          width: min(1180px, 92%);
+          width: min(1200px, calc(100% - 40px));
           margin: 0 auto;
         }
 
@@ -148,8 +149,8 @@ export default function BatchTimings() {
 
         .bt-hero {
           position: relative;
-          padding: 80px 0 100px;
-          background: linear-gradient(135deg, #eaf7ff, #fff4f7 55%, #fff9dc);
+          padding: 40px 0 100px;
+          background: linear-gradient(135deg, #eef3ff 0%, #f8f1ff 52%, #fff2e8 100%);
           overflow: hidden;
         }
 
@@ -166,8 +167,8 @@ export default function BatchTimings() {
           height: 350px;
           top: -170px;
           right: -100px;
-          background: #c7e9ff;
-          opacity: .65;
+          background: #ffe9c8;
+          opacity: .9;
         }
 
         .bt-hero::after {
@@ -175,8 +176,8 @@ export default function BatchTimings() {
           height: 280px;
           bottom: -160px;
           left: -80px;
-          background: #ffdbe7;
-          opacity: .65;
+          background: #ccefe9;
+          opacity: .8;
         }
 
         .bt-crumbs {
@@ -204,7 +205,7 @@ export default function BatchTimings() {
           align-items: center;
           gap: 8px;
           background: #fff;
-          color: #3767c7;
+          color: #0f766e;
           padding: 10px 18px;
           border-radius: 30px;
           font-size: 14px;
@@ -213,21 +214,21 @@ export default function BatchTimings() {
         }
 
         .bt-hero h1 {
-          font-size: clamp(42px, 5vw, 68px);
-          line-height: 1.08;
-          font-weight: 700;
+          font-size: clamp(36px, 4.2vw, 50px);
+          line-height: 1.15;
+          font-weight: 800;
           margin: 20px 0;
-          color: #14215b;
+          color: #172554;
         }
 
         .bt-hero h1 span {
-          color: #4382e8;
+          color: #2563eb;
         }
 
         .bt-lead {
-          font-size: 18px;
-          line-height: 1.8;
-          color: #50618f;
+          font-size: 16px;
+          line-height: 1.85;
+          color: #475569;
           max-width: 650px;
         }
 
@@ -256,19 +257,19 @@ export default function BatchTimings() {
         }
 
         .bt-btn-primary {
-          background: #3977e8;
-          color: white;
-          box-shadow: 0 8px 20px rgba(57,119,232,.25);
+          background: #ffc928;
+          color: #172554;
+          box-shadow: 0 4px 0 #d9a500;
         }
 
         .bt-btn-secondary {
-          background: white;
-          color: #14215b;
-          border-color: #dce6fa;
+          background: #2563eb;
+          color: white;
+          border-color: #2563eb;
         }
 
         .bt-hero-art {
-          min-height: 360px;
+          min-height: 0;
           position: relative;
           display: flex;
           align-items: center;
@@ -278,11 +279,12 @@ export default function BatchTimings() {
         .bt-hero-photo {
           width: 100%;
           max-width: 460px;
-          height: 350px;
-          background: linear-gradient(135deg, #a9d9ff, #ffe2ec);
-          border-radius: 40px;
+          aspect-ratio: 1;
+          height: auto;
+          background: linear-gradient(135deg, #0878a8, #236fa5, #91c84c);
+          border-radius: 50%;
           border: 10px solid white;
-          box-shadow: 0 25px 60px rgba(20,33,91,.12);
+          box-shadow: 0 0 0 5px #236fa5, 0 25px 60px rgba(20,33,91,.12);
           position: relative;
           overflow: hidden;
           display: flex;
@@ -297,6 +299,7 @@ export default function BatchTimings() {
         }
 
         .bt-photo-placeholder {
+          display: none;
           text-align: center;
           padding: 30px;
           color: #14215b;
@@ -362,19 +365,19 @@ export default function BatchTimings() {
         }
 
         .bt-section-sky {
-          background: #eef8ff;
+          background: #f5f8fc;
         }
 
         .bt-section-mint {
-          background: #effbf6;
+          background: #fff;
         }
 
         .bt-section-lemon {
-          background: #fff9df;
+          background: #f5f8fc;
         }
 
         .bt-section-peach {
-          background: #fff0e7;
+          background: #fff;
         }
 
         .bt-section-intro {
@@ -392,7 +395,7 @@ export default function BatchTimings() {
         .bt-section-intro p {
           font-size: 17px;
           line-height: 1.8;
-          color: #52628c;
+          color: #475569;
         }
 
         .bt-table-card {
@@ -405,7 +408,7 @@ export default function BatchTimings() {
 
         .bt-table-header {
           padding: 30px;
-          background: linear-gradient(120deg, #3977e8, #14215b);
+          background: linear-gradient(120deg, #236fa5, #172554);
           color: white;
         }
 
@@ -440,7 +443,7 @@ export default function BatchTimings() {
         }
 
         .bt-table thead {
-          background: #e9f3ff;
+          background: #eef3ff;
         }
 
         .bt-table th {
@@ -454,7 +457,7 @@ export default function BatchTimings() {
         }
 
         .bt-table tbody tr:hover {
-          background: #f5faff;
+          background: #f8fafc;
         }
 
         .bt-table tbody tr:last-child {
@@ -467,7 +470,7 @@ export default function BatchTimings() {
         }
 
         .bt-table td {
-          color: #53638e;
+          color: #475569;
           line-height: 1.7;
         }
 
@@ -563,7 +566,7 @@ export default function BatchTimings() {
         .bt-highlight {
           border-radius: 30px;
           padding: 40px;
-          background: linear-gradient(135deg, #4382e8, #14215b);
+          background: linear-gradient(135deg, #236fa5, #172554);
           color: white;
           box-shadow: 0 15px 45px rgba(20,33,91,.15);
         }
@@ -801,11 +804,11 @@ export default function BatchTimings() {
 
         @media(max-width: 600px) {
           .bt-hero {
-            padding: 55px 0 75px;
+            padding: 32px 0 76px;
           }
 
           .bt-hero h1 {
-            font-size: 42px;
+            font-size: 36px;
           }
 
           .bt-hero-art {
@@ -813,8 +816,10 @@ export default function BatchTimings() {
           }
 
           .bt-hero-photo {
-            height: 260px;
-            border-radius: 25px;
+            width: min(100%, 320px);
+            height: auto;
+            aspect-ratio: 1;
+            border-radius: 50%;
           }
 
           .bt-floating {
@@ -904,7 +909,7 @@ export default function BatchTimings() {
               </p>
 
               <div className="bt-cta-row">
-                <Link to="/apply-now#free-trial" className="bt-btn bt-btn-primary free-trial-cta">
+                <Link to="/apply-now#free-trial" className="bt-btn bt-btn-primary free-trial-cta trial-cta-preserve-navy">
                   Book a free 2-week trial <ArrowRight size={19} />
                 </Link>
 
@@ -1085,56 +1090,8 @@ export default function BatchTimings() {
           </div>
         </div>
       </section>
+      <AdmissionsCTA />
 
-      {/* Admission CTA */}
-      <section className="bt-section">
-        <div className="bt-container">
-          <div className="bt-admission-band">
-            <div>
-              <h2>Admissions for 2027-28 Are Open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <strong>₹999 / USD 12</strong> registration fee is waived
-                during our launch.
-              </p>
-
-              <p className="bt-fees">
-                Annual fees from ₹71,000 (India) / USD 2,200 (international
-                families).
-                <Link to="/fees" style={{ color: "#ffd75e", marginLeft: 8 }}>
-                  See full fees →
-                </Link>
-              </p>
-
-              <div className="bt-cta-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="bt-btn bt-btn-primary free-trial-cta"
-                >
-                  Book a free 2-week trial <ArrowRight size={19} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="bt-btn bt-btn-secondary apply-2027-28-cta"
-                >
-                  Apply for 2027-28 <ArrowRight size={19} />
-                </Link>
-              </div>
-            </div>
-
-            <img
-              src="/assets/images/toddler-parent.jpg"
-              alt="Parent and child participating in online learning"
-              onError={(e) => {
-                e.currentTarget.style.display = "none";
-              }}
-            />
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

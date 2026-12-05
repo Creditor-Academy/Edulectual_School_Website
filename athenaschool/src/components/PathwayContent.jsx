@@ -19,6 +19,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+
 // Lazy-loaded FAQ section
 const FAQSection = lazy(() => import("./FAQSection"));
 

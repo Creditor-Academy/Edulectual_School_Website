@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Globe,
   Trophy,
@@ -465,79 +466,9 @@ function WhoShouldRegister() {
           </div>
         </div>
       </section>
+      <AdmissionsCTA />
 
-      {/* ADMISSIONS CTA */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="relative overflow-hidden rounded-[2rem] bg-blue-900 text-white shadow-2xl">
-            <div className="absolute -top-20 -right-20 w-72 h-72 bg-blue-500 rounded-full opacity-30 blur-3xl" />
-            <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-yellow-400 rounded-full opacity-20 blur-3xl" />
-
-            <div className="relative grid lg:grid-cols-2 items-center">
-              <div className="p-8 md:p-12 lg:p-16">
-                <span className="inline-flex bg-yellow-400 text-blue-900 rounded-full px-4 py-2 text-sm font-bold mb-6">
-                  Admissions Open
-                </span>
-
-                <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                  Admissions for 2027-28 Are Open!
-                </h2>
-
-                <p className="text-blue-100 text-lg leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers, then apply
-                  when you are ready. The{" "}
-                  <span className="text-yellow-300 font-bold">
-                    ₹999 / USD 12
-                  </span>{" "}
-                  registration fee is waived during our launch.
-                </p>
-
-                <div className="bg-white/10 backdrop-blur-sm border border-white/10 rounded-2xl p-5 mb-8">
-                  <p className="font-semibold text-blue-100 mb-2">
-                    Annual fees from
-                  </p>
-
-                  <p className="text-2xl font-bold text-yellow-300">
-                    ₹71,000 / USD 2,200
-                  </p>
-
-                  <Link
-                    to="/fees"
-                    className="inline-flex items-center gap-2 mt-3 font-bold text-white hover:text-yellow-300 transition-colors"
-                  >
-                    See full fees <ArrowRight size={16} />
-                  </Link>
-                </div>
-
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Link
-                    to="/apply-now#free-trial"
-                    className="inline-flex items-center justify-center gap-2 bg-yellow-400 text-blue-900 px-7 py-4 rounded-xl font-bold transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial <ArrowRight size={18} />
-                  </Link>
-
-                  <Link
-                    to="/apply-now#apply"
-                    className="inline-flex items-center justify-center bg-white/10 border-2 border-white text-white px-7 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-900 transition-all apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </Link>
-                </div>
-              </div>
-
-              <div className="h-full min-h-[300px] lg:min-h-[500px]">
-                <img
-                  src="/assets/images/girls-wave.jpg"
-                  alt="Two girls waving to their class on a laptop"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* MOBILE STICKY CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 md:hidden">

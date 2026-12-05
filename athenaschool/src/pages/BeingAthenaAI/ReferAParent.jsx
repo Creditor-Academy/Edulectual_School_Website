@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Plus,
   Minus,
@@ -13,8 +14,6 @@ import {
   GraduationCap,
   Sparkles,
   MessageCircle,
-  Clock,
-  ShieldCheck,
   BadgeCheck,
 } from "lucide-react";
 
@@ -133,13 +132,13 @@ const ReferAParent = () => {
   };
 
   return (
-    <main className="min-h-screen bg-white font-sans text-gray-700 selection:bg-blue-100">
+    <main className="min-h-screen bg-white font-sans text-slate-700 selection:bg-blue-100">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#F0F7FF] via-white to-[#FFF9E8]">
-        <div className="absolute -top-24 -left-24 h-80 w-80 rounded-full bg-blue-100/60 blur-3xl" />
-        <div className="absolute top-40 -right-24 h-80 w-80 rounded-full bg-yellow-100/60 blur-3xl" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] pt-10 pb-24 md:pt-14 lg:pb-28">
+        <div className="absolute -top-24 -right-28 h-[380px] w-[380px] rounded-full bg-[#ffe9c8] opacity-90" />
+        <div className="absolute -bottom-16 -left-20 h-64 w-64 rounded-full bg-[#ccefe9] opacity-80" />
 
-        <div className="relative mx-auto max-w-7xl px-6 pb-24 pt-12 lg:pt-16">
+        <div className="relative z-10 mx-auto max-w-[1200px] px-5 lg:px-10">
           <nav
             aria-label="Breadcrumb"
             className="mb-12 flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.15em] text-gray-400"
@@ -156,20 +155,20 @@ const ReferAParent = () => {
             <span className="text-[#074D8D]">Refer a Family</span>
           </nav>
 
-          <div className="grid items-center gap-14 lg:grid-cols-2">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
             <div>
-              <span className="mb-6 inline-flex items-center gap-2 rounded-full bg-blue-100 px-5 py-2 text-xs font-extrabold uppercase tracking-wider text-[#074D8D]">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-teal-700 shadow-sm">
                 <Sparkles size={15} />
                 Refer a Family
               </span>
 
-              <h1 className="mb-7 text-4xl font-black leading-[1.08] tracking-tight text-[#074D8D] sm:text-5xl md:text-6xl xl:text-7xl">
+              <h1 className="mb-6 text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
                 Refer a Family to Our Online School and You Both Get{" "}
-                <span className="text-[#2563EB]">₹5,000</span> /{" "}
-                <span className="text-[#2563EB]">USD 60</span>
+                <span className="text-blue-700">₹5,000</span> /{" "}
+                <span className="text-blue-700">USD 60</span>
               </h1>
 
-              <p className="mb-9 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
+              <p className="mb-6 max-w-2xl text-sm leading-[1.85] text-slate-600 sm:text-base">
                 If you know a family looking for a flexible, well-structured
                 school, introduce them to Athena AI School. When
                 their child joins, both families receive a fee credit of{" "}
@@ -181,13 +180,13 @@ const ReferAParent = () => {
                 {referralBenefits.map((benefit, index) => (
                   <div
                     key={index}
-                    className="flex items-center gap-3 rounded-2xl border border-blue-50 bg-white/90 p-4 shadow-sm"
+                    className="flex items-center gap-3 rounded-2xl border border-white bg-white/90 p-4 shadow-sm"
                   >
                     <CheckCircle2
                       size={21}
                       className="shrink-0 text-emerald-500"
                     />
-                    <span className="text-xs font-extrabold leading-relaxed text-[#074D8D] sm:text-sm">
+                    <span className="text-sm font-bold leading-relaxed text-slate-700">
                       {benefit}
                     </span>
                   </div>
@@ -197,7 +196,7 @@ const ReferAParent = () => {
               <div className="flex flex-wrap gap-4">
                 <a
                   href="#referral-code"
-                  className="group inline-flex items-center gap-3 rounded-xl bg-[#074D8D] px-7 py-4 text-xs font-black uppercase tracking-widest text-white shadow-xl transition-all hover:-translate-y-1 hover:bg-[#063d70]"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta trial-cta-no-hover"
                 >
                   Get My Referral Code
                   <ArrowRight
@@ -208,23 +207,25 @@ const ReferAParent = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl border-2 border-[#074D8D] bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition"
                 >
                   Book a Free 2-Week Trial
                 </Link>
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-xl">
-              <div className="absolute inset-5 rotate-6 rounded-[3rem] bg-[#FFC107]/30" />
-
-              <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
-                <img
-                  src={ReferParentImg1}
-                  alt="Families discovering flexible online education"
-                  className="h-[390px] w-full object-cover sm:h-[510px]"
-                  fetchPriority="high"
-                />
+            <div className="relative mx-auto mt-5 w-full max-w-[520px] lg:ml-auto lg:mt-0">
+              <div className="relative mx-auto aspect-square w-full max-w-[460px] rounded-full bg-gradient-to-br from-[#0878a8] via-[#236fa5] to-[#91c84c] p-[10px] shadow-lg">
+                <div className="h-full w-full rounded-full bg-white p-[6px]">
+                  <div className="h-full w-full overflow-hidden rounded-full">
+                    <img
+                      src={ReferParentImg1}
+                      alt="Families discovering flexible online education"
+                      className="h-full w-full object-cover"
+                      fetchPriority="high"
+                    />
+                  </div>
+                </div>
               </div>
 
               <div className="absolute -left-3 top-12 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl sm:-left-8">
@@ -258,9 +259,9 @@ const ReferAParent = () => {
       {/* Referral code form */}
       <section
         id="referral-code"
-        className="scroll-mt-24 bg-white px-6 py-20"
+        className="scroll-mt-24 bg-white py-20 lg:py-24"
       >
-        <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-5 lg:grid-cols-2 lg:gap-14 lg:px-10">
           <div>
             <span className="mb-4 inline-block text-xs font-black uppercase tracking-[0.2em] text-[#2563EB]">
               Start referring
@@ -297,7 +298,7 @@ const ReferAParent = () => {
             </Link>
           </div>
 
-          <div className="relative overflow-hidden rounded-[2rem] border border-gray-100 bg-white p-7 shadow-[0_25px_70px_rgba(7,77,141,0.10)] sm:p-10">
+          <div className="relative overflow-hidden rounded-[1.75rem] border border-slate-100 bg-white p-7 shadow-sm sm:p-8">
             <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-blue-50" />
 
             <div className="relative">
@@ -380,8 +381,8 @@ const ReferAParent = () => {
       </section>
 
       {/* How it works */}
-      <section className="bg-[#F0F7FF] px-6 py-20">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-[#f5f8fc] py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="mx-auto mb-14 max-w-2xl text-center">
             <span className="mb-4 inline-block rounded-full bg-blue-100 px-5 py-2 text-[11px] font-black uppercase tracking-widest text-[#074D8D]">
               Four simple steps
@@ -404,7 +405,7 @@ const ReferAParent = () => {
               return (
                 <div
                   key={step.number}
-                  className="group relative rounded-3xl border border-blue-50 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                  className="group relative rounded-[1.75rem] border border-slate-100 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl lg:p-8"
                 >
                   <div className="mb-7 flex items-center justify-between">
                     <div
@@ -418,11 +419,11 @@ const ReferAParent = () => {
                     </span>
                   </div>
 
-                  <h3 className="mb-4 text-lg font-black text-[#074D8D]">
+                  <h3 className="mb-3 text-xl font-bold text-slate-900">
                     {step.title}
                   </h3>
 
-                  <p className="text-sm leading-7 text-gray-500">
+                  <p className="mt-3 text-base leading-7 text-slate-600">
                     {step.description}
                   </p>
                 </div>
@@ -433,8 +434,8 @@ const ReferAParent = () => {
       </section>
 
       {/* Who can refer */}
-      <section className="bg-white px-6 py-24">
-        <div className="mx-auto flex max-w-7xl flex-col items-center gap-14 md:flex-row">
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 px-5 md:flex-row lg:gap-14 lg:px-10">
           <div className="w-full md:w-1/2">
             <img
               src={ReferParentImg2}
@@ -481,8 +482,8 @@ const ReferAParent = () => {
       </section>
 
       {/* Why families refer */}
-      <section className="bg-[#FFF9E8] px-6 py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+      <section className="bg-[#f5f8fc] py-20 lg:py-28">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-5 md:grid-cols-2 lg:gap-14 lg:px-10">
           <div className="order-2 md:order-1">
             <span className="mb-4 inline-block text-xs font-black uppercase tracking-[0.2em] text-amber-600">
               Word of mouth matters
@@ -507,8 +508,8 @@ const ReferAParent = () => {
               </p>
             </div>
 
-            <div className="mt-8 rounded-2xl border border-amber-100 bg-white p-5">
-              <p className="text-sm font-black uppercase leading-7 tracking-wider text-[#074D8D]">
+            <div className="mt-8 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm">
+              <p className="text-base font-bold leading-7 text-slate-800">
                 Share your experience. Help another family. Get ₹5,000 / USD
                 60 credit each.
               </p>
@@ -527,8 +528,8 @@ const ReferAParent = () => {
       </section>
 
       {/* Terms and FAQs */}
-      <section className="bg-white px-6 py-20">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="mb-8 text-center">
             <span className="mb-4 inline-block text-xs font-black uppercase tracking-[0.2em] text-[#2563EB]">
               Good to know
@@ -624,13 +625,13 @@ const ReferAParent = () => {
       </section>
 
       {/* Explore more */}
-      <section className="bg-[#F0F7FF] px-6 py-16">
-        <div className="mx-auto max-w-7xl text-center">
+      <section className="bg-[#f5f8fc] py-16 lg:py-20">
+        <div className="mx-auto max-w-[1200px] px-5 text-center lg:px-10">
           <h2 className="mb-4 text-2xl font-black text-[#074D8D]">
             Still Deciding?
           </h2>
 
-          <p className="mb-8 text-sm text-gray-500">
+          <p className="mb-8 text-base leading-7 text-slate-600">
             Explore more about Athena AI School and our admissions process.
           </p>
 
@@ -644,7 +645,7 @@ const ReferAParent = () => {
               <Link
                 key={item.label}
                 to={item.to}
-                className="rounded-full border border-blue-100 bg-white px-5 py-3 text-xs font-extrabold text-[#074D8D] shadow-sm transition-all hover:-translate-y-1 hover:border-[#074D8D] hover:shadow-md"
+                className="rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-bold text-blue-950 shadow-sm transition hover:bg-blue-950 hover:text-white"
               >
                 {item.label}
               </Link>
@@ -652,88 +653,8 @@ const ReferAParent = () => {
           </div>
         </div>
       </section>
-
-      {/* Final CTA */}
-      <section className="px-6 py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-[#074D8D] px-7 py-16 shadow-2xl sm:px-14 sm:py-20 lg:px-20">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-2xl" />
-          <div className="absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-[#FFC107]/20 blur-2xl" />
-
-          <div className="relative z-10 grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-8">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2 text-xs font-black uppercase tracking-widest text-amber-300">
-                <Clock size={15} />
-                Admissions Open
-              </span>
-
-              <h2 className="mb-7 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl">
-                Admissions for{" "}
-                <span className="text-[#FFC107]">2027-28</span> Are Open
-              </h2>
-
-              <p className="mb-6 max-w-2xl text-base leading-8 text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The ₹999 / USD 12 registration fee is
-                waived during our launch.
-              </p>
-
-              <p className="mb-8 text-sm font-bold leading-7 text-white">
-                Annual fees from{" "}
-                <span className="text-[#FFC107]">₹71,000</span> (India) /{" "}
-                <span className="text-[#FFC107]">USD 2,200</span>{" "}
-                (international families).
-                <Link
-                  to="/fees"
-                  className="ml-2 inline-flex items-center gap-1 text-amber-300 underline underline-offset-4 transition-colors hover:text-white"
-                >
-                  See full fees <ArrowRight size={15} />
-                </Link>
-              </p>
-
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a Free 2-Week Trial
-                  <ArrowRight size={16} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="hidden lg:col-span-4 lg:block">
-              <div className="rounded-[2rem] border border-white/20 bg-white/10 p-7 backdrop-blur-sm">
-                <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#FFC107] text-[#074D8D]">
-                  <Gift size={32} />
-                </div>
-
-                <h3 className="mb-3 text-xl font-black text-white">
-                  Share the opportunity
-                </h3>
-
-                <p className="text-sm leading-7 text-blue-100">
-                  Introduce a family to Athena AI School and help them discover
-                  flexible online learning.
-                </p>
-
-                <div className="mt-6 flex items-center gap-3 border-t border-white/20 pt-5">
-                  <ShieldCheck className="text-[#FFC107]" size={25} />
-                  <span className="text-xs font-bold text-white">
-                    A thank-you credit for both families
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
+    
     </main>
   );
 };

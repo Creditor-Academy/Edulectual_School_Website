@@ -1,4 +1,6 @@
 import React from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
+import "./EssentialRequirements.css";
 import {
   Wifi,
   Monitor,
@@ -10,7 +12,6 @@ import {
   ArrowRight,
   AlertCircle,
   Lightbulb,
-  Clock,
   Star,
   Laptop,
   BookOpen,
@@ -550,61 +551,8 @@ export default function EssentialRequirements() {
           </div>
         </div>
       </section>
+      <AdmissionsCTA />
 
-      {/* Admissions CTA */}
-      <section className="essential-admissions-section">
-        <div className="essential-container">
-          <div className="essential-admissions-band">
-            <div className="essential-band-content">
-              <span className="essential-band-label">
-                <Star size={16} fill="currentColor" />
-                ADMISSIONS OPEN
-              </span>
-
-              <h2>Admissions for 2027-28 Are Open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <strong>₹999 / USD 12</strong> registration fee is waived
-                during our launch.
-              </p>
-
-              <div className="essential-band-fees">
-                Annual fees from{" "}
-                <strong>₹71,000</strong> (India) /{" "}
-                <strong>USD 2,200</strong> (international families)
-                <Link to="/fees">See full fees →</Link>
-              </div>
-
-              <div className="essential-admissions-buttons">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="essential-btn essential-btn-white free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="essential-btn essential-btn-band-secondary apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="essential-band-image">
-              <img
-                src="/assets/images/boy-wave.jpg"
-                alt="Boy waving to his online class"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
