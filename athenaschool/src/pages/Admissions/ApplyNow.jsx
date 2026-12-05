@@ -252,6 +252,7 @@ const ApplyNow = () => {
                   <a
                     href="#application"
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700"
+                    style={{ color: "#ffffff" }}
                   >
                     Start Your Application
                     <ArrowRight size={20} />

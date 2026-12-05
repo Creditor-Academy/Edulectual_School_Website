@@ -295,29 +295,66 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* FOOTER BOTTOM */}
-          <div className="home-footer-bottom pt-8 flex flex-col gap-5 text-xs text-slate-400">
+         {/* ================= FOOTER BOTTOM ================= */}
 
-            <div className="flex flex-col lg:flex-row lg:justify-between gap-4">
-              <span className="leading-7">
-                © 2026 Edulectual K12 Online School. All rights reserved.
-                <span aria-hidden="true"> · </span>
-                <Link to="/privacy" className="home-footer-link">Privacy</Link>
-                <span aria-hidden="true"> · </span>
-                <Link to="/terms" className="home-footer-link">Terms</Link>
-                <span aria-hidden="true"> · </span>
-                <Link to="/refunds" className="home-footer-link">Refunds</Link>
-                <span aria-hidden="true"> · </span>
-                <Link to="/safeguarding" className="home-footer-link">Safeguarding</Link>
-              </span>
-            </div>
+<div className="home-footer-bottom mt-8 border-t border-white/10 pt-8 text-xs sm:text-sm text-slate-300">
 
-            <p className="leading-6">
-              Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations.
-            </p>
-          </div>
-        </div>
+  {/* Copyright and Legal Links */}
+  <div className="flex flex-wrap items-center gap-x-1.5 gap-y-2 leading-6">
+
+    <span>
+      © 2026 Edulectual K12 Online School. All rights reserved.
+    </span>
+
+    <span aria-hidden="true">·</span>
+
+    <span className="footer-legal-item">
+      <Link to="/privacy" className="home-footer-link">
+        Privacy
+      </Link>
+      <span className="footer-placeholder">PLACEHOLDER: link</span>
+    </span>
+
+    <span className="footer-separator">·</span>
+
+    <span className="footer-legal-item">
+      <Link to="/terms" className="home-footer-link">
+        Terms
+      </Link>
+      <span className="footer-placeholder">PLACEHOLDER: link</span>
+    </span>
+
+    <span className="footer-separator">·</span>
+
+    <span className="footer-legal-item">
+      <Link to="/refunds" className="home-footer-link">
+        Refunds
+      </Link>
+      <span className="footer-placeholder">PLACEHOLDER: link</span>
+    </span>
+
+    <span className="footer-separator">·</span>
+
+    <span className="footer-legal-item">
+      <Link to="/safeguarding" className="home-footer-link">
+        Safeguarding
+      </Link>
+      <span className="footer-placeholder">PLACEHOLDER: link</span>
+    </span>
+
+  </div>
+
+  {/* Qualification Disclaimer */}
+  <p className="footer-qualification-note mt-4 mb-0 leading-6">
+    Pearson Edexcel and NIOS qualifications are awarded by those
+    organisations.
+    <span className="footer-placeholder ml-1">
+      PLACEHOLDER: registered legal entity name
+    </span>
+  </p>
+
+</div>
+</div>
       </footer>
 
       {/* ================= MOBILE STICKY CTA ================= */}

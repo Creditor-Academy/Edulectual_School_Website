@@ -1,4 +1,5 @@
 import React from "react";
+import AdmissionsCTA from "./AdmissionsCTA";
 import {
   ShieldCheck,
   BookOpen,
@@ -226,7 +227,7 @@ const TeacherQualifications = () => {
 
         <div className="mx-auto max-w-7xl">
 
-          <div className="mb-8">
+          <div className="mb-8 text-center">
 
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#218F83]">
               Our selection process
@@ -235,6 +236,11 @@ const TeacherQualifications = () => {
             <h2 className="mt-3 text-3xl font-extrabold text-[#172554]">
               How we recruit
             </h2>
+
+            <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-gray-600">
+              We carefully select teachers who bring subject knowledge,
+              teaching expertise and a strong understanding of online education.
+            </p>
 
           </div>
 
@@ -341,58 +347,7 @@ const TeacherQualifications = () => {
         </div>
       </div>
 
-      {/* ================= CTA ================= */}
-      <div className="bg-white px-6 py-14 md:px-12">
-
-        <div className="mx-auto max-w-7xl">
-
-          <div className="overflow-hidden rounded-3xl bg-gradient-to-r from-[#1769AA] to-[#218F83] p-8 text-white shadow-xl md:p-12">
-
-            <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
-
-              <div className="max-w-2xl">
-
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#D7F5ED]">
-                  Admissions 2027-28
-                </span>
-
-                <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">
-                  Find the right learning journey for your child
-                </h2>
-
-                <p className="mt-4 text-sm leading-7 text-white/85 md:text-base">
-                  Try a free 2-week class with our teachers, then apply
-                  when you're ready. The trial gives families a chance
-                  to experience online learning before making a decision.
-                </p>
-
-              </div>
-
-              <div className="flex shrink-0 flex-wrap gap-4">
-
-                <a
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#F9C842] px-7 py-3.5 text-sm font-bold text-[#172554] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free trial
-                  <ArrowRight size={17} />
-                </a>
-
-                <a
-                  href="/admissions"
-                  className="inline-flex items-center gap-2 rounded-full border border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white hover:text-[#1769AA] apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </a>
-
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-      </div>
+      <AdmissionsCTA />
 
     </section>
   );
