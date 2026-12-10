@@ -1,5 +1,12 @@
 import { useState } from "react";
-import { ArrowRight, MessageCircle, User, Mail, Phone } from "lucide-react";
+import {
+  ArrowRight,
+  MessageCircle,
+} from "lucide-react";
+
+const GOOGLE_SCRIPT_URL =
+  import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL ||
+  "https://script.google.com/macros/s/AKfycbyrjTGlz4-LeQHSyaei5LW7bWzs5AMYYk-qxPRh6g9vZV9dO-JdsG4zeJ1nKbhtRWJTYw/exec";
 
 function EnquiryForm() {
   const [formData, setFormData] = useState({
@@ -10,6 +17,8 @@ function EnquiryForm() {
     email: "",
   });
 
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
   const handleInputChange = (e) => {
     const { name, value } = e.target;
 
@@ -19,105 +28,101 @@ function EnquiryForm() {
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    console.log(formData);
-    alert("Thank you for your enquiry!");
+    if (!GOOGLE_SCRIPT_URL) {
+      alert("Google Sheets URL is not configured. Please try again later.");
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    const formPayload = new URLSearchParams({
+      firstName: formData.firstName.trim(),
+      lastName: formData.lastName.trim(),
+      countryCode: formData.countryCode,
+      phone: formData.phone.trim(),
+      email: formData.email.trim(),
+      consent: "Yes",
+      source: "Edulectual Website Enquiry Form",
+    });
+
+    try {
+      await fetch(GOOGLE_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: formPayload,
+      });
+
+      alert("Thank you! Your enquiry has been submitted successfully.");
+
+      setFormData({
+        firstName: "",
+        lastName: "",
+        countryCode: "+91",
+        phone: "",
+        email: "",
+      });
+    } catch (error) {
+      console.error("Enquiry submission error:", error);
+
+      alert(
+        "Something went wrong while submitting your enquiry. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
-  const inputStyles = `
-    w-full px-4 py-3
-    text-sm text-[#14204B]
-    bg-[#FFFDF7]
-    border border-[#E5E7EB]
-    rounded-xl
-    placeholder:text-gray-400
-    focus:outline-none
-    focus:border-[#2563EB]
-    focus:ring-2 focus:ring-[#2563EB]/10
-    transition-all duration-200
-  `;
+  const inputStyles = `w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-100 transition-colors duration-200`;
 
   return (
-    <div className="w-full max-w-[420px] mx-auto">
-
+    <div className="mx-auto w-full max-w-[420px]">
       {/* Form Card */}
-      <div
-        className="bg-white rounded-3xl overflow-hidden
-        border border-[#E8EAF2]
-        shadow-[0_10px_35px_rgba(20,32,75,0.08)]"
-      >
-
-        {/* Header */}
-        <div className="bg-[#14204B] px-6 py-7 relative overflow-hidden">
-
-          {/* Decorative Circles */}
-          <div className="absolute -top-10 -right-10 w-32 h-32
-          bg-[#2563EB]/20 rounded-full blur-2xl" />
-
-          <div className="absolute -bottom-10 -left-10 w-24 h-24
-          bg-[#F4C542]/20 rounded-full blur-2xl" />
-
-          <div className="relative z-10">
-
-            <div className="inline-flex items-center gap-2
-            bg-white/10 text-[#F4C542]
-            px-3 py-1.5 rounded-full
-            text-xs font-semibold mb-3">
-
-              <MessageCircle size={14} />
-              Admissions Enquiry
-            </div>
-
-            <h3 className="text-2xl font-bold text-white leading-tight">
-              Leap ahead with
-              <span className="text-[#F4C542]"> Athena AI School</span>
-            </h3>
-
-            <p className="text-white/75 text-sm mt-2 leading-relaxed">
-              Tell us a little about yourself and our admissions team
-              will help you get started.
-            </p>
+      <div className="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-[0_12px_35px_rgba(23,37,84,0.09)]">
+        {/* Form heading */}
+        <div className="border-b border-slate-100 px-5 pb-4 pt-5 sm:px-6">
+          <div className="mb-2 inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">
+            <MessageCircle size={14} />
+            Admissions enquiry
           </div>
+
+          <h3 className="text-xl font-extrabold leading-tight text-[#172554]">
+            Your details
+          </h3>
+
+          <p className="mt-1 text-sm leading-relaxed text-slate-600">
+            We’ll use these details to follow up about your child’s admission.
+          </p>
         </div>
 
         {/* Form */}
-        <form
-          onSubmit={handleSubmit}
-          className="p-5 sm:p-6 space-y-5"
-        >
-
+        <form onSubmit={handleSubmit} className="space-y-5 p-5 sm:p-6">
           {/* Name Fields */}
-          <div>
-            <label className="block text-sm font-semibold
-            text-[#14204B] mb-2">
-              Full Name <span className="text-red-500">*</span>
-            </label>
+          <fieldset>
+            <legend className="mb-2 text-sm font-bold text-slate-800">
+              Full name <span className="text-red-500">*</span>
+            </legend>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-
-              <div className="relative">
-                <User
-                  size={16}
-                  className="absolute left-3 top-1/2
-                  -translate-y-1/2 text-[#14204B]/40"
-                />
-
-                <input
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <input
                   type="text"
+                  aria-label="First name"
                   name="firstName"
+                  autoComplete="given-name"
                   placeholder="First name"
                   value={formData.firstName}
                   onChange={handleInputChange}
-                  className={`${inputStyles} pl-10`}
+                  className={inputStyles}
                   required
                 />
-              </div>
 
               <input
                 type="text"
+                aria-label="Last name"
                 name="lastName"
+                autoComplete="family-name"
                 placeholder="Last name"
                 value={formData.lastName}
                 onChange={handleInputChange}
@@ -125,51 +130,42 @@ function EnquiryForm() {
                 required
               />
             </div>
-          </div>
+          </fieldset>
 
           {/* Phone */}
           <div>
-            <label className="block text-sm font-semibold
-            text-[#14204B] mb-2">
+            <label
+              htmlFor="enquiry-phone"
+              className="mb-2 block text-sm font-bold text-slate-800"
+            >
               Phone Number <span className="text-red-500">*</span>
             </label>
 
-            <div className="flex gap-3">
-
+            <div className="flex gap-2">
               <select
                 name="countryCode"
                 value={formData.countryCode}
                 onChange={handleInputChange}
-                className="px-3 py-3
-                text-sm text-[#14204B]
-                bg-[#FFFDF7]
-                border border-[#E5E7EB]
-                rounded-xl
-                focus:outline-none
-                focus:border-[#2563EB]
-                focus:ring-2 focus:ring-[#2563EB]/10
-                transition-all duration-200"
+                aria-label="Country calling code"
+                className="shrink-0 rounded-xl border border-slate-300 bg-white px-2 text-sm font-bold text-slate-800 focus:border-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-100"
+                style={{ width: 82, flex: "0 0 82px", padding: "0 8px" }}
               >
-                <option value="+91">🇮🇳 +91</option>
-                <option value="+1">🇺🇸 +1</option>
-                <option value="+44">🇬🇧 +44</option>
-                <option value="+61">🇦🇺 +61</option>
+                <option value="+91">+91</option>
+                <option value="+1">+1</option>
+                <option value="+44">+44</option>
+                <option value="+61">+61</option>
               </select>
 
-              <div className="relative flex-1">
-                <Phone
-                  size={16}
-                  className="absolute left-3 top-1/2
-                  -translate-y-1/2 text-[#14204B]/40"
-                />
-
+              <div className="relative min-w-0 flex-1">
                 <input
                   type="tel"
+                  id="enquiry-phone"
                   name="phone"
+                  autoComplete="tel-national"
                   placeholder="Phone number"
                   value={formData.phone}
                   onChange={handleInputChange}
-                  className={`${inputStyles} pl-10`}
+                  className={inputStyles}
                   required
                 />
               </div>
@@ -178,47 +174,42 @@ function EnquiryForm() {
 
           {/* Email */}
           <div>
-            <label className="block text-sm font-semibold
-            text-[#14204B] mb-2">
+            <label
+              htmlFor="enquiry-email"
+              className="mb-2 block text-sm font-bold text-slate-800"
+            >
               Email Address <span className="text-red-500">*</span>
             </label>
 
-            <div className="relative">
-              <Mail
-                size={16}
-                className="absolute left-3 top-1/2
-                -translate-y-1/2 text-[#14204B]/40"
-              />
-
+            <div>
               <input
                 type="email"
+                id="enquiry-email"
                 name="email"
+                autoComplete="email"
                 placeholder="Enter your email address"
                 value={formData.email}
                 onChange={handleInputChange}
-                className={`${inputStyles} pl-10`}
+                className={inputStyles}
                 required
               />
             </div>
           </div>
 
           {/* Terms */}
-          <div className="bg-[#F4F8FF] p-4 rounded-xl
-          border border-[#E5EAF5]">
-
-            <label className="flex items-start gap-3
-            text-xs text-[#14204B]/70 leading-relaxed">
-
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <label className="flex flex-col items-start text-xs leading-relaxed text-slate-700">
               <input
                 type="checkbox"
+                name="consent"
                 required
-                className="mt-1 accent-[#2563EB]
-                w-4 h-4 flex-shrink-0 cursor-pointer"
+                className="mb-3 h-4 w-4 shrink-0 cursor-pointer accent-blue-600"
+                style={{ width: 16, height: 16, padding: 0, flex: "0 0 16px" }}
               />
 
-              <span>
-                By submitting this form, I agree to Athena AI School's
-                terms, privacy policy and data usage policy.
+              <span className="block w-full">
+                By submitting this form, I agree to Athena AI School's terms,
+                privacy policy and data usage policy.
               </span>
             </label>
           </div>
@@ -226,27 +217,17 @@ function EnquiryForm() {
           {/* Submit */}
           <button
             type="submit"
-            className="w-full flex items-center justify-center gap-2
-            bg-[#F4C542] text-[#14204B]
-            py-3.5 px-5
-            rounded-full
-            font-bold text-sm
-            shadow-[0_4px_12px_rgba(244,197,66,0.25)]
-            hover:bg-[#EFBF32]
-            hover:shadow-[0_6px_18px_rgba(244,197,66,0.35)]
-            hover:-translate-y-0.5
-            transition-all duration-300
-            cursor-pointer"
+            disabled={isSubmitting}
+            className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#ffc928] px-5 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition-colors hover:bg-[#f5bd16] disabled:cursor-not-allowed disabled:opacity-60"
           >
-            Enquire Now
-            <ArrowRight size={18} />
+            {isSubmitting ? "Submitting..." : "Enquire Now"}
+            {!isSubmitting && <ArrowRight size={18} />}
           </button>
 
           {/* Footer */}
-          <p className="text-center text-xs text-gray-500 leading-relaxed">
+          <p className="text-center text-xs leading-relaxed text-slate-500">
             Admissions for the 2027–28 academic year are open.
           </p>
-
         </form>
       </div>
     </div>

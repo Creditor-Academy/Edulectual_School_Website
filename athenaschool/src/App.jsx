@@ -364,8 +364,8 @@ function App() {
             <Route path="/what-sets-us-apart" element={<Page><WhatSetsUsApart /></Page>} />
             <Route path="/why-choose-us" element={<Page><WhatSetsUsApart /></Page>} />
 
-            <Route path="/k12-online-school" element={<Page><EdulectualK12School /></Page>} />
-            <Route path="/wisdom-ai-school" element={<Page><EdulectualK12School /></Page>} />
+            <Route path="/k12-online-school" element={<Page><AthenaAISchool /></Page>} />
+            <Route path="/wisdom-ai-school" element={<Page><AthenaAISchool /></Page>} />
             <Route path="/igcse" element={<Page><CambridgeIGCSE /></Page>} />
             <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
             <Route path="/music-arts" element={<Page><MusicArtsPartner /></Page>} />
