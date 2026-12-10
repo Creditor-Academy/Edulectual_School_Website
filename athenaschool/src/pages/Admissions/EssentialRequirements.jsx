@@ -31,7 +31,7 @@ export default function EssentialRequirements() {
       icon: Wifi,
       title: "Internet Connection",
       description:
-        "A stable broadband or fibre connection is more important than a very fast one. We recommend [PLACEHOLDER] download speed per learner and a mobile hotspot as a backup for power or line cuts.",
+        "A stable broadband or fibre connection is more important than a very fast one. We recommend [PLACEHOLDER: minimum 10 Mbps] download speed per learner and a mobile hotspot as a backup for power or line cuts.",
     },
     {
       icon: Home,
@@ -112,7 +112,7 @@ export default function EssentialRequirements() {
                 your child needs before the first day at Athena AI School Online
                 School.{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER]
+                  [PLACEHOLDER: Farah to confirm minimum specifications.]
                 </span>
               </p>
 
@@ -305,7 +305,7 @@ export default function EssentialRequirements() {
                 A stable broadband or fibre connection is more important than a
                 very fast one. We recommend{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER]
+                  [PLACEHOLDER: minimum 10 Mbps]
                 </span>{" "}
                 download speed per learner and a mobile hotspot as a backup for
                 power or line cuts.
