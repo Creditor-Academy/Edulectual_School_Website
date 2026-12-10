@@ -261,7 +261,7 @@ function Resources() {
               <div className="mt-9 flex flex-wrap gap-4">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
+                  className="inline-flex items-center gap-2 rounded-full bg-yellow-300 px-7 py-4 font-bold text-blue-950 shadow-lg shadow-amber-500/20"
                 >
                   Contact support <ArrowRight className="h-5 w-5" />
                 </Link>
@@ -421,8 +421,8 @@ function Resources() {
             <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               Technical Help
             </h2>
-            <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
-            <p className="mx-auto max-w-3xl text-lg text-gray-600">
+            <div className="mx-auto mb-7 h-1.5 w-20 rounded-full text-center bg-amber-400" />
+            <p className="mx-auto w-full max-w-3xl text-lg text-gray-600" style={{ textAlign: 'center' }}>
               Having trouble with the platform? Find quick solutions to common
               technical problems below.
             </p>
@@ -601,7 +601,7 @@ function Resources() {
                     <div className="mt-5 flex flex-wrap gap-3">
                       <Link
                         to="/faq"
-                        className="rounded-full bg-blue-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-blue-700"
+                        className="rounded-full bg-yellow-300 px-4 py-2 text-sm font-bold text-blue-950 transition hover:bg-yellow-400"
                       >
                         FAQs
                       </Link>
@@ -664,35 +664,35 @@ function Resources() {
 
       {/* CONTACT SUPPORT */}
       <section className="help-support-contact relative overflow-hidden bg-blue-950 px-5 py-20 text-white md:px-8 md:py-24">
-        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-sky-500/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-indigo-500/20 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-yellow-300/40 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-amber-300/40 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-14 text-center">
-            <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-sky-300">
+            <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-amber-700">
               Get in Touch
             </span>
-            <h2 className="help-support-contact-title mb-4 text-3xl font-bold md:text-5xl">
+            <h2 className="help-support-contact-title mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               Contact Support
             </h2>
             <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
-            <p className="help-support-intro mx-auto max-w-3xl text-lg leading-relaxed text-yellow-300">
+            <p className="help-support-intro mx-auto max-w-3xl text-center text-lg leading-relaxed text-slate-700">
               Need help with your child's learning or the platform? Reach out
               to our support team.
             </p>
           </div>
 
           <div className="grid gap-7 md:grid-cols-2">
-            <div className="help-support-card rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
+            <div className="help-support-card rounded-3xl border border-amber-200 bg-white p-8 shadow-md transition hover:shadow-xl">
               <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-500">
                 <Mail className="h-8 w-8 text-white" />
               </div>
-              <h3 className="mb-4 text-2xl font-bold">Email Support</h3>
-              <p className="mb-6 leading-relaxed text-sky-100">
+              <h3 className="mb-4 text-2xl font-bold text-blue-950">Email Support</h3>
+              <p className="mb-6 leading-relaxed text-slate-600">
                 Email{' '}
                 <a
                   href="mailto:farah@lmsathena.com"
-                  className="font-bold text-white underline decoration-sky-300 underline-offset-4"
+                  className="font-bold text-blue-700 underline decoration-sky-300 underline-offset-4"
                 >
                   farah@lmsathena.com
                 </a>{' '}
@@ -707,14 +707,14 @@ function Resources() {
               </Link>
             </div>
 
-            <div className="help-support-card rounded-3xl border border-white/15 bg-white/10 p-8 backdrop-blur-sm transition hover:bg-white/15">
+            <div className="help-support-card rounded-3xl border border-amber-200 bg-white p-8 shadow-md transition hover:shadow-xl">
               <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-500">
                 <MessageCircle className="h-8 w-8 text-white" />
               </div>
-              <h3 className="mb-4 text-2xl font-bold">
+              <h3 className="mb-4 text-2xl font-bold text-blue-950">
                 Feedback and Complaints
               </h3>
-              <p className="mb-6 leading-relaxed text-sky-100">
+              <p className="mb-6 leading-relaxed text-slate-600">
                 If something is not working, tell us. Start with the class
                 teacher. If the issue is not resolved, contact the pathway head
                 or school leadership through the contact page. We acknowledge
@@ -727,7 +727,7 @@ function Resources() {
                 Contact School Leadership
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
-              <p className="mt-5 text-sm text-sky-100">
+              <p className="mt-5 text-sm text-slate-600">
                 [PLACEHOLDER: link to the complaints policy.]
               </p>
             </div>

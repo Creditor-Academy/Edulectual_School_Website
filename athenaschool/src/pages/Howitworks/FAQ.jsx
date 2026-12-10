@@ -1,4 +1,5 @@
 import { useState, useMemo } from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Search,
   ChevronDown,
@@ -63,7 +64,8 @@ const FAQ = () => {
             "No. Athena AI School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.",
         },
         {
-          question: "How is this different from the online classes my child's regular school runs?",
+          question:
+            "How is this different from the online classes my child's regular school runs?",
           answer:
             "Our whole school is designed for online learning: the timetable, the teaching methods, the platform and the support. Online is our main way of teaching, not a temporary substitute.",
         },
@@ -86,7 +88,8 @@ const FAQ = () => {
         },
         {
           question: "Do you offer second or foreign languages?",
-          answer: "Language choices vary by stage and pathway. Available options are confirmed during the admissions and placement process.",
+          answer:
+            "Language choices vary by stage and pathway. Available options are confirmed during the admissions and placement process.",
         },
         {
           question: "How are exams conducted?",
@@ -100,7 +103,8 @@ const FAQ = () => {
         },
         {
           question: "How is promotion to the next grade decided?",
-          answer: "Promotion is based on course completion, assessment progress and the academic requirements of the next grade.",
+          answer:
+            "Promotion is based on course completion, assessment progress and the academic requirements of the next grade.",
         },
         {
           question: "Is there homework?",
@@ -137,11 +141,13 @@ const FAQ = () => {
         },
         {
           question: "How many hours a day are live classes?",
-          answer: "Daily live-class time varies by stage, typically ranging from 2-3 hours in the early years to a fuller timetable in senior school.",
+          answer:
+            "Daily live-class time varies by stage, typically ranging from 2-3 hours in the early years to a fuller timetable in senior school.",
         },
         {
           question: "How many students are in a class?",
-          answer: "Classes are kept in small groups so teachers can interact with learners; the exact size may vary by grade and subject.",
+          answer:
+            "Classes are kept in small groups so teachers can interact with learners; the exact size may vary by grade and subject.",
         },
         {
           question: "What are the class timings?",
@@ -180,19 +186,23 @@ const FAQ = () => {
         },
         {
           question: "Is there a uniform?",
-          answer: "Online sessions do not require a traditional school uniform. Families may receive guidance for presentations or official school events.",
+          answer:
+            "Online sessions do not require a traditional school uniform. Families may receive guidance for presentations or official school events.",
         },
         {
           question: "Do you celebrate festivals and events?",
-          answer: "The school runs assemblies, theme days and learner-led events that respect the cultural backgrounds of its international community.",
+          answer:
+            "The school runs assemblies, theme days and learner-led events that respect the cultural backgrounds of its international community.",
         },
         {
           question: "Are teachers full-time?",
-          answer: "The teaching team includes full-time educators and specialist instructors, all selected for subject knowledge and online teaching skills.",
+          answer:
+            "The teaching team includes full-time educators and specialist instructors, all selected for subject knowledge and online teaching skills.",
         },
         {
           question: "Will there be parent–teacher meetings?",
-          answer: "Yes. Progress meetings and feedback sessions are scheduled throughout the academic year.",
+          answer:
+            "Yes. Progress meetings and feedback sessions are scheduled throughout the academic year.",
         },
       ],
     },
@@ -251,11 +261,13 @@ const FAQ = () => {
         },
         {
           question: "Can my child join mid-year?",
-          answer: "Mid-year entry is considered after a placement review and depends on available seats and the child’s prior learning.",
+          answer:
+            "Mid-year entry is considered after a placement review and depends on available seats and the child’s prior learning.",
         },
         {
           question: "Can I enrol for only some subjects?",
-          answer: "Electives and add-on programmes are available in some stages, while core programme enrolment follows the full grade structure.",
+          answer:
+            "Electives and add-on programmes are available in some stages, while core programme enrolment follows the full grade structure.",
         },
         {
           question: "Do twins or siblings need separate registrations?",
@@ -269,11 +281,13 @@ const FAQ = () => {
         },
         {
           question: "How can I pay?",
-          answer: "Available payment methods and instalment plans are shown during enrolment and confirmed by the admissions team.",
+          answer:
+            "Available payment methods and instalment plans are shown during enrolment and confirmed by the admissions team.",
         },
         {
           question: "Is the fee refundable?",
-          answer: "Fees are non-refundable after enrolment unless a specific refund or cancellation clause applies to the family’s offer.",
+          answer:
+            "Fees are non-refundable after enrolment unless a specific refund or cancellation clause applies to the family’s offer.",
         },
         {
           question: "Can my child move to a regular school later?",
@@ -293,7 +307,7 @@ const FAQ = () => {
         question.toLowerCase().includes(term) ||
         answer.toLowerCase().includes(term)
     );
-  }, [activeCategory, searchTerm]);
+  }, [activeCategory, searchTerm, categories]);
 
   const toggleItem = (index) => {
     const key = `${activeCategory}-${index}`;
@@ -322,8 +336,6 @@ const FAQ = () => {
 
   return (
     <div className="faq-page">
-
-
       {/* Hero */}
       <section className="faq-hero">
         <div className="faq-blob faq-blob-one" />
@@ -419,19 +431,6 @@ const FAQ = () => {
       {/* Main FAQ content */}
       <section className="faq-main-section">
         <div className="faq-container faq-content-container">
-          {/* Category navigation */}
-          <div className="faq-toc">
-            {Object.entries(categories).map(([key, category]) => (
-              <button
-                key={key}
-                onClick={() => changeCategory(key)}
-                className={activeCategory === key ? "faq-toc-active" : ""}
-              >
-                {category.title}
-              </button>
-            ))}
-          </div>
-
           {/* Search */}
           <div className="faq-search-wrapper">
             <div className="faq-search">
@@ -491,7 +490,9 @@ const FAQ = () => {
               <div className="faq-controls">
                 <button onClick={() => setAllItems(true)}>Expand all</button>
                 <span />
-                <button onClick={() => setAllItems(false)}>Collapse all</button>
+                <button onClick={() => setAllItems(false)}>
+                  Collapse all
+                </button>
               </div>
             </div>
 
@@ -537,7 +538,9 @@ const FAQ = () => {
                   <p>
                     No questions found matching <strong>"{searchTerm}"</strong>.
                   </p>
-                  <button onClick={() => setSearchTerm("")}>Clear search</button>
+                  <button onClick={() => setSearchTerm("")}>
+                    Clear search
+                  </button>
                 </div>
               )}
             </div>
@@ -565,7 +568,7 @@ const FAQ = () => {
           </section>
         </div>
       </section>
-
+      <AdmissionsCTA />
       {/* CTA */}
       <section className="faq-cta-section">
         <div className="faq-container">

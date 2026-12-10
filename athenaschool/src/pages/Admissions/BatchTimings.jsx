@@ -13,6 +13,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import "./BatchTimings.css";
 
 export default function BatchTimings() {
   const gradeData = [
@@ -20,37 +21,37 @@ export default function BatchTimings() {
       region: "India",
       timezone: "IST (UTC+5:30)",
       batch: "India batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
     {
       region: "UAE, Oman",
       timezone: "GST (UTC+4)",
       batch: "Gulf batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
     {
       region: "Qatar, Kuwait, Bahrain",
       timezone: "AST (UTC+3)",
       batch: "Gulf batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
     {
       region: "UK",
       timezone: "GMT/BST",
       batch: "UK batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
     {
       region: "US and Canada",
       timezone: "ET to PT",
       batch: "North America batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
     {
       region: "Australia",
       timezone: "AEST/AWST",
       batch: "Australia batch",
-      window: "[PLACEHOLDER]",
+      window: "Contact Admissions for current approved timings",
     },
   ];
 
@@ -58,8 +59,7 @@ export default function BatchTimings() {
     {
       icon: <Monitor size={26} />,
       title: "How long is the school day?",
-      text: "The length of the online day grows with age. Younger children have shorter sessions with breaks for movement and play, while older students have longer study blocks and more independent work.",
-      placeholder: "[PLACEHOLDER: hours per day for each stage.]",
+      text: "The school day is structured according to the learner’s age and programme. For the confirmed daily schedule and live-session duration for your child’s grade, please contact Admissions.",
       color: "card-blue",
     },
     {
@@ -71,7 +71,7 @@ export default function BatchTimings() {
     {
       icon: <Calendar size={26} />,
       title: "Holidays and term dates",
-      text: "[PLACEHOLDER: link to the 2027-28 academic calendar with term dates and holidays for each region.]",
+      text: "For the 2027–28 term dates and regional holiday schedule, please contact Admissions.",
       color: "card-yellow",
     },
     {
@@ -102,775 +102,7 @@ export default function BatchTimings() {
 
   return (
     <div className="batch-timings-page">
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
 
-        .batch-timings-page {
-          font-family: 'Nunito', sans-serif;
-          color: #14215b;
-          background: #fff;
-          overflow: hidden;
-        }
-
-        .batch-timings-page * {
-          box-sizing: border-box;
-        }
-
-        .batch-timings-page h1,
-        .batch-timings-page h2,
-        .batch-timings-page h3,
-        .batch-timings-page h4 {
-          font-family: 'Fredoka', sans-serif;
-        }
-
-        .batch-timings-page a {
-          text-decoration: none;
-        }
-
-        .bt-container {
-          width: min(1180px, 92%);
-          margin: 0 auto;
-        }
-
-        .bt-announcement {
-          background: #14215b;
-          color: white;
-          text-align: center;
-          padding: 12px 20px;
-          font-size: 14px;
-          font-weight: 800;
-        }
-
-        .bt-announcement a {
-          color: #ffd75e;
-          margin-left: 8px;
-        }
-
-        .bt-hero {
-          position: relative;
-          padding: 80px 0 100px;
-          background: linear-gradient(135deg, #eaf7ff, #fff4f7 55%, #fff9dc);
-          overflow: hidden;
-        }
-
-        .bt-hero::before,
-        .bt-hero::after {
-          content: "";
-          position: absolute;
-          border-radius: 50%;
-          pointer-events: none;
-        }
-
-        .bt-hero::before {
-          width: 350px;
-          height: 350px;
-          top: -170px;
-          right: -100px;
-          background: #c7e9ff;
-          opacity: .65;
-        }
-
-        .bt-hero::after {
-          width: 280px;
-          height: 280px;
-          bottom: -160px;
-          left: -80px;
-          background: #ffdbe7;
-          opacity: .65;
-        }
-
-        .bt-crumbs {
-          font-size: 14px;
-          font-weight: 800;
-          margin-bottom: 28px;
-          color: #6676a9;
-        }
-
-        .bt-crumbs a {
-          color: #3c64bd;
-        }
-
-        .bt-hero-grid {
-          display: grid;
-          grid-template-columns: 1.1fr .9fr;
-          gap: 55px;
-          align-items: center;
-          position: relative;
-          z-index: 1;
-        }
-
-        .bt-eyebrow {
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-          background: #fff;
-          color: #3767c7;
-          padding: 10px 18px;
-          border-radius: 30px;
-          font-size: 14px;
-          font-weight: 800;
-          box-shadow: 0 5px 20px rgba(20,33,91,.06);
-        }
-
-        .bt-hero h1 {
-          font-size: clamp(42px, 5vw, 68px);
-          line-height: 1.08;
-          font-weight: 700;
-          margin: 20px 0;
-          color: #14215b;
-        }
-
-        .bt-hero h1 span {
-          color: #4382e8;
-        }
-
-        .bt-lead {
-          font-size: 18px;
-          line-height: 1.8;
-          color: #50618f;
-          max-width: 650px;
-        }
-
-        .bt-cta-row {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 14px;
-          margin-top: 30px;
-        }
-
-        .bt-btn {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          gap: 10px;
-          border-radius: 50px;
-          padding: 14px 25px;
-          font-size: 15px;
-          font-weight: 800;
-          transition: .25s ease;
-          border: 2px solid transparent;
-        }
-
-        .bt-btn:hover {
-          transform: translateY(-3px);
-        }
-
-        .bt-btn-primary {
-          background: #3977e8;
-          color: white;
-          box-shadow: 0 8px 20px rgba(57,119,232,.25);
-        }
-
-        .bt-btn-secondary {
-          background: white;
-          color: #14215b;
-          border-color: #dce6fa;
-        }
-
-        .bt-hero-art {
-          min-height: 360px;
-          position: relative;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-
-        .bt-hero-photo {
-          width: 100%;
-          max-width: 460px;
-          height: 350px;
-          background: linear-gradient(135deg, #a9d9ff, #ffe2ec);
-          border-radius: 40px;
-          border: 10px solid white;
-          box-shadow: 0 25px 60px rgba(20,33,91,.12);
-          position: relative;
-          overflow: hidden;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-
-        .bt-hero-photo img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-        }
-
-        .bt-photo-placeholder {
-          text-align: center;
-          padding: 30px;
-          color: #14215b;
-        }
-
-        .bt-photo-placeholder svg {
-          margin: 0 auto 15px;
-        }
-
-        .bt-floating {
-          position: absolute;
-          background: white;
-          padding: 15px 18px;
-          border-radius: 18px;
-          box-shadow: 0 15px 40px rgba(20,33,91,.12);
-          display: flex;
-          align-items: center;
-          gap: 12px;
-          font-size: 14px;
-          font-weight: 800;
-          z-index: 2;
-        }
-
-        .bt-floating small {
-          display: block;
-          color: #8290b5;
-          margin-top: 3px;
-          font-size: 12px;
-        }
-
-        .bt-float-one {
-          left: -15px;
-          top: 20px;
-        }
-
-        .bt-float-two {
-          right: -10px;
-          bottom: 20px;
-        }
-
-        .bt-float-icon {
-          width: 44px;
-          height: 44px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          border-radius: 14px;
-          background: #ffe4e9;
-          color: #3977e8;
-        }
-
-        .bt-live-dot {
-          width: 12px;
-          height: 12px;
-          border-radius: 50%;
-          background: #f45a78;
-          display: inline-block;
-          margin-right: 8px;
-        }
-
-        .bt-section {
-          padding: 75px 0;
-        }
-
-        .bt-section-sky {
-          background: #eef8ff;
-        }
-
-        .bt-section-mint {
-          background: #effbf6;
-        }
-
-        .bt-section-lemon {
-          background: #fff9df;
-        }
-
-        .bt-section-peach {
-          background: #fff0e7;
-        }
-
-        .bt-section-intro {
-          text-align: center;
-          max-width: 850px;
-          margin: 0 auto 45px;
-        }
-
-        .bt-section-intro h2 {
-          font-size: clamp(30px, 4vw, 44px);
-          margin-bottom: 15px;
-          color: #14215b;
-        }
-
-        .bt-section-intro p {
-          font-size: 17px;
-          line-height: 1.8;
-          color: #52628c;
-        }
-
-        .bt-table-card {
-          background: white;
-          border-radius: 28px;
-          overflow: hidden;
-          box-shadow: 0 15px 45px rgba(20,33,91,.08);
-          border: 1px solid #e7effa;
-        }
-
-        .bt-table-header {
-          padding: 30px;
-          background: linear-gradient(120deg, #3977e8, #14215b);
-          color: white;
-        }
-
-        .bt-table-header h2 {
-          font-size: 30px;
-          margin: 0 0 8px;
-          display: flex;
-          align-items: center;
-          gap: 12px;
-        }
-
-        .bt-table-header p {
-          margin: 0;
-          color: #dce8ff;
-          line-height: 1.6;
-        }
-
-        .bt-table-wrap {
-          overflow-x: auto;
-        }
-
-        .bt-table {
-          width: 100%;
-          border-collapse: collapse;
-          min-width: 680px;
-        }
-
-        .bt-table th,
-        .bt-table td {
-          padding: 22px 24px;
-          text-align: left;
-        }
-
-        .bt-table thead {
-          background: #e9f3ff;
-        }
-
-        .bt-table th {
-          color: #14215b;
-          font-weight: 800;
-        }
-
-        .bt-table tbody tr {
-          border-bottom: 1px solid #e8edf5;
-          transition: .2s ease;
-        }
-
-        .bt-table tbody tr:hover {
-          background: #f5faff;
-        }
-
-        .bt-table tbody tr:last-child {
-          border-bottom: none;
-        }
-
-        .bt-region {
-          font-weight: 800;
-          color: #14215b;
-        }
-
-        .bt-table td {
-          color: #53638e;
-          line-height: 1.7;
-        }
-
-        .bt-region-icon {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          width: 40px;
-          height: 40px;
-          border-radius: 12px;
-          background: #eaf4ff;
-          margin-right: 12px;
-          color: #3977e8;
-          vertical-align: middle;
-        }
-
-        .bt-placeholder {
-          display: inline-block;
-          background: #fff2d6;
-          color: #956626;
-          border: 1px dashed #e7bd69;
-          padding: 5px 12px;
-          border-radius: 10px;
-          font-weight: 800;
-          font-size: 13px;
-        }
-
-        .bt-grid {
-          display: grid;
-          gap: 25px;
-        }
-
-        .bt-grid-two {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .bt-info-card {
-          padding: 30px;
-          border-radius: 28px;
-          background: white;
-          box-shadow: 0 10px 35px rgba(20,33,91,.06);
-          border: 1px solid #e8eef9;
-          transition: transform .25s ease, box-shadow .25s ease;
-        }
-
-        .bt-info-card:hover {
-          transform: translateY(-5px);
-          box-shadow: 0 18px 45px rgba(20,33,91,.1);
-        }
-
-        .bt-info-card h3 {
-          font-size: 25px;
-          margin: 18px 0 12px;
-        }
-
-        .bt-info-card p {
-          font-size: 16px;
-          line-height: 1.8;
-          color: #53638e;
-          margin: 0;
-        }
-
-        .bt-card-icon {
-          width: 58px;
-          height: 58px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          border-radius: 18px;
-          color: white;
-        }
-
-        .card-blue .bt-card-icon {
-          background: #4382e8;
-        }
-
-        .card-pink .bt-card-icon {
-          background: #ed7799;
-        }
-
-        .card-yellow .bt-card-icon {
-          background: #e7b53f;
-        }
-
-        .card-purple .bt-card-icon {
-          background: #8975dc;
-        }
-
-        .card-green .bt-card-icon {
-          background: #47b995;
-        }
-
-        .bt-highlight {
-          border-radius: 30px;
-          padding: 40px;
-          background: linear-gradient(135deg, #4382e8, #14215b);
-          color: white;
-          box-shadow: 0 15px 45px rgba(20,33,91,.15);
-        }
-
-        .bt-highlight h3 {
-          font-size: 32px;
-          margin: 0 0 18px;
-        }
-
-        .bt-highlight p {
-          font-size: 17px;
-          line-height: 1.8;
-          margin: 0 0 15px;
-          color: #edf4ff;
-        }
-
-        .bt-highlight p:last-child {
-          margin-bottom: 0;
-        }
-
-        .bt-highlight .bt-placeholder {
-          background: #fff1d7;
-          color: #956626;
-        }
-
-        .bt-dst {
-          display: flex;
-          gap: 18px;
-          align-items: flex-start;
-          background: #eaf5ff;
-          border-left: 6px solid #4382e8;
-          border-radius: 20px;
-          padding: 28px;
-          margin-bottom: 40px;
-        }
-
-        .bt-dst-icon {
-          background: white;
-          color: #4382e8;
-          width: 45px;
-          height: 45px;
-          flex-shrink: 0;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          border-radius: 14px;
-        }
-
-        .bt-dst h4 {
-          font-size: 23px;
-          margin: 0 0 8px;
-        }
-
-        .bt-dst p {
-          margin: 0;
-          color: #52628c;
-          line-height: 1.8;
-        }
-
-        .bt-chips {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 14px;
-          margin-top: 25px;
-        }
-
-        .bt-chip {
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-          background: white;
-          border: 1px solid #f0d4c5;
-          color: #14215b;
-          border-radius: 50px;
-          padding: 12px 20px;
-          font-weight: 800;
-          transition: .2s ease;
-        }
-
-        .bt-chip:hover {
-          background: #14215b;
-          color: white;
-          transform: translateY(-2px);
-        }
-
-        .bt-admission-band {
-          display: grid;
-          grid-template-columns: 1.3fr .7fr;
-          gap: 30px;
-          align-items: center;
-          padding: 45px;
-          background: linear-gradient(135deg, #14215b, #3977e8);
-          border-radius: 35px;
-          color: white;
-          position: relative;
-          overflow: hidden;
-          box-shadow: 0 20px 50px rgba(20,33,91,.18);
-        }
-
-        .bt-admission-band h2 {
-          font-size: clamp(32px, 4vw, 45px);
-          margin: 0 0 15px;
-        }
-
-        .bt-admission-band p {
-          font-size: 17px;
-          line-height: 1.8;
-          color: #e4edff;
-        }
-
-        .bt-admission-band .bt-fees {
-          font-weight: 800;
-          color: white;
-        }
-
-        .bt-admission-band img {
-          width: 100%;
-          height: 280px;
-          object-fit: cover;
-          border-radius: 25px;
-          border: 5px solid rgba(255,255,255,.3);
-        }
-
-        .bt-admission-band .bt-btn-primary {
-          background: #ffd75e;
-          color: #14215b;
-        }
-
-        .bt-admission-band .bt-btn-secondary {
-          background: white;
-          color: #14215b;
-          border-color: white;
-        }
-
-        .bt-footer {
-          background: #14215b;
-          color: white;
-          padding: 65px 0 25px;
-        }
-
-        .bt-footer-grid {
-          display: grid;
-          grid-template-columns: 1.4fr repeat(4, 1fr);
-          gap: 35px;
-        }
-
-        .bt-footer h4 {
-          color: #ffd75e;
-          font-size: 22px;
-          margin: 0 0 15px;
-        }
-
-        .bt-footer p {
-          color: #d6e1ff;
-          line-height: 1.8;
-          font-size: 14px;
-        }
-
-        .bt-footer ul {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-
-        .bt-footer li {
-          margin-bottom: 10px;
-          font-size: 14px;
-          color: #d6e1ff;
-        }
-
-        .bt-footer a {
-          color: #d6e1ff;
-          transition: color .2s ease;
-        }
-
-        .bt-footer a:hover {
-          color: #ffd75e;
-        }
-
-        .bt-footer-bottom {
-          margin-top: 40px;
-          padding-top: 25px;
-          border-top: 1px solid rgba(255,255,255,.2);
-          display: flex;
-          flex-wrap: wrap;
-          gap: 20px;
-          justify-content: space-between;
-          font-size: 13px;
-          color: #aebfe9;
-        }
-
-        .bt-logo {
-          display: inline-flex;
-          align-items: center;
-          gap: 12px;
-          font-family: 'Fredoka', sans-serif;
-          font-size: 25px;
-          font-weight: 700;
-          color: white;
-        }
-
-        .bt-logo-mark {
-          width: 42px;
-          height: 42px;
-          border-radius: 14px;
-          background: #ffd75e;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          color: #14215b;
-        }
-
-        @media(max-width: 900px) {
-          .bt-hero-grid {
-            grid-template-columns: 1fr;
-            gap: 35px;
-          }
-
-          .bt-hero-art {
-            min-height: 320px;
-          }
-
-          .bt-grid-two {
-            grid-template-columns: 1fr;
-          }
-
-          .bt-admission-band {
-            grid-template-columns: 1fr;
-          }
-
-          .bt-footer-grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-          }
-        }
-
-        @media(max-width: 600px) {
-          .bt-hero {
-            padding: 55px 0 75px;
-          }
-
-          .bt-hero h1 {
-            font-size: 42px;
-          }
-
-          .bt-hero-art {
-            min-height: 260px;
-          }
-
-          .bt-hero-photo {
-            height: 260px;
-            border-radius: 25px;
-          }
-
-          .bt-floating {
-            padding: 10px 12px;
-            font-size: 12px;
-          }
-
-          .bt-float-one {
-            left: 0;
-            top: 0;
-          }
-
-          .bt-float-two {
-            right: 0;
-            bottom: 0;
-          }
-
-          .bt-section {
-            padding: 55px 0;
-          }
-
-          .bt-table-header {
-            padding: 22px;
-          }
-
-          .bt-table-header h2 {
-            font-size: 24px;
-          }
-
-          .bt-info-card,
-          .bt-highlight {
-            padding: 25px;
-          }
-
-          .bt-admission-band {
-            padding: 28px;
-            border-radius: 25px;
-          }
-
-          .bt-cta-row {
-            flex-direction: column;
-          }
-
-          .bt-btn {
-            width: 100%;
-          }
-
-          .bt-footer-grid {
-            grid-template-columns: 1fr;
-          }
-
-          .bt-footer-bottom {
-            flex-direction: column;
-          }
-        }
-      `}</style>
 
 
 
@@ -993,7 +225,7 @@ export default function BatchTimings() {
                       <td>{item.timezone}</td>
                       <td>{item.batch}</td>
                       <td>
-                        <span className="bt-placeholder">{item.window}</span>
+                        <span className="bt-schedule-note">{item.window}</span>
                       </td>
                     </tr>
                   ))}
@@ -1002,12 +234,32 @@ export default function BatchTimings() {
             </div>
           </div>
 
-          <p style={{ marginTop: 25, color: "#53638e", lineHeight: 1.8 }}>
-            <span className="bt-placeholder">
-              [PLACEHOLDER: Farah to confirm batch start and end times for each
-              region and stage.]
-            </span>
+          <p className="bt-schedule-disclaimer">
+            Live class windows vary by region and grade. Please contact Admissions
+            for the current approved timetable before selecting a batch.
           </p>
+        </div>
+      </section>
+
+      {/* Available programmes */}
+      <section className="bt-section bt-section-mint">
+        <div className="bt-container">
+          <div className="bt-section-intro">
+            <h2>Programmes Available</h2>
+            <p>
+              Explore the learning programmes offered across our Early Years,
+              primary, secondary and senior school pathways.
+            </p>
+          </div>
+
+          <div className="bt-program-grid">
+            {programs.map((program) => (
+              <div className="bt-program-item" key={program}>
+                <BookOpen size={19} />
+                <span>{program}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -1020,11 +272,6 @@ export default function BatchTimings() {
                 <div className="bt-card-icon">{card.icon}</div>
                 <h3>{card.title}</h3>
                 <p>{card.text}</p>
-                {card.placeholder && (
-                  <p style={{ marginTop: 15 }}>
-                    <span className="bt-placeholder">{card.placeholder}</span>
-                  </p>
-                )}
               </div>
             ))}
           </div>
@@ -1087,51 +334,53 @@ export default function BatchTimings() {
       </section>
 
       {/* Admission CTA */}
-      <section className="bt-section">
+      <section className="home-admissions-section py-16 lg:py-24">
         <div className="bt-container">
-          <div className="bt-admission-band">
-            <div>
-              <h2>Admissions for 2027-28 Are Open</h2>
+          <div className="home-admissions-cta relative overflow-hidden rounded-[2.5rem]">
+            <div className="relative z-10 grid items-stretch lg:grid-cols-[68%_32%]">
+            <div className="home-admissions-copy p-8 lg:px-14 lg:py-12">
+              <h2 className="max-w-[650px] text-[2.2rem] font-extrabold leading-[1.12] text-white lg:text-[3.15rem]">
+                Admissions for 2027-28 Are Open
+              </h2>
 
-              <p>
+              <p className="mt-5 max-w-[610px] text-[1.02rem] leading-[1.75] text-white/90 lg:text-[1.08rem]">
                 Try a free 2-week trial class with our teachers, then apply
                 when you are ready. The{" "}
                 <strong>₹999 / USD 12</strong> registration fee is waived
                 during our launch.
               </p>
 
-              <p className="bt-fees">
+              <div className="home-admissions-fees mt-6 max-w-[610px]">
+              <p className="text-[1.05rem] leading-[1.7]">
                 Annual fees from ₹71,000 (India) / USD 2,200 (international
                 families).
-                <Link to="/fees" style={{ color: "#ffd75e", marginLeft: 8 }}>
+              </p>
+                <Link to="/fees" className="home-admissions-fees-link font-bold hover:underline">
                   See full fees →
                 </Link>
-              </p>
+              </div>
 
-              <div className="bt-cta-row">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
                   to="/apply-now#free-trial"
-                  className="bt-btn bt-btn-primary free-trial-cta"
+                  className="home-admissions-trial-link inline-flex items-center gap-3 rounded-[18px] bg-[#ffd84d] px-7 py-4 font-extrabold text-[#172554] shadow-[0_8px_18px_rgba(15,76,96,0.18)] transition free-trial-cta trial-cta-no-hover"
                 >
-                  Book a free 2-week trial <ArrowRight size={19} />
+                  Book a free trial <ArrowRight size={18} />
                 </Link>
 
                 <Link
                   to="/apply-now#apply"
-                  className="bt-btn bt-btn-secondary apply-2027-28-cta"
+                  className="home-admissions-apply-link inline-flex items-center rounded-[18px] border-2 border-white/90 bg-transparent px-7 py-4 font-extrabold text-white transition apply-2027-28-cta"
                 >
-                  Apply for 2027-28 <ArrowRight size={19} />
+                  Apply 2027-28
                 </Link>
               </div>
             </div>
 
-            <img
-              src="/assets/images/toddler-parent.jpg"
-              alt="Parent and child participating in online learning"
-              onError={(e) => {
-                e.currentTarget.style.display = "none";
-              }}
-            />
+            <div className="home-admissions-image-wrap h-[350px] lg:h-full lg:min-h-[570px]">
+              <img src="/assets/images/toddler-parent.jpg" alt="Parent and child participating in online learning" loading="lazy" className="home-admissions-image h-full w-full object-cover" onError={(e) => { e.currentTarget.style.display = "none"; }} />
+            </div>
+            </div>
           </div>
         </div>
       </section>

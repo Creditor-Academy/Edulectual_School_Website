@@ -967,7 +967,20 @@ main.g-home .home-stage-card-image {
 ================================ */
 
 main.g-home .home-admissions-banner-link {
-  color: #fef08a;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+#root a.home-admissions-banner-link,
+#root a.home-admissions-banner-link:hover,
+#root a.home-admissions-banner-link:active,
+#root a.home-admissions-banner-link:focus,
+#root a.home-admissions-banner-link:visited {
+  color: #ffffff !important;
+  font-weight: 800;
+  text-decoration: none;
+  opacity: 1;
+  transform: none;
 }
 
 /* Shared Edulectual brand mark */
@@ -1189,9 +1202,12 @@ main.g-home .home-compare-pathways-link {
    HELP & SUPPORT
 ================================ */
 
-.help-support-contact .help-support-contact-title,
-.help-support-contact .help-support-card h3 {
+.help-support-contact .help-support-contact-title {
   color: #ffffff;
+}
+
+.help-support-contact .help-support-card h3 {
+  color: #172554;
 }
 
 .help-support-contact .help-support-intro {
@@ -1199,12 +1215,17 @@ main.g-home .home-compare-pathways-link {
 }
 
 .help-support-contact .help-support-card p {
-  color: #e0f2fe;
+  color: #475569;
 }
 
 .help-support-contact .help-support-card p a,
 .help-support-page .help-support-apply-link {
-  color: #ffffff;
+  color: #1d4ed8;
+}
+
+/* Keep descriptive text aligned consistently across cards on every page. */
+#root :is(article, [class~="card"], [class*="-card"], [class*="Card"]) p {
+  text-align: center !important;
 }
 
 /* ================================

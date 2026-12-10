@@ -1,5 +1,5 @@
 import { useState, useEffect, lazy, Suspense } from "react";
-import { X, ArrowRight } from "lucide-react";
+import { X, MessageCircle } from "lucide-react";
 
 const EnquiryForm = lazy(() => import("./EnquiryForm"));
 
@@ -44,22 +44,14 @@ function EnquireTab() {
         onClick={togglePanel}
         aria-expanded={isPanelOpen}
         aria-label="Open enquiry form"
-        className="fixed right-0 top-1/2 -translate-y-1/2 z-[60]
-        bg-[#F4C542] text-[#14204B]
-        py-8 px-3
-        rounded-l-2xl
-        shadow-[0_8px_25px_rgba(20,32,75,0.18)]
-        hover:bg-[#EFBF32]
-        hover:px-4
-        transition-all duration-300
-        cursor-pointer
-        border border-[#E6B82D]"
+        className="fixed right-0 top-1/2 z-[60] flex min-h-40 w-14 -translate-y-1/2 flex-col items-center justify-center gap-3 rounded-l-2xl border border-r-0 border-[#e0aa00] bg-[#ffc928] py-5 text-[#172554] shadow-[0_8px_25px_rgba(20,32,75,0.18)] transition-colors duration-200 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
       >
-        <div className="flex items-center gap-2">
-          <span className="transform -rotate-90 origin-center whitespace-nowrap font-bold text-sm tracking-wide">
-            Enquire Now
-          </span>
-        </div>
+        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/70">
+          <MessageCircle size={17} strokeWidth={2.5} />
+        </span>
+        <span className="whitespace-nowrap text-sm font-extrabold tracking-wide [writing-mode:vertical-rl] [transform:rotate(180deg)]">
+          Enquire Now
+        </span>
       </button>
 
       {/* Overlay */}

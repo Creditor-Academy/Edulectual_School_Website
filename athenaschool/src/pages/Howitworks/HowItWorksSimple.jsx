@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Monitor,
-  Clock,
   Star,
   BookOpen,
   ClipboardCheck,
@@ -17,67 +16,10 @@ import {
   ArrowRight,
   CheckCircle2,
   Globe,
-  ShieldCheck,
   HelpCircle,
 } from "lucide-react";
 
 export default function HowItWorks() {
-  const programmes = [
-    { label: "Early Years (Nursery–KG)", link: "/early-years" },
-    { label: "Pre-Primary (Nursery, LKG, UKG)", link: "/pre-primary" },
-    { label: "British Primary (Grades 1–5)", link: "/british-primary" },
-    { label: "Indian Primary (Grades 1–5)", link: "/primary" },
-    {
-      label: "British Lower Secondary (Grades 6–8)",
-      link: "/british-lower-secondary",
-    },
-    { label: "Indian Middle School (Grades 6–8)", link: "/middle" },
-    { label: "IGCSE (Grades 9–10)", link: "/british-upper-secondary" },
-    {
-      label: "A Levels (Grades 11–12)",
-      link: "/british-advanced-levels",
-    },
-    { label: "NIOS Senior School (Grades 9–12)", link: "/senior-school" },
-  ];
-
-  const pathways = [
-    { label: "British vs Indian pathway", link: "/pathway" },
-    { label: "Pearson Edexcel", link: "/edexcel-uk" },
-    {
-      label: "Edexcel International GCSE",
-      link: "/edexcel-international-gcse",
-    },
-    {
-      label: "Edexcel International A Level",
-      link: "/edexcel-international-advanced-level",
-    },
-    { label: "NCF and the Indian pathway", link: "/ncf-india" },
-  ];
-
-  const admissions = [
-    { label: "How to apply", link: "/apply-now" },
-    { label: "Who should register", link: "/who-should-register" },
-    { label: "Class timings", link: "/batch-timings" },
-    { label: "What you need at home", link: "/essential-requirements" },
-    { label: "Refer a family", link: "/refer-a-parent" },
-  ];
-
-  const aboutLinks = [
-    { label: "About us", link: "/about" },
-    { label: "Our leaders", link: "/our-leaders" },
-    { label: "Our teachers", link: "/meet-our-academic-crew" },
-    { label: "Mission, vision and values", link: "/values-and-ethos" },
-    { label: "Why choose us", link: "/what-sets-us-apart" },
-    { label: "How online school works", link: "/how-it-works" },
-    { label: "Accreditation", link: "/affiliations-accreditation" },
-  ];
-
-  const resources = [
-    { label: "FAQs", link: "/faq" },
-    { label: "Help and support", link: "/resources" },
-    { label: "Prospectus and downloads", link: "/resources-downloads" },
-    { label: "Blog", link: "/resources" },
-  ];
 
   const dayActivities = [
     {
