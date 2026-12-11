@@ -23,13 +23,6 @@ import "../../Academics.css";
 import "./OurLeaders.css";
 
 const OurLeaders = () => {
-  const categories = [
-    "What sets us apart?",
-    "Values & Ethos",
-    "Our Leaders",
-    "Habits of Mind",
-  ];
-
   const coFounders = [
     {
       name: "PaulMichael Rowland",
@@ -217,38 +210,6 @@ const OurLeaders = () => {
           />
         </svg>
 
-      </section>
-
-      {/* About Navigation */}
-      <section className="academics-navigation-section">
-        <div className="container">
-
-          <div className="academics-nav">
-
-            {categories.map((category, index) => {
-              const links = [
-                "/what-sets-us-apart",
-                "/values-and-ethos",
-                "/our-leaders",
-                "/habits-of-mind",
-              ];
-
-              return (
-                <Link
-                  key={index}
-                  to={links[index]}
-                  className={`nav-link ${
-                    category === "Our Leaders" ? "active" : ""
-                  }`}
-                >
-                  {category}
-                </Link>
-              );
-            })}
-
-          </div>
-
-        </div>
       </section>
 
       {/* Co-Founders Section */}

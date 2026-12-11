@@ -73,33 +73,31 @@ const BritishUpperSecondary = () => {
   ];
 
   return (
-    <div className="academics-page">
+    <main className="g-home overflow-hidden bg-white text-slate-800">
 
 
       {/* Hero Section */}
-      <section className="relative min-h-[600px] overflow-hidden bg-gradient-to-br from-blue-50 via-blue-400 to-blue-950 flex items-center">
-        <div className="absolute inset-0 bg-blue-950/10" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] pb-24 pt-10 md:pt-14 lg:pb-28">
+        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#ffe9c8]/80" />
+        <div className="absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-[#ccefe9]/80" />
 
-        <div className="absolute top-10 left-10 w-36 h-36 bg-yellow-300/30 rounded-full blur-2xl" />
-        <div className="absolute bottom-10 right-10 w-60 h-60 bg-pink-300/20 rounded-full blur-3xl" />
-
-        <div className="container mx-auto px-6 py-16 relative z-10">
-          <div className="academics-breadcrumb text-white/90 mb-8">
+        <div className="relative z-10 mx-auto max-w-[1200px] px-5 lg:px-10">
+          <div className="mb-7 text-sm font-semibold text-[#172554]">
             <a href="/">Home</a> &gt; Programmes &gt; IGCSE (Grades 9–10)
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="text-white">
-              <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-full text-sm font-semibold mb-6">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+            <div className="max-w-xl text-slate-800">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.08em] text-teal-700 shadow-sm">
                 <Star size={16} fill="currentColor" />
                 IGCSE | Grades 9–10
               </span>
 
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+              <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
                 Online IGCSE School for Grades 9–10
               </h1>
 
-              <p className="text-lg md:text-xl leading-relaxed text-white/90">
+              <p className="mt-5 text-sm leading-[1.85] text-slate-600 sm:text-base">
                 British Upper Secondary at Athena AI School covers Grades 9 and
                 10, when students study for International GCSE qualifications.
                 These are the first formal qualifications on the British
@@ -109,33 +107,33 @@ const BritishUpperSecondary = () => {
                 preparation.
               </p>
 
-              <div className="flex flex-wrap gap-4 mt-8">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <a
                   href="/admissions#free-trial"
-                  className="btn-primary inline-flex items-center gap-2 free-trial-cta trial-cta-no-hover"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </a>
 
                 <a
                   href="/admissions#apply"
-                  className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </a>
               </div>
 
-              <div className="flex flex-wrap gap-4 mt-8">
-                <div className="bg-white/15 backdrop-blur-md rounded-xl px-4 py-3">
+              <div className="mt-5 flex flex-wrap gap-2">
+                <div className="rounded-full border border-white bg-white/95 px-3 py-1.5 text-[11px] font-bold text-slate-700 shadow-sm">
                   <span className="font-bold block">Grades 9–10</span>
-                  <span className="text-sm text-white/80">
+                  <span className="ml-1 text-slate-500">
                     British Upper Secondary
                   </span>
                 </div>
 
-                <div className="bg-white/15 backdrop-blur-md rounded-xl px-4 py-3">
+                <div className="rounded-full border border-white bg-white/95 px-3 py-1.5 text-[11px] font-bold text-slate-700 shadow-sm">
                   <span className="font-bold block">Pearson Edexcel</span>
-                  <span className="text-sm text-white/80">
+                  <span className="ml-1 text-slate-500">
                     International GCSE
                   </span>
                 </div>
@@ -184,8 +182,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* What is IGCSE & Subjects */}
-      <section className="py-20 bg-gradient-to-br from-green-50 to-white">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-[#f5f8fc]">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white p-8 md:p-10 rounded-3xl shadow-lg border border-green-100 hover:-translate-y-1 transition-transform">
               <div className="w-16 h-16 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-6">
@@ -230,8 +228,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* Teaching Approach */}
-      <section className="py-20 bg-orange-50">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-white">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-orange-600 font-bold uppercase tracking-wider">
               Our Learning Approach
@@ -268,8 +266,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* Exams and Progression */}
-      <section className="py-20 bg-yellow-50">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-[#f7f9fc]">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white rounded-3xl p-8 md:p-10 shadow-lg">
               <div className="w-16 h-16 rounded-2xl bg-yellow-500 flex items-center justify-center text-white mb-6">
@@ -315,8 +313,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* Fees */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-white">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wider">
               Investment in Education
@@ -366,8 +364,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* Workload & Support */}
-      <section className="py-20 bg-yellow-50">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-[#f5f8fc]">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="text-orange-600 font-bold uppercase tracking-wider">
               Student Wellbeing
@@ -408,8 +406,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-white">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <span className="text-blue-600 font-bold uppercase tracking-wider">
@@ -496,8 +494,8 @@ const BritishUpperSecondary = () => {
       </section>
 
       {/* Social Highlights */}
-      <section className="py-20 bg-blue-50">
-        <div className="container mx-auto px-6">
+      <section className="py-20 lg:py-28 bg-[#f7f9fc]">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wider">
               The Athena Advantage
@@ -535,7 +533,7 @@ const BritishUpperSecondary = () => {
         imageSrc="/assets/images/toddler-parent.jpg"
         imageAlt="Mother and toddler waving at a laptop"
       />
-    </div>
+    </main>
   );
 };
 

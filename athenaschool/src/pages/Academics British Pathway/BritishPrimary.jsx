@@ -459,29 +459,29 @@ const BritishPrimary = () => {
               </div>
             </div>
 
-            <div className="relative bg-blue-700 rounded-[2.5rem] p-8 md:p-10 text-white shadow-xl overflow-hidden">
+            <div className="relative overflow-hidden rounded-[2.5rem] border border-blue-100 bg-[#f3f6fc] p-8 text-[#14215B] shadow-sm md:p-10">
 
               <div className="relative z-10">
-                <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                  <Laptop className="w-7 h-7 text-white" />
+                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
+                  <Laptop className="w-7 h-7 text-blue-700" />
                 </div>
 
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
+                <h3 className="mb-8 text-2xl font-bold text-[#14215B] md:text-3xl">
                   A Balanced Learning Experience
                 </h3>
 
                 <div className="space-y-6">
                   {learningExperience.map((item, index) => (
                     <div key={index} className="flex gap-4 items-start">
-                      <div className="w-10 h-10 rounded-full bg-white/25 flex items-center justify-center shrink-0">
-                        <Star className="w-5 h-5 text-yellow-300 fill-yellow-300" />
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-100">
+                        <Star className="h-5 w-5 fill-blue-600 text-blue-600" />
                       </div>
 
                       <div>
-                        <h4 className="font-bold text-lg text-white mb-1">
+                        <h4 className="mb-1 text-lg font-bold text-[#14215B]">
                           {item.title}
                         </h4>
-                        <p className="text-white text-sm leading-relaxed">
+                        <p className="text-sm leading-relaxed text-slate-600">
                           {item.description}
                         </p>
                       </div>
@@ -594,18 +594,18 @@ const BritishPrimary = () => {
       {/* Progression */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <div className="relative overflow-hidden bg-blue-700 rounded-[2.5rem] p-8 md:p-12 text-white shadow-xl">
+          <div className="relative overflow-hidden rounded-[2.5rem] border border-blue-100 bg-[#f3f6fc] p-8 text-[#14215B] shadow-sm md:p-12">
 
             <div className="relative z-10 max-w-4xl mx-auto text-center">
-              <div className="w-16 h-16 mx-auto bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <GraduationCap className="w-8 h-8 text-white" />
+              <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100">
+                <GraduationCap className="h-8 w-8 text-blue-700" />
               </div>
 
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+              <h2 className="mb-6 text-3xl font-bold text-[#14215B] md:text-4xl">
                 Moving On to Lower Secondary
               </h2>
 
-              <p className="text-white text-lg leading-relaxed mb-8">
+              <p className="mb-8 text-lg leading-relaxed text-slate-600">
                 At the end of Grade 5, children move up to our British Lower
                 Secondary programme for Grades 6–8 without changing school.
                 This transition helps learners continue building academic
@@ -614,7 +614,7 @@ const BritishPrimary = () => {
 
               <a
                 href="/british-lower-secondary"
-                className="inline-flex items-center gap-2 px-7 py-3 bg-white text-blue-900 font-bold rounded-xl hover:bg-blue-50 transition-all"
+                className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-3 font-bold !text-white hover:!text-white"
               >
                 Explore Lower Secondary
                 <ArrowRight className="w-5 h-5" />

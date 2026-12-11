@@ -90,8 +90,10 @@ const LearningCulture = () => {
       <div className="min-h-screen bg-white text-slate-700">
 
         {/* Hero */}
-        <section className="bg-[#f5f8fc] px-5 py-16 lg:px-10 lg:py-24">
-          <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] px-5 py-16 lg:px-10 lg:py-24">
+          <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#ffe9c8]/80" />
+          <div className="absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-[#ccefe9]/80" />
+          <div className="relative z-10 mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div className="max-w-xl">
               <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-teal-700 shadow-sm">
                 <span className="h-2 w-2 rounded-full bg-teal-500" />
@@ -120,55 +122,13 @@ const LearningCulture = () => {
           </div>
         </section>
 
-        <main>
+        <div>
           <div className="mx-auto max-w-[1200px] px-5 pt-8 lg:px-10">
             <p className="text-sm font-semibold text-slate-500"><a href="/" className="text-blue-600 hover:underline">Home</a><span className="mx-2">/</span>Learning Culture</p>
-            <nav aria-label="Indian pathway pages" className="mt-5 flex flex-wrap gap-2">
-              {[
-                ['Learning Culture', '/academics/learning-culture'],
-                ['Primary', '/academics/primary'],
-                ['Pre Primary', '/academics/pre-primary'],
-                ['Middle', '/academics/middle'],
-                ['Senior School', '/academics/senior-school'],
-                ['Our Partners', '/academics/our-partners'],
-                ['Music & Arts Partner', '/academics/music-arts-partner'],
-              ].map(([label, href]) => (
-                <a key={label} href={href} className={`rounded-full border px-4 py-2 text-sm font-bold transition ${label === 'Learning Culture' ? 'border-blue-600 bg-blue-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700'}`}>
-                  {label}
-                </a>
-              ))}
-            </nav>
-          </div>
-
-          {/* Introduction */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Our Online School Learning Culture</h2>
-
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
-              A culture of curiosity, kindness, confidence and collaboration
-            </p>
-
-            <p className="max-w-4xl text-base leading-7 text-slate-600">
-              Culture is what happens in a school when nobody is making a speech
-              about it. At Athena AI School, it is the way teachers
-              greet children at the start of a session, how classmates respond
-              to a wrong answer and how families are treated when they ask for
-              help. This page describes the culture we work to build in every
-              online class.
-            </p>
-
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
-                Book a free 2-week trial
-              </a>
-              <a href="/apply-now#application" className="inline-flex items-center justify-center rounded-full border border-blue-200 bg-white px-6 py-3.5 text-sm font-extrabold text-blue-700 apply-2027-28-cta">
-                Apply for 2027-28
-              </a>
-            </div>
           </div>
 
           {/* Values */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+          <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
             <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Four Things We Value in Class</h2>
 
             <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
@@ -212,7 +172,7 @@ const LearningCulture = () => {
           </div>
 
           {/* Routines */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+          <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
             <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Routines That Make It Work</h2>
 
             <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
@@ -255,7 +215,7 @@ const LearningCulture = () => {
           </div>
 
           {/* Beyond Lessons */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+          <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
             <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Beyond Lessons</h2>
 
             <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
@@ -296,7 +256,7 @@ const LearningCulture = () => {
           </div>
 
           {/* Parents as Partners */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+          <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
             <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Parents as Partners</h2>
 
             <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
@@ -319,7 +279,7 @@ const LearningCulture = () => {
           </div>
 
           {/* Interactive Culture Section */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
+          <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
             <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">How Culture Is Built Online</h2>
 
             <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
@@ -351,37 +311,10 @@ const LearningCulture = () => {
               ))}
             </div>
 
-            <p className="mt-8 max-w-4xl text-base leading-7 text-slate-600">
-              Teachers set expectations together with each class at the start of
-              the year and revisit them each term. Positive behaviour is
-              recognised publicly, and any problems are dealt with privately
-              and calmly, with parents involved where needed.
-            </p>
-          </div>
-
-          {/* Trial */}
-          <div className="mx-auto max-w-[1200px] px-5 py-14 lg:px-10">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">See It for Yourself</h2>
-
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
-              Experience our learning culture firsthand.
-            </p>
-
-            <p className="max-w-4xl text-base leading-7 text-slate-600">
-              The best way to understand our culture is to join a lesson. Book a
-              free 2-week trial class and watch how teachers and students work
-              together.
-            </p>
-
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
-                Book a free 2-week trial
-              </a>
-            </div>
           </div>
 
           <AdmissionsCTA />
-        </main>
+        </div>
       </div>
   );
 };

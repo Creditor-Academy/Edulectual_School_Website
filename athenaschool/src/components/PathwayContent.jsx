@@ -1013,11 +1013,6 @@ const PathwayPage = () => {
         <FAQSection />
       </LazySection>
 
-      <AdmissionsCTA
-        imageSrc="/assets/images/boy-tablet.jpg"
-        imageAlt="Boy joining an online class from home on a laptop"
-      />
-
       {/* CONTACT STRIP */}
       <section className="border-t border-slate-100 bg-[#F8FAFF] py-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-5 text-center sm:px-8 md:flex-row md:text-left">
@@ -1040,6 +1035,11 @@ const PathwayPage = () => {
           </Link>
         </div>
       </section>
+
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-tablet.jpg"
+        imageAlt="Boy joining an online class from home on a laptop"
+      />
     </main>
   );
 };

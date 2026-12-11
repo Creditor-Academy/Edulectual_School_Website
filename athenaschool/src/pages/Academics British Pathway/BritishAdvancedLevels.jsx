@@ -44,24 +44,21 @@ const BritishAdvancedLevels = () => {
 
   return (
     <>
-      <div className="academics-page">
-
+      <main className="g-home overflow-hidden bg-white text-slate-800 [&_p]:text-left">
 
         {/* Hero Section */}
-        <section
-          className="relative overflow-hidden"
-          style={{
-            minHeight: "600px",
-            background:
-              "linear-gradient(135deg, #ffffff 0%, #93C5FD 50%, #14215B 100%)",
-            display: "flex",
-            alignItems: "center",
-            padding: "70px 20px",
-          }}
-        >
-          <div className="container mx-auto max-w-7xl">
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] py-10 md:py-14 lg:pb-24">
+          <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#ffe9c8]/80" />
+          <div className="absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-[#ccefe9]/80" />
+
+          <div className="relative z-10 mx-auto max-w-[1200px] px-5 lg:px-10">
+            <div className="mb-7 text-sm font-semibold text-[#172554]">
+              <Link to="/">Home</Link> &gt; <Link to="/programs">Programmes</Link>{" "}
+              &gt; A Levels (Grades 11–12)
+            </div>
+
             <div
-              className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12"
+              className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14"
               style={{ position: "relative", zIndex: 2 }}
             >
               {/* Hero Text */}
@@ -72,8 +69,8 @@ const BritishAdvancedLevels = () => {
                     alignItems: "center",
                     gap: "8px",
                     padding: "10px 18px",
-                    background: "#FFF1C2",
-                    color: "#14215B",
+                    background: "rgba(255,255,255,.9)",
+                    color: "#0f766e",
                     borderRadius: "30px",
                     fontWeight: 800,
                     marginBottom: "20px",
@@ -84,9 +81,9 @@ const BritishAdvancedLevels = () => {
                 </div>
 
                 <h1
-                  className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6"
+                  className="mb-6 text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-[48px]"
                   style={{
-                    color: "#14215B",
+                    color: "#172554",
                     lineHeight: 1.2,
                     fontFamily: "Fredoka, sans-serif",
                   }}
@@ -95,9 +92,9 @@ const BritishAdvancedLevels = () => {
                 </h1>
 
                 <p
-                  className="text-lg md:text-xl"
+                  className="mt-5 text-sm leading-[1.85] sm:text-base"
                   style={{
-                    color: "#334155",
+                    color: "#475569",
                     lineHeight: 1.8,
                     maxWidth: "700px",
                   }}
@@ -110,10 +107,10 @@ const BritishAdvancedLevels = () => {
                   your child's university plans start to take shape.
                 </p>
 
-                <div className="cta-buttons" style={{ marginTop: "30px" }}>
+                <div className="mt-6 flex flex-wrap gap-3">
                   <Link
                     to="/apply-now#free-trial"
-                    className="btn-primary free-trial-cta trial-cta-no-hover"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                     style={{
                       display: "inline-flex",
                       alignItems: "center",
@@ -126,7 +123,7 @@ const BritishAdvancedLevels = () => {
 
                   <Link
                     to="/apply-now#apply"
-                    className="btn-secondary apply-2027-28-cta"
+                    className="inline-flex items-center justify-center rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                     style={{ textDecoration: "none" }}
                   >
                     Apply for 2027-28
@@ -202,6 +199,7 @@ const BritishAdvancedLevels = () => {
                   >
                     <Video color="#14215B" size={24} />
                   </div>
+
                   <div>
                     <strong style={{ color: "#14215B" }}>
                       Live online classes
@@ -242,6 +240,7 @@ const BritishAdvancedLevels = () => {
                   >
                     <Star size={24} color="#14215B" />
                   </div>
+
                   <div>
                     <strong style={{ color: "#14215B" }}>
                       Admissions open
@@ -262,27 +261,11 @@ const BritishAdvancedLevels = () => {
           </div>
         </section>
 
-        {/* Breadcrumb */}
-        <div
-          className="academics-breadcrumb"
-          style={{
-            padding: "20px 5%",
-            background: "#fff",
-          }}
-        >
-          <Link to="/">Home</Link> &gt; <Link to="/programs">Programmes</Link>{" "}
-          &gt; A Levels (Grades 11–12)
-        </div>
-
         {/* Structure and Subject Selection */}
-        <section
-          style={{
-            padding: "80px 20px",
-            background: "#E8F8F3",
-          }}
-        >
-          <div className="container mx-auto max-w-7xl">
+        <section className="bg-[#f5f8fc] py-20 lg:py-28">
+          <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+
               {/* Structure Card */}
               <div
                 className="card"
@@ -320,7 +303,13 @@ const BritishAdvancedLevels = () => {
                   How A Levels are structured
                 </h2>
 
-                <p style={{ lineHeight: 1.8, color: "#475569" }}>
+                <p
+                  style={{
+                    lineHeight: 1.8,
+                    color: "#475569",
+                    textAlign: "left",
+                  }}
+                >
                   An A Level usually takes two years. The first year leads to the
                   International AS, and the second completes the full
                   International A Level. Grades run from A* to E. Many subjects
@@ -366,7 +355,13 @@ const BritishAdvancedLevels = () => {
                   Choosing subjects
                 </h2>
 
-                <p style={{ lineHeight: 1.8, color: "#475569" }}>
+                <p
+                  style={{
+                    lineHeight: 1.8,
+                    color: "#475569",
+                    textAlign: "left",
+                  }}
+                >
                   Students pick subjects based on the degree they hope to study.
                   For example, future engineers usually take Mathematics and
                   Physics, medicine applicants usually take Chemistry and
@@ -381,6 +376,7 @@ const BritishAdvancedLevels = () => {
                     background: "#FFF7E0",
                     borderRadius: "15px",
                     color: "#92400E",
+                    textAlign: "left",
                   }}
                 >
                   <strong>Subject List:</strong> [PLACEHOLDER: confirm the A
@@ -392,13 +388,8 @@ const BritishAdvancedLevels = () => {
         </section>
 
         {/* Teaching and Independent Study */}
-        <section
-          style={{
-            padding: "80px 20px",
-            background: "#FFF1E8",
-          }}
-        >
-          <div className="container mx-auto max-w-7xl">
+        <section className="bg-white py-20 lg:py-28">
+          <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
             <div className="academics-section">
               <div style={{ textAlign: "center", marginBottom: "45px" }}>
                 <span
@@ -458,7 +449,14 @@ const BritishAdvancedLevels = () => {
                       {index + 1}
                     </div>
 
-                    <p style={{ color: "#334155", lineHeight: 1.7, margin: 0 }}>
+                    <p
+                      style={{
+                        color: "#334155",
+                        lineHeight: 1.7,
+                        margin: 0,
+                        textAlign: "left",
+                      }}
+                    >
                       {point}
                     </p>
                   </div>
@@ -469,14 +467,9 @@ const BritishAdvancedLevels = () => {
         </section>
 
         {/* University Guidance */}
-        <section
-          style={{
-            padding: "70px 20px",
-            background: "#FFF9DF",
-          }}
-        >
+        <section className="bg-[#f7f9fc] px-5 py-20 lg:px-10 lg:py-28">
           <div
-            className="container mx-auto max-w-5xl"
+            className="mx-auto max-w-5xl"
             style={{
               background: "#fff",
               borderRadius: "30px",
@@ -510,7 +503,13 @@ const BritishAdvancedLevels = () => {
                 University and career guidance
               </h2>
 
-              <p style={{ color: "#475569", lineHeight: 1.8 }}>
+              <p
+                style={{
+                  color: "#475569",
+                  lineHeight: 1.8,
+                  textAlign: "left",
+                }}
+              >
                 We help students research courses, write personal statements and
                 meet application deadlines for universities in the UK, India,
                 the Gulf, North America and Australia.
@@ -523,6 +522,7 @@ const BritishAdvancedLevels = () => {
                   padding: "15px",
                   borderRadius: "12px",
                   color: "#92400E",
+                  textAlign: "left",
                 }}
               >
                 [PLACEHOLDER: confirm counselling support offered.]
@@ -532,13 +532,8 @@ const BritishAdvancedLevels = () => {
         </section>
 
         {/* Exams and Fees */}
-        <section
-          style={{
-            padding: "80px 20px",
-            background: "#E8F8F3",
-          }}
-        >
-          <div className="container mx-auto max-w-7xl">
+        <section className="bg-white py-20 lg:py-28">
+          <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
             <div style={{ textAlign: "center", marginBottom: "40px" }}>
               <h2
                 style={{
@@ -561,7 +556,13 @@ const BritishAdvancedLevels = () => {
                 boxShadow: "0 10px 30px rgba(20,33,91,0.06)",
               }}
             >
-              <p style={{ color: "#475569", lineHeight: 1.8 }}>
+              <p
+                style={{
+                  color: "#475569",
+                  lineHeight: 1.8,
+                  textAlign: "left",
+                }}
+              >
                 Students sit Pearson Edexcel exams at an approved exam centre,
                 and exam entry fees are paid separately to the centre.
               </p>
@@ -601,6 +602,7 @@ const BritishAdvancedLevels = () => {
                         >
                           {region}
                         </td>
+
                         <td
                           style={{
                             padding: "20px",
@@ -622,6 +624,7 @@ const BritishAdvancedLevels = () => {
                   color: "#64748b",
                   fontSize: "14px",
                   marginTop: "20px",
+                  textAlign: "left",
                 }}
               >
                 Final fees are still to be confirmed.
@@ -631,14 +634,9 @@ const BritishAdvancedLevels = () => {
         </section>
 
         {/* Online Learning Suitability */}
-        <section
-          style={{
-            padding: "70px 20px",
-            background: "#FFF1E8",
-          }}
-        >
+        <section className="bg-[#f5f8fc] px-5 py-20 lg:px-10 lg:py-28">
           <div
-            className="container mx-auto max-w-5xl"
+            className="mx-auto max-w-5xl"
             style={{
               background: "#fff",
               borderRadius: "30px",
@@ -672,7 +670,13 @@ const BritishAdvancedLevels = () => {
                 Is online A Level study right for my child?
               </h2>
 
-              <p style={{ color: "#475569", lineHeight: 1.8 }}>
+              <p
+                style={{
+                  color: "#475569",
+                  lineHeight: 1.8,
+                  textAlign: "left",
+                }}
+              >
                 Online A Levels suit students who are motivated, can manage
                 their time and want flexibility, for example to train in a sport,
                 live abroad or avoid a long commute. Teachers keep a close eye
@@ -684,14 +688,10 @@ const BritishAdvancedLevels = () => {
         </section>
 
         {/* FAQ */}
-        <section
-          style={{
-            padding: "80px 20px",
-            background: "#fff",
-          }}
-        >
-          <div className="container mx-auto max-w-7xl">
+        <section className="bg-white py-20 lg:py-28">
+          <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
               {/* FAQ Intro */}
               <div>
                 <span
@@ -718,7 +718,13 @@ const BritishAdvancedLevels = () => {
                   Frequently asked questions
                 </h2>
 
-                <p style={{ marginTop: "15px", color: "#64748b" }}>
+                <p
+                  style={{
+                    marginTop: "15px",
+                    color: "#64748b",
+                    textAlign: "left",
+                  }}
+                >
                   Still deciding? Explore more:
                 </p>
 
@@ -790,6 +796,7 @@ const BritishAdvancedLevels = () => {
                         color: "#475569",
                         lineHeight: 1.8,
                         marginTop: "15px",
+                        textAlign: "left",
                       }}
                     >
                       {item.answer}
@@ -806,7 +813,7 @@ const BritishAdvancedLevels = () => {
           imageAlt="Boy waving to his online class"
         />
 
-      </div>
+      </main>
     </>
   );
 };

@@ -256,7 +256,6 @@ const PrePrimary = () => {
   return (
     <main className="academics-page programme-detail-page programme-detail-page--pre-primary min-h-screen overflow-hidden bg-white text-gray-800">
 
-
       {/* Hero Section */}
       <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8]">
         <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-[#ffe9c8]/70 blur-3xl" />
@@ -470,11 +469,11 @@ const PrePrimary = () => {
                     {stage.title}
                   </h3>
 
-                  <p className="mt-2 font-semibold text-blue-700">
+                  <p className="mt-2 !text-left font-semibold text-blue-700">
                     {stage.subtitle}
                   </p>
 
-                  <p className="mt-4 leading-relaxed text-gray-600">
+                  <p className="mt-4 !text-left leading-relaxed text-gray-600">
                     {stage.description}
                   </p>
 
@@ -488,7 +487,7 @@ const PrePrimary = () => {
                           size={18}
                           className="mt-0.5 shrink-0 text-blue-600"
                         />
-                        <span className="text-sm leading-relaxed text-gray-600">
+                        <span className="!text-left text-sm leading-relaxed text-gray-600">
                           {activity}
                         </span>
                       </div>
@@ -536,11 +535,11 @@ const PrePrimary = () => {
                     <Icon size={27} />
                   </div>
 
-                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-xl font-bold text-gray-900">
                     {card.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {card.description}
                   </p>
 
@@ -593,11 +592,11 @@ const PrePrimary = () => {
                     <Icon size={28} />
                   </div>
 
-                  <h3 className="mb-3 text-lg font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-lg font-bold text-gray-900">
                     {feature.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {feature.description}
                   </p>
                 </article>
@@ -619,10 +618,8 @@ const PrePrimary = () => {
               A Day in Pre-Primary
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
-              A typical pre-primary day includes a few short live sessions
-              separated by breaks, combining stories, songs, games and creative
-              activities.
+            <p className="mx-auto mt-4 max-w-none whitespace-normal text-center text-lg leading-relaxed text-gray-600">
+              A typical pre-primary day includes a few short live sessions separated by breaks, combining stories, songs, games and creative activities.
             </p>
           </div>
 
@@ -637,10 +634,10 @@ const PrePrimary = () => {
                 </div>
 
                 <div>
-                  <h3 className="mb-2 text-lg font-bold text-gray-900">
+                  <h3 className="mb-2 !text-left text-lg font-bold text-gray-900">
                     {item.title}
                   </h3>
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {item.description}
                   </p>
                 </div>
@@ -681,11 +678,11 @@ const PrePrimary = () => {
                     <Icon size={24} />
                   </div>
 
-                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-xl font-bold text-gray-900">
                     {item.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {item.description}
                   </p>
                 </article>
@@ -707,10 +704,8 @@ const PrePrimary = () => {
               Moving to Grade 1
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-white">
-              After UKG, children move into our Indian curriculum Primary
-              programme. Families who later prefer the British pathway can
-              choose British Primary at the start of Grade 1.
+            <p className="mx-auto mt-4 max-w-none whitespace-normal text-center text-lg leading-relaxed text-white">
+              After UKG, children move into our Indian curriculum Primary programme. Families who later prefer the British pathway can choose British Primary at the start of Grade 1.
             </p>
           </div>
 
@@ -724,7 +719,7 @@ const PrePrimary = () => {
                 Indian Curriculum Primary
               </h3>
 
-              <p className="leading-relaxed text-white">
+              <p className="!text-left leading-relaxed text-white">
                 Children move into our Indian curriculum Primary programme
                 after UKG and continue their academic journey towards the NIOS
                 examination pathway in the senior years.
@@ -747,7 +742,7 @@ const PrePrimary = () => {
                 British Primary
               </h3>
 
-              <p className="leading-relaxed text-white">
+              <p className="!text-left leading-relaxed text-white">
                 Families who later prefer the British pathway can move their
                 children to British Primary at the start of Grade 1.
               </p>
@@ -808,7 +803,7 @@ const PrePrimary = () => {
                   type="button"
                   onClick={() => handleFAQ(index)}
                   aria-expanded={openFAQ === index}
-                  className="flex w-full items-center justify-between gap-4 bg-white p-6 text-left transition hover:bg-blue-50"
+                  className="flex w-full items-center justify-between gap-4 bg-white p-6 !text-left transition hover:bg-blue-50"
                 >
                   <span className="font-bold text-gray-900">
                     {faq.question}
@@ -824,7 +819,7 @@ const PrePrimary = () => {
 
                 {openFAQ === index && (
                   <div className="border-t border-blue-100 bg-blue-50 px-6 py-5">
-                    <p className="leading-relaxed text-gray-600">
+                    <p className="!text-left leading-relaxed text-gray-600">
                       {faq.answer}
                     </p>
                   </div>

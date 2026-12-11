@@ -66,7 +66,8 @@ const Middle = () => {
     {
       icon: Laptop,
       title: "Computers and Coding",
-      description: "Build digital confidence through computers and coding basics.",
+      description:
+        "Build digital confidence through computers and coding basics.",
       color: "bg-[#E8F5FB]",
       iconColor: "text-[#2783A8]",
     },
@@ -129,13 +130,13 @@ const Middle = () => {
   return (
     <div className="academics-page min-h-screen overflow-hidden bg-white font-sans text-[#26345F]">
 
-
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F8FBFF] via-[#EAF3FF] to-[#DCE8FF] py-16 md:py-24">
         <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-[#FFDDE8]/60 blur-3xl" />
         <div className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-[#C7F3E4]/70 blur-3xl" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-5 md:px-8">
+
           {/* Breadcrumb */}
           <nav className="mb-10 flex flex-wrap items-center gap-2 text-sm font-semibold text-[#68769B]">
             <Link to="/" className="hover:text-[#4056B4]">
@@ -150,6 +151,7 @@ const Middle = () => {
           </nav>
 
           <div className="grid items-center gap-12 lg:grid-cols-2">
+
             <div>
               <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2 text-sm font-extrabold text-[#4056B4] shadow-sm">
                 <Star size={16} className="fill-[#F6B93B] text-[#F6B93B]" />
@@ -180,7 +182,7 @@ const Middle = () => {
 
                 <Link
                   to={applyLink}
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#4056B4] bg-white px-7 py-4 font-bold text-[#4056B4] transition hover:-translate-y-1 hover:bg-[#EEF2FF]"
+                  className="inline-flex items-center justify-center rounded-full border-2 border-[#ffc928] bg-[#ffc928] px-7 py-4 font-bold text-[#172554] shadow-sm transition hover:-translate-y-1 hover:bg-[#f4bc16]"
                 >
                   Apply for 2027–28
                 </Link>
@@ -215,6 +217,7 @@ const Middle = () => {
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFE4E9]">
                   <span className="h-3 w-3 rounded-full bg-[#E94B72]" />
                 </span>
+
                 <span className="text-sm font-extrabold text-[#26345F]">
                   Live online classes
                   <small className="block font-semibold text-[#8290AA]">
@@ -227,6 +230,7 @@ const Middle = () => {
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFF4D6] text-xl text-[#D99A18]">
                   ★
                 </span>
+
                 <span className="text-sm font-extrabold text-[#26345F]">
                   Admissions open
                   <small className="block font-semibold text-[#8290AA]">
@@ -235,47 +239,24 @@ const Middle = () => {
                 </span>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
 
-      {/* Academic Navigation */}
-      <section className="border-b border-[#E8ECF5] bg-white py-5">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-3 px-5 md:px-8">
-          {[
-            ["Learning Culture", "/academics/learning-culture"],
-            ["Primary", "/academics/primary"],
-            ["Pre Primary", "/academics/pre-primary"],
-            ["Middle", "/academics/middle"],
-            ["Senior School", "/academics/senior-school"],
-            ["Our Partners", "/academics/our-partners"],
-            ["Music & Arts Partner", "/academics/music-arts-partner"],
-          ].map(([label, path]) => (
-            <Link
-              key={label}
-              to={path}
-              className={`rounded-full px-4 py-2 text-sm font-bold transition ${
-                label === "Middle"
-                  ? "bg-[#4056B4] text-white shadow-md"
-                  : "bg-[#F3F6FC] text-[#596887] hover:bg-[#E7EDFF] hover:text-[#4056B4]"
-              }`}
-            >
-              {label}
-            </Link>
-          ))}
+          </div>
         </div>
       </section>
 
       {/* Subjects */}
       <section className="bg-[#F3F8FF] py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
+
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <span className="mb-3 inline-block rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-widest text-[#4772C7]">
               What students learn
             </span>
+
             <h2 className="text-3xl font-extrabold text-[#14215B] md:text-4xl">
               Subjects
             </h2>
+
             <p className="mt-4 leading-7 text-[#68769B]">
               A broad range of subjects helps students build knowledge,
               confidence and the foundations for senior school.
@@ -285,6 +266,7 @@ const Middle = () => {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {subjects.map((subject) => {
               const Icon = subject.icon;
+
               return (
                 <article
                   key={subject.title}
@@ -295,29 +277,35 @@ const Middle = () => {
                   >
                     <Icon size={27} strokeWidth={2.2} />
                   </div>
+
                   <h3 className="mb-3 text-xl font-extrabold text-[#26345F]">
                     {subject.title}
                   </h3>
-                  <p className="leading-7 text-[#68769B]">
+
+                  <p className="!text-left leading-7 text-[#68769B]">
                     {subject.description}
                   </p>
                 </article>
               );
             })}
           </div>
+
         </div>
       </section>
 
       {/* Learning Features */}
       <section className="bg-[#EAF9F3] py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
+
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <span className="mb-3 inline-block rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-widest text-[#16866B]">
               Beyond the textbooks
             </span>
+
             <h2 className="text-3xl font-extrabold text-[#14215B] md:text-4xl">
               Learning that builds independence
             </h2>
+
             <p className="mt-4 leading-7 text-[#68769B]">
               Middle school is an important time to develop study habits,
               curiosity and confidence.
@@ -327,6 +315,7 @@ const Middle = () => {
           <div className="grid gap-6 sm:grid-cols-2">
             {learningFeatures.map((feature) => {
               const Icon = feature.icon;
+
               return (
                 <article
                   key={feature.title}
@@ -337,14 +326,17 @@ const Middle = () => {
                   >
                     <Icon size={27} />
                   </div>
+
                   <h3 className="mb-3 text-xl font-extrabold text-[#26345F]">
                     {feature.title}
                   </h3>
-                  <p className="leading-7 text-[#68769B]">
+
+                  <p className="!text-left leading-7 text-[#68769B]">
                     {feature.description}
                   </p>
+
                   {feature.note && (
-                    <p className="mt-4 text-sm font-bold text-[#D97736]">
+                    <p className="!text-left mt-4 text-sm font-bold text-[#D97736]">
                       {feature.note}
                     </p>
                   )}
@@ -352,32 +344,37 @@ const Middle = () => {
               );
             })}
           </div>
+
         </div>
       </section>
 
       {/* Fees */}
       <section className="bg-white py-20">
         <div className="mx-auto max-w-5xl px-5 md:px-8">
+
           <div className="mb-10 text-center">
             <span className="mb-3 inline-block rounded-full bg-[#FFF4D6] px-4 py-2 text-xs font-extrabold uppercase tracking-widest text-[#A66C12]">
               2027–28 academic year
             </span>
+
             <h2 className="text-3xl font-extrabold text-[#14215B] md:text-4xl">
               Fees
             </h2>
           </div>
 
           <div className="rounded-[2rem] border border-[#E6EAF4] bg-gradient-to-br from-[#F8FBFF] to-[#EEF4FF] p-7 shadow-sm md:p-10">
+
             <div className="mb-6 flex items-center gap-3">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FCE8D9] text-2xl font-extrabold text-[#C2410C]">
                 ₹
               </span>
+
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#DDF4EB] text-2xl font-extrabold text-[#0B6F6B]">
                 $
               </span>
             </div>
 
-            <p className="text-lg leading-8 text-[#596887]">
+            <p className="!text-left text-lg leading-8 text-[#596887]">
               2027–28 tuition for Grades 6–8 on the Indian pathway is{" "}
               <strong className="text-2xl font-extrabold text-[#14215B]">
                 ₹83,000
@@ -396,6 +393,7 @@ const Middle = () => {
             >
               See all fees <ArrowRight size={18} />
             </Link>
+
           </div>
         </div>
       </section>
@@ -403,22 +401,27 @@ const Middle = () => {
       {/* Typical Day and Senior School */}
       <section className="bg-[#FFF9E9] py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-8">
+
           <div className="grid gap-7 md:grid-cols-2">
+
             <article className="rounded-3xl bg-white p-8 shadow-sm md:p-10">
               <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#FFF0D0] text-[#C58B21]">
                 <Clock3 size={28} />
               </div>
+
               <h2 className="mb-4 text-2xl font-extrabold text-[#14215B]">
                 A Typical Day
               </h2>
-              <p className="leading-8 text-[#68769B]">
+
+              <p className="!text-left leading-8 text-[#68769B]">
                 A middle school day combines live lessons in core subjects, a
                 short break between sessions, independent tasks that build on
                 the lesson and, a few times a week, project or activity time.
                 Students track their own deadlines on the learning platform,
                 and parents can see what is due.
               </p>
-              <p className="mt-4 text-sm font-bold text-[#D97736]">
+
+              <p className="!text-left mt-4 text-sm font-bold text-[#D97736]">
                 [PLACEHOLDER: confirm daily hours.]
               </p>
             </article>
@@ -427,15 +430,18 @@ const Middle = () => {
               <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E8EDFF] text-[#4056B4]">
                 <GraduationCap size={28} />
               </div>
+
               <h2 className="mb-4 text-2xl font-extrabold text-[#14215B]">
                 Preparing for Senior School
               </h2>
-              <p className="leading-8 text-[#68769B]">
+
+              <p className="!text-left leading-8 text-[#68769B]">
                 By the end of Grade 8, students should be ready for the depth
                 of Grades 9–12. On the Indian pathway, that means preparing
                 for NIOS Secondary in Grade 10. Teachers discuss subject
                 choices with families in Grade 8 so the move feels smooth.
               </p>
+
               <Link
                 to="/academics/senior-school"
                 className="mt-6 inline-flex items-center gap-2 font-extrabold text-[#4056B4] hover:underline"
@@ -443,6 +449,7 @@ const Middle = () => {
                 Explore Senior School <ArrowRight size={18} />
               </Link>
             </article>
+
           </div>
         </div>
       </section>
@@ -450,14 +457,17 @@ const Middle = () => {
       {/* FAQ */}
       <section className="bg-white py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 md:px-8 lg:grid-cols-2">
+
           <div>
             <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#F3EAFE] px-4 py-2 text-xs font-extrabold uppercase tracking-widest text-[#8653B8]">
               <Sparkles size={15} />
               FAQ
             </span>
+
             <h2 className="text-3xl font-extrabold text-[#14215B] md:text-4xl">
               Frequently Asked Questions
             </h2>
+
             <p className="mt-5 leading-7 text-[#68769B]">
               Still deciding? Explore more about our programmes and support.
             </p>
@@ -499,6 +509,7 @@ const Middle = () => {
                   aria-expanded={openFaq === index}
                 >
                   {faq.question}
+
                   <ChevronDown
                     size={20}
                     className={`shrink-0 transition-transform ${
@@ -508,29 +519,31 @@ const Middle = () => {
                 </button>
 
                 {openFaq === index && (
-                  <div className="border-t border-[#E6EAF4] px-6 py-5 leading-7 text-[#68769B]">
+                  <div className="!text-left border-t border-[#E6EAF4] px-6 py-5 leading-7 text-[#68769B]">
                     {faq.answer}
                   </div>
                 )}
               </div>
             ))}
           </div>
+
         </div>
       </section>
-
-      <AdmissionsCTA />
 
       {/* Social Highlights */}
       <section className="bg-[#F3F8FF] py-16">
         <div className="mx-auto grid max-w-7xl gap-6 px-5 sm:grid-cols-2 md:px-8 lg:grid-cols-3">
+
           <div className="rounded-3xl bg-[#E5EEFF] p-8">
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#4056B4]">
               <BookOpen size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-[#26345F]">
               Learn Beyond the Classroom
             </h3>
-            <p className="leading-7 text-[#68769B]">
+
+            <p className="!text-left leading-7 text-[#68769B]">
               Explore concepts through practical activities and meaningful
               learning experiences.
             </p>
@@ -540,10 +553,12 @@ const Middle = () => {
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#16866B]">
               <Lightbulb size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-[#26345F]">
               Discover and Create
             </h3>
-            <p className="leading-7 text-[#68769B]">
+
+            <p className="!text-left leading-7 text-[#68769B]">
               Encourage curiosity, creativity and collaborative learning
               through projects.
             </p>
@@ -553,25 +568,31 @@ const Middle = () => {
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#8653B8]">
               <Users size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-[#26345F]">
               Growing Independent Learners
             </h3>
-            <p className="leading-7 text-[#68769B]">
+
+            <p className="!text-left leading-7 text-[#68769B]">
               Develop confidence, responsibility and essential academic skills
               for senior school.
             </p>
           </div>
+
         </div>
       </section>
+
+      <AdmissionsCTA />
 
       {/* Mobile Sticky CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-3 border-t border-[#E6EAF4] bg-white/95 p-3 shadow-[0_-5px_20px_rgba(20,33,91,0.08)] backdrop-blur md:hidden">
         <Link
           to={applyLink}
-          className="flex-1 rounded-full border-2 border-[#4056B4] px-3 py-3 text-center text-sm font-extrabold text-[#4056B4]"
+          className="flex-1 rounded-full border-2 border-[#ffc928] bg-[#ffc928] px-3 py-3 text-center text-sm font-extrabold text-[#172554] shadow-sm"
         >
           Apply 2027–28
         </Link>
+
         <Link
           to={trialLink}
           className="flex-1 rounded-full bg-[#4056B4] px-3 py-3 text-center text-sm font-extrabold text-white free-trial-cta trial-cta-no-hover"
@@ -579,6 +600,7 @@ const Middle = () => {
           Free 2-week trial
         </Link>
       </div>
+
     </div>
   );
 };
