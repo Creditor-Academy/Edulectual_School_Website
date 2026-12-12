@@ -18,6 +18,14 @@
   overflow-x: hidden;
 }
 
+main :is(h1, h2, h3, h4, h5, h6, p, summary, blockquote, figcaption) {
+  text-align: center !important;
+}
+
+main .habits-hero-copy > :is(h1, p) {
+  text-align: left !important;
+}
+
 :root {
   /* Brand Colors */
   --primary-blue: #2463eb;
@@ -850,7 +858,7 @@ main.g-home .home-trial-image {
 }
 
 .home-admissions-cta {
-  min-height: 570px;
+  min-height: 460px;
   background:
     radial-gradient(circle at 62% 18%, rgba(81, 190, 184, 0.32), transparent 29%),
     linear-gradient(105deg, #236ed7 0%, #1e78a9 38%, #16858a 68%, #1d9996 100%);
@@ -944,7 +952,7 @@ main.g-home .home-trial-image {
   }
 
   .home-admissions-image-wrap {
-    height: 300px;
+    height: 220px;
   }
 }
 

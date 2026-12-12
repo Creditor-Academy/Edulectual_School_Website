@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+
 import {
   Brain,
   Lightbulb,
@@ -13,73 +14,64 @@ import {
   BookOpen,
   Sparkles,
   MessageCircle,
-  GraduationCap,
   CheckCircle,
   RefreshCw,
   Compass,
 } from 'lucide-react';
+
 import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 const HabitsOfMind = () => {
-  const categories = [
-    {
-      title: 'What sets us apart?',
-      link: '/what-sets-us-apart',
-    },
-    {
-      title: 'Values & Ethos',
-      link: '/values-and-ethos',
-    },
-    {
-      title: 'Our Leaders',
-      link: '/our-leaders',
-    },
-    {
-      title: 'Habits of Mind',
-      link: '/habits-of-mind',
-    },
-  ];
-
   const habits = [
     {
       title: 'Persisting',
-      description: 'Sticking with a challenging problem and trying a different approach when needed.',
+      description:
+        'Sticking with a challenging problem and trying a different approach when needed.',
     },
     {
       title: 'Managing Impulsivity',
-      description: 'Pausing, thinking things through and making considered decisions.',
+      description:
+        'Pausing, thinking things through and making considered decisions.',
     },
     {
       title: 'Listening with Understanding and Empathy',
-      description: 'Listening carefully, respecting others and understanding different perspectives.',
+      description:
+        'Listening carefully, respecting others and understanding different perspectives.',
     },
     {
       title: 'Thinking Flexibly',
-      description: 'Exploring different ideas, adapting and seeing things from another angle.',
+      description:
+        'Exploring different ideas, adapting and seeing things from another angle.',
     },
     {
       title: 'Thinking About Thinking',
-      description: 'Reflecting on learning strategies and understanding how we learn.',
+      description:
+        'Reflecting on learning strategies and understanding how we learn.',
     },
     {
       title: 'Striving for Accuracy',
-      description: 'Checking work, paying attention to detail and taking pride in quality.',
+      description:
+        'Checking work, paying attention to detail and taking pride in quality.',
     },
     {
       title: 'Questioning and Posing Problems',
-      description: 'Asking thoughtful questions and identifying meaningful challenges.',
+      description:
+        'Asking thoughtful questions and identifying meaningful challenges.',
     },
     {
       title: 'Applying Past Knowledge to New Situations',
-      description: 'Connecting previous learning to unfamiliar situations and challenges.',
+      description:
+        'Connecting previous learning to unfamiliar situations and challenges.',
     },
     {
       title: 'Communicating Clearly and Precisely',
-      description: 'Expressing ideas clearly, confidently and thoughtfully.',
+      description:
+        'Expressing ideas clearly, confidently and thoughtfully.',
     },
     {
       title: 'Creating, Imagining and Innovating',
-      description: 'Exploring possibilities, thinking creatively and developing new ideas.',
+      description:
+        'Exploring possibilities, thinking creatively and developing new ideas.',
     },
   ];
 
@@ -151,55 +143,62 @@ const HabitsOfMind = () => {
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans overflow-hidden">
       <main>
-
         {/* Hero Section */}
         <section className="relative bg-gradient-to-br from-blue-50 via-white to-sky-100 pt-10 md:pt-16 pb-24 overflow-hidden">
           <div className="absolute top-10 right-0 w-72 h-72 bg-blue-200/30 rounded-full blur-3xl" />
+
           <div className="absolute bottom-10 left-0 w-64 h-64 bg-sky-200/30 rounded-full blur-3xl" />
 
           <div className="container mx-auto px-6 md:px-12 relative z-10">
-
             {/* Breadcrumb */}
             <nav className="text-sm text-slate-500 mb-10">
               <Link to="/" className="hover:text-blue-950">
                 Home
               </Link>
+
               <span className="mx-2">›</span>
+
               <span>Pathways &amp; Curriculum</span>
+
               <span className="mx-2">›</span>
+
               <span className="font-bold text-blue-950">
                 Habits of Mind
               </span>
             </nav>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+             {/* Hero Content */}
+<div className="habits-hero-copy lg:col-span-7">
 
-              {/* Hero Content */}
-              <div className="lg:col-span-7">
+  <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-sm border border-blue-100 text-blue-950 font-bold text-sm mb-6">
+    <Sparkles size={16} className="text-amber-500" />
+    Habits of Mind
+  </div>
 
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-sm border border-blue-100 text-blue-950 font-bold text-sm mb-6">
-                  <Sparkles size={16} className="text-amber-500" />
-                  Habits of Mind
-                </div>
+  {/* Left-aligned Hero Heading */}
+  <h1 className="text-left text-4xl md:text-5xl xl:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight mb-8">
+    Habits of Mind:
 
-                <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight mb-8">
-                  Habits of Mind:
-                  <span className="block text-blue-950">
-                    Building Thinking Skills
-                  </span>
-                  in Every Lesson
-                </h1>
+    <span className="block text-blue-950">
+      Building Thinking Skills
+    </span>
 
-                <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl">
-                  Knowing facts is only part of learning. Children also need good
-                  habits for when they do not know the answer yet: keeping going,
-                  thinking flexibly, asking good questions and listening to
-                  others. Educators Arthur Costa and Bena Kallick described a set
-                  of such "habits of mind", and at Athena AI School
-                  we use the idea to shape how children approach learning.
-                </p>
+    in Every Lesson
+  </h1>
 
-                <div className="flex flex-col sm:flex-row gap-4 mt-8">
+  {/* Left-aligned Hero Paragraph */}
+  <p className="text-left text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl">
+    Knowing facts is only part of learning. Children also need
+    good habits for when they do not know the answer yet:
+    keeping going, thinking flexibly, asking good questions
+    and listening to others. Educators Arthur Costa and Bena
+    Kallick described a set of such "habits of mind", and at
+    Athena AI School we use the idea to shape how children
+    approach learning.
+  </p>
+
+                <div className="flex flex-col sm:flex-row justify-start gap-4 mt-8">
                   <Link
                     to="/apply-now#free-trial"
                     className="inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl bg-blue-950 text-white font-bold shadow-lg shadow-blue-950/20 transition-all free-trial-cta trial-cta-no-hover"
@@ -235,10 +234,12 @@ const HabitsOfMind = () => {
                     <div className="bg-pink-100 text-pink-600 p-3 rounded-xl">
                       <Monitor size={22} />
                     </div>
+
                     <div>
                       <p className="font-bold text-slate-900 text-sm">
                         Live online classes
                       </p>
+
                       <p className="text-xs text-slate-500">
                         Nursery to Grade 12
                       </p>
@@ -249,10 +250,12 @@ const HabitsOfMind = () => {
                     <div className="bg-amber-100 text-amber-500 p-3 rounded-xl">
                       <Star size={22} />
                     </div>
+
                     <div>
                       <p className="font-bold text-slate-900 text-sm">
                         Admissions open
                       </p>
+
                       <p className="text-xs text-slate-500">
                         2027-28
                       </p>
@@ -260,7 +263,6 @@ const HabitsOfMind = () => {
                   </div>
                 </div>
               </div>
-
             </div>
           </div>
 
@@ -282,13 +284,12 @@ const HabitsOfMind = () => {
         {/* Habits List */}
         <section className="py-20 bg-sky-50">
           <div className="container mx-auto px-6 md:px-12">
-
-            <div className="max-w-3xl mb-12">
+            <div className="max-w-3xl mx-auto mb-12 text-center">
               <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
                 Developing thoughtful learners
               </span>
 
-              <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3 text-center">
                 Habits We Focus On
               </h2>
             </div>
@@ -297,24 +298,24 @@ const HabitsOfMind = () => {
               {habits.map((habit, index) => (
                 <div
                   key={index}
-                  className="flex items-start gap-4 bg-white rounded-2xl p-5 border border-blue-100 shadow-sm hover:shadow-md hover:border-blue-300 transition-all"
+                  className="flex flex-col items-center text-center gap-4 bg-white rounded-2xl p-5 border border-blue-100 shadow-sm hover:shadow-md hover:border-blue-300 transition-all"
                 >
                   <div className="shrink-0 w-10 h-10 rounded-xl bg-blue-950 text-blue-200 flex items-center justify-center">
                     <CheckCircle size={20} />
                   </div>
 
-                  <div>
+                  <div className="text-center">
                     <span className="text-xs font-bold uppercase tracking-widest text-blue-400 block mb-2">
                       Habit {index + 1}
                     </span>
-                    <p className="font-bold text-slate-800 leading-relaxed">
+
+                    <p className="font-bold text-slate-800 leading-relaxed text-center">
                       {habit.title}
                     </p>
                   </div>
                 </div>
               ))}
             </div>
-
           </div>
         </section>
 
@@ -322,14 +323,13 @@ const HabitsOfMind = () => {
         <section className="py-20 bg-emerald-50">
           <div className="container mx-auto px-6 md:px-12">
             <div className="grid md:grid-cols-2 gap-8">
-
               {infoCards.map((card, index) => (
                 <div
                   key={index}
                   className="group bg-white rounded-3xl p-8 md:p-10 border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300"
                 >
                   <div
-                    className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 text-white ${
+                    className={`w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-6 text-white ${
                       index === 0
                         ? 'bg-blue-950'
                         : index === 1
@@ -342,16 +342,16 @@ const HabitsOfMind = () => {
                     {card.icon}
                   </div>
 
-                  <h3 className="text-xl md:text-2xl font-extrabold text-blue-950 mb-4">
+                  <h3 className="text-xl md:text-2xl font-extrabold text-blue-950 mb-4 text-center">
                     {card.title}
                   </h3>
 
-                  <p className="text-slate-600 leading-relaxed">
+                  <p className="text-slate-600 leading-relaxed text-center">
                     {card.description}
                   </p>
 
                   {index === 2 && (
-                    <p className="text-sm text-slate-500 mt-4 italic">
+                    <p className="text-sm text-slate-500 mt-4 italic text-center">
                       [PLACEHOLDER: only if Athena AI School holds any formal
                       certification, add its name and issuer here; otherwise
                       leave this section without certification claims.]
@@ -359,7 +359,6 @@ const HabitsOfMind = () => {
                   )}
                 </div>
               ))}
-
             </div>
           </div>
         </section>
@@ -367,28 +366,26 @@ const HabitsOfMind = () => {
         {/* Habits Detail Grid */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
+            <div className="flex flex-col items-center text-center mb-12">
+              <span className="text-blue-500 font-bold uppercase tracking-widest text-sm">
+                Thinking beyond facts
+              </span>
 
-            <div className="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
-              <div>
-                <span className="text-blue-500 font-bold uppercase tracking-widest text-sm">
-                  Thinking beyond facts
-                </span>
+              <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3 mb-3 text-center">
+                Ten Habits for Lifelong Learning
+              </h2>
 
-                <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3 mb-3">
-                  Ten Habits for Lifelong Learning
-                </h2>
+              <p className="text-slate-500 max-w-2xl leading-relaxed text-center">
+                Building thoughtful, independent and confident learners
+                through habits that support learning inside and outside the
+                classroom.
+              </p>
 
-                <p className="text-slate-500 max-w-2xl leading-relaxed">
-                  Building thoughtful, independent and confident learners
-                  through habits that support learning inside and outside the
-                  classroom.
-                </p>
-              </div>
-
-              <div className="text-right hidden md:block">
+              <div className="mt-6 text-center">
                 <span className="text-6xl font-black text-blue-200">
                   10
                 </span>
+
                 <p className="text-xs uppercase font-bold text-slate-400 tracking-widest">
                   Key Habits
                 </p>
@@ -399,114 +396,125 @@ const HabitsOfMind = () => {
               {habits.map((habit, index) => (
                 <div
                   key={index}
-                  className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:bg-blue-950 hover:shadow-xl transition-all duration-300"
+                  className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:bg-blue-950 hover:shadow-xl transition-all duration-300 text-center"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-950 group-hover:bg-white/10 group-hover:text-blue-200 flex items-center justify-center mb-5 transition-all">
+                  <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-950 group-hover:bg-white/10 group-hover:text-blue-200 flex items-center justify-center mx-auto mb-5 transition-all">
                     {React.cloneElement(habitIcons[index], {
                       size: 24,
                     })}
                   </div>
 
-                  <span className="text-xs font-bold text-blue-400 mb-3 block tracking-widest">
+                  <span className="text-xs font-bold text-blue-400 mb-3 block tracking-widest text-center">
                     HABIT {index + 1}
                   </span>
 
-                  <h3 className="font-extrabold text-blue-950 group-hover:text-white leading-snug mb-3 transition-colors">
+                  <h3 className="font-extrabold text-blue-950 group-hover:text-white leading-snug mb-3 transition-colors text-center">
                     {habit.title}
                   </h3>
 
-                  <p className="text-sm text-slate-500 group-hover:text-blue-100/70 leading-relaxed transition-colors">
+                  <p className="text-sm text-slate-500 group-hover:text-blue-100/70 leading-relaxed transition-colors text-center">
                     {habit.description}
                   </p>
                 </div>
               ))}
             </div>
-
           </div>
         </section>
 
-        {/* Our Approach */}
-        <section className="py-20 bg-slate-950 text-white relative overflow-hidden">
-          <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-blue-500/10 blur-3xl" />
-          <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-sky-500/10 blur-3xl" />
+       {/* Our Approach */}
+<section className="py-20 bg-gradient-to-br from-blue-50 via-white to-sky-100 relative overflow-hidden">
 
-          <div className="container mx-auto px-6 md:px-12 relative z-10">
+  {/* Decorative Background Elements */}
+  <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-blue-200/30 blur-3xl" />
 
-            <div className="mb-12">
-              <span className="text-blue-300 font-bold uppercase tracking-widest text-sm">
-                Our philosophy
-              </span>
+  <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-sky-200/40 blur-3xl" />
 
-              <h2 className="text-3xl md:text-4xl font-extrabold mt-3">
-                <span className="text-blue-300">#</span> Our Approach
-              </h2>
-            </div>
+  <div className="container mx-auto px-6 md:px-12 relative z-10">
 
-            <div className="grid md:grid-cols-3 gap-10">
-              {approachItems.map((item, index) => (
-                <div
-                  key={index}
-                  className="border-l-2 border-blue-300 pl-6"
-                >
-                  <span className="text-blue-300 text-sm font-bold tracking-widest mb-4 block">
-                    0{index + 1}
-                  </span>
+    {/* Section Heading */}
+    <div className="mb-12 text-center">
 
-                  <h3 className="font-extrabold text-xl mb-4 text-white">
-                    {item.title}
-                  </h3>
+      <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
+        Our Philosophy
+      </span>
 
-                  <p className="text-slate-400 leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
+      <h2 className="text-3xl md:text-4xl font-extrabold mt-3 text-blue-950 text-center">
+        <span className="text-blue-500">#</span> Our Approach
+      </h2>
 
-          </div>
-        </section>
+    </div>
+
+    {/* Approach Cards */}
+    <div className="grid md:grid-cols-3 gap-6">
+
+      {approachItems.map((item, index) => (
+        <div
+          key={index}
+          className="bg-[#EAF1FF] border border-blue-100 rounded-2xl p-8 md:p-9 text-center shadow-sm"
+        >
+
+          {/* Number */}
+          <span className="text-blue-600 text-sm font-extrabold tracking-widest mb-5 block">
+            0{index + 1}
+          </span>
+
+          {/* Card Heading */}
+          <h3 className="font-extrabold text-xl mb-4 text-blue-950 text-center leading-snug">
+            {item.title}
+          </h3>
+
+          {/* Card Description */}
+          <p className="text-slate-700 leading-relaxed text-center">
+            {item.description}
+          </p>
+
+        </div>
+      ))}
+
+    </div>
+
+  </div>
+</section>
 
         {/* Habits at Home */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-6 md:px-12">
-
             <div className="max-w-4xl mx-auto">
-              <div className="mb-10">
+              <div className="mb-10 text-center">
                 <span className="text-blue-500 font-bold uppercase tracking-widest text-sm">
                   Family partnership
                 </span>
 
-                <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3">
+                <h2 className="text-3xl md:text-4xl font-extrabold text-blue-950 mt-3 text-center">
                   Habits at Home
                 </h2>
               </div>
 
               <div className="bg-slate-50 rounded-3xl p-8 md:p-12 border border-slate-200 hover:border-blue-300 transition-all">
-                <div className="w-14 h-14 bg-blue-950 text-blue-200 rounded-2xl flex items-center justify-center mb-6">
+                <div className="w-14 h-14 bg-blue-950 text-blue-200 rounded-2xl flex items-center justify-center mx-auto mb-6">
                   <Heart size={26} />
                 </div>
 
-                <p className="text-lg text-slate-600 leading-relaxed">
-                  Parents can reinforce the same habits with simple questions:
-                  "What could you try next?", "How do you know that’s right?"
-                  or "What would you do differently?" We share a short list of
-                  prompts each term to help families support thoughtful learning
-                  at home.
+                <p className="text-lg text-slate-600 leading-relaxed text-center">
+                  Parents can reinforce the same habits with simple
+                  questions: "What could you try next?", "How do you know
+                  that’s right?" or "What would you do differently?" We
+                  share a short list of prompts each term to help families
+                  support thoughtful learning at home.
                 </p>
               </div>
             </div>
-
           </div>
         </section>
 
         {/* Explore More */}
         <section className="py-16 bg-orange-50">
           <div className="container mx-auto px-6 md:px-12">
-            <h2 className="text-2xl md:text-3xl font-extrabold text-blue-950 mb-8">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-blue-950 mb-8 text-center">
               Explore More
             </h2>
 
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap justify-center gap-4">
               {exploreLinks.map((item, index) => (
                 <Link
                   key={index}
@@ -521,11 +529,11 @@ const HabitsOfMind = () => {
           </div>
         </section>
 
+        {/* Admissions CTA */}
         <AdmissionsCTA
           imageSrc="/assets/images/family-gulf.jpg"
           imageAlt="Father and son looking at a laptop together at home"
         />
-
       </main>
     </div>
   );

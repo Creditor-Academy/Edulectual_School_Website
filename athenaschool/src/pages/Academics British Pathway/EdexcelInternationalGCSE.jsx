@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Monitor,
   Clock,
@@ -339,63 +340,7 @@ const EdexcelInternationalGCSE = () => {
       </section>
 
       {/* Admissions */}
-      <section className="igcse-admissions-section">
-        <div className="igcse-container">
-          <div className="igcse-admissions-band">
-            <div className="igcse-admissions-blob" />
-
-            <div className="igcse-admissions-content">
-              <span className="igcse-eyebrow igcse-admissions-eyebrow">
-                Admissions open
-              </span>
-
-              <h2>Admissions for 2027-28 Are Open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <span className="igcse-money">₹999</span> /{" "}
-                <span className="igcse-money">USD 12</span> registration fee
-                is waived during our launch.
-              </p>
-
-              <p className="igcse-fees-text">
-                Annual fees from{" "}
-                <span className="igcse-money">₹71,000</span> (India) /{" "}
-                <span className="igcse-money">USD 2,200</span> (international
-                families)
-                <Link to="/fees" className="igcse-fees-link">
-                  See full fees <ArrowRight size={16} />
-                </Link>
-              </p>
-
-              <div className="igcse-cta-row">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="igcse-btn igcse-btn-primary free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="igcse-btn igcse-btn-light apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="igcse-admissions-image">
-              <img
-                src="/assets/images/toddler-parent.jpg"
-                alt="Mother and toddler waving at a laptop"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Mobile Sticky CTA */}
       <div className="igcse-mobile-cta">

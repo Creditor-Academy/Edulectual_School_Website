@@ -245,16 +245,19 @@ const Languages = () => {
       {/* Language Choices by Stage */}
       <section className="px-4 py-16 md:py-24">
         <div className="container mx-auto max-w-7xl">
-          <div className="mb-12 text-center">
+          <div className="mb-12 flex flex-col items-center text-center">
             <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-700">
               Language learning journey
             </span>
 
-            <h2 className="font-['Fredoka',sans-serif] text-3xl font-bold text-[#14215B] md:text-4xl">
+            <h2 className="font-['Fredoka',sans-serif] text-3xl text-center font-bold text-[#14215B] md:text-4xl">
               How Language Choices Work by Stage
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+            <p
+              className="mx-auto mt-4 block w-full max-w-2xl text-center text-lg leading-relaxed text-gray-600"
+              style={{ textAlign: "center" }}
+            >
               Language learning grows alongside your child's academic journey,
               from the first words to advanced academic study.
             </p>
@@ -297,7 +300,10 @@ const Languages = () => {
               Languages Beyond the Classroom
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-600">
+            <p
+              className="mx-auto mt-4 block w-full max-w-2xl text-center text-lg leading-relaxed text-gray-600"
+              style={{ textAlign: "center" }}
+            >
               We help students develop language confidence through meaningful
               learning, communication and everyday practice.
             </p>
@@ -338,7 +344,10 @@ const Languages = () => {
               Make Language Learning a Part of Everyday Life
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
+            <p
+              className="mx-auto mt-4 block w-full max-w-3xl text-center text-lg leading-relaxed text-gray-600"
+              style={{ textAlign: "center" }}
+            >
               Children improve fastest when they hear and use a language outside
               lessons. Simple family activities can make language learning
               natural, enjoyable and consistent.

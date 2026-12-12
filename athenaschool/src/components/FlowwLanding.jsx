@@ -9,7 +9,6 @@ import {
   Sparkles,
   CheckCircle2,
 } from "lucide-react";
-import AdmissionsCTA from "./AdmissionsCTA";
 
 const FlowwLanding = () => {
   const features = [
@@ -310,8 +309,6 @@ const FlowwLanding = () => {
 
         </div>
       </section>
-
-      <AdmissionsCTA />
 
     </section>
   );

@@ -17,6 +17,7 @@ function EnquiryForm() {
     email: "",
   });
 
+  const [consent, setConsent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleInputChange = (e) => {
@@ -31,22 +32,30 @@ function EnquiryForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
+    if (!consent) {
+      alert("Please accept the terms and privacy policy.");
+      return;
+    }
+
     if (!GOOGLE_SCRIPT_URL) {
-      alert("Google Sheets URL is not configured. Please try again later.");
+      alert("Google Sheets connection is not configured.");
       return;
     }
 
     setIsSubmitting(true);
 
-    const formPayload = new URLSearchParams({
-      firstName: formData.firstName.trim(),
-      lastName: formData.lastName.trim(),
-      countryCode: formData.countryCode,
-      phone: formData.phone.trim(),
-      email: formData.email.trim(),
-      consent: "Yes",
-      source: "Edulectual Website Enquiry Form",
-    });
+    const formPayload = new URLSearchParams();
+
+    formPayload.append("firstName", formData.firstName.trim());
+    formPayload.append("lastName", formData.lastName.trim());
+    formPayload.append("countryCode", formData.countryCode);
+    formPayload.append("phone", formData.phone.trim());
+    formPayload.append("email", formData.email.trim());
+    formPayload.append("consent", "Yes");
+    formPayload.append(
+      "source",
+      "Edulectual Website Enquiry Form"
+    );
 
     try {
       await fetch(GOOGLE_SCRIPT_URL, {
@@ -55,7 +64,11 @@ function EnquiryForm() {
         body: formPayload,
       });
 
-      alert("Thank you! Your enquiry has been submitted successfully.");
+      // no-cors produces an opaque response.
+      // It cannot confirm whether Google Sheets saved the enquiry.
+      alert(
+        "Your enquiry has been submitted. Please contact admissions if you do not receive a follow-up."
+      );
 
       setFormData({
         firstName: "",
@@ -64,11 +77,14 @@ function EnquiryForm() {
         phone: "",
         email: "",
       });
+
+      setConsent(false);
+
     } catch (error) {
       console.error("Enquiry submission error:", error);
 
       alert(
-        "Something went wrong while submitting your enquiry. Please try again."
+        "Unable to submit your enquiry. Please try again."
       );
     } finally {
       setIsSubmitting(false);
@@ -79,9 +95,8 @@ function EnquiryForm() {
 
   return (
     <div className="mx-auto w-full max-w-[420px]">
-      {/* Form Card */}
       <div className="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-[0_12px_35px_rgba(23,37,84,0.09)]">
-        {/* Form heading */}
+
         <div className="border-b border-slate-100 px-5 pb-4 pt-5 sm:px-6">
           <div className="mb-2 inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">
             <MessageCircle size={14} />
@@ -97,9 +112,8 @@ function EnquiryForm() {
           </p>
         </div>
 
-        {/* Form */}
         <form onSubmit={handleSubmit} className="space-y-5 p-5 sm:p-6">
-          {/* Name Fields */}
+
           <fieldset>
             <legend className="mb-2 text-sm font-bold text-slate-800">
               Full name <span className="text-red-500">*</span>
@@ -107,16 +121,16 @@ function EnquiryForm() {
 
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <input
-                  type="text"
-                  aria-label="First name"
-                  name="firstName"
-                  autoComplete="given-name"
-                  placeholder="First name"
-                  value={formData.firstName}
-                  onChange={handleInputChange}
-                  className={inputStyles}
-                  required
-                />
+                type="text"
+                aria-label="First name"
+                name="firstName"
+                autoComplete="given-name"
+                placeholder="First name"
+                value={formData.firstName}
+                onChange={handleInputChange}
+                className={inputStyles}
+                required
+              />
 
               <input
                 type="text"
@@ -132,7 +146,6 @@ function EnquiryForm() {
             </div>
           </fieldset>
 
-          {/* Phone */}
           <div>
             <label
               htmlFor="enquiry-phone"
@@ -172,7 +185,6 @@ function EnquiryForm() {
             </div>
           </div>
 
-          {/* Email */}
           <div>
             <label
               htmlFor="enquiry-email"
@@ -181,27 +193,26 @@ function EnquiryForm() {
               Email Address <span className="text-red-500">*</span>
             </label>
 
-            <div>
-              <input
-                type="email"
-                id="enquiry-email"
-                name="email"
-                autoComplete="email"
-                placeholder="Enter your email address"
-                value={formData.email}
-                onChange={handleInputChange}
-                className={inputStyles}
-                required
-              />
-            </div>
+            <input
+              type="email"
+              id="enquiry-email"
+              name="email"
+              autoComplete="email"
+              placeholder="Enter your email address"
+              value={formData.email}
+              onChange={handleInputChange}
+              className={inputStyles}
+              required
+            />
           </div>
 
-          {/* Terms */}
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
             <label className="flex flex-col items-start text-xs leading-relaxed text-slate-700">
               <input
                 type="checkbox"
                 name="consent"
+                checked={consent}
+                onChange={(e) => setConsent(e.target.checked)}
                 required
                 className="mb-3 h-4 w-4 shrink-0 cursor-pointer accent-blue-600"
                 style={{ width: 16, height: 16, padding: 0, flex: "0 0 16px" }}
@@ -214,7 +225,6 @@ function EnquiryForm() {
             </label>
           </div>
 
-          {/* Submit */}
           <button
             type="submit"
             disabled={isSubmitting}
@@ -224,10 +234,10 @@ function EnquiryForm() {
             {!isSubmitting && <ArrowRight size={18} />}
           </button>
 
-          {/* Footer */}
           <p className="text-center text-xs leading-relaxed text-slate-500">
             Admissions for the 2027–28 academic year are open.
           </p>
+
         </form>
       </div>
     </div>

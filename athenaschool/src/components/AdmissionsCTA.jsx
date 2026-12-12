@@ -10,7 +10,7 @@ const AdmissionsCTA = ({
   <section className="home-admissions-section py-16 lg:py-24">
     <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
       <div className="home-admissions-cta relative overflow-hidden rounded-[2.5rem]">
-        <div className="relative z-10 grid items-stretch lg:grid-cols-[68%_32%]">
+        <div className="relative z-10 grid items-center lg:grid-cols-[72%_28%]">
           <div className="home-admissions-copy p-8 lg:px-14 lg:py-12">
             <h2 className="max-w-[650px] text-[2.2rem] font-extrabold leading-[1.12] text-white lg:text-[3.15rem]">
               Admissions for 2027-28 are open
@@ -53,7 +53,7 @@ const AdmissionsCTA = ({
             </div>
           </div>
 
-          <div className="home-admissions-image-wrap h-[350px] lg:h-full lg:min-h-[570px]">
+          <div className="home-admissions-image-wrap h-[240px] lg:h-[440px]">
             <img
               src={imageSrc}
               alt={imageAlt}

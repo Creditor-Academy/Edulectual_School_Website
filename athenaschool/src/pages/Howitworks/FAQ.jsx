@@ -568,7 +568,6 @@ const FAQ = () => {
           </section>
         </div>
       </section>
-      <AdmissionsCTA />
       {/* CTA */}
       <section className="faq-cta-section">
         <div className="faq-container">
@@ -611,6 +610,7 @@ const FAQ = () => {
           </div>
         </div>
       </section>
+      <AdmissionsCTA />
     </div>
   );
 };
