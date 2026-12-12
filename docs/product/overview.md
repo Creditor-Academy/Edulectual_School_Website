@@ -1,6 +1,6 @@
 # Edulectual school website: product overview
 
-> Generated from this repo's README/docs/code, the Sprint 4 plan and the AI Coding Tools Trial playbook. Fuller vision, features and setup docs will live in `docs/product/vision.md`, `features.md` and `setup.md` (pending).
+> Generated from this repo's README/docs/code, the Sprint 4 plan and the AI Coding Tools Trial playbook. Fuller vision, features and setup docs will live in `docs/product/vision.md`, `features.md` and `setup.md` (filled from Farah's project documents, 12 Dec 2026).
 
 ## What it is
 Public school website (academics pages, enquiry form) in athenaschool/.

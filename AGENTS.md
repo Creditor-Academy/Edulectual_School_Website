@@ -32,6 +32,20 @@ Repo notes:
 - PUBLIC repository: no internal details, keys or customer data in code or prompts.
 - Never run `deploy.sh` / `deploy.ps1`.
 
+<!-- product-docs:start -->
+## Product documents (what we are building)
+
+Edulectual K12 Online School public website (k12onlineschool.edulectual.com): online school for Nursery to Grade 12 with British (Pearson Edexcel) and Indian (NIOS) pathways. Copy, page list and SEO rules come from the website content docs.
+
+Read these before any task, and build only what they and the sprint task describe:
+- `docs/product/vision.md`: why this product exists and where it fits
+- `docs/product/features.md`: feature status, scope and what is missing
+- `docs/product/setup.md`: setup and the coding → QA → PR → merge workflow
+- `docs/product/overview.md`: repo map, Sprint 4 tasks and owners, do-nots
+
+If a request conflicts with these docs or the sprint, stop and ask the Team Lead or PM.
+<!-- product-docs:end -->
+
 ## Working rules (AI Coding Tools Trial, Sprint 4)
 1. Read `docs/ai-tasks/<TASK-CODE>.md` (the one matching the branch name) before editing. If it is missing, create it from `docs/ai-tasks/TEMPLATE.md` and stop for review.
 2. Plan in at most 5 steps; implement one step at a time; change only the files listed in the brief; keep diffs small.
