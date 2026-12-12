@@ -251,65 +251,6 @@ const NCFIndia = () => {
 
       </section>
 
-      {/* Academics Navigation */}
-      <section className="academics-navigation-section">
-        <div className="container">
-
-          <div className="academics-nav">
-
-            <Link
-              to="/academics/learning-culture"
-              className="nav-link"
-            >
-              Learning Culture
-            </Link>
-
-            <Link
-              to="/academics/primary"
-              className="nav-link"
-            >
-              Primary
-            </Link>
-
-            <Link
-              to="/academics/pre-primary"
-              className="nav-link"
-            >
-              Pre Primary
-            </Link>
-
-            <Link
-              to="/academics/middle"
-              className="nav-link"
-            >
-              Middle
-            </Link>
-
-            <Link
-              to="/academics/senior-school"
-              className="nav-link"
-            >
-              Senior School
-            </Link>
-
-            <Link
-              to="/academics/ncf-india"
-              className="nav-link active"
-            >
-              NCF India
-            </Link>
-
-            <Link
-              to="/academics/music-arts-partner"
-              className="nav-link"
-            >
-              Music &amp; Arts Partner
-            </Link>
-
-          </div>
-        </div>
-      </section>
-
       {/* 5+3+3+4 Structure */}
       <section className="sec bg-sky">
         <div className="container">

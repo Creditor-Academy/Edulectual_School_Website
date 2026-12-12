@@ -3,129 +3,251 @@
 
     <!-- Homepage -->
     <url>
-        <loc>https://athenaschool.in/</loc>
+        <loc>https://k12onlineschool.edulectual.com/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <!-- About -->
     <url>
-        <loc>https://athenaschool.in/about</loc>
+        <loc>https://k12onlineschool.edulectual.com/about</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
-    <!-- Academic Programs -->
+    <!-- Trust and Accreditation -->
     <url>
-        <loc>https://athenaschool.in/primary</loc>
+        <loc>https://k12onlineschool.edulectual.com/affiliations-accreditation</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/british-lower-secondary</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/middle</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/igcse</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/a-levels</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/nios-senior</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Special Education -->
-    <url>
-        <loc>https://athenaschool.in/special-education</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Curriculum -->
-    <url>
-        <loc>https://athenaschool.in/ial</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/ncf-india</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/computational-thinking</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/habits-of-mind</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/languages</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
     </url>
 
     <!-- Admissions -->
     <url>
-        <loc>https://athenaschool.in/how-it-works</loc>
+        <loc>https://k12onlineschool.edulectual.com/admissions</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/apply-now</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/batch-timings</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://athenaschool.in/essential-requirements</loc>
+        <loc>https://k12onlineschool.edulectual.com/fees</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Academic Programmes -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/early-years</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/primary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/british-primary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/middle</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/british-lower-secondary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/british-upper-secondary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/senior-school</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Cambridge Pathway -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/cambridge-international</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/cambridge-igcse</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/cambridge-advanced-level</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Edexcel Pathway -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/edexcel-international</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/edexcel-international-gcse</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/edexcel-international-advanced-level</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Curriculum and Learning -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/pathway</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/learning-approach</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/languages</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://athenaschool.in/batch-timings</loc>
+        <loc>https://k12onlineschool.edulectual.com/computational-thinking</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
-    <!-- Referral -->
     <url>
-        <loc>https://athenaschool.in/refer-a-family</loc>
+        <loc>https://k12onlineschool.edulectual.com/learning-garage</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/music-arts-partner</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/international-benchmark-test</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- How It Works and Technology -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/how-it-works</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/technology</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Special Education -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/special-education</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Team and Student Life -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/our-team</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/student-life</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Programmes Index -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/programmes</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog and Resources -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/blog</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/resources</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Testimonials -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/testimonials</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
 
-    <!-- Resources -->
+    <!-- FAQ -->
     <url>
-        <loc>https://athenaschool.in/resources</loc>
+        <loc>https://k12onlineschool.edulectual.com/faq</loc>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Why Online School -->
+    <url>
+        <loc>https://k12onlineschool.edulectual.com/why-online-school</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <!-- Contact -->
     <url>
-        <loc>https://athenaschool.in/contact</loc>
+        <loc>https://k12onlineschool.edulectual.com/contact</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

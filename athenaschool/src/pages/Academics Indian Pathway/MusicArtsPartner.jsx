@@ -193,34 +193,6 @@ const MusicArtsPartner = () => {
 
       <div className="academics-content mx-auto max-w-7xl px-5">
 
-        {/* NAVIGATION */}
-        <div className="academics-nav my-10 flex flex-wrap justify-center gap-3">
-          <a href="/academics/learning-culture" className="nav-link">
-            Learning Culture
-          </a>
-          <a href="/academics/primary" className="nav-link">
-            Primary
-          </a>
-          <a href="/academics/pre-primary" className="nav-link">
-            Pre Primary
-          </a>
-          <a href="/academics/middle" className="nav-link">
-            Middle
-          </a>
-          <a href="/academics/senior-school" className="nav-link">
-            Senior School
-          </a>
-          <a href="/academics/our-partners" className="nav-link">
-            Our Partners
-          </a>
-          <a
-            href="/academics/music-arts-partner"
-            className="nav-link active"
-          >
-            Music &amp; Arts
-          </a>
-        </div>
-
         {/* INTRODUCTION */}
         <section className="my-14 md:my-20">
           <div className="rounded-3xl border border-blue-100 bg-white p-8 shadow-sm transition-shadow duration-300 hover:shadow-lg md:p-12">

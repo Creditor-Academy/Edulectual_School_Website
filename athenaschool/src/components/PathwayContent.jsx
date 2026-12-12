@@ -5,12 +5,10 @@ import {
   ArrowRight,
   ArrowUpRight,
   BookOpen,
-  GraduationCap,
   Globe,
   Monitor,
   Clock,
   CheckCircle2,
-  Users,
   MessageCircle,
   RefreshCw,
   Star,
@@ -76,6 +74,7 @@ const LazySection = ({ children, label }) => {
   );
 };
 
+// PATHWAY DATA
 const pathways = [
   {
     id: "british",
@@ -161,6 +160,7 @@ const pathways = [
   },
 ];
 
+// COMPARISON DATA
 const comparisonRows = [
   {
     label: "Best for",
@@ -180,6 +180,7 @@ const comparisonRows = [
   },
 ];
 
+// GRADE STAGES DATA
 const gradeStages = [
   {
     number: "01",
@@ -273,6 +274,7 @@ const gradeStages = [
   },
 ];
 
+// BENEFITS DATA
 const benefits = [
   {
     icon: BookOpen,
@@ -318,6 +320,7 @@ const benefits = [
   },
 ];
 
+// FAQ DATA
 const faqs = [
   {
     question: "Is the curriculum different in the UAE and in India?",
@@ -336,6 +339,7 @@ const faqs = [
   },
 ];
 
+// INTERNAL PAGE LINKS
 const pathwayLinks = [
   {
     label: "Edexcel International GCSE online",
@@ -359,6 +363,7 @@ const pathwayLinks = [
   },
 ];
 
+// MAIN COMPONENT
 const PathwayPage = () => {
   const [openFaq, setOpenFaq] = useState(0);
 
@@ -367,10 +372,13 @@ const PathwayPage = () => {
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F0FAF7] via-[#F5F8FF] to-[#FFF7F0] pb-24 pt-12 md:pb-32 md:pt-16">
+
         <div className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-[#D8F3EA] opacity-70 blur-3xl" />
+
         <div className="pointer-events-none absolute -right-24 top-20 h-80 w-80 rounded-full bg-[#DDE8FF] opacity-70 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+
           <nav
             aria-label="Breadcrumb"
             className="mb-8 flex items-center gap-2 text-sm font-semibold text-slate-500"
@@ -383,7 +391,9 @@ const PathwayPage = () => {
           </nav>
 
           <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_.92fr]">
+
             <div>
+
               <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-blue-700 shadow-sm ring-1 ring-blue-100">
                 <Star size={15} className="fill-amber-400 text-amber-400" />
                 British vs Indian curriculum
@@ -405,6 +415,7 @@ const PathwayPage = () => {
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+
                 <Link
                   to="/apply-now#free-trial"
                   className="inline-flex items-center justify-center gap-3 rounded-full bg-[#1764D8] px-7 py-4 text-sm font-extrabold text-white shadow-lg shadow-blue-200 transition free-trial-cta trial-cta-no-hover"
@@ -419,32 +430,40 @@ const PathwayPage = () => {
                 >
                   Apply for 2027-28
                 </Link>
+
               </div>
 
               <div className="mt-8 flex flex-col gap-4 text-sm font-bold text-slate-600 sm:flex-row sm:flex-wrap">
+
                 <span className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-full bg-pink-100 text-pink-600">
                     ●
                   </span>
                   Taught live online
                 </span>
+
                 <span className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-full bg-teal-100 text-teal-700">
                     <CheckCircle2 size={16} />
                   </span>
                   Same curriculum in every country
                 </span>
+
                 <span className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-full bg-amber-100 text-amber-700">
                     <IndianRupee size={15} />
                   </span>
                   Registration fee waived at launch
                 </span>
+
               </div>
             </div>
 
+            {/* HERO IMAGE */}
             <div className="relative mx-auto w-full max-w-xl">
+
               <div className="absolute -inset-5 rounded-[3rem] border-2 border-dashed border-blue-200" />
+
               <div className="relative overflow-hidden rounded-[2.5rem] bg-white p-3 shadow-2xl shadow-blue-100">
                 <img
                   src="/assets/images/hero.jpg"
@@ -454,40 +473,51 @@ const PathwayPage = () => {
               </div>
 
               <div className="absolute -left-3 top-10 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl sm:-left-8">
+
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-pink-100 text-pink-600">
                   <span className="h-3 w-3 animate-pulse rounded-full bg-rose-500" />
                 </span>
+
                 <span className="text-sm font-extrabold text-[#14215B]">
                   Live online class
                   <small className="mt-1 block font-semibold text-slate-500">
                     Taught by our teachers
                   </small>
                 </span>
+
               </div>
 
               <div className="absolute -bottom-5 right-0 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl sm:-right-5">
+
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
                   <CheckCircle2 size={23} />
                 </span>
+
                 <span className="text-sm font-extrabold text-[#14215B]">
                   2 pathways
                   <small className="mt-1 block font-semibold text-slate-500">
                     Edexcel or NIOS
                   </small>
                 </span>
+
               </div>
+
             </div>
+
           </div>
         </div>
       </section>
 
       {/* PATHWAY PICKER */}
       <section className="relative z-10 mx-auto -mt-10 max-w-7xl px-5 sm:px-8">
+
         <div className="grid gap-5 rounded-[2rem] border border-slate-100 bg-white p-6 shadow-xl shadow-slate-200/60 md:grid-cols-[.8fr_1fr_1fr] md:items-center md:p-8">
+
           <div>
             <h2 className="font-[Fredoka,sans-serif] text-2xl font-bold text-[#14215B]">
               Which pathway fits your family?
             </h2>
+
             <p className="mt-2 text-sm leading-6 text-slate-500">
               Start with where your child is likely to study next.
             </p>
@@ -497,76 +527,98 @@ const PathwayPage = () => {
             href="#british"
             className="group flex items-center gap-4 rounded-2xl border border-blue-100 bg-blue-50/70 p-4 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg"
           >
+
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-lg font-black text-white">
               UK
             </span>
+
             <span>
               <strong className="block text-sm font-extrabold text-[#14215B]">
                 Pearson Edexcel British pathway
               </strong>
+
               <span className="mt-1 block text-sm leading-5 text-slate-500">
                 Suits international moves and study abroad.
               </span>
             </span>
+
             <ArrowRight
               size={18}
               className="ml-auto shrink-0 text-blue-600 transition group-hover:translate-x-1"
             />
+
           </a>
 
           <a
             href="#indian"
             className="group flex items-center gap-4 rounded-2xl border border-orange-100 bg-orange-50/70 p-4 transition hover:-translate-y-1 hover:border-orange-300 hover:shadow-lg"
           >
+
             <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-orange-500 text-lg font-black text-white">
               IN
             </span>
+
             <span>
               <strong className="block text-sm font-extrabold text-[#14215B]">
                 Indian curriculum pathway (NIOS)
               </strong>
+
               <span className="mt-1 block text-sm leading-5 text-slate-500">
                 Suits families staying in or returning to the Indian system.
               </span>
             </span>
+
             <ArrowRight
               size={18}
               className="ml-auto shrink-0 text-orange-600 transition group-hover:translate-x-1"
             />
+
           </a>
+
         </div>
       </section>
 
       {/* TWO PATHWAYS */}
       <section id="compare" className="bg-white py-20 md:py-28">
+
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
+
           <div className="mx-auto mb-12 max-w-2xl text-center">
+
             <span className="rounded-full bg-blue-50 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-blue-700">
               The two pathways
             </span>
+
             <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl md:text-5xl">
               Two complete pathways, side by side
             </h2>
+
             <p className="mt-4 leading-7 text-slate-500">
               Explore how each pathway is structured, what students study and
               which qualifications they can work towards.
             </p>
+
           </div>
 
           <div className="grid gap-8 lg:grid-cols-2">
+
             {pathways.map((pathway) => (
+
               <article
                 key={pathway.id}
                 id={pathway.id}
                 className="overflow-hidden rounded-[2rem] border border-slate-100 bg-white shadow-lg shadow-slate-200/60 transition hover:-translate-y-1 hover:shadow-xl"
               >
+
                 <div className="relative h-64 overflow-hidden sm:h-72">
+
                   <img
                     src={pathway.image}
                     alt={pathway.imageAlt}
                     loading="lazy"
                     className="h-full w-full object-cover transition duration-700 hover:scale-105"
                   />
+
                   <span
                     className={`absolute bottom-5 left-5 rounded-full px-4 py-2 text-xs font-black tracking-wider text-white ${
                       pathway.color === "blue"
@@ -576,9 +628,11 @@ const PathwayPage = () => {
                   >
                     {pathway.type}
                   </span>
+
                 </div>
 
                 <div className="p-6 sm:p-8">
+
                   <h3 className="font-[Fredoka,sans-serif] text-2xl font-bold text-[#14215B] sm:text-3xl">
                     {pathway.title}
                   </h3>
@@ -588,11 +642,14 @@ const PathwayPage = () => {
                   </p>
 
                   <div className="mt-7 space-y-5">
+
                     {pathway.stages.map((stage) => (
+
                       <div
                         key={stage.grade}
                         className="flex gap-4 border-l-2 border-blue-100 pl-4"
                       >
+
                         <span
                           className={`mt-1 h-2.5 w-2.5 shrink-0 rounded-full ${
                             pathway.color === "blue"
@@ -600,16 +657,23 @@ const PathwayPage = () => {
                               : "bg-orange-500"
                           }`}
                         />
+
                         <div>
+
                           <h4 className="font-extrabold text-[#14215B]">
                             {stage.grade}
                           </h4>
+
                           <p className="mt-1 text-sm leading-6 text-slate-500">
                             {stage.description}
                           </p>
+
                         </div>
+
                       </div>
+
                     ))}
+
                   </div>
 
                   <div className="mt-7 rounded-2xl bg-amber-50 p-4 text-sm leading-6 text-amber-900">
@@ -618,7 +682,9 @@ const PathwayPage = () => {
                   </div>
 
                   <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+
                     {pathway.links.map((link) => (
+
                       <Link
                         key={link.to}
                         to={link.to}
@@ -631,15 +697,22 @@ const PathwayPage = () => {
                         {link.label}
                         <ArrowUpRight size={16} />
                       </Link>
+
                     ))}
+
                   </div>
+
                 </div>
+
               </article>
+
             ))}
+
           </div>
 
           {/* COMPARISON TABLE */}
           <div className="mt-14 overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-lg shadow-slate-100">
+
             <div className="border-b border-slate-100 px-6 py-6 sm:px-8">
               <h3 className="font-[Fredoka,sans-serif] text-2xl font-bold text-[#14215B]">
                 At a glance
@@ -647,34 +720,48 @@ const PathwayPage = () => {
             </div>
 
             <div className="overflow-x-auto">
+
               <table className="w-full min-w-[650px] border-collapse text-left">
+
                 <thead>
                   <tr className="bg-[#F5F8FF]">
+
                     <th className="w-1/4 px-6 py-5 text-sm font-extrabold text-[#14215B]">
                       Comparison
                     </th>
+
                     <th className="px-6 py-5 text-sm font-extrabold text-blue-700">
                       British · Edexcel
                     </th>
+
                     <th className="px-6 py-5 text-sm font-extrabold text-orange-700">
                       Indian · NIOS
                     </th>
+
                   </tr>
                 </thead>
+
                 <tbody>
+
                   {comparisonRows.map((row) => (
+
                     <tr
                       key={row.label}
                       className="border-t border-slate-100"
                     >
+
                       <th className="px-6 py-5 text-sm font-extrabold text-[#14215B]">
                         {row.label}
                       </th>
+
                       <td className="px-6 py-5 text-sm leading-6 text-slate-600">
                         {row.british}
                       </td>
+
                       <td className="px-6 py-5 text-sm leading-6 text-slate-600">
+
                         {row.indian}
+
                         {row.label === "Fees" && (
                           <>
                             {" "}
@@ -687,13 +774,19 @@ const PathwayPage = () => {
                             </Link>
                           </>
                         )}
+
                       </td>
+
                     </tr>
+
                   ))}
+
                   <tr className="border-t border-slate-100 bg-teal-50/70">
+
                     <th className="px-6 py-5 text-sm font-extrabold text-[#14215B]">
                       Teaching
                     </th>
+
                     <td
                       colSpan="2"
                       className="px-6 py-5 text-sm font-bold leading-6 text-teal-800"
@@ -701,63 +794,100 @@ const PathwayPage = () => {
                       ✓ Both are taught live online and follow the same
                       curriculum in every market.
                     </td>
+
                   </tr>
+
                 </tbody>
+
               </table>
+
             </div>
           </div>
+
         </div>
       </section>
 
-      {/* GRADE BY GRADE */}
+      {/* =====================================================
+          GRADE BY GRADE - UPDATED SECTION
+          ===================================================== */}
+
       <section className="relative overflow-hidden bg-[#F3F7FF] py-20 md:py-28">
+
         <div className="pointer-events-none absolute -right-28 top-20 h-80 w-80 rounded-full bg-blue-100 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
-          <div className="mb-12 max-w-2xl">
-            <span className="rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-blue-700">
+
+          {/* CENTERED HEADING AND PARAGRAPH */}
+
+          <div className="mx-auto mb-12 w-full text-center">
+
+            <span className="inline-block rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-blue-700">
               Grade by grade
             </span>
-            <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl md:text-5xl">
+
+            <h2 className="mt-5 whitespace-normal font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl lg:whitespace-nowrap">
               What your child studies at each stage
             </h2>
-            <p className="mt-4 leading-7 text-slate-500">
-              Both pathways support learners from their early years through
-              their senior school qualifications.
+
+            <p className="mx-auto mt-4 whitespace-normal text-base leading-7 text-slate-500 lg:whitespace-nowrap">
+              Both pathways support learners from their early years through their senior school qualifications.
             </p>
+
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-            {gradeStages.map((stage, index) => (
+          {/* FIVE EQUAL-SIZED GRADE CARDS */}
+
+          <div className="grid auto-rows-fr grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-5">
+
+            {gradeStages.map((stage) => (
+
               <article
                 key={stage.number}
-                className="group overflow-hidden rounded-[1.75rem] border border-white bg-white shadow-md shadow-blue-100/70 transition hover:-translate-y-2 hover:shadow-xl"
+                className="flex h-full min-w-0 flex-col overflow-hidden rounded-[1.75rem] border border-white bg-white shadow-md shadow-blue-100/70 transition hover:-translate-y-1 hover:shadow-xl"
               >
-                <div className="relative h-44 overflow-hidden">
+
+                {/* IMAGE - SAME HEIGHT FOR ALL CARDS */}
+
+                <div className="relative h-44 shrink-0 overflow-hidden">
+
                   <img
                     src={stage.image}
                     alt={stage.alt}
                     loading="lazy"
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                    className="!h-full w-full object-cover"
                   />
+
                   <span className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#1764D8] font-black text-white shadow-lg">
                     {stage.number}
                   </span>
+
                 </div>
 
-                <div className="p-5">
-                  <h3 className="font-[Fredoka,sans-serif] text-xl font-bold text-[#14215B]">
+                {/* CARD CONTENT */}
+
+                <div className="flex flex-1 flex-col p-4 sm:p-5">
+
+                  {/* STAGE TITLE - SINGLE LINE */}
+
+                  <h3 className="flex min-h-[24px] items-center whitespace-nowrap font-[Fredoka,sans-serif] text-[14px] font-bold tracking-tight text-[#14215B] xl:text-[15px]">
                     {stage.title}
                   </h3>
-                  <p className="mt-1 text-xs font-extrabold uppercase tracking-wider text-slate-400">
+
+                  {/* GRADE LABEL */}
+
+                  <p className="mt-1 min-h-[18px] whitespace-nowrap text-[10px] font-extrabold uppercase tracking-[0.08em] text-slate-400">
                     {stage.grades}
                   </p>
 
-                  <div className="mt-5 space-y-3">
+                  {/* CURRICULUM CONTENT */}
+
+                  <div className="mt-5 flex flex-1 flex-col gap-3">
+
                     {stage.content.map((item) => (
+
                       <div
                         key={`${item.type}-${item.title}`}
-                        className={`rounded-xl p-3 text-xs leading-5 ${
+                        className={`flex-1 rounded-xl p-3 text-xs leading-5 ${
                           item.type === "british"
                             ? "bg-blue-50 text-blue-900"
                             : item.type === "indian"
@@ -765,81 +895,121 @@ const PathwayPage = () => {
                               : "bg-teal-50 text-teal-900"
                         }`}
                       >
-                        <strong className="mb-1 block">{item.title}</strong>
+
+                        <strong className="mb-1 block">
+                          {item.title}
+                        </strong>
+
                         {item.text}
+
                       </div>
+
                     ))}
+
                   </div>
+
                 </div>
+
               </article>
+
             ))}
+
           </div>
 
           {/* SWITCHING PATHWAY */}
-          <div className="mt-12 grid gap-6 rounded-[2rem] bg-[#14215B] p-7 text-white shadow-xl shadow-blue-200 md:grid-cols-[auto_1fr] md:items-center md:p-10">
-            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10">
+
+          <div className="mt-12 grid gap-6 rounded-[2rem] border border-[#D5EAE2] bg-[#E8F5F1] p-7 shadow-lg shadow-teal-100/60 md:grid-cols-[auto_1fr] md:items-center md:p-10">
+
+            {/* ICON */}
+
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#CDE9DF] text-[#16765F]">
               <RefreshCw size={32} />
             </div>
 
+            {/* CONTENT */}
+
             <div>
-              <h3 className="font-[Fredoka,sans-serif] text-2xl font-bold sm:text-3xl">
+
+              <h3 className="font-[Fredoka,sans-serif] text-2xl font-bold text-[#14215B] sm:text-3xl">
                 Can my child switch later?
               </h3>
-              <p className="mt-3 max-w-4xl text-sm leading-7 text-blue-100">
+
+              <p className="mt-3 max-w-4xl text-sm leading-7 text-slate-600">
                 Switching is easiest at the natural break points. Talk to our
                 admissions team before you move so we can plan any bridging
                 work.{" "}
-                <span className="font-bold text-amber-300">
+                <span className="font-bold text-amber-700">
                   [PLACEHOLDER: confirm switching policy.]
                 </span>
               </p>
 
+              {/* MILESTONE BADGES */}
+
               <div className="mt-5 flex flex-wrap gap-3">
+
                 {["After Grade 5", "After Grade 8", "After Grade 10"].map(
                   (item) => (
+
                     <span
                       key={item}
-                      className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold"
+                      className="rounded-full border border-[#C5E3D8] bg-white px-4 py-2 text-sm font-bold text-[#176B59] shadow-sm"
                     >
                       {item}
                     </span>
+
                   )
                 )}
+
               </div>
+
             </div>
+
           </div>
+
         </div>
       </section>
 
       {/* LIVE ONLINE CLASSES */}
+
       <section className="bg-white py-20 md:py-28">
+
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2">
+
           <div className="relative mx-auto w-full max-w-xl">
+
             <div className="absolute -left-5 -top-5 h-40 w-40 rounded-full bg-[#DDF4EC]" />
+
             <div className="relative overflow-hidden rounded-[2rem] border-8 border-white shadow-2xl shadow-blue-100">
+
               <img
                 src="/assets/images/live-teacher.jpg"
                 alt="Student taking part in a live online lesson with classmates on screen"
                 loading="lazy"
                 className="h-[350px] w-full object-cover sm:h-[420px]"
               />
+
               <span className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full bg-rose-600 px-4 py-2 text-xs font-black tracking-wider text-white">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-white" />
                 LIVE CLASS
               </span>
+
             </div>
 
             <div className="absolute -bottom-8 -right-2 w-40 overflow-hidden rounded-2xl border-4 border-white shadow-xl sm:-right-8 sm:w-52">
+
               <img
                 src="/assets/images/live-student.jpg"
                 alt="Student taking notes while a teacher speaks on screen"
                 loading="lazy"
                 className="h-44 w-full object-cover sm:h-52"
               />
+
             </div>
+
           </div>
 
           <div className="pt-5 lg:pt-0">
+
             <span className="rounded-full bg-teal-50 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-teal-700">
               How online school works
             </span>
@@ -861,6 +1031,7 @@ const PathwayPage = () => {
             </p>
 
             <div className="mt-7 space-y-5">
+
               {[
                 {
                   color: "bg-blue-600",
@@ -875,17 +1046,23 @@ const PathwayPage = () => {
                   text: "Younger children need a parent or carer nearby for part of the day.",
                 },
               ].map((item) => (
+
                 <div key={item.text} className="flex items-start gap-3">
+
                   <span
                     className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-white ${item.color}`}
                   >
                     <CheckCircle2 size={17} />
                   </span>
+
                   <p className="text-sm font-semibold leading-6 text-slate-600">
                     {item.text}
                   </p>
+
                 </div>
+
               ))}
+
             </div>
 
             <Link
@@ -895,70 +1072,98 @@ const PathwayPage = () => {
               How online school works
               <ArrowRight size={18} />
             </Link>
+
           </div>
+
         </div>
       </section>
 
       {/* WHY EDULECTUAL */}
+
       <section className="bg-[#FFF9F1] py-20 md:py-28">
+
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
+
           <div className="mx-auto mb-12 max-w-2xl text-center">
+
             <span className="rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-orange-700">
               Why Athena AI School
             </span>
+
             <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl md:text-5xl">
               Whichever pathway you choose
             </h2>
+
             <p className="mt-4 leading-7 text-slate-500">
               A consistent online learning experience with teaching,
               guidance and support across both pathways.
             </p>
+
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
             {benefits.map((benefit) => {
+
               const Icon = benefit.icon;
 
               return (
+
                 <article
                   key={benefit.title}
                   className="rounded-[1.75rem] border border-white bg-white p-7 shadow-md shadow-orange-100/60 transition hover:-translate-y-2 hover:shadow-xl"
                 >
+
                   <div
                     className={`flex h-14 w-14 items-center justify-center rounded-2xl text-white shadow-lg ${benefit.color}`}
                   >
                     <Icon size={27} />
                   </div>
+
                   <h3 className="mt-6 font-[Fredoka,sans-serif] text-xl font-bold text-[#14215B]">
                     {benefit.title}
                   </h3>
+
                   <p className="mt-3 text-sm leading-7 text-slate-500">
                     {benefit.description}
                   </p>
+
                 </article>
+
               );
+
             })}
+
           </div>
+
         </div>
       </section>
 
       {/* FAQ */}
+
       <section className="bg-[#F3F7FF] py-20 md:py-28">
+
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[.8fr_1.2fr]">
+
           <div>
+
             <span className="rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-blue-700">
               Frequently asked questions
             </span>
+
             <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl">
               Still deciding?
             </h2>
+
             <p className="mt-4 leading-7 text-slate-500">
               Explore more information about our qualifications, pathways
               and fees.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
+
               {pathwayLinks.map((item) => (
+
                 <Link
                   key={item.to}
                   to={item.to}
@@ -966,16 +1171,22 @@ const PathwayPage = () => {
                 >
                   {item.label}
                 </Link>
+
               ))}
+
             </div>
+
           </div>
 
           <div className="space-y-4">
+
             {faqs.map((faq, index) => (
+
               <div
                 key={faq.question}
                 className="overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm"
               >
+
                 <button
                   type="button"
                   onClick={() =>
@@ -984,51 +1195,64 @@ const PathwayPage = () => {
                   aria-expanded={openFaq === index}
                   className="flex w-full items-center justify-between gap-5 px-6 py-5 text-left"
                 >
+
                   <span className="font-extrabold text-[#14215B]">
                     {faq.question}
                   </span>
+
                   <ChevronDown
                     size={20}
                     className={`shrink-0 text-blue-600 transition-transform ${
                       openFaq === index ? "rotate-180" : ""
                     }`}
                   />
+
                 </button>
 
                 {openFaq === index && (
+
                   <div className="px-6 pb-6">
+
                     <p className="border-t border-slate-100 pt-4 text-sm leading-7 text-slate-600">
                       {faq.answer}
                     </p>
+
                   </div>
+
                 )}
+
               </div>
+
             ))}
+
           </div>
+
         </div>
       </section>
 
-      {/* OPTIONAL EXISTING FAQ COMPONENT */}
+      {/* ADDITIONAL FAQ COMPONENT */}
+
       <LazySection label="additional frequently asked questions">
         <FAQSection />
       </LazySection>
 
-      <AdmissionsCTA
-        imageSrc="/assets/images/boy-tablet.jpg"
-        imageAlt="Boy joining an online class from home on a laptop"
-      />
-
       {/* CONTACT STRIP */}
+
       <section className="border-t border-slate-100 bg-[#F8FAFF] py-8">
+
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-5 text-center sm:px-8 md:flex-row md:text-left">
+
           <div>
+
             <h3 className="font-[Fredoka,sans-serif] text-xl font-bold text-[#14215B]">
               Need help choosing a pathway?
             </h3>
+
             <p className="mt-1 text-sm text-slate-500">
               Speak with our admissions team about your child's learning
               plans.
             </p>
+
           </div>
 
           <Link
@@ -1038,8 +1262,17 @@ const PathwayPage = () => {
             <MessageCircle size={17} />
             Contact admissions
           </Link>
+
         </div>
       </section>
+
+      {/* ADMISSIONS CTA */}
+
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-tablet.jpg"
+        imageAlt="Boy joining an online class from home on a laptop"
+      />
+
     </main>
   );
 };

@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, startTransition } from 'react';
 import { useProgressiveLoading } from '../hooks/useProgressiveLoading';
 import FollowHero from '../components/FollowHero';
+import AdmissionsCTA from '../components/AdmissionsCTA';
 
 // Prefetch heavy components on idle to improve perceived performance
 const prefetchComponents = () => {
@@ -33,7 +34,7 @@ const FlowwTemplate = lazy(() =>
 // Loading placeholder
 const SectionPlaceholder = ({ height = 'h-64' }) => (
   <div
-    className={`flex items-center justify-center ${height} bg-gray-100 animate-pulse`}
+    className={`flex items-center justify-center ${height} bg-[#f1f6ff] animate-pulse`}
   >
     <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
   </div>
@@ -337,7 +338,7 @@ export default function Follow() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white">
+    <main className="floww-page min-h-screen overflow-hidden bg-white text-slate-800">
       {/* Hero Section */}
       <div ref={registerSection('hero')}>
         <FollowHero />
@@ -402,6 +403,8 @@ export default function Follow() {
       {/* Explore More */}
       <FlowwExplore />
 
-    </div>
+      <AdmissionsCTA />
+
+    </main>
   );
 }

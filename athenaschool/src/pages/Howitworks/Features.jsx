@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import AdmissionsCTA from "../../components/AdmissionsCTA";
+
 import {
   BookOpen,
   Users,
@@ -10,7 +11,6 @@ import {
   Monitor,
   Laptop,
   Tablet,
-  Headphones,
   GraduationCap,
   Heart,
   Globe,
@@ -23,13 +23,44 @@ import {
   Languages,
   Palette,
   Bot,
-  Wifi,
   ArrowRight,
   CheckCircle2,
   Sparkles,
   UserRound,
   Trophy,
 } from "lucide-react";
+
+// Card Component - Defined outside Features
+const Card = ({
+  icon: Icon,
+  title,
+  description,
+  color = "bg-blue-100 text-blue-600",
+}) => (
+  <div className="group h-full rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+    <div
+      className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${color}`}
+    >
+      <Icon size={27} />
+    </div>
+
+    <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
+
+    <p className="leading-relaxed text-slate-600">{description}</p>
+  </div>
+);
+
+// TickItem Component - Defined outside Features
+const TickItem = ({ children }) => (
+  <li className="flex items-start gap-3 rounded-xl bg-white/80 p-4 shadow-sm">
+    <CheckCircle2
+      className="mt-0.5 shrink-0 text-emerald-500"
+      size={21}
+    />
+
+    <span className="leading-relaxed text-slate-700">{children}</span>
+  </li>
+);
 
 const Features = () => {
   const learnersFeatures = [
@@ -221,32 +252,8 @@ const Features = () => {
     },
   ];
 
-  const Card = ({ icon: Icon, title, description, color = "bg-blue-100 text-blue-600" }) => (
-    <div className="group h-full rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-      <div
-        className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${color}`}
-      >
-        <Icon size={27} />
-      </div>
-      <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
-      <p className="leading-relaxed text-slate-600">{description}</p>
-    </div>
-  );
-
-  const TickItem = ({ children }) => (
-    <li className="flex items-start gap-3 rounded-xl bg-white/80 p-4 shadow-sm">
-      <CheckCircle2
-        className="mt-0.5 shrink-0 text-emerald-500"
-        size={21}
-      />
-      <span className="leading-relaxed text-slate-700">{children}</span>
-    </li>
-  );
-
   return (
     <div className="min-h-screen overflow-hidden bg-white font-sans text-slate-800">
-
-
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-20 md:py-28">
@@ -730,7 +737,7 @@ const Features = () => {
         </div>
       </section>
 
-      {/* Explore more */}
+      {/* Explore More */}
       <section className="bg-orange-50 py-14">
         <div className="mx-auto max-w-7xl px-5">
           <h2 className="mb-6 text-2xl font-extrabold text-blue-950">
@@ -760,7 +767,6 @@ const Features = () => {
       </section>
 
       <AdmissionsCTA />
-
     </div>
   );
 };

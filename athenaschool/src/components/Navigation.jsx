@@ -165,7 +165,7 @@ const Navigation = memo(() => {
 
           <Link
             to="/fees"
-            className="home-admissions-banner-link font-extrabold underline underline-offset-2"
+            className="home-admissions-banner-link font-extrabold text-white underline underline-offset-2"
           >
             See fees and offers →
           </Link>

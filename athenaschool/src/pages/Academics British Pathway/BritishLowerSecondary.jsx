@@ -141,24 +141,24 @@ const BritishLowerSecondary = () => {
   ];
 
   return (
-    <div className="academics-page">
+    <main className="academics-page g-home overflow-hidden bg-white text-slate-800">
 
       {/* Hero Section */}
       <section
         className="relative overflow-hidden"
         style={{
           background:
-            "linear-gradient(135deg, #FFFFFF 0%, #93C5FD 50%, #14215B 100%)",
-          padding: "70px 20px 100px",
-          minHeight: "600px",
+            "linear-gradient(135deg, #eef3ff 0%, #f8f1ff 55%, #fff2e8 100%)",
+          padding: "40px 20px 100px",
+          minHeight: "0",
         }}
       >
-        <div className="container mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           {/* Breadcrumb */}
           <div
             style={{
               fontSize: "14px",
-              marginBottom: "40px",
+              marginBottom: "28px",
               color: "#14215B",
               fontWeight: 700,
             }}
@@ -176,7 +176,7 @@ const BritishLowerSecondary = () => {
             &nbsp;›&nbsp; British Lower Secondary (Grades 6–8)
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
             {/* Hero Content */}
             <div>
               <span
@@ -226,7 +226,7 @@ const BritishLowerSecondary = () => {
               <div className="cta-buttons" style={{ marginTop: "30px" }}>
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary free-trial-cta trial-cta-no-hover"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                   style={{
                     textDecoration: "none",
                     display: "inline-flex",
@@ -239,7 +239,7 @@ const BritishLowerSecondary = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary apply-2027-28-cta"
+                  className="inline-flex items-center justify-center rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                   style={{ textDecoration: "none" }}
                 >
                   Apply for 2027-28
@@ -378,13 +378,8 @@ const BritishLowerSecondary = () => {
       </section>
 
       {/* Subjects */}
-      <section
-        style={{
-          padding: "80px 20px",
-          background: "#E0F2FE",
-        }}
-      >
-        <div className="container mx-auto max-w-7xl">
+      <section className="py-20 lg:py-28" style={{ background: "#f5f8fc" }}>
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div style={{ textAlign: "center", marginBottom: "45px" }}>
             <span
               style={{
@@ -463,13 +458,8 @@ const BritishLowerSecondary = () => {
       </section>
 
       {/* Teaching, Assessment and Subject Selection */}
-      <section
-        style={{
-          padding: "80px 20px",
-          background: "#DDF5ED",
-        }}
-      >
-        <div className="container mx-auto max-w-7xl">
+      <section className="py-20 lg:py-28" style={{ background: "#ffffff" }}>
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {infoCards.map((card, index) => {
               const Icon = card.icon;
@@ -536,13 +526,8 @@ const BritishLowerSecondary = () => {
       </section>
 
       {/* Fees */}
-      <section
-        style={{
-          padding: "80px 20px",
-          background: "#DDF5ED",
-        }}
-      >
-        <div className="container mx-auto max-w-7xl">
+      <section className="py-20 lg:py-28" style={{ background: "#f5f8fc" }}>
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div style={{ textAlign: "center", marginBottom: "40px" }}>
             <span
               style={{
@@ -643,13 +628,8 @@ const BritishLowerSecondary = () => {
       </section>
 
       {/* Typical Week */}
-      <section
-        style={{
-          padding: "80px 20px",
-          background: "#FFF1E8",
-        }}
-      >
-        <div className="container mx-auto max-w-7xl">
+      <section className="py-20 lg:py-28" style={{ background: "#ffffff" }}>
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div
               style={{
@@ -741,13 +721,8 @@ const BritishLowerSecondary = () => {
       </section>
 
       {/* FAQ */}
-      <section
-        style={{
-          padding: "80px 20px",
-          background: "#fff",
-        }}
-      >
-        <div className="container mx-auto max-w-7xl">
+      <section className="py-20 lg:py-28" style={{ background: "#f7f9fc" }}>
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* FAQ Intro */}
             <div>
@@ -857,8 +832,6 @@ const BritishLowerSecondary = () => {
         </div>
       </section>
 
-      <AdmissionsCTA />
-
       {/* Highlights */}
       <section
         style={{
@@ -866,7 +839,7 @@ const BritishLowerSecondary = () => {
           background: "#fff",
         }}
       >
-        <div className="container mx-auto max-w-7xl">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {highlights.map((item, index) => {
               const Icon = item.icon;
@@ -916,7 +889,8 @@ const BritishLowerSecondary = () => {
         </div>
       </section>
 
-    </div>
+      <AdmissionsCTA />
+    </main>
   );
 };
 

@@ -1,5 +1,5 @@
 import { useState, useEffect, lazy, Suspense } from "react";
-import { X, ArrowRight } from "lucide-react";
+import { X, MessageCircle } from "lucide-react";
 
 const EnquiryForm = lazy(() => import("./EnquiryForm"));
 
@@ -44,28 +44,20 @@ function EnquireTab() {
         onClick={togglePanel}
         aria-expanded={isPanelOpen}
         aria-label="Open enquiry form"
-        className="fixed right-0 top-1/2 -translate-y-1/2 z-[60]
-        bg-[#F4C542] text-[#14204B]
-        py-8 px-3
-        rounded-l-2xl
-        shadow-[0_8px_25px_rgba(20,32,75,0.18)]
-        hover:bg-[#EFBF32]
-        hover:px-4
-        transition-all duration-300
-        cursor-pointer
-        border border-[#E6B82D]"
+        className="fixed right-0 top-[150px] z-[60] flex min-h-48 w-16 flex-col items-center justify-center gap-4 rounded-l-2xl border border-r-0 border-[#e0aa00] bg-[#ffc928] py-6 text-[#172554] shadow-[0_8px_25px_rgba(20,32,75,0.18)] transition-colors duration-200 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
       >
-        <div className="flex items-center gap-2">
-          <span className="transform -rotate-90 origin-center whitespace-nowrap font-bold text-sm tracking-wide">
-            Enquire Now
-          </span>
-        </div>
+        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/70">
+          <MessageCircle size={19} strokeWidth={2.5} />
+        </span>
+        <span className="whitespace-nowrap text-sm font-extrabold tracking-wide [writing-mode:vertical-rl] [transform:rotate(180deg)]">
+          Enquire Now
+        </span>
       </button>
 
       {/* Overlay */}
       {isPanelOpen && (
         <div
-          className="fixed inset-0 bg-[#14204B]/30 backdrop-blur-[2px] z-[70]
+          className="fixed inset-x-0 bottom-0 top-[142px] bg-[#14204B]/30 backdrop-blur-[2px] z-[70]
           transition-opacity duration-300"
           onClick={closePanel}
         />
@@ -73,9 +65,9 @@ function EnquireTab() {
 
       {/* Slide-out Panel */}
       <div
-        className={`fixed top-0 right-0 h-full
-        w-[90vw] sm:w-[420px] max-w-[450px]
-        bg-[#FFFDF7]
+        className={`fixed right-0 top-[142px] h-[calc(100dvh-142px)]
+        w-[92vw] sm:w-[440px] max-w-[480px]
+        bg-[#F5F8FC]
         shadow-[-10px_0_40px_rgba(20,32,75,0.15)]
         z-[80]
         transform transition-transform duration-500 ease-in-out
@@ -89,17 +81,14 @@ function EnquireTab() {
         <div className="h-full flex flex-col overflow-y-auto">
 
           {/* Panel Header */}
-          <div className="flex items-center justify-between
-          px-5 py-4
-          bg-[#14204B]
-          border-b border-white/10">
+          <div className="flex items-center justify-between gap-4 bg-gradient-to-r from-blue-700 via-blue-600 to-teal-600 px-6 py-5 shadow-sm">
 
             <div>
-              <p className="text-[#F4C542] text-xs font-semibold uppercase tracking-wider">
-                Athena AI School
+              <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-blue-100">
+                Athena AI School · Admissions 2027–28
               </p>
 
-              <h2 className="text-white text-lg font-bold mt-1">
+              <h2 className="mt-1 text-2xl font-extrabold text-white">
                 Enquire Now
               </h2>
             </div>
@@ -108,25 +97,14 @@ function EnquireTab() {
               type="button"
               onClick={closePanel}
               aria-label="Close enquiry panel"
-              className="w-10 h-10 rounded-full
-              flex items-center justify-center
-              bg-white/10 text-white
-              hover:bg-[#F4C542] hover:text-[#14204B]
-              transition-all duration-300"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/40 bg-white/15 text-white transition-colors hover:bg-white/25"
             >
               <X size={20} />
             </button>
           </div>
 
           {/* Form Content */}
-          <div className="flex-1 p-4 sm:p-5">
-
-            <div className="mb-4">
-              <p className="text-[#14204B] text-sm leading-relaxed">
-                Have questions about our online school or programmes?
-                Fill in the form and our team will get in touch with you.
-              </p>
-            </div>
+          <div className="flex-1 px-4 py-5 sm:px-5">
 
             <Suspense
               fallback={
@@ -141,8 +119,8 @@ function EnquireTab() {
           </div>
 
           {/* Panel Footer */}
-          <div className="p-4 bg-[#F4F8FF] border-t border-[#E5EAF5]">
-            <p className="text-xs text-[#14204B]/70 text-center">
+          <div className="border-t border-slate-200 bg-white px-5 py-3">
+            <p className="text-center text-xs font-medium text-slate-600">
               Admissions for 2027–28 are open.
             </p>
           </div>

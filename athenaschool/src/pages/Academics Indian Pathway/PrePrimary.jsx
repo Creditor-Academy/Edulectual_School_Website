@@ -256,46 +256,45 @@ const PrePrimary = () => {
   return (
     <main className="academics-page programme-detail-page programme-detail-page--pre-primary min-h-screen overflow-hidden bg-white text-gray-800">
 
-
       {/* Hero Section */}
-      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
-        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-blue-400/10 blur-3xl" />
-        <div className="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-indigo-400/20 blur-3xl" />
+      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8]">
+        <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-[#ffe9c8]/70 blur-3xl" />
+        <div className="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-[#ccefe9]/70 blur-3xl" />
 
-        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 md:py-24 lg:px-8">
+        <div className="relative mx-auto max-w-[1200px] px-5 py-10 md:py-14 lg:px-10">
           {/* Breadcrumb */}
           <nav
             aria-label="Breadcrumb"
-            className="programme-detail-breadcrumb mb-10 flex flex-wrap items-center gap-2 text-sm text-blue-200"
+            className="programme-detail-breadcrumb mb-10 flex flex-wrap items-center gap-2 text-sm text-slate-600"
           >
-            <Link to="/" className="transition hover:text-white">
+            <Link to="/" className="transition hover:text-blue-600">
               Home
             </Link>
             <span>›</span>
-            <Link to="/programmes" className="transition hover:text-white">
+            <Link to="/programmes" className="transition hover:text-blue-600">
               Programmes
             </Link>
             <span>›</span>
-            <span className="font-semibold text-white">
+            <span className="font-semibold text-blue-700">
               Pre-Primary (Nursery, LKG, UKG)
             </span>
           </nav>
 
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
-              <span className="programme-detail-badge mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-blue-100">
+              <span className="programme-detail-badge mb-6 inline-flex items-center gap-2 rounded-full border border-white bg-white/90 px-4 py-2 text-xs font-extrabold uppercase tracking-wide text-teal-700 shadow-sm">
                 <Sparkles size={17} />
                 Pre-Primary (Nursery, LKG, UKG)
               </span>
 
-              <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl lg:text-6xl">
+              <h1 className="mb-6 text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
                 Online Pre-Primary Classes:
-                <span className="mt-2 block text-blue-300">
+                <span className="mt-2 block text-blue-600">
                   Nursery, LKG and UKG
                 </span>
               </h1>
 
-              <p className="mb-9 max-w-2xl text-lg leading-relaxed text-blue-100 md:text-xl">
+              <p className="mb-9 max-w-2xl text-[14px] leading-[1.85] text-slate-600 md:text-base">
                 Pre-Primary at Athena AI School is the Indian curriculum start to
                 school: Nursery, LKG (Lower Kindergarten) and UKG (Upper
                 Kindergarten). Children learn through play, songs, stories and
@@ -308,7 +307,7 @@ const PrePrimary = () => {
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-bold text-blue-950 shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={19} />
@@ -316,18 +315,18 @@ const PrePrimary = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="programme-detail-secondary-cta inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-7 py-4 font-bold text-white transition hover:bg-white/20 apply-2027-28-cta"
+                  className="programme-detail-secondary-cta inline-flex items-center justify-center rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-blue-100">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white bg-white/90 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">
                   <Monitor size={16} />
                   Live online classes
                 </span>
-                <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-blue-100">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white bg-white/90 px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">
                   <Star size={16} />
                   Admissions open 2027-28
                 </span>
@@ -335,9 +334,9 @@ const PrePrimary = () => {
             </div>
 
             <div className="relative mx-auto w-full max-w-xl">
-              <div className="absolute inset-4 rotate-3 rounded-[2.5rem] bg-blue-300/20" />
+              <div className="absolute inset-4 rotate-3 rounded-[2.5rem] bg-[#ccefe9]/60" />
 
-              <div className="programme-detail-hero-image-frame relative overflow-hidden rounded-[2rem] border-8 border-white/10 bg-blue-100 shadow-2xl">
+              <div className="programme-detail-hero-image-frame relative overflow-hidden rounded-[2rem] border-8 border-white bg-white shadow-2xl">
                 <img
                   src="/assets/images/alphabet.jpg"
                   alt="Child pointing at an alphabet poster at home"
@@ -432,7 +431,7 @@ const PrePrimary = () => {
       </section>
 
       {/* The Three Years */}
-      <section className="bg-sky-50 py-16 md:py-20">
+      <section className="bg-[#f5f8fc] py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="pre-primary-progression-heading mb-12 text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -470,11 +469,11 @@ const PrePrimary = () => {
                     {stage.title}
                   </h3>
 
-                  <p className="mt-2 font-semibold text-blue-700">
+                  <p className="mt-2 !text-left font-semibold text-blue-700">
                     {stage.subtitle}
                   </p>
 
-                  <p className="mt-4 leading-relaxed text-gray-600">
+                  <p className="mt-4 !text-left leading-relaxed text-gray-600">
                     {stage.description}
                   </p>
 
@@ -488,7 +487,7 @@ const PrePrimary = () => {
                           size={18}
                           className="mt-0.5 shrink-0 text-blue-600"
                         />
-                        <span className="text-sm leading-relaxed text-gray-600">
+                        <span className="!text-left text-sm leading-relaxed text-gray-600">
                           {activity}
                         </span>
                       </div>
@@ -502,7 +501,7 @@ const PrePrimary = () => {
       </section>
 
       {/* Programme Information Cards */}
-      <section className="bg-emerald-50 py-16 md:py-20">
+      <section className="bg-white py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -536,11 +535,11 @@ const PrePrimary = () => {
                     <Icon size={27} />
                   </div>
 
-                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-xl font-bold text-gray-900">
                     {card.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {card.description}
                   </p>
 
@@ -568,7 +567,7 @@ const PrePrimary = () => {
       </section>
 
       {/* How We Keep Little Ones Engaged */}
-      <section className="bg-white py-16 md:py-20">
+      <section className="bg-[#f5f8fc] py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -593,11 +592,11 @@ const PrePrimary = () => {
                     <Icon size={28} />
                   </div>
 
-                  <h3 className="mb-3 text-lg font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-lg font-bold text-gray-900">
                     {feature.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {feature.description}
                   </p>
                 </article>
@@ -608,7 +607,7 @@ const PrePrimary = () => {
       </section>
 
       {/* A Day in Pre-Primary */}
-      <section className="bg-indigo-50 py-16 md:py-20">
+      <section className="bg-white py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -619,10 +618,8 @@ const PrePrimary = () => {
               A Day in Pre-Primary
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
-              A typical pre-primary day includes a few short live sessions
-              separated by breaks, combining stories, songs, games and creative
-              activities.
+            <p className="mx-auto mt-4 max-w-none whitespace-normal text-center text-lg leading-relaxed text-gray-600">
+              A typical pre-primary day includes a few short live sessions separated by breaks, combining stories, songs, games and creative activities.
             </p>
           </div>
 
@@ -637,10 +634,10 @@ const PrePrimary = () => {
                 </div>
 
                 <div>
-                  <h3 className="mb-2 text-lg font-bold text-gray-900">
+                  <h3 className="mb-2 !text-left text-lg font-bold text-gray-900">
                     {item.title}
                   </h3>
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {item.description}
                   </p>
                 </div>
@@ -651,7 +648,7 @@ const PrePrimary = () => {
       </section>
 
       {/* How Parents Can Help */}
-      <section className="bg-amber-50 py-16 md:py-20">
+      <section className="bg-[#f5f8fc] py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto mb-12 max-w-3xl text-center">
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -681,11 +678,11 @@ const PrePrimary = () => {
                     <Icon size={24} />
                   </div>
 
-                  <h3 className="mb-3 text-xl font-bold text-gray-900">
+                  <h3 className="mb-3 !text-left text-xl font-bold text-gray-900">
                     {item.title}
                   </h3>
 
-                  <p className="leading-relaxed text-gray-600">
+                  <p className="!text-left leading-relaxed text-gray-600">
                     {item.description}
                   </p>
                 </article>
@@ -707,10 +704,8 @@ const PrePrimary = () => {
               Moving to Grade 1
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-white">
-              After UKG, children move into our Indian curriculum Primary
-              programme. Families who later prefer the British pathway can
-              choose British Primary at the start of Grade 1.
+            <p className="mx-auto mt-4 max-w-none whitespace-normal text-center text-lg leading-relaxed text-white">
+              After UKG, children move into our Indian curriculum Primary programme. Families who later prefer the British pathway can choose British Primary at the start of Grade 1.
             </p>
           </div>
 
@@ -724,7 +719,7 @@ const PrePrimary = () => {
                 Indian Curriculum Primary
               </h3>
 
-              <p className="leading-relaxed text-white">
+              <p className="!text-left leading-relaxed text-white">
                 Children move into our Indian curriculum Primary programme
                 after UKG and continue their academic journey towards the NIOS
                 examination pathway in the senior years.
@@ -747,7 +742,7 @@ const PrePrimary = () => {
                 British Primary
               </h3>
 
-              <p className="leading-relaxed text-white">
+              <p className="!text-left leading-relaxed text-white">
                 Families who later prefer the British pathway can move their
                 children to British Primary at the start of Grade 1.
               </p>
@@ -764,7 +759,7 @@ const PrePrimary = () => {
       </section>
 
       {/* FAQ */}
-      <section className="bg-white py-16 md:py-20">
+      <section className="bg-[#f5f8fc] py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
             <span className="text-sm font-bold uppercase tracking-widest text-blue-600">
@@ -808,7 +803,7 @@ const PrePrimary = () => {
                   type="button"
                   onClick={() => handleFAQ(index)}
                   aria-expanded={openFAQ === index}
-                  className="flex w-full items-center justify-between gap-4 bg-white p-6 text-left transition hover:bg-blue-50"
+                  className="flex w-full items-center justify-between gap-4 bg-white p-6 !text-left transition hover:bg-blue-50"
                 >
                   <span className="font-bold text-gray-900">
                     {faq.question}
@@ -824,7 +819,7 @@ const PrePrimary = () => {
 
                 {openFAQ === index && (
                   <div className="border-t border-blue-100 bg-blue-50 px-6 py-5">
-                    <p className="leading-relaxed text-gray-600">
+                    <p className="!text-left leading-relaxed text-gray-600">
                       {faq.answer}
                     </p>
                   </div>
@@ -841,14 +836,14 @@ const PrePrimary = () => {
       <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-2xl backdrop-blur md:hidden">
         <Link
           to="/apply-now#apply"
-          className="flex-1 rounded-xl border border-blue-700 px-3 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
+          className="flex-1 rounded-full bg-[#ffc928] px-3 py-3 text-center text-sm font-extrabold text-[#172554] apply-2027-28-cta apply-2027-28-cta-blue"
         >
           Apply 2027-28
         </Link>
 
         <Link
           to="/apply-now#free-trial"
-          className="flex-1 rounded-xl bg-blue-700 px-3 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
+          className="flex-1 rounded-full bg-blue-600 px-3 py-3 text-center text-sm font-extrabold text-white free-trial-cta trial-cta-no-hover"
         >
           Free 2-week trial
         </Link>

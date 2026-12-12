@@ -66,17 +66,17 @@ const SeniorSchool = () => {
   ];
 
   return (
-    <div className="academics-page senior-school-page">
+    <main className="g-home overflow-hidden bg-white text-slate-800">
 
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-blue-100 to-indigo-200 py-16 md:py-24">
-        <div className="absolute -left-20 top-10 h-64 w-64 rounded-full bg-sky-300/30 blur-3xl" />
-        <div className="absolute -right-20 bottom-0 h-72 w-72 rounded-full bg-pink-300/30 blur-3xl" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] pb-24 pt-10 md:pt-14 lg:pb-28">
+        <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#ffe9c8]/80" />
+        <div className="absolute -bottom-20 -left-16 h-64 w-64 rounded-full bg-[#ccefe9]/80" />
 
-        <div className="academics-content relative z-10 mx-auto max-w-7xl px-5">
+        <div className="relative z-10 mx-auto max-w-[1200px] px-5 lg:px-10">
           {/* Breadcrumb */}
-          <nav className="mb-10 flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-600">
+          <nav className="mb-7 flex flex-wrap items-center gap-2 text-sm font-semibold text-[#172554]">
             <Link to="/" className="transition hover:text-blue-700">
               Home
             </Link>
@@ -88,47 +88,19 @@ const SeniorSchool = () => {
             </span>
           </nav>
 
-          {/* Academic Navigation */}
-          <div className="academics-nav mb-10 flex flex-wrap gap-2">
-            <Link to="/academics/learning-culture" className="nav-link">
-              Learning Culture
-            </Link>
-            <Link to="/academics/primary" className="nav-link">
-              Primary
-            </Link>
-            <Link to="/academics/pre-primary" className="nav-link">
-              Pre Primary
-            </Link>
-            <Link to="/academics/middle" className="nav-link">
-              Middle
-            </Link>
-            <Link
-              to="/academics/senior-school"
-              className="nav-link active"
-              aria-current="page"
-            >
-              Senior School
-            </Link>
-            <Link to="/academics/ncf-india" className="nav-link">
-              NCF India
-            </Link>
-            <Link to="/academics/music-arts-partner" className="nav-link">
-              Music & Arts Partner
-            </Link>
-          </div>
-
           <div className="grid items-center gap-12 lg:grid-cols-2">
-            <div>
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-blue-800 shadow-sm">
+            <div className="max-w-xl">
+              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.08em] text-teal-700 shadow-sm">
+                <span className="h-2 w-2 rounded-full bg-teal-500" />
                 <Star size={16} className="fill-amber-400 text-amber-500" />
                 NIOS Senior School (Grades 9–12)
               </span>
 
-              <h1 className="mb-6 text-4xl font-extrabold leading-tight text-slate-900 md:text-5xl lg:text-6xl">
+              <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
                 NIOS Online School for Class 10 and Class 12
               </h1>
 
-              <p className="text-lg leading-8 text-slate-700">
+              <p className="mt-5 text-sm leading-[1.85] text-slate-600 sm:text-base">
                 Senior School on the Athena AI School Indian pathway covers
                 Grades 9 to 12. Students study for the National Institute of
                 Open Schooling (NIOS) Secondary examination in Class 10 and the
@@ -140,16 +112,16 @@ const SeniorSchool = () => {
                 full exam preparation.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   to="/apply-now#free-trial"
-                  className="btn-primary inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-extrabold shadow-lg transition free-trial-cta trial-cta-no-hover"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="btn-secondary inline-flex items-center justify-center rounded-full px-7 py-4 font-extrabold transition hover:-translate-y-1 apply-2027-28-cta"
+                  className="inline-flex items-center justify-center rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
@@ -196,8 +168,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* Why Families Choose NIOS */}
-      <section className="bg-sky-50 py-16 md:py-20">
-        <div className="academics-content mx-auto max-w-7xl px-5">
+      <section className="bg-[#f5f8fc] py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="mb-10 text-center">
             <span className="mb-3 inline-block rounded-full bg-sky-100 px-4 py-2 text-sm font-extrabold text-sky-800">
               Flexible learning
@@ -226,8 +198,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* Subjects */}
-      <section className="bg-emerald-50 py-14 md:py-16">
-        <div className="academics-content mx-auto max-w-7xl px-5">
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="flex flex-col items-start gap-6 rounded-3xl border border-emerald-100 bg-white p-7 shadow-sm md:flex-row md:items-center md:p-10">
             <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-emerald-600 text-white">
               <BookOpen size={30} />
@@ -252,8 +224,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* How We Teach */}
-      <section className="bg-orange-50 py-16 md:py-20">
-        <div className="academics-content mx-auto max-w-7xl px-5">
+      <section className="bg-[#f7f9fc] py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="mb-10 text-center">
             <span className="mb-3 inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-extrabold text-orange-800">
               Our approach
@@ -285,8 +257,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* Registration and After Class 12 */}
-      <section className="bg-amber-50 py-16 md:py-20">
-        <div className="academics-content mx-auto grid max-w-7xl gap-6 px-5 md:grid-cols-2">
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto grid max-w-[1200px] gap-6 px-5 lg:px-10 md:grid-cols-2">
           <div className="rounded-3xl bg-white p-7 shadow-sm md:p-9">
             <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-100 text-amber-700">
               <ClipboardCheck size={27} />
@@ -323,8 +295,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* Fees */}
-      <section className="bg-white py-16 md:py-20">
-        <div className="academics-content mx-auto max-w-7xl px-5">
+      <section className="bg-[#f5f8fc] py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="mb-8 text-center">
             <span className="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-2 text-sm font-extrabold text-emerald-800">
               2027-28 academic year
@@ -378,8 +350,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* Balancing Commitments */}
-      <section className="bg-orange-50 py-14 md:py-16">
-        <div className="academics-content mx-auto max-w-7xl px-5">
+      <section className="bg-white py-20 lg:py-28">
+        <div className="mx-auto max-w-[1200px] px-5 lg:px-10">
           <div className="flex flex-col items-start gap-6 rounded-3xl bg-white p-7 shadow-sm md:flex-row md:items-center md:p-10">
             <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-orange-100 text-orange-700">
               <Clock size={30} />
@@ -399,8 +371,8 @@ const SeniorSchool = () => {
       </section>
 
       {/* FAQ */}
-      <section className="bg-slate-50 py-16 md:py-20">
-        <div className="academics-content mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2">
+      <section className="bg-[#f7f9fc] py-20 lg:py-28">
+        <div className="mx-auto grid max-w-[1200px] gap-12 px-5 lg:grid-cols-2 lg:px-10">
           <div>
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-blue-100 px-4 py-2 text-sm font-extrabold text-blue-800">
               <HelpCircle size={16} /> FAQ
@@ -459,14 +431,9 @@ const SeniorSchool = () => {
         </div>
       </section>
 
-      <AdmissionsCTA
-        imageSrc="/assets/images/family-india.jpg"
-        imageAlt="Family at home with a laptop and drawing activities"
-      />
-
       {/* Social Highlights */}
-      <section className="bg-sky-50 py-14">
-        <div className="academics-content mx-auto grid max-w-7xl gap-5 px-5 md:grid-cols-3">
+      <section className="bg-[#f5f8fc] py-20 lg:py-28">
+        <div className="mx-auto grid max-w-[1200px] gap-5 px-5 md:grid-cols-3 lg:px-10">
           <div className="rounded-3xl bg-blue-100 p-7">
             <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-600 text-white">
               <BookOpen size={24} />
@@ -504,7 +471,12 @@ const SeniorSchool = () => {
           </div>
         </div>
       </section>
-    </div>
+
+      <AdmissionsCTA
+        imageSrc="/assets/images/family-india.jpg"
+        imageAlt="Family at home with a laptop and drawing activities"
+      />
+    </main>
   );
 };
 

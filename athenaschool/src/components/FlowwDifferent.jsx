@@ -159,28 +159,18 @@ const FlowwDifferent = () => {
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-16 text-center">
+        <div className="rounded-3xl bg-gradient-to-br from-[#eef3ff] via-[#f3f0ff] to-[#e8f7f4] border border-blue-100 px-6 py-8 sm:px-10 sm:py-10 shadow-sm">
 
-          <div className="inline-flex flex-col sm:flex-row items-center justify-center gap-5 bg-blue-950 text-white rounded-3xl px-8 py-8 sm:px-12 max-w-4xl w-full shadow-xl">
+  <div className="text-center max-w-3xl mx-auto">
 
-            <div className="text-center sm:text-left flex-1">
-              <h3 className="text-2xl font-bold mb-2">
-                Learning designed for tomorrow
-              </h3>
+    <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#172554] leading-tight mb-4">
+      Learning designed for tomorrow
+    </h2>
 
-              <p className="text-blue-100/80 text-sm leading-relaxed">
-                Discover a learning experience that helps your child
-                grow with confidence, curiosity and skills.
-              </p>
-            </div>
-
-            <a
-              href="/programmes"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-yellow-400 text-blue-950 font-bold text-sm hover:bg-yellow-300 transition-all whitespace-nowrap"
-            >
-              Explore FLOWW
-              <ArrowRight size={18} />
-            </a>
+    <p className="text-base sm:text-lg leading-relaxed text-[#475569]">
+      Discover a learning experience that helps your child grow with
+      confidence, curiosity and skills.
+    </p>
 
           </div>
 
@@ -189,6 +179,6 @@ const FlowwDifferent = () => {
       </div>
     </section>
   );
-};
+}
 
 export default FlowwDifferent;

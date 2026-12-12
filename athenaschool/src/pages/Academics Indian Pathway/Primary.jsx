@@ -7,7 +7,6 @@ import {
   Languages,
   Monitor,
   Palette,
-  Music,
   Heart,
   GraduationCap,
   Users,
@@ -21,6 +20,7 @@ import {
   ClipboardCheck,
   Sparkles,
 } from 'lucide-react';
+
 import '../../Academics.css';
 import AdmissionsCTA from '../../components/AdmissionsCTA';
 
@@ -155,13 +155,13 @@ const Primary = () => {
   return (
     <div className="academics-page">
 
-
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-16 md:py-24">
         <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-yellow-200/40 blur-3xl" />
         <div className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-blue-300/40 blur-3xl" />
 
         <div className="academics-content relative z-10 mx-auto max-w-7xl px-5">
+
           {/* Breadcrumb */}
           <nav
             className="academics-breadcrumb mb-10 text-sm text-slate-600"
@@ -181,6 +181,7 @@ const Primary = () => {
           </nav>
 
           <div className="grid items-center gap-12 lg:grid-cols-2">
+
             <div>
               <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2 text-sm font-bold text-blue-800 shadow-sm">
                 <Star size={16} className="fill-yellow-400 text-yellow-500" />
@@ -207,6 +208,7 @@ const Primary = () => {
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
+
                 <Link
                   to="/apply-now#apply"
                   className="btn-secondary inline-flex items-center gap-2 apply-2027-28-cta"
@@ -230,6 +232,7 @@ const Primary = () => {
 
             <div className="relative mx-auto w-full max-w-xl">
               <div className="absolute inset-5 rotate-3 rounded-[2.5rem] bg-yellow-300/70" />
+
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white bg-white shadow-2xl">
                 <img
                   src="/assets/images/stage-primary.jpg"
@@ -242,6 +245,7 @@ const Primary = () => {
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-pink-100 text-pink-600">
                   <Laptop size={23} />
                 </span>
+
                 <span className="text-sm font-extrabold text-blue-950">
                   Live online classes
                   <small className="block font-semibold text-slate-500">
@@ -254,6 +258,7 @@ const Primary = () => {
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-yellow-100 text-yellow-600">
                   <Star size={23} className="fill-yellow-400" />
                 </span>
+
                 <span className="text-sm font-extrabold text-blue-950">
                   Admissions open
                   <small className="block font-semibold text-slate-500">
@@ -262,48 +267,28 @@ const Primary = () => {
                 </span>
               </div>
             </div>
+
           </div>
         </div>
       </section>
-
-      {/* Academic Navigation */}
-      <div className="academics-content mx-auto max-w-7xl px-5">
-        <div className="academics-nav flex flex-wrap justify-center gap-3 py-8">
-          <Link to="/academics/learning-culture" className="nav-link">
-            Learning Culture
-          </Link>
-          <Link to="/academics/primary" className="nav-link active">
-            Primary
-          </Link>
-          <Link to="/academics/pre-primary" className="nav-link">
-            Pre Primary
-          </Link>
-          <Link to="/academics/middle" className="nav-link">
-            Middle
-          </Link>
-          <Link to="/academics/senior-school" className="nav-link">
-            Senior School
-          </Link>
-          <Link to="/academics/ncf-india" className="nav-link">
-            NCF India
-          </Link>
-          <Link to="/academics/music-arts-partner" className="nav-link">
-            Music & Arts Partner
-          </Link>
-        </div>
-      </div>
 
       {/* Quote */}
       <section className="bg-white px-5 py-12">
         <div className="mx-auto max-w-4xl rounded-3xl bg-gradient-to-r from-blue-50 to-purple-50 px-6 py-10 text-center shadow-sm md:px-12">
           <Sparkles className="mx-auto mb-4 text-yellow-500" size={30} />
+
           <p className="text-2xl font-extrabold text-blue-950 md:text-3xl">
             “Strong foundations today, confident learners tomorrow.”
           </p>
+
           <div className="mt-7 flex flex-wrap justify-center gap-4">
-            <Link to="/apply-now#free-trial" className="btn-primary free-trial-cta trial-cta-no-hover">
+            <Link
+              to="/apply-now#free-trial"
+              className="btn-primary free-trial-cta trial-cta-no-hover"
+            >
               Book a free 2-week trial
             </Link>
+
             <Link
               to="/apply-now#apply"
               className="inline-flex items-center rounded-xl bg-yellow-400 px-7 py-3 font-extrabold text-blue-950 shadow-sm transition hover:bg-yellow-300 apply-2027-28-cta"
@@ -317,13 +302,16 @@ const Primary = () => {
       {/* Subjects */}
       <section className="bg-sky-50 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-12 flex w-full flex-col items-center text-center">
             <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-800">
               What children learn
             </span>
+
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Subjects
             </h2>
+
             <p className="mx-auto mt-4 max-w-2xl text-slate-600">
               A balanced learning experience that builds strong academic
               foundations while making room for creativity and curiosity.
@@ -339,28 +327,34 @@ const Primary = () => {
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-blue-700 shadow-sm">
                   {subject.icon}
                 </div>
+
                 <h3 className="mb-3 text-xl font-extrabold text-blue-950">
                   {subject.title}
                 </h3>
-                <p className="leading-relaxed text-slate-600">
+
+                <p className="!text-left leading-relaxed text-slate-600">
                   {subject.description}
                 </p>
               </div>
             ))}
           </div>
+
         </div>
       </section>
 
       {/* Learning Stages and Assessment */}
       <section className="bg-emerald-50 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-12 flex w-full flex-col items-center text-center">
             <span className="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-2 text-sm font-bold text-emerald-800">
               Learning journey
             </span>
+
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Growing through the primary years
             </h2>
+
             <p className="mx-auto mt-4 max-w-2xl text-slate-600">
               Children build essential skills step by step, developing
               confidence and greater independence as they progress.
@@ -376,17 +370,20 @@ const Primary = () => {
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
                   {stage.icon}
                 </div>
+
                 <h3 className="mb-4 text-xl font-extrabold text-blue-950">
                   {stage.title}
                 </h3>
-                <p className="mb-5 leading-relaxed text-slate-600">
+
+                <p className="!text-left mb-5 leading-relaxed text-slate-600">
                   {stage.description}
                 </p>
+
                 <ul className="space-y-3">
                   {stage.points.map((point) => (
                     <li
                       key={point}
-                      className="flex items-start gap-2 text-sm leading-relaxed text-slate-600"
+                      className="flex items-start gap-2 text-left text-sm leading-relaxed text-slate-600"
                     >
                       <CheckCircle
                         size={17}
@@ -399,26 +396,31 @@ const Primary = () => {
               </article>
             ))}
           </div>
+
         </div>
       </section>
 
       {/* Fees */}
       <section className="bg-white px-5 py-16 md:py-20">
         <div className="mx-auto max-w-5xl">
+
           <div className="mb-10 text-center">
             <span className="mb-3 inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-bold text-orange-800">
               2027-28 academic year
             </span>
+
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Fees
             </h2>
           </div>
 
           <div className="rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50 to-sky-50 p-7 shadow-sm md:p-10">
+
             <div className="mb-6 flex flex-wrap items-center justify-center gap-4">
               <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-100 text-2xl font-extrabold text-orange-700">
                 ₹
               </span>
+
               <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-100 text-2xl font-extrabold text-emerald-700">
                 $
               </span>
@@ -441,6 +443,7 @@ const Primary = () => {
                 See all fees and offers <ArrowRight size={18} />
               </Link>
             </div>
+
           </div>
         </div>
       </section>
@@ -448,10 +451,12 @@ const Primary = () => {
       {/* School Life and Parent Support */}
       <section className="bg-amber-50 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-12 text-center">
             <span className="mb-3 inline-block rounded-full bg-amber-100 px-4 py-2 text-sm font-bold text-amber-800">
               Learning beyond lessons
             </span>
+
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Making online learning work at home
             </h2>
@@ -466,34 +471,41 @@ const Primary = () => {
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-100 text-amber-700">
                   {card.icon}
                 </div>
+
                 <h3 className="mb-4 text-xl font-extrabold text-blue-950">
                   {card.title}
                 </h3>
-                <p className="leading-relaxed text-slate-600">
+
+                <p className="!text-left leading-relaxed text-slate-600">
                   {card.description}
                 </p>
+
                 {card.extra && (
-                  <p className="mt-4 rounded-xl bg-amber-50 p-3 text-sm font-semibold text-amber-800">
+                  <p className="!text-left mt-4 rounded-xl bg-amber-50 p-3 text-sm font-semibold text-amber-800">
                     {card.extra}
                   </p>
                 )}
               </article>
             ))}
           </div>
+
         </div>
       </section>
 
       {/* FAQ */}
       <section className="faq-sec bg-white px-5 py-16 md:py-20">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
+
           <div>
             <span className="mb-3 inline-block rounded-full bg-blue-100 px-4 py-2 text-sm font-bold text-blue-800">
               <MessageCircle className="mr-2 inline" size={16} />
               FAQ
             </span>
+
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Frequently asked questions
             </h2>
+
             <p className="mt-4 leading-relaxed text-slate-600">
               Find out more about our Indian Primary programme, curriculum and
               admissions for families living in India and abroad.
@@ -504,19 +516,38 @@ const Primary = () => {
             </h3>
 
             <div className="flex flex-wrap gap-3">
-              <Link to="/middle" className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100">
+              <Link
+                to="/middle"
+                className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+              >
                 Online Middle School (Grades 6–8)
               </Link>
-              <Link to="/pre-primary" className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100">
+
+              <Link
+                to="/pre-primary"
+                className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+              >
                 Pre-Primary (Nursery to UKG)
               </Link>
-              <Link to="/british-primary" className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100">
+
+              <Link
+                to="/british-primary"
+                className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+              >
                 British Primary alternative
               </Link>
-              <Link to="/languages" className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100">
+
+              <Link
+                to="/languages"
+                className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+              >
                 Language options
               </Link>
-              <Link to="/fees" className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100">
+
+              <Link
+                to="/fees"
+                className="rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-blue-100"
+              >
                 Online school fees
               </Link>
             </div>
@@ -531,16 +562,19 @@ const Primary = () => {
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-extrabold text-blue-950">
                   {faq.question}
+
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition group-open:rotate-45">
                     +
                   </span>
                 </summary>
-                <div className="mt-4 leading-relaxed text-slate-600">
+
+                <div className="mt-4 text-left leading-relaxed text-slate-600">
                   {faq.answer}
                 </div>
               </details>
             ))}
           </div>
+
         </div>
       </section>
 
@@ -549,14 +583,17 @@ const Primary = () => {
       {/* Social Highlights */}
       <section className="bg-sky-50 px-5 py-16">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
+
           <div className="highlight-card blue rounded-3xl bg-blue-100 p-8">
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-blue-700">
               <BookOpen size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-blue-950">
               Learning with Curiosity
             </h3>
-            <p className="leading-relaxed text-slate-700">
+
+            <p className="!text-left leading-relaxed text-slate-700">
               Building strong foundations through everyday learning
               experiences.
             </p>
@@ -566,10 +603,12 @@ const Primary = () => {
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-emerald-700">
               <Palette size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-blue-950">
               Learning Beyond Books
             </h3>
-            <p className="leading-relaxed text-slate-700">
+
+            <p className="!text-left leading-relaxed text-slate-700">
               Encouraging creativity, exploration and practical learning.
             </p>
           </div>
@@ -578,16 +617,20 @@ const Primary = () => {
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-purple-700">
               <Users size={25} />
             </div>
+
             <h3 className="mb-3 text-xl font-extrabold text-blue-950">
               Growing Together
             </h3>
-            <p className="leading-relaxed text-slate-700">
+
+            <p className="!text-left leading-relaxed text-slate-700">
               Helping children become confident, curious and independent
               learners.
             </p>
           </div>
+
         </div>
       </section>
+
     </div>
   );
 };

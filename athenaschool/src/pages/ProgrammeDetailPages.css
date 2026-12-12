@@ -33,11 +33,19 @@
 }
 
 #root .programme-detail-page--pre-primary .programme-detail-hero h1 {
-  color: #fff;
+  color: #172554;
 }
 
 #root .programme-detail-page--pre-primary .programme-detail-hero p {
-  color: #eff6ff;
+  color: #475569;
+}
+
+.programme-detail-page--pre-primary {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.programme-detail-page--british-primary {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 .programme-detail-page--early section:not(.programme-detail-hero) .grid > .bg-white,

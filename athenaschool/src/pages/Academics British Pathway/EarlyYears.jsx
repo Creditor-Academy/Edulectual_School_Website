@@ -179,19 +179,18 @@ const EarlyYears = () => {
   return (
     <div className="academics-page programme-detail-page programme-detail-page--early min-h-screen bg-white text-gray-800 overflow-hidden">
 
-
       {/* Hero Section */}
-      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-white via-blue-100 to-blue-950">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-300/30 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-indigo-400/20 rounded-full blur-3xl" />
-        <div className="absolute top-32 left-10 text-yellow-400 opacity-60">
+      <section className="programme-detail-hero relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8]">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#ffe9c8]/70 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#ccefe9]/70 rounded-full blur-3xl" />
+        <div className="absolute top-32 left-10 text-amber-400 opacity-60">
           <Star size={38} />
         </div>
         <div className="absolute bottom-24 right-12 text-blue-300 opacity-50">
           <Sparkles size={42} />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+        <div className="relative max-w-[1200px] mx-auto px-5 lg:px-10 py-10 md:py-14">
           {/* Breadcrumb */}
           <div className="programme-detail-breadcrumb text-sm text-gray-500 mb-10">
             <a href="/" className="hover:text-blue-600 transition-colors">
@@ -207,12 +206,12 @@ const EarlyYears = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="programme-detail-badge inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-100 text-blue-800 border border-blue-200 text-sm font-semibold mb-6">
+              <span className="programme-detail-badge inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 text-teal-700 border border-white text-xs font-extrabold uppercase tracking-wide mb-6 shadow-sm">
                 <Sparkles size={16} />
                 Early Years | Nursery to Kindergarten
               </span>
 
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-blue-950">
+              <h1 className="text-4xl sm:text-5xl lg:text-[48px] font-extrabold mb-6 leading-[1.15] tracking-tight text-[#172554]">
                 Online Early Years Programme
                 <span className="block text-blue-600 mt-2">
                   Nursery to Kindergarten
@@ -231,7 +230,7 @@ const EarlyYears = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={handleTrialClick}
-                  className="bg-blue-700 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg flex items-center justify-center gap-2 free-trial-cta trial-cta-no-hover"
+                  className="bg-[#ffc928] text-[#172554] px-5 py-3 rounded-full font-extrabold text-sm transition shadow-[0_4px_0_#d9a500] flex items-center justify-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial
                   <ArrowRight size={18} />
@@ -239,7 +238,7 @@ const EarlyYears = () => {
 
                 <button
                   onClick={handleApplyClick}
-                  className="border border-blue-300 bg-white text-blue-900 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
+                  className="border-[1.5px] border-blue-600 bg-white text-blue-700 px-5 py-3 rounded-full font-extrabold text-sm transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -360,18 +359,19 @@ const EarlyYears = () => {
       </section>
 
       {/* What Children Learn */}
-      <section className="py-16 md:py-20 bg-gradient-to-br from-blue-50 to-white">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
               Learning Foundations
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
+            <h2 className="text-center text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-4">
               What Children Learn
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+            {/* Updated paragraph alignment */}
+            <p className="text-center text-gray-600 text-lg max-w-3xl mx-auto">
               Our Early Years curriculum supports children's overall development
               through a variety of engaging and age-appropriate learning
               experiences.
@@ -385,7 +385,7 @@ const EarlyYears = () => {
               return (
                 <div
                   key={index}
-                  className="group border border-blue-100 rounded-2xl p-8 bg-white shadow-sm hover:shadow-xl hover:border-blue-300 hover:-translate-y-1 transition-all duration-300"
+                  className="group border border-slate-100 rounded-[1.75rem] p-8 bg-white shadow-sm hover:shadow-xl hover:border-blue-200 hover:-translate-y-1 transition-all duration-300"
                 >
                   <div
                     className={`w-14 h-14 ${area.color} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}
@@ -408,7 +408,7 @@ const EarlyYears = () => {
       </section>
 
       {/* Healthy Screen Time */}
-      <section className="py-16 md:py-20 bg-gradient-to-br from-blue-100 via-indigo-50 to-white">
+      <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
@@ -478,7 +478,7 @@ const EarlyYears = () => {
       </section>
 
       {/* Parent Participation */}
-      <section className="py-16 md:py-20 bg-white">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
@@ -489,7 +489,8 @@ const EarlyYears = () => {
               How Parents Take Part
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+            {/* Updated paragraph alignment */}
+            <p className="text-center text-gray-600 text-lg max-w-3xl mx-auto">
               Parents are an important part of the Early Years learning
               experience. Your support helps your child feel comfortable,
               confident and ready to participate.
@@ -500,7 +501,7 @@ const EarlyYears = () => {
             {parentSteps.map((item, index) => (
               <div
                 key={index}
-                className="bg-blue-50 border border-blue-100 rounded-2xl p-7 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+                className="bg-white border border-slate-100 rounded-[1.5rem] p-7 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
               >
                 <div className="bg-white text-blue-600 w-12 h-12 rounded-xl flex items-center justify-center mb-5 shadow-sm">
                   <Users size={24} />
@@ -603,7 +604,7 @@ const EarlyYears = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* India */}
-            <div className="rounded-2xl border border-blue-200 bg-blue-50 p-8 hover:shadow-lg transition-all">
+            <div className="rounded-[1.75rem] border border-slate-100 bg-white p-8 shadow-sm hover:shadow-xl transition-all">
               <div className="flex items-center gap-3 mb-6">
                 <Globe className="text-blue-600" size={28} />
                 <h3 className="text-xl font-bold text-gray-900">India</h3>
@@ -611,18 +612,14 @@ const EarlyYears = () => {
 
               <div className="space-y-5">
                 <div>
-                  <p className="text-gray-600 mb-2">
-                    Indian Pathway
-                  </p>
+                  <p className="text-gray-600 mb-2">Indian Pathway</p>
                   <p className="text-2xl font-bold text-blue-700">
                     ₹65,000–₹95,000
                   </p>
                 </div>
 
                 <div className="border-t border-blue-200 pt-5">
-                  <p className="text-gray-600 mb-2">
-                    Edexcel Pathway
-                  </p>
+                  <p className="text-gray-600 mb-2">Edexcel Pathway</p>
                   <p className="text-2xl font-bold text-blue-700">
                     ₹95,000–₹1,30,000
                   </p>
@@ -631,7 +628,7 @@ const EarlyYears = () => {
             </div>
 
             {/* Gulf */}
-            <div className="rounded-2xl border border-indigo-200 bg-indigo-50 p-8 hover:shadow-lg transition-all">
+            <div className="rounded-[1.75rem] border border-slate-100 bg-white p-8 shadow-sm hover:shadow-xl transition-all">
               <div className="flex items-center gap-3 mb-6">
                 <Globe className="text-indigo-600" size={28} />
                 <h3 className="text-xl font-bold text-gray-900">
@@ -653,7 +650,7 @@ const EarlyYears = () => {
             </div>
 
             {/* International */}
-            <div className="rounded-2xl border border-green-200 bg-green-50 p-8 hover:shadow-lg transition-all">
+            <div className="rounded-[1.75rem] border border-slate-100 bg-white p-8 shadow-sm hover:shadow-xl transition-all">
               <div className="flex items-center gap-3 mb-6">
                 <Globe className="text-green-600" size={28} />
                 <h3 className="text-xl font-bold text-gray-900">
@@ -697,7 +694,7 @@ const EarlyYears = () => {
       </section>
 
       {/* Typical Session */}
-      <section className="py-16 md:py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="early-years-session-heading text-center mb-12">
             <span className="text-blue-600 uppercase tracking-wide text-sm font-semibold">
@@ -730,7 +727,7 @@ const EarlyYears = () => {
                   )}
                 </div>
 
-                <div className="flex-1 bg-white rounded-2xl p-6 shadow-sm border border-blue-100 hover:shadow-md transition-all">
+                <div className="flex-1 bg-white rounded-[1.5rem] p-6 shadow-sm border border-slate-100 hover:shadow-md transition-all">
                   <h3 className="text-xl font-bold text-gray-900 mb-2">
                     {item.title}
                   </h3>

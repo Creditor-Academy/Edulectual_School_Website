@@ -63,7 +63,7 @@ const FlowwEnrollmentUI = () => {
         <div className="max-w-7xl mx-auto">
 
           {/* Section Header */}
-          <div className="max-w-3xl mb-12">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
 
             <span className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider text-blue-700 shadow-sm mb-5">
               <GraduationCap size={16} />
@@ -75,7 +75,7 @@ const FlowwEnrollmentUI = () => {
               <span className="text-blue-600">Enrol?</span>
             </h2>
 
-            <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl">
+            <p className="mx-auto max-w-2xl text-center text-base leading-relaxed text-slate-600 md:text-lg">
               FLOWW is designed to support different types of learners,
               helping every child discover their potential, strengthen
               their understanding and develop skills for the future.

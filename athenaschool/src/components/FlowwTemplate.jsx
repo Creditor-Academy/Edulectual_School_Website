@@ -22,28 +22,36 @@ const FlowwTemplate = () => {
       title: 'Early Years (Nursery to Kindergarten)',
       description:
         'A nurturing foundation for young learners, developing communication, early maths, creativity and curiosity through age-appropriate learning.',
-      image: 'early-years',
+      image: '/assets/images/stage-early.jpg',
+      imageAlt: 'Young child learning letters at home',
+      imagePosition: 'center 45%',
       links: ['Early Years', 'Pre-Primary'],
     },
     {
       title: 'Primary (Grades 1–5)',
       description:
         'Build strong foundations in literacy, mathematics, science and wider learning through structured teaching and guided activities.',
-      image: 'primary',
+      image: '/assets/images/stage-primary.jpg',
+      imageAlt: 'Primary student following a lesson on a laptop',
+      imagePosition: 'center 40%',
       links: ['British Primary', 'Indian Primary'],
     },
     {
       title: 'Middle School / Lower Secondary (Grades 6–8)',
       description:
         'Develop subject knowledge, independent learning, critical thinking and confidence through a balanced curriculum.',
-      image: 'middle',
+      image: '/assets/images/stage-lower.jpg',
+      imageAlt: 'Middle-school student learning on a tablet',
+      imagePosition: 'center 42%',
       links: ['British Lower Secondary', 'Indian Middle School'],
     },
     {
       title: 'Senior School (Grades 9–12)',
       description:
         'Prepare for recognised qualifications, further education and future pathways through focused academic programmes.',
-      image: 'senior',
+      image: '/assets/images/stage-alevel.jpg',
+      imageAlt: 'Senior student studying online on a laptop',
+      imagePosition: 'center 44%',
       links: ['IGCSE', 'A Levels', 'NIOS'],
     },
   ];
@@ -144,13 +152,15 @@ const FlowwTemplate = () => {
                 key={index}
                 className="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition-all duration-300 group"
               >
-                {/* Image Placeholder */}
-                <div className="h-48 bg-gradient-to-br from-blue-100 via-teal-50 to-yellow-50 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <GraduationCap
-                      className="w-16 h-16 text-blue-300"
-                    />
-                  </div>
+                {/* Programme image */}
+                <div className="relative h-36 overflow-hidden bg-blue-50">
+                  <img
+                    src={programme.image}
+                    alt={programme.imageAlt}
+                    loading="lazy"
+                    style={{ objectPosition: programme.imagePosition }}
+                    className="!h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
                 </div>
 
                 <div className="p-6">
