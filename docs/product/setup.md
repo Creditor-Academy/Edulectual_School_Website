@@ -2,7 +2,40 @@
 
 > Summarised from the product owner's project documents (Dec 2026). Public repo: only non-sensitive product information is included. If code and this doc disagree, ask the PM.
 
-> Local setup commands: see README and `AGENTS.md`.
+## Local setup
+
+> Derived from the repo's own files (README, package.json, lockfiles, env example, config, CI). Env vars are listed by NAME only: never commit values or paste them into prompts. "(verify)" = inferred, not confirmed by running it.
+
+**Stack:** React 19 + Vite (rolldown-vite) + Tailwind 4; app in `athenaschool/`.
+
+**Prerequisites:** Node.js + npm (not pinned; install and build verified on Node 24).
+
+**Clone and install**
+```bash
+git clone https://github.com/Creditor-Academy/Edulectual_School_Website.git && cd Edulectual_School_Website/athenaschool
+npm ci
+```
+
+**Environment variables (names only)**
+None used by the code (only Vite's built-in dev/prod flags).
+
+**Services:** None; there is no backend in this repo.
+
+**Migrations and seed data:** None.
+
+**Run in dev:** `npm run dev` (Vite).
+
+**Build, test, lint:** `npm run build` (verified), `npm run lint`, `npm run preview`. No tests.
+
+**Default ports:** Vite default 5173 (verify).
+
+**Depends on / used by:** None (static site).
+
+**Common pitfalls**
+- Run commands inside `athenaschool/`. The repo root has a stray `package-lock.json`, `req` and `json.json`.
+- `athenaschool/.vite/deps` (a build cache) is committed: do not edit it.
+- Hosting configs (`render.yaml`, `vercel.json`, `_redirects`, deploy scripts) exist; do not change them without the PM.
+
 
 ## SEO technical requirements
 
