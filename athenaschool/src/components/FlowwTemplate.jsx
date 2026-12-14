@@ -338,7 +338,7 @@ const FlowwTemplate = () => {
               Try any programme first
             </h3>
 
-            <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+            <p className="text-slate-600 text-sm sm:text-base  mx-auto">
               Explore the programme, meet the teachers and experience
               the learning approach before making a decision about
               enrolment.

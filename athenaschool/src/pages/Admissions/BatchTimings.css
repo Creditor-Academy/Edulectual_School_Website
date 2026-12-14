@@ -1042,12 +1042,19 @@
 }
 
 .bt-highlight {
-  background: linear-gradient(135deg, #172554, #2563eb);
+  background: linear-gradient(135deg, #fffbed, #fff4cc);
+  border: 1px solid #f2e5b4;
   border-radius: 30px;
+  color: #172554;
+  box-shadow: 0 12px 32px rgba(20, 33, 91, .07);
 }
 
 .bt-highlight h3 {
-  color: #ffc928;
+  color: #172554;
+}
+
+.bt-highlight p {
+  color: #475569;
 }
 
 .bt-dst {

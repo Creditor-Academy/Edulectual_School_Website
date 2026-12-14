@@ -1,5 +1,17 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import {
+  Baby,
+  BookOpen,
+  ClipboardCheck,
+  Globe2,
+  GraduationCap,
+  Languages as LanguagesIcon,
+  Laptop,
+  MessageCircle,
+  RefreshCw,
+  Tv,
+} from "lucide-react";
 import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const Languages = () => {
@@ -10,7 +22,8 @@ const Languages = () => {
         "English plus a second language, building vocabulary, listening skills and confidence through age-appropriate activities.",
       color: "bg-[#FFF0F5]",
       iconBg: "bg-pink-100",
-      icon: "📚",
+      icon: Baby,
+
     },
     {
       title: "Middle School / Lower Secondary",
@@ -18,7 +31,8 @@ const Languages = () => {
         "A second language as part of the timetable, with an optional third depending on the available choices and programme.",
       color: "bg-[#EEF4FF]",
       iconBg: "bg-blue-100",
-      icon: "🌍",
+      icon: BookOpen,
+
     },
     {
       title: "Grades 9–12",
@@ -26,44 +40,47 @@ const Languages = () => {
         "Languages can be studied as International GCSE or NIOS subjects, depending on the student's chosen pathway and subject availability.",
       color: "bg-[#F3EEFF]",
       iconBg: "bg-purple-100",
-      icon: "🎓",
+      icon: GraduationCap,
+
     },
   ];
 
   const languageFeatures = [
     {
       title: "Choosing a Language",
+      icon: Globe2,
       description:
         "Think about where your family lives and where your child may study later. Families in the Gulf often choose Arabic, families planning to return to India may choose Hindi or a regional language, and others pick a widely used foreign language. Our teachers can advise families.",
-      icon: "🌟",
+
       color: "bg-[#FFF1E8]",
     },
     {
       title: "How We Teach Languages Online",
+      icon: Laptop,
       description:
         "Small live online classes focus on speaking and listening, backed by reading and writing practice. Children use songs and games in the early years, and conversation, grammar and exam practice later.",
-      icon: "💬",
+
       color: "bg-[#E8F5FF]",
     },
     {
       title: "Changing Language",
+      icon: RefreshCw,
       description:
         "Students can usually change their language choice at the start of a school year, subject to availability and programme requirements. Families can contact our academic team for guidance.",
-      icon: "🔄",
       color: "bg-[#F3EFFF]",
     },
     {
       title: "Languages and Exams",
+      icon: ClipboardCheck,
       description:
         "On the British pathway, a language can be taken as an International GCSE subject in Grades 9–10. On the Indian pathway, NIOS offers language subjects at Secondary and Senior Secondary level. Subject availability depends on the pathway.",
-      icon: "✏️",
       color: "bg-[#E9FFF5]",
     },
     {
       title: "Supporting a Language at Home",
+      icon: MessageCircle,
       description:
         "Children improve fastest when they hear and use a language outside lessons. Simple habits help, such as watching a short programme, reading a picture book together or talking to grandparents in a home language.",
-      icon: "🏡",
       color: "bg-[#FFF9E8]",
     },
   ];
@@ -73,21 +90,21 @@ const Languages = () => {
       title: "Watch Together",
       description:
         "Watch a short programme or video in the language your child is learning.",
-      icon: "📺",
+      icon: Tv,
       color: "bg-blue-50",
     },
     {
       title: "Read Together",
       description:
         "Read picture books, stories or simple reading materials to build vocabulary and comprehension.",
-      icon: "📖",
+      icon: BookOpen,
       color: "bg-purple-50",
     },
     {
       title: "Speak Together",
       description:
         "Encourage conversations with family members, including grandparents, using a home or heritage language.",
-      icon: "🗣️",
+      icon: MessageCircle,
       color: "bg-pink-50",
     },
   ];
@@ -114,7 +131,6 @@ const Languages = () => {
   return (
     <div className="min-h-screen bg-white font-['Nunito',sans-serif] text-[#24304D]">
 
-
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#F0F7FF] via-white to-[#FFF5E9] px-4 pb-20 pt-24 md:pb-28">
         <div className="absolute -left-20 top-20 h-72 w-72 rounded-full bg-blue-200/30 blur-3xl" />
@@ -134,7 +150,7 @@ const Languages = () => {
             {/* Hero Content */}
             <div>
               <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#FFE5EF] px-4 py-2 text-sm font-bold text-[#9D315B]">
-                ⭐ Languages
+              Languages
               </span>
 
               <h1 className="mb-6 font-['Fredoka',sans-serif] text-4xl font-bold leading-tight text-[#14215B] md:text-5xl lg:text-6xl">
@@ -168,7 +184,7 @@ const Languages = () => {
               <div className="mt-8 flex flex-wrap gap-3">
                 <div className="rounded-2xl border border-blue-100 bg-white px-4 py-3 shadow-sm">
                   <span className="block font-bold text-[#14215B]">
-                    🟢 Live online classes
+                    <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-emerald-500" />Live online classes</span>
                   </span>
                   <span className="text-sm text-gray-500">
                     Nursery to Grade 12
@@ -177,7 +193,7 @@ const Languages = () => {
 
                 <div className="rounded-2xl border border-orange-100 bg-white px-4 py-3 shadow-sm">
                   <span className="block font-bold text-[#14215B]">
-                    ⭐ Admissions open
+                    <span className="inline-flex items-center gap-2"><GraduationCap size={16} aria-hidden="true" />Admissions open</span>
                   </span>
                   <span className="text-sm text-gray-500">2027-28</span>
                 </div>
@@ -197,7 +213,7 @@ const Languages = () => {
               </div>
 
               <div className="absolute -bottom-6 -left-6 rounded-2xl bg-white p-4 shadow-xl md:-left-10">
-                <span className="text-2xl">🌍</span>
+                <Globe2 size={26} className="text-blue-600" aria-hidden="true" />
                 <p className="mt-1 font-bold text-[#14215B]">
                   Learn languages
                 </p>
@@ -205,7 +221,7 @@ const Languages = () => {
               </div>
 
               <div className="absolute -right-4 -top-6 rounded-2xl bg-[#FFE7B3] p-4 shadow-lg md:-right-6">
-                <p className="font-bold text-[#14215B]">🎓 2027-28</p>
+                <p className="inline-flex items-center gap-2 font-bold text-[#14215B]"><GraduationCap size={18} aria-hidden="true" />2027-28</p>
                 <p className="text-sm text-gray-700">Admissions open</p>
               </div>
             </div>
@@ -218,8 +234,8 @@ const Languages = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="rounded-3xl border border-green-100 bg-white p-8 shadow-sm md:p-10">
             <div className="flex flex-col gap-6 md:flex-row md:items-start">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#14215B] text-3xl">
-                💡
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#14215B] text-white">
+                <LanguagesIcon size={30} strokeWidth={1.8} aria-hidden="true" />
               </div>
 
               <div>
@@ -250,29 +266,27 @@ const Languages = () => {
               Language learning journey
             </span>
 
-            <h2 className="font-['Fredoka',sans-serif] text-3xl text-center font-bold text-[#14215B] md:text-4xl">
-              How Language Choices Work by Stage
-            </h2>
+           <h2 className="font-['Fredoka',sans-serif] text-center text-3xl font-bold text-[#14215B] md:text-4xl">
+  How Language Choices Work by Stage
+</h2>
 
-            <p
-              className="mx-auto mt-4 block w-full max-w-2xl text-center text-lg leading-relaxed text-gray-600"
-              style={{ textAlign: "center" }}
-            >
-              Language learning grows alongside your child's academic journey,
-              from the first words to advanced academic study.
-            </p>
+<p className="mx-auto mt-4 w-full text-center text-lg leading-relaxed text-gray-600 md:whitespace-nowrap">
+  Language learning grows alongside your child's academic journey, from the first words to advanced academic study.
+</p>
           </div>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {languageStages.map((stage, index) => (
+            {languageStages.map((stage, index) => {
+              const Icon = stage.icon;
+              return (
               <div
                 key={stage.title}
                 className={`${stage.color} group rounded-3xl border border-white p-8 shadow-sm transition hover:-translate-y-2 hover:shadow-xl`}
               >
                 <div
-                  className={`mb-6 flex h-16 w-16 items-center justify-center rounded-2xl ${stage.iconBg} text-3xl`}
+                  className={`mb-6 flex h-16 w-16 items-center justify-center rounded-2xl ${stage.iconBg} text-[#14215B]`}
                 >
-                  {stage.icon}
+                  <Icon size={30} strokeWidth={1.8} aria-hidden="true" />
                 </div>
 
                 <span className="mb-3 inline-block text-sm font-bold text-gray-500">
@@ -287,93 +301,112 @@ const Languages = () => {
                   {stage.description}
                 </p>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Language Features */}
-      <section className="bg-[#FFF8E6] px-4 py-16 md:py-24">
-        <div className="container mx-auto max-w-7xl">
-          <div className="mb-12 text-center">
-            <h2 className="font-['Fredoka',sans-serif] text-3xl font-bold text-[#14215B] md:text-4xl">
-              Languages Beyond the Classroom
-            </h2>
+     {/* Language Features */}
+<section className="bg-[#FFF8E6] px-4 py-16 md:py-24">
+  <div className="container mx-auto max-w-7xl">
 
-            <p
-              className="mx-auto mt-4 block w-full max-w-2xl text-center text-lg leading-relaxed text-gray-600"
-              style={{ textAlign: "center" }}
-            >
-              We help students develop language confidence through meaningful
-              learning, communication and everyday practice.
+    {/* Section Heading */}
+    <div className="mb-12 text-center">
+      <h2 className="font-['Fredoka',sans-serif] text-3xl font-bold text-[#14215B] md:text-4xl">
+        Languages Beyond the Classroom
+      </h2>
+
+      <p className="mx-auto mt-4 w-full  text-lg leading-relaxed text-gray-600">
+        We help students develop language confidence through meaningful
+        learning, communication and everyday practice.
+      </p>
+    </div>
+
+    {/* Feature Cards */}
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+      {languageFeatures.map((feature) => {
+        const Icon = feature.icon;
+
+        return (
+          <div
+            key={feature.title}
+            className={`${feature.color} flex flex-col items-center rounded-3xl border border-white p-8 text-center shadow-sm transition hover:shadow-lg`}
+          >
+            {/* Centered Icon */}
+            <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#14215B] shadow-sm">
+              <Icon size={26} strokeWidth={1.8} aria-hidden="true" />
+            </div>
+
+            {/* Centered Heading */}
+            <h3 className="mb-4 w-full text-center font-['Fredoka',sans-serif] text-2xl font-bold text-[#14215B]">
+              {feature.title}
+            </h3>
+
+            {/* Centered Description */}
+            <p className="w-full text-center leading-relaxed text-gray-600">
+              {feature.description}
             </p>
           </div>
+        );
+      })}
+    </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            {languageFeatures.map((feature) => (
-              <div
-                key={feature.title}
-                className={`${feature.color} rounded-3xl border border-white p-8 shadow-sm transition hover:shadow-lg`}
-              >
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-2xl shadow-sm">
-                  {feature.icon}
-                </div>
+  </div>
+</section>
 
-                <h3 className="mb-4 font-['Fredoka',sans-serif] text-2xl font-bold text-[#14215B]">
-                  {feature.title}
-                </h3>
+    {/* Supporting Languages at Home */}
+<section className="px-4 py-16 md:py-24">
+  <div className="container mx-auto max-w-7xl">
 
-                <p className="leading-relaxed text-gray-600">
-                  {feature.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+    {/* Section Heading */}
+    <div className="mb-12 text-center">
+      <span className="mb-3 inline-block rounded-full bg-pink-100 px-4 py-2 text-sm font-bold text-pink-700">
+        Learning together
+      </span>
 
-      {/* Supporting Languages at Home */}
-      <section className="px-4 py-16 md:py-24">
-        <div className="container mx-auto max-w-7xl">
-          <div className="mb-12 text-center">
-            <span className="mb-3 inline-block rounded-full bg-pink-100 px-4 py-2 text-sm font-bold text-pink-700">
-              Learning together
-            </span>
+      <h2 className="font-['Fredoka',sans-serif] text-3xl font-bold text-[#14215B] md:text-4xl">
+        Make Language Learning a Part of Everyday Life
+      </h2>
 
-            <h2 className="font-['Fredoka',sans-serif] text-3xl font-bold text-[#14215B] md:text-4xl">
-              Make Language Learning a Part of Everyday Life
-            </h2>
+      <p className="mx-auto w-full text-center text-lg leading-relaxed text-gray-600">
+        Children improve fastest when they hear and use a language outside
+        lessons. Simple family activities can make language learning
+        natural, enjoyable and consistent.
+      </p>
+    </div>
 
-            <p
-              className="mx-auto mt-4 block w-full max-w-3xl text-center text-lg leading-relaxed text-gray-600"
-              style={{ textAlign: "center" }}
-            >
-              Children improve fastest when they hear and use a language outside
-              lessons. Simple family activities can make language learning
-              natural, enjoyable and consistent.
+    {/* Activity Cards */}
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+      {homeActivities.map((activity) => {
+        const Icon = activity.icon;
+
+        return (
+          <div
+            key={activity.title}
+            className={`${activity.color} flex flex-col items-center rounded-3xl p-8 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg`}
+          >
+            {/* Centered Icon */}
+            <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-[#14215B] shadow-sm">
+              <Icon size={28} strokeWidth={1.8} aria-hidden="true" />
+            </div>
+
+            {/* Centered Heading */}
+            <h3 className="mb-3 w-full text-center font-['Fredoka',sans-serif] text-xl font-bold text-[#14215B]">
+              {activity.title}
+            </h3>
+
+            {/* Centered Description */}
+            <p className="w-full text-center leading-relaxed text-gray-600">
+              {activity.description}
             </p>
           </div>
+        );
+      })}
+    </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {homeActivities.map((activity) => (
-              <div
-                key={activity.title}
-                className={`${activity.color} rounded-3xl p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-lg`}
-              >
-                <div className="mb-5 text-4xl">{activity.icon}</div>
-
-                <h3 className="mb-3 font-['Fredoka',sans-serif] text-xl font-bold text-[#14215B]">
-                  {activity.title}
-                </h3>
-
-                <p className="leading-relaxed text-gray-600">
-                  {activity.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+  </div>
+</section>
 
       {/* Explore More */}
       <section className="bg-[#FFEDE5] px-4 py-12">

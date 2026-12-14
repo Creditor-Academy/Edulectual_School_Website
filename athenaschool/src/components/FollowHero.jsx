@@ -71,19 +71,13 @@ const FollowHero = () => {
             {/* Outer Decorative Shape */}
             <div className="absolute w-[90%] h-[80%] bg-[#f6c34a] rounded-[45%_55%_50%_50%] rotate-[-8deg]" />
 
-            {/* Middle Shape */}
-            <div className="absolute w-[85%] h-[75%] bg-teal-600 rounded-[55%_45%_45%_55%] rotate-[5deg]" />
-
-            {/* Inner Shape */}
-            <div className="relative w-[80%] h-[70%] bg-white rounded-[50%] overflow-hidden shadow-xl flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-100 via-white to-teal-100" />
-
-              {/* FLOWW Illustration Placeholder */}
-              <div className="relative z-10 text-center px-6">
+            {/* Image fills the green shape while retaining its organic silhouette */}
+            <div className="absolute w-[85%] h-[75%] overflow-hidden rounded-[55%_45%_45%_55%] rotate-[5deg] border-[10px] border-teal-700 bg-white p-2 shadow-xl">
+              <div className="h-full w-full overflow-hidden rounded-[55%_45%_45%_55%] bg-white">
                 <img
                   src="/assets/images/child.webp"
                   alt="A child learning with an AI robot"
-                  className="mx-auto h-40 w-40 rounded-full border-4 border-teal-600 object-cover shadow-lg sm:h-56 sm:w-56"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
             </div>

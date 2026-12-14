@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  Plus,
-  Minus,
   CheckCircle2,
   Send,
   RotateCcw,
@@ -13,17 +11,15 @@ import {
   GraduationCap,
   Sparkles,
   MessageCircle,
-  Clock,
-  ShieldCheck,
   BadgeCheck,
 } from "lucide-react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 import ReferParentImg1 from "../../assets/optimized/refer-page-image1.webp";
 import ReferParentImg2 from "../../assets/optimized/refer-page-image2.webp";
 import RewardImg from "../../assets/optimized/rewards.webp";
 
 const ReferAParent = () => {
-  const [isTermsOpen, setIsTermsOpen] = useState(false);
   const [email, setEmail] = useState("");
   const [formMessage, setFormMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -197,7 +193,7 @@ const ReferAParent = () => {
               <div className="flex flex-wrap gap-4">
                 <a
                   href="#referral-code"
-                  className="group inline-flex items-center gap-3 rounded-xl bg-[#074D8D] px-7 py-4 text-xs font-black uppercase tracking-widest text-white shadow-xl transition-all hover:-translate-y-1 hover:bg-[#063d70]"
+                  className="group inline-flex items-center gap-3 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-[#FFD54F]"
                 >
                   Get My Referral Code
                   <ArrowRight
@@ -540,33 +536,14 @@ const ReferAParent = () => {
           </div>
 
           <div className="overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-sm">
-            <button
-              type="button"
-              aria-expanded={isTermsOpen}
-              aria-controls="referral-terms-content"
-              onClick={() => setIsTermsOpen(!isTermsOpen)}
-              className="flex w-full items-center justify-between gap-5 p-6 text-left transition-colors hover:bg-gray-50 sm:p-8"
-            >
+            <div className="flex w-full items-center justify-between gap-5 p-6 text-left sm:p-8">
               <span className="text-sm font-black uppercase tracking-widest text-[#074D8D] sm:text-base">
                 Referral Terms &amp; Conditions and FAQs
               </span>
 
-              <span
-                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-all ${
-                  isTermsOpen
-                    ? "rotate-180 bg-[#074D8D] text-white"
-                    : "bg-blue-50 text-[#074D8D]"
-                }`}
-              >
-                {isTermsOpen ? <Minus size={20} /> : <Plus size={20} />}
-              </span>
-            </button>
+            </div>
 
-            {isTermsOpen && (
-              <div
-                id="referral-terms-content"
-                className="border-t border-gray-100 p-6 sm:p-8"
-              >
+            <div className="border-t border-gray-100 p-6 sm:p-8">
                 <div className="mb-12">
                   <h3 className="mb-6 text-xl font-black text-[#074D8D]">
                     Terms in Brief
@@ -601,19 +578,14 @@ const ReferAParent = () => {
                         key={index}
                         className="rounded-2xl border border-gray-100 bg-gray-50/70 p-6"
                       >
-                        <h4 className="mb-3 font-black leading-6 text-[#074D8D]">
+                        <h4 className="font-black leading-6 text-[#074D8D]">
                           {faq.question}
                         </h4>
-
-                        <p className="text-sm leading-7 text-gray-500">
-                          {faq.answer}
-                        </p>
                       </div>
                     ))}
                   </div>
                 </div>
-              </div>
-            )}
+            </div>
           </div>
 
           <p className="mt-5 text-center text-xs leading-6 text-gray-400">
@@ -653,87 +625,8 @@ const ReferAParent = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="px-6 py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-[#074D8D] px-7 py-16 shadow-2xl sm:px-14 sm:py-20 lg:px-20">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-2xl" />
-          <div className="absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-[#FFC107]/20 blur-2xl" />
-
-          <div className="relative z-10 grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-8">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2 text-xs font-black uppercase tracking-widest text-amber-300">
-                <Clock size={15} />
-                Admissions Open
-              </span>
-
-              <h2 className="mb-7 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl">
-                Admissions for{" "}
-                <span className="text-[#FFC107]">2027-28</span> Are Open
-              </h2>
-
-              <p className="mb-6 max-w-2xl text-base leading-8 text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The ₹999 / USD 12 registration fee is
-                waived during our launch.
-              </p>
-
-              <p className="mb-8 text-sm font-bold leading-7 text-white">
-                Annual fees from{" "}
-                <span className="text-[#FFC107]">₹71,000</span> (India) /{" "}
-                <span className="text-[#FFC107]">USD 2,200</span>{" "}
-                (international families).
-                <Link
-                  to="/fees"
-                  className="ml-2 inline-flex items-center gap-1 text-amber-300 underline underline-offset-4 transition-colors hover:text-white"
-                >
-                  See full fees <ArrowRight size={15} />
-                </Link>
-              </p>
-
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a Free 2-Week Trial
-                  <ArrowRight size={16} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="hidden lg:col-span-4 lg:block">
-              <div className="rounded-[2rem] border border-white/20 bg-white/10 p-7 backdrop-blur-sm">
-                <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#FFC107] text-[#074D8D]">
-                  <Gift size={32} />
-                </div>
-
-                <h3 className="mb-3 text-xl font-black text-white">
-                  Share the opportunity
-                </h3>
-
-                <p className="text-sm leading-7 text-blue-100">
-                  Introduce a family to Athena AI School and help them discover
-                  flexible online learning.
-                </p>
-
-                <div className="mt-6 flex items-center gap-3 border-t border-white/20 pt-5">
-                  <ShieldCheck className="text-[#FFC107]" size={25} />
-                  <span className="text-xs font-bold text-white">
-                    A thank-you credit for both families
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+            {/* Final admissions card shared with the Home page */}
+      <AdmissionsCTA applyHref="/apply-now#apply" />
     </main>
   );
 };

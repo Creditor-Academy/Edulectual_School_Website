@@ -126,11 +126,10 @@ const LearningGarage = () => {
 
         {/* Explore links from the HTML page */}
         <LearningGarageExploreSection />
-        <AdmissionsCTA />
-
         <div id="contact">
           <LearningGarageCTA />
         </div>
+        <AdmissionsCTA />
       </main>
 
       {/* Mobile sticky admissions buttons */}

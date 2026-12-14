@@ -265,7 +265,7 @@ function Fees() {
             <h2 className="text-3xl font-extrabold text-[#172554] lg:text-4xl">
               Annual Tuition 2027-28
             </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
+            <p className="mx-auto mt-4 text-base leading-7 text-slate-600 sm:text-lg">
               Transparent annual tuition for Indian and international families.
               Choose the pathway that best suits your child's educational goals.
             </p>
@@ -374,19 +374,19 @@ function Fees() {
           <div className="absolute -bottom-20 -left-16 h-80 w-80 rounded-full bg-[#ffe9c8]/80 blur-2xl" />
           <div className="relative mx-auto max-w-[1200px]">
           <div className="overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-2xl">
-            <div className="bg-gradient-to-r from-[#172554] via-[#236fa5] to-[#0f766e] p-8 text-white md:p-12">
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-xs font-black uppercase tracking-widest text-white ring-1 ring-white/30">
-                <Star size={16} />
+            <div className="bg-gradient-to-r from-[#eaf2ff] via-[#f4f0ff] to-[#e9faf5] p-8 text-[#14215B] md:p-12">
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-xs font-black uppercase tracking-widest text-blue-700 ring-1 ring-blue-100">
+                <Star size={16} className="text-amber-500" />
                 Founding Family Offer
               </div>
 
-              <h2 className="mb-4 text-3xl font-black text-[#ffc928] md:text-5xl">
+              <h2 className="mb-4 text-3xl font-black text-[#14215B] md:text-5xl">
                 25% Off Year 1
               </h2>
-              <p className="mb-4 text-xl font-bold text-[#ffc928]">
+              <p className="mb-4 text-xl font-bold text-teal-700">
                 Fee locked for 3 years
               </p>
-              <p className="max-w-3xl leading-relaxed text-[#ffc928]">
+              <p className="max-w-3xl leading-relaxed text-slate-600">
                 Enrol by 31 March 2027 to join as a founding family.
                 Enjoy 25% off your first year's tuition.
               </p>

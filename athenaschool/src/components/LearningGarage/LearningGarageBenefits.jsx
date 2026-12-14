@@ -1,36 +1,37 @@
 import React from 'react';
+import { Footprints, Gauge, Clock3, Wrench, UsersRound, Laptop } from 'lucide-react';
 
 const LearningGarageBenefits = () => {
   const benefits = [
     {
       title: "Learning by doing builds confidence",
       description: "Children can touch, build, and experiment.",
-      icon: "👐"
+      icon: Footprints
     },
     {
       title: "Children learn at their own pace",
       description: "No pressure to \"keep up\". Every learner's journey is unique.",
-      icon: "🚶"
+      icon: Gauge
     },
     {
       title: "Short programmes avoid pressure",
       description: "Flexible commitments that fit into busy schedules.",
-      icon: "⏱️"
+      icon: Clock3
     },
     {
       title: "Skills go beyond textbooks",
       description: "Real-world skills in technology and problem-solving.",
-      icon: "🛠️"
+      icon: Wrench
     },
     {
       title: "Projects build teamwork & communication",
       description: "Collaborating with peers on exciting challenges.",
-      icon: "🤝"
+      icon: UsersRound
     },
     {
       title: "Parents can wait or work",
       description: "Free Wi-Fi + comfortable workspaces available for parents.",
-      icon: "💻"
+      icon: Laptop
     }
   ];
 
@@ -45,15 +46,18 @@ const LearningGarageBenefits = () => {
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {benefits.map((benefit, index) => (
+          {benefits.map((benefit, index) => {
+            const Icon = benefit.icon;
+            return (
             <div key={index} className="flex items-start gap-4 rounded-[1.5rem] border border-slate-100 bg-white p-6 shadow-sm">
-              <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-blue-50 text-2xl">{benefit.icon}</div>
+              <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-blue-50 text-2xl"><Icon size={24} strokeWidth={1.8} aria-hidden="true" /></div>
               <div>
                 <h3 className="mb-2 text-lg font-extrabold text-slate-900">{benefit.title}</h3>
                 <p className="text-sm leading-6 text-slate-600">{benefit.description}</p>
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
 
         <div className="mt-12 grid md:grid-cols-2 gap-8">

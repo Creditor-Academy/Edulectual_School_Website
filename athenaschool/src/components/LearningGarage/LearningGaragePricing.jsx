@@ -34,7 +34,7 @@ const LearningGaragePricing = () => {
           <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Access & Pricing
           </h2>
-          <p className="mx-auto mt-4 mb-8 max-w-3xl text-left text-sm leading-7 text-slate-600 sm:text-base">
+          <p className="mx-auto text-slate-600 sm:text-base">
   How Learning Garage Works: 1 session = 90 minutes. Max 2 sessions per day. Attend any Garage, at any available slot. Certificates earned through outcomes.
 </p>
           

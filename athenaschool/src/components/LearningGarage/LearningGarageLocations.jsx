@@ -1,4 +1,5 @@
 import React from 'react';
+import { Clock3 } from 'lucide-react';
 
 const LearningGarageLocations = () => {
   const locations = [
@@ -6,7 +7,7 @@ const LearningGarageLocations = () => {
       name: "Bangalore",
       status: "Open Now",
       address: "110, Grace Towers, 1st Floor,\nOld Madras Road, Halasuru,\nBangalore - 560038,\nKarnataka, India",
-      hours: "🕒 Open Tue–Sun, 11:00 am – 7:00 pm\nMonday's Closed",
+      hours: "Open Tue-Sun, 11:00 am to 7:00 pm; Mondays closed",
       buttonText: "Register Now"
     },
     {
@@ -40,7 +41,7 @@ const LearningGarageLocations = () => {
           <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Where to Find Our Learning Garages
           </h2>
-          <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
+          <p className="mx-auto mt-4 sm:text-lg">
             Our Learning Garages are vibrant, safe, and purpose-built spaces designed for hands-on learning and collaboration.
           </p>
         </div>
@@ -65,7 +66,10 @@ const LearningGarageLocations = () => {
                 </p>
               </div>
               
-              <div className="mb-6">
+              <div className="mb-6 flex items-start justify-center gap-2">
+                {location.hours !== "Coming Soon" && (
+                  <Clock3 size={16} className="mt-1 shrink-0 text-blue-600" aria-hidden="true" />
+                )}
                 <p className="whitespace-pre-line text-center text-sm leading-6 text-slate-600">
                   {location.hours}
                 </p>

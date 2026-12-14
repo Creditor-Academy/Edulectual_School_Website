@@ -226,7 +226,7 @@ const MusicArtsPartner = () => {
               What Children Can Learn
             </h2>
 
-            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">
+            <p className="mx-auto text-slate-700 md:text-lg">
               Children can explore a variety of creative activities, develop
               new skills and discover their interests through guided learning
               experiences.
@@ -312,7 +312,7 @@ const MusicArtsPartner = () => {
               How It Works
             </h2>
 
-            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">
+            <p className="mx-auto text-slate-700 md:text-lg">
               Getting started with a creative activity is easy. Our team helps
               families find the right activity and plan classes around their
               child's learning schedule.

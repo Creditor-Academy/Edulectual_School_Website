@@ -1,7 +1,7 @@
 import React from 'react';
 
 const LearningGarageHero = () => (
-  <section className="bg-[#f5f8fc] px-5 py-16 sm:px-6 lg:px-10 lg:py-24">
+  <section className="bg-[#f5f8fc] px-5 py-10 sm:px-6 sm:py-12 lg:px-10 lg:py-16">
     <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
       <div className="max-w-xl">
         <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-teal-700 shadow-sm">
@@ -28,12 +28,12 @@ const LearningGarageHero = () => (
         </div>
       </div>
 
-      <div className="relative mx-auto w-full max-w-[560px]">
+      <div className="relative mx-auto w-full max-w-[460px]">
         <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#cdeee6]" />
         <img
           src="/assets/images/robotics-group.jpg"
           alt="Learners building robotics projects together"
-          className="relative h-[320px] w-full rounded-[1.75rem] object-cover shadow-xl sm:h-[420px]"
+          className="relative h-[250px] w-full rounded-[1.75rem] object-cover shadow-xl sm:h-[320px]"
         />
         <div className="absolute -bottom-5 left-5 rounded-2xl bg-white px-5 py-4 shadow-lg sm:left-8">
           <p className="font-extrabold text-[#172554]">Learn by doing</p>
