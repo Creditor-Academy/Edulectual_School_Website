@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import AdmissionsCTA from "./AdmissionsCTA";
 import {
   GraduationCap,
@@ -12,14 +12,10 @@ import {
   CheckCircle,
   TrendingUp,
   Lightbulb,
-  Menu,
-  X,
   ChevronDown,
 } from "lucide-react";
 
 const About = () => {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
   // ================= NAVIGATION =================
   const navigation = [
     {
@@ -193,25 +189,9 @@ const About = () => {
 
 
       {/* ================= HEADER ================= */}
-      <header className="bg-white sticky top-0 z-40 shadow-sm">
+      <header className="hidden xl:block bg-white sticky top-0 z-40 shadow-sm">
         <div className="max-w-7xl mx-auto px-5 lg:px-8">
           <div className="flex items-center justify-between py-4">
-
-            {/* LOGO */}
-            <a href="/" className="flex items-center gap-3 shrink-0">
-              <div className="w-12 h-12 bg-[#2563EB] rounded-2xl flex items-center justify-center">
-                <GraduationCap size={28} className="text-white" />
-              </div>
-
-              <div>
-                <span className="font-[Fredoka] text-xl md:text-2xl font-bold text-[#14215B]">
-                  Athena AI School
-                </span>
-                <span className="block text-[10px] tracking-[3px] font-bold text-[#2563EB]">
-                  ONLINE SCHOOL
-                </span>
-              </div>
-            </a>
 
             {/* DESKTOP MENU */}
             <nav className="hidden xl:flex items-center gap-5">
@@ -259,87 +239,21 @@ const About = () => {
               </Button>
             </div>
 
-            {/* MOBILE BUTTON */}
-            <button
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="xl:hidden p-3 rounded-xl bg-blue-50 text-blue-600"
-              aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
-            >
-              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
           </div>
         </div>
-
-        {/* ================= MOBILE MENU ================= */}
-        {mobileMenuOpen && (
-          <div className="xl:hidden bg-white border-t border-blue-100 shadow-lg max-h-[80vh] overflow-y-auto">
-            <nav className="px-5 py-4 space-y-2">
-              {navigation.map((item) => (
-                <div key={item.name}>
-                  {item.children ? (
-                    <details className="group">
-                      <summary className="cursor-pointer list-none flex items-center justify-between py-3 font-bold text-[#14215B]">
-                        {item.name}
-                        <ChevronDown
-                          size={18}
-                          className="group-open:rotate-180 transition-transform"
-                        />
-                      </summary>
-
-                      <div className="pl-4 pb-3 space-y-1">
-                        <a
-                          href={item.link}
-                          className="block py-2 text-blue-600 font-semibold"
-                        >
-                          View {item.name}
-                        </a>
-
-                        {item.children.map(([text, link]) => (
-                          <a
-                            key={text}
-                            href={link}
-                            className="block py-2 text-sm text-gray-600 hover:text-blue-600"
-                          >
-                            {text}
-                          </a>
-                        ))}
-                      </div>
-                    </details>
-                  ) : (
-                    <a
-                      href={item.link}
-                      className="block py-3 font-bold text-[#14215B]"
-                    >
-                      {item.name}
-                    </a>
-                  )}
-                </div>
-              ))}
-
-              <div className="flex flex-col gap-3 pt-4">
-                <Button href="/apply-now#free-trial">
-                  Book a free 2-week trial
-                </Button>
-                <Button href="/apply-now#apply" variant="secondary">
-                  Apply for 2027-28
-                </Button>
-              </div>
-            </nav>
-          </div>
-        )}
       </header>
 
       {/* ================= HERO ================= */}
-      <section className="relative overflow-hidden bg-[#FFF9F2] py-16 md:py-24">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] py-10 md:py-14">
 
         {/* DECORATIONS */}
         <div className="absolute -top-24 -right-24 w-80 h-80 bg-blue-200/40 rounded-full blur-3xl" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-yellow-200/30 rounded-full blur-3xl" />
 
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="max-w-[1200px] mx-auto px-5 lg:px-10 relative z-10">
 
           {/* BREADCRUMB */}
-          <nav className="text-sm text-gray-500 mb-10">
+          <nav className="text-sm text-slate-500 mb-8">
             <a href="/" className="hover:text-blue-600">
               Home
             </a>
@@ -349,21 +263,21 @@ const About = () => {
             <span className="text-[#14215B] font-semibold">About Us</span>
           </nav>
 
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
 
             {/* HERO CONTENT */}
             <div>
-              <span className="inline-flex items-center gap-2 bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-bold text-sm">
+              <span className="inline-flex items-center gap-2 bg-white/90 text-teal-700 px-4 py-2 rounded-full font-extrabold text-sm shadow-sm">
                 <Star size={15} className="fill-yellow-400 text-yellow-400" />
                 About Us
               </span>
 
-              <h1 className="font-[Fredoka] text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mt-6 text-[#14215B]">
+              <h1 className="text-[#172554] text-4xl sm:text-5xl lg:text-[48px] leading-[1.15] font-extrabold tracking-tight mt-5">
                 About Athena AI School{" "}
                 <span className="text-[#2563EB]">Online School</span>
               </h1>
 
-              <p className="text-lg text-gray-600 leading-relaxed mt-6">
+              <p className="text-[14px] text-slate-600 leading-[1.85] mt-5">
                 Athena AI School is an online school for children
                 from Nursery to Grade 12. We teach two pathways, the Pearson
                 Edexcel British curriculum and the Indian curriculum with NIOS
@@ -372,7 +286,7 @@ const About = () => {
                 the 2027-28 academic year.
               </p>
 
-              <div className="flex flex-wrap gap-4 mt-8">
+              <div className="flex flex-wrap gap-3 mt-6">
                 <Button href="/apply-now#free-trial">
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Button>
@@ -383,7 +297,7 @@ const About = () => {
               </div>
 
               {/* HERO HIGHLIGHTS */}
-              <div className="flex flex-wrap gap-6 mt-10">
+              <div className="flex flex-wrap gap-5 mt-7">
                 <div className="flex items-center gap-3">
                   <div className="bg-white p-3 rounded-2xl shadow-sm">
                     <GraduationCap className="text-blue-600" size={24} />
@@ -457,8 +371,8 @@ const About = () => {
       </section>
 
       {/* ================= OUR STORY ================= */}
-      <section className="py-20 md:py-24 px-6 bg-[#EAF6FF]">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <section className="py-16 md:py-20 px-5 lg:px-10 bg-[#f8fafc]">
+        <div className="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
 
           {/* IMAGE */}
           <div className="relative">
@@ -512,8 +426,8 @@ const About = () => {
       </section>
 
       {/* ================= FOUNDERS ================= */}
-      <section className="py-20 md:py-24 px-6 bg-white">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-16 md:py-20 px-5 lg:px-10 bg-white">
+        <div className="max-w-[1200px] mx-auto">
 
           <SectionHeading
             eyebrow="The People Behind Athena"
@@ -521,22 +435,22 @@ const About = () => {
             description="Athena AI School is led by the co-founders of Athena LMS, the learning platform company behind our technology."
           />
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
 
             {/* FOUNDER 1 */}
-            <div className="bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="bg-[#EDE4FF] p-4">
-                <div className="overflow-hidden rounded-2xl">
+            <div className="flex flex-col sm:flex-row bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300">
+              <div className="w-full sm:w-[40%] shrink-0 bg-[#EDE4FF] p-3 sm:p-4 flex items-center">
+                <div className="w-full overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-paulmichael.jpg"
                     alt="PaulMichael Rowland, Co-Founder of Athena AI School"
                     loading="lazy"
-                    className="w-full h-80 object-cover"
+                    className="w-full h-56 sm:h-full sm:min-h-[300px] object-cover"
                   />
                 </div>
               </div>
 
-              <div className="p-8">
+              <div className="p-6 sm:p-7 flex-1">
                 <h3 className="font-[Fredoka] text-2xl font-bold text-[#14215B]">
                   PaulMichael Rowland
                 </h3>
@@ -555,19 +469,19 @@ const About = () => {
             </div>
 
             {/* FOUNDER 2 */}
-            <div className="bg-white rounded-3xl overflow-hidden border border-blue-100 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="bg-[#DCEEFF] p-4">
-                <div className="overflow-hidden rounded-2xl">
+            <div className="flex flex-col sm:flex-row bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300">
+              <div className="w-full sm:w-[40%] shrink-0 bg-[#DCEEFF] p-3 sm:p-4 flex items-center">
+                <div className="w-full overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-javed.jpg"
                     alt="Javed Irshad, Co-Founder of Athena AI School"
                     loading="lazy"
-                    className="w-full h-80 object-cover"
+                    className="w-full h-56 sm:h-full sm:min-h-[300px] object-cover"
                   />
                 </div>
               </div>
 
-              <div className="p-8">
+              <div className="p-6 sm:p-7 flex-1">
                 <h3 className="font-[Fredoka] text-2xl font-bold text-[#14215B]">
                   Javed Irshad
                 </h3>
