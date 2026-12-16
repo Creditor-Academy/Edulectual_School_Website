@@ -147,7 +147,7 @@ export default function HowItWorks() {
       className={`inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 rounded-full font-bold transition-all duration-300 ${
         primary
           ? "bg-blue-600 text-white shadow-lg shadow-blue-200 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-          : "hover:-translate-y-1 border-2 border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white"
+          : "bg-yellow-400 border border-yellow-400 text-blue-950 shadow-md hover:-translate-y-1 hover:bg-yellow-500 hover:border-yellow-500"
       }`}
     >
       {children}
@@ -699,7 +699,7 @@ export default function HowItWorks() {
       <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 shadow-2xl">
         <Link
           to="/apply-now#apply"
-          className="flex-1 text-center border-2 border-blue-600 text-blue-700 rounded-full py-3 text-sm font-bold apply-2027-28-cta apply-2027-28-cta-blue"
+          className="flex-1 text-center border border-yellow-400 bg-yellow-400 text-blue-950 rounded-full py-3 text-sm font-bold apply-2027-28-cta"
         >
           Apply 2027-28
         </Link>

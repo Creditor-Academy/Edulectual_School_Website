@@ -1,4 +1,5 @@
 import React from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -179,17 +180,17 @@ const K12OnlineSchoolPage = () => {
   ];
 
   return (
-    <div className="bg-white text-slate-800 font-sans overflow-hidden">
+    <main className="g-home bg-white text-slate-800 font-sans overflow-hidden">
 
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-white to-yellow-50 py-20 md:py-28">
-        <div className="absolute top-10 right-10 w-64 h-64 bg-yellow-200 rounded-full blur-3xl opacity-30" />
-        <div className="absolute bottom-10 left-10 w-64 h-64 bg-blue-200 rounded-full blur-3xl opacity-30" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] pt-10 md:pt-14 pb-24 lg:pb-28">
+        <div className="absolute -top-24 -right-28 w-[380px] h-[380px] bg-[#ffe9c8] rounded-full opacity-80 blur-3xl" />
+        <div className="absolute -bottom-16 -left-20 w-64 h-64 bg-[#ccefe9] rounded-full opacity-80 blur-3xl" />
 
-        <div className="relative max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+        <div className="relative z-10 max-w-[1200px] mx-auto px-5 lg:px-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div>
-            <div className="text-sm text-slate-500 mb-6">
+            <div aria-label="Breadcrumb" className="text-sm text-slate-500 mb-6">
               <Link to="/" className="hover:text-blue-600">
                 Home
               </Link>{" "}
@@ -197,17 +198,17 @@ const K12OnlineSchoolPage = () => {
               <ChevronRight className="inline w-4 h-4" /> K12 Online School
             </div>
 
-            <span className="inline-flex items-center gap-2 bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-bold mb-6">
+            <span className="inline-flex items-center gap-2 bg-white/90 text-teal-700 px-4 py-2 rounded-full text-xs uppercase tracking-wider font-extrabold mb-6 shadow-sm">
               <Star size={16} fill="currentColor" />
               K12 Online School
             </span>
 
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-blue-900 leading-tight">
+            <h1 className="text-[#172554] text-4xl sm:text-5xl lg:text-[48px] leading-[1.15] font-extrabold tracking-tight">
               K12 Online School: Full-Time Schooling from Kindergarten to Grade
               12
             </h1>
 
-            <p className="mt-6 text-lg md:text-xl leading-relaxed text-slate-600">
+            <p className="mt-5 text-[15px] md:text-base leading-[1.85] text-slate-600">
               "K12" means the whole of school, from Kindergarten through to
               Grade 12. A K12 online school teaches all of those years online
               as a full-time school, not as tuition or an after-school course.
@@ -219,7 +220,7 @@ const K12OnlineSchoolPage = () => {
             <div className="flex flex-wrap gap-4 mt-8">
               <Link
                 to="/apply-now#free-trial"
-                className="inline-flex items-center gap-2 bg-blue-600 text-white px-7 py-4 rounded-full font-bold shadow-lg transition free-trial-cta trial-cta-no-hover"
+                className="inline-flex items-center gap-2 bg-[#ffc928] text-[#172554] px-6 py-3.5 rounded-full font-extrabold text-sm shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
               >
                 Book a free 2-week trial
                 <ArrowRight size={18} />
@@ -227,22 +228,22 @@ const K12OnlineSchoolPage = () => {
 
               <Link
                 to="/apply-now#apply"
-                className="inline-flex items-center gap-2 bg-white border-2 border-blue-200 text-blue-900 px-7 py-4 rounded-full font-bold hover:bg-blue-50 transition"
+                className="inline-flex items-center gap-2 bg-yellow-400 border-2 border-yellow-400 text-[#172554] px-6 py-3.5 rounded-full font-extrabold text-sm shadow-[0_4px_0_#d9a500] hover:bg-yellow-400 transition apply-2027-28-cta apply-2027-28-cta-blue"
               >
                 Apply for 2027–28
               </Link>
             </div>
 
-            <div className="grid grid-cols-2 gap-4 mt-10">
-              <div className="bg-white rounded-2xl shadow-sm p-5 border border-blue-100">
-                <div className="text-blue-600 font-bold text-2xl">
+            <div className="grid grid-cols-2 gap-4 mt-8">
+              <div className="bg-white/90 rounded-2xl shadow-sm p-5 border border-white">
+                <div className="text-[#0878a8] font-extrabold text-2xl">
                   Nursery–12
                 </div>
                 <p className="text-sm text-slate-500 mt-1">Complete schooling</p>
               </div>
 
-              <div className="bg-white rounded-2xl shadow-sm p-5 border border-yellow-100">
-                <div className="text-yellow-600 font-bold text-2xl">
+              <div className="bg-white/90 rounded-2xl shadow-sm p-5 border border-white">
+                <div className="text-[#b77900] font-extrabold text-2xl">
                   2 Pathways
                 </div>
                 <p className="text-sm text-slate-500 mt-1">
@@ -253,9 +254,9 @@ const K12OnlineSchoolPage = () => {
           </div>
 
           <div className="relative">
-            <div className="absolute inset-0 bg-blue-200 rounded-[3rem] rotate-3" />
+            <div className="absolute inset-0 bg-[#ccefe9] rounded-[3rem] rotate-3" />
 
-            <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
+            <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border-[8px] border-white">
               <img
                 src="/assets/images/screen-call.jpg"
                 alt="Laptop showing a video lesson"
@@ -289,14 +290,14 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* FULL-TIME SCHOOL CALLOUT */}
-      <section className="py-12 px-6 bg-emerald-50">
-        <div className="max-w-6xl mx-auto bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-emerald-100 flex flex-col md:flex-row items-start gap-6">
-          <div className="bg-emerald-500 text-white p-4 rounded-2xl">
+      <section className="py-14 px-5 lg:px-10 bg-[#f5f8fc]">
+        <div className="max-w-[1200px] mx-auto bg-gradient-to-br from-[#eaf7f2] via-white to-[#eef3ff] rounded-[2rem] p-8 md:p-12 shadow-sm border border-slate-100 flex flex-col md:flex-row items-start gap-6">
+          <div className="bg-white text-emerald-600 p-4 rounded-2xl shadow-sm">
             <Lightbulb size={30} />
           </div>
 
           <div>
-            <h2 className="text-2xl md:text-3xl font-bold text-blue-900">
+            <h2 className="text-2xl md:text-3xl font-extrabold text-[#172554]">
               Full-time school, not tuition
             </h2>
 
@@ -311,14 +312,14 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* STAGES */}
-      <section className="py-20 px-6">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-20 lg:py-24 px-5 lg:px-10 bg-white">
+        <div className="max-w-[1200px] mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
+            <span className="text-blue-600 font-bold uppercase tracking-[0.15em] text-sm">
               The learning journey
             </span>
 
-            <h2 className="text-4xl md:text-5xl font-extrabold text-blue-900 mt-4">
+            <h2 className="text-3xl lg:text-4xl font-extrabold text-[#172554] mt-4">
               Every stage under one roof
             </h2>
 
@@ -335,9 +336,9 @@ const K12OnlineSchoolPage = () => {
               return (
                 <div
                   key={stage.title}
-                  className="bg-white border border-blue-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all rounded-3xl p-7"
+                  className={`rounded-[1.75rem] border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all p-7 ${index % 4 === 0 ? "bg-[#eef3ff]" : index % 4 === 1 ? "bg-[#fff7e7]" : index % 4 === 2 ? "bg-[#eaf7f2]" : "bg-[#fff0f2]"}`}
                 >
-                  <div className="bg-blue-100 text-blue-600 p-4 rounded-2xl w-fit mb-6">
+                  <div className={`p-4 rounded-2xl w-fit mb-6 ${index % 4 === 0 ? "bg-white text-blue-600" : index % 4 === 1 ? "bg-white text-amber-600" : index % 4 === 2 ? "bg-white text-emerald-600" : "bg-white text-rose-600"}`}>
                     <Icon size={28} />
                   </div>
 
@@ -360,7 +361,7 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* CURRICULUM TABLE */}
-      <section className="bg-blue-50 py-20 px-6">
+      <section className="bg-[#f5f8fc] py-20 lg:py-24 px-5 lg:px-10">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-12">
             <div className="h-px flex-1 bg-blue-200" />
@@ -372,10 +373,10 @@ const K12OnlineSchoolPage = () => {
             <div className="h-px flex-1 bg-blue-200" />
           </div>
 
-          <div className="overflow-x-auto rounded-3xl bg-white shadow-sm">
+          <div className="overflow-x-auto rounded-[1.75rem] bg-white shadow-lg border border-slate-100">
             <table className="w-full text-left border-collapse min-w-[700px]">
               <thead>
-                <tr className="bg-blue-900 text-white uppercase text-sm tracking-wider">
+                <tr className="bg-[#172554] text-white uppercase text-sm tracking-wider">
                   <th className="py-5 px-6">Grade</th>
                   <th className="py-5 px-6">Level Focus</th>
                   <th className="py-5 px-6">What They Learn</th>
@@ -415,14 +416,14 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* WHY FAMILIES CHOOSE US */}
-      <section className="py-24 px-6 bg-white">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-20 lg:py-28 px-5 lg:px-10 bg-white">
+        <div className="max-w-[1200px] mx-auto">
           <div className="text-center mb-16">
-            <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
+            <span className="text-blue-600 font-bold uppercase tracking-[0.15em] text-sm">
               Our approach
             </span>
 
-            <h2 className="text-4xl md:text-5xl font-extrabold text-blue-900 mt-4">
+            <h2 className="text-3xl lg:text-4xl font-extrabold text-[#172554] mt-4">
               Why Families Choose Us
             </h2>
           </div>
@@ -434,22 +435,22 @@ const K12OnlineSchoolPage = () => {
               return (
                 <div
                   key={item.title}
-                  className="group border border-blue-200 rounded-3xl p-8 flex flex-col justify-between hover:bg-blue-900 hover:text-white transition-all duration-300"
+                  className={`group rounded-[1.75rem] border border-slate-100 p-7 lg:p-8 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:-translate-y-1 ${index % 4 === 0 ? "bg-[#eef3ff]" : index % 4 === 1 ? "bg-[#fff7e7]" : index % 4 === 2 ? "bg-[#eaf7f2]" : "bg-[#fff0f2]"}`}
                 >
                   <div>
-                    <span className="text-4xl font-extrabold text-blue-300 group-hover:text-yellow-300">
+                    <span className="text-4xl font-extrabold text-blue-300">
                       0{index + 1}
                     </span>
 
-                    <div className="mt-6 bg-blue-100 group-hover:bg-white/10 p-4 rounded-2xl w-fit">
-                      <Icon className="text-blue-600 group-hover:text-white" size={30} />
+                    <div className="mt-6 bg-white/90 p-4 rounded-2xl w-fit shadow-sm">
+                      <Icon className="text-blue-600" size={30} />
                     </div>
                   </div>
 
                   <div className="mt-8">
-                    <h3 className="text-xl font-bold mb-3">{item.title}</h3>
+                    <h3 className="text-xl font-extrabold text-[#172554] mb-3">{item.title}</h3>
 
-                    <p className="text-sm opacity-80 leading-relaxed">
+                    <p className="text-sm text-slate-600 leading-relaxed">
                       {item.desc}
                     </p>
                   </div>
@@ -461,14 +462,14 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* TWO PATHWAYS */}
-      <section className="py-20 px-6 bg-yellow-50">
-        <div className="max-w-7xl mx-auto">
+      <section className="py-20 lg:py-24 px-5 lg:px-10 bg-[#fff8e8]">
+        <div className="max-w-[1200px] mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
+            <span className="text-blue-600 font-bold uppercase tracking-[0.15em] text-sm">
               Academic choices
             </span>
 
-            <h2 className="text-4xl md:text-5xl font-extrabold text-blue-900 mt-4">
+            <h2 className="text-3xl lg:text-4xl font-extrabold text-[#172554] mt-4">
               Two pathways, one online school
             </h2>
 
@@ -533,14 +534,14 @@ const K12OnlineSchoolPage = () => {
       </section>
 
       {/* FAQ */}
-      <section className="py-20 px-6 bg-slate-50">
+      <section className="py-20 lg:py-24 px-5 lg:px-10 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div>
-            <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">
+            <span className="text-blue-600 font-bold uppercase tracking-[0.15em] text-sm">
               FAQ
             </span>
 
-            <h2 className="text-4xl md:text-5xl font-extrabold text-blue-900 mt-4">
+            <h2 className="text-3xl lg:text-4xl font-extrabold text-[#172554] mt-4">
               Frequently asked questions
             </h2>
 
@@ -590,7 +591,7 @@ const K12OnlineSchoolPage = () => {
             {faqs.map((faq, index) => (
               <details
                 key={faq.question}
-                className="bg-white p-6 rounded-2xl border border-blue-100 shadow-sm group"
+                className="bg-white p-6 rounded-[1.3rem] border border-slate-100 shadow-sm group hover:shadow-md transition"
                 open={index === 0}
               >
                 <summary className="font-bold text-blue-900 text-lg cursor-pointer list-none flex items-center justify-between gap-4">
@@ -607,91 +608,15 @@ const K12OnlineSchoolPage = () => {
         </div>
       </section>
 
-      {/* ADMISSIONS CTA */}
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto">
-          <div className="relative overflow-hidden bg-blue-900 rounded-[3rem] text-white grid grid-cols-1 lg:grid-cols-2">
-            <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-blue-500/20 blur-3xl" />
-
-            <div className="relative p-8 md:p-12 lg:p-16 flex flex-col justify-center">
-              <span className="bg-yellow-300 text-blue-900 px-4 py-2 rounded-full font-bold text-sm w-fit">
-                Admissions 2027–28
-              </span>
-
-              <h2 className="text-4xl md:text-5xl font-extrabold mt-6 leading-tight">
-                Start your child's learning journey
-              </h2>
-
-              <p className="text-blue-100 mt-6 text-lg leading-relaxed">
-                Try a free 2-week trial class with our teachers, then apply when
-                you are ready. The ₹999 / USD 12 registration fee is waived
-                during our launch.
-              </p>
-
-              <p className="mt-6 text-blue-100 leading-relaxed">
-                Annual fees from{" "}
-                <span className="text-yellow-300 font-bold">₹71,000</span>{" "}
-                (India) /{" "}
-                <span className="text-yellow-300 font-bold">USD 2,200</span>{" "}
-                (international families).
-              </p>
-
-              <Link
-                to="/fees"
-                className="text-yellow-300 underline underline-offset-4 font-semibold mt-4 w-fit"
-              >
-                See full fees →
-              </Link>
-
-              <div className="flex flex-wrap gap-4 mt-8">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="bg-yellow-300 text-blue-900 px-7 py-4 rounded-full font-bold transition inline-flex items-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="bg-white text-blue-900 px-7 py-4 rounded-full font-bold hover:bg-blue-100 transition"
-                >
-                  Apply for 2027–28
-                </Link>
-              </div>
-            </div>
-
-            <div className="relative min-h-[350px] lg:min-h-full">
-              <img
-                src="/assets/images/boy-tablet.jpg"
-                alt="Boy joining an online class from home on a laptop"
-                className="w-full h-full object-cover min-h-[350px]"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* MOBILE STICKY CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 bg-white shadow-[0_-5px_25px_rgba(0,0,0,0.12)] p-3 flex gap-3 md:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 text-center bg-white border-2 border-blue-600 text-blue-900 py-3 rounded-full font-bold"
-        >
-          Apply 2027–28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white py-3 rounded-full font-bold free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
+      {/* Admissions CTA */}
+        <AdmissionsCTA
+          imageSrc="/assets/images/family-gulf.jpg"
+          imageAlt="Father and son looking at a laptop together at home"
+        />
 
       {/* MOBILE CTA SPACING */}
       <div className="h-20 md:hidden" />
-    </div>
+    </main>
   );
 };
 
