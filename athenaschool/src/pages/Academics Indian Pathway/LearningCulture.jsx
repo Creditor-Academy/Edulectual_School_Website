@@ -110,9 +110,12 @@ const LearningCulture = () => {
                 <a href="/apply-now#free-trial" className="inline-flex items-center justify-center rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] free-trial-cta trial-cta-no-hover">
                   Book a free 2-week trial
                 </a>
-                <a href="/apply-now#application" className="inline-flex items-center justify-center rounded-full border border-blue-200 bg-white px-6 py-3.5 text-sm font-extrabold text-blue-700 apply-2027-28-cta">
-                  Apply for 2027-28
-                </a>
+                <a
+  href="/apply-now#application"
+  className="inline-flex items-center justify-center rounded-full border bg-yellow-400 px-6 py-3.5 text-sm font-extrabold text-blue-700 transition-colors duration-300 lg:bg-yellow-400 lg:border-yellow-400"
+>
+  Apply for 2027-28
+</a>
               </div>
             </div>
             <div className="relative mx-auto w-full max-w-[560px]">
@@ -129,9 +132,9 @@ const LearningCulture = () => {
 
           {/* Values */}
           <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Four Things We Value in Class</h2>
+            <h2 className="mb-4 text-3xl text-center font-extrabold text-[#172554] lg:text-4xl">Four Things We Value in Class</h2>
 
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
+            <p className="mt-4  text-center text-lg leading-7 text-slate-600">
               The principles that shape how we learn, communicate and grow
               together.
             </p>
@@ -173,9 +176,9 @@ const LearningCulture = () => {
 
           {/* Routines */}
           <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Routines That Make It Work</h2>
+            <h2 className="mb-4 text-3xl text-center font-extrabold text-[#172554] lg:text-4xl">Routines That Make It Work</h2>
 
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
+            <p className="mt-4  text-center text-lg leading-7 text-slate-600">
               Small daily routines make online learning structured, engaging and
               meaningful.
             </p>
@@ -216,13 +219,10 @@ const LearningCulture = () => {
 
           {/* Beyond Lessons */}
           <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Beyond Lessons</h2>
+            <h2 className="mb-4 text-center font-extrabold text-[#172554] lg:text-4xl">Beyond Lessons</h2>
 
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
+            <p className="mt-4  text-center text-lg leading-7 text-slate-600">
               Learning, leadership and friendship beyond the classroom.
-            </p>
-
-            <p className="max-w-4xl text-base leading-7 text-slate-600">
               Learners lead a student council, produce a student podcast and run
               clubs. These give children a voice and help them form friendships
               beyond their class.
@@ -257,9 +257,9 @@ const LearningCulture = () => {
 
           {/* Parents as Partners */}
           <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">Parents as Partners</h2>
+            <h2 className="mb-4 text-center font-extrabold text-[#172554] lg:text-4xl">Parents as Partners</h2>
 
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
+            <p className="mt-4  text-center text-lg leading-7 text-slate-600">
               Learning works best when school and home work together.
             </p>
 
@@ -280,9 +280,9 @@ const LearningCulture = () => {
 
           {/* Interactive Culture Section */}
           <div className="mx-auto max-w-[1200px] px-5 py-20 lg:px-10 lg:py-28">
-            <h2 className="mb-4 text-3xl font-extrabold text-[#172554] lg:text-4xl">How Culture Is Built Online</h2>
+            <h2 className="mb-4 text-center font-extrabold text-[#172554] lg:text-4xl">How Culture Is Built Online</h2>
 
-            <p className="mt-4 max-w-3xl text-lg leading-7 text-slate-600">
+            <p className="mt-4  text-center text-lg leading-7 text-slate-600">
               Our culture is built through shared expectations, positive
               encouragement and thoughtful communication.
             </p>

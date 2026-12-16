@@ -373,12 +373,13 @@ const FAQ = () => {
                   Book a free 2-week trial <ArrowRight size={17} />
                 </Link>
 
+                
                 <Link
-                  to="/apply-now#apply"
-                  className="faq-btn faq-btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
+  to="/apply-now#apply"
+  className="inline-flex items-center justify-center bg-yellow-400 border-2 border-yellow-400 text-blue-950 hover:bg-yellow-500 hover:border-yellow-500 font-bold px-6 py-4 rounded-xl transition-all shadow-md apply-2027-28-cta"
+>
+  Apply for 2027-28
+</Link>
               </div>
             </div>
 

@@ -258,7 +258,7 @@ const ResourcesDownloads = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-blue-600 bg-white px-7 py-4 font-extrabold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl  bg-yellow-400 px-7 r"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="h-4 w-4" />
@@ -319,7 +319,7 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Prospective Families
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+            <p className="mx-auto leading-7 text-slate-600">
               Explore the key documents that introduce our school, explain our
               pathways and help you plan for the 2027-28 academic year.
             </p>
@@ -347,7 +347,7 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Admission
             </h2>
-            <p className="mt-3 max-w-2xl leading-7 text-slate-600">
+            <p className=" leading-7 text-slate-600">
               Prepare the information and technical requirements needed before
               starting your child's application.
             </p>
@@ -399,7 +399,7 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Current Families
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+            <p className="mx-auto  leading-7 text-slate-600">
               Helpful documents and forms for families who are already part of
               the Athena AI School community.
             </p>

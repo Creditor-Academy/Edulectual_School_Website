@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import AdmissionsCTA from '../../components/AdmissionsCTA';
+
 import {
   ChevronDown,
   ChevronUp,
@@ -19,14 +20,7 @@ import {
   Globe,
   Lightbulb,
   Laptop,
-  CheckCircle,
-  Calendar,
   Star,
-  Clock,
-  Phone,
-  Monitor,
-  Sparkles,
-  AlertCircle,
   LifeBuoy,
 } from 'lucide-react';
 
@@ -74,8 +68,7 @@ function Resources() {
     technicalHelp: [
       {
         question: 'Cannot log in',
-        answer:
-          'Use "Forgot password" or contact learner support.',
+        answer: 'Use "Forgot password" or contact learner support.',
         icon: Settings,
       },
       {
@@ -219,13 +212,15 @@ function Resources() {
   return (
     <div className="help-support-page min-h-screen overflow-hidden bg-white font-sans text-blue-950">
 
-
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-rose-50 py-16 md:py-24">
+
         <div className="pointer-events-none absolute -left-32 top-10 h-80 w-80 rounded-full bg-sky-200/40 blur-3xl" />
+
         <div className="pointer-events-none absolute -right-20 bottom-0 h-96 w-96 rounded-full bg-amber-200/30 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl px-5 md:px-8">
+
           {/* BREADCRUMB */}
           <nav
             aria-label="Breadcrumb"
@@ -234,16 +229,21 @@ function Resources() {
             <Link to="/" className="transition hover:text-blue-600">
               Home
             </Link>
+
             <span>›</span>
             <span>Help &amp; Contact</span>
             <span>›</span>
+
             <span className="font-bold text-blue-700">
               Help and Support
             </span>
           </nav>
 
-          <div className="grid items-center gap-14 lg:grid-cols-2">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+
+            {/* HERO CONTENT */}
             <div>
+
               <span className="mb-6 inline-flex items-center gap-2 rounded-full bg-rose-100 px-5 py-2 text-sm font-bold text-rose-700">
                 <HelpCircle className="h-4 w-4" />
                 Help and Support
@@ -251,7 +251,9 @@ function Resources() {
 
               <h1 className="mb-7 text-4xl font-bold leading-tight text-blue-950 md:text-6xl">
                 Help and Support for{' '}
-                <span className="text-sky-600">Online School Families</span>
+                <span className="text-sky-600">
+                  Online School Families
+                </span>
               </h1>
 
               <p className="max-w-2xl text-lg leading-relaxed text-gray-600 md:text-xl">
@@ -259,11 +261,13 @@ function Resources() {
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
+
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-yellow-300 px-7 py-4 font-bold text-blue-950 shadow-lg shadow-amber-500/20"
+                  className="inline-flex items-center gap-2 rounded-full bg-yellow-300 px-7 py-4 font-bold text-blue-950 shadow-lg shadow-amber-500/20 transition hover:bg-yellow-400"
                 >
-                  Contact support <ArrowRight className="h-5 w-5" />
+                  Contact support
+                  <ArrowRight className="h-5 w-5" />
                 </Link>
 
                 <Link
@@ -272,73 +276,100 @@ function Resources() {
                 >
                   Book a free 2-week trial
                 </Link>
+
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3">
+
                 <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-blue-800 shadow-sm">
                   <span className="h-2.5 w-2.5 rounded-full bg-green-500" />
                   Live online classes
                 </span>
+
                 <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-blue-800 shadow-sm">
                   <Star className="h-4 w-4 text-amber-500" />
                   Nursery to Grade 12
                 </span>
+
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-xl">
-              <div className="absolute -inset-5 rounded-[3rem] bg-gradient-to-br from-sky-200 to-rose-200 opacity-60 blur-2xl" />
+            {/* HERO IMAGE - REDUCED TO 60% */}
+            <div className="relative mx-auto w-full">
 
-              <div className="relative rounded-[2.5rem] border-8 border-white bg-white p-2 shadow-2xl">
+              <div className="absolute inset-0 mx-auto max-w-[60%] rounded-[3rem] bg-gradient-to-br from-sky-200 to-rose-200 opacity-60 blur-2xl" />
+
+              <div className="relative mx-auto w-[60%] max-w-[270px] rounded-[2rem] border-[6px] border-white bg-white p-1.5 shadow-2xl md:max-w-[330px]">
+
                 <img
                   src="/assets/images/parent-help-2.jpg"
                   alt="Father helping his daughter with schoolwork"
-                  className="h-[340px] w-full rounded-[2rem] object-cover md:h-[440px]"
+                  className="h-auto w-full aspect-[4/5] rounded-[1.5rem] object-cover"
                 />
+
               </div>
 
-              <div className="absolute -left-5 top-10 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl md:-left-10">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-rose-100">
+              {/* FLOATING BADGE */}
+              <div className="absolute left-0 top-10 flex items-center gap-3 rounded-2xl bg-white p-3 shadow-xl md:left-10 md:p-4">
+
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-100 md:h-12 md:w-12">
                   <span className="h-3 w-3 rounded-full bg-rose-500" />
                 </span>
-                <span className="text-sm font-bold text-blue-950">
+
+                <span className="text-xs font-bold text-blue-950 md:text-sm">
                   Live online classes
+
                   <small className="mt-1 block font-medium text-gray-500">
                     Nursery to Grade 12
                   </small>
                 </span>
+
               </div>
 
-              <div className="absolute -bottom-5 -right-3 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-xl md:-right-8">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-xl text-amber-600">
+              {/* ADMISSION BADGE */}
+              <div className="absolute bottom-5 right-0 flex items-center gap-3 rounded-2xl bg-white p-3 shadow-xl md:right-10 md:p-4">
+
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-lg text-amber-600 md:h-12 md:w-12">
                   ★
                 </span>
-                <span className="text-sm font-bold text-blue-950">
+
+                <span className="text-xs font-bold text-blue-950 md:text-sm">
                   Admissions open
+
                   <small className="mt-1 block font-medium text-gray-500">
                     2027-28
                   </small>
                 </span>
+
               </div>
+
             </div>
+
           </div>
         </div>
       </section>
 
       {/* QUICK ACTIONS */}
       <section className="bg-white px-5 py-20 md:px-8 md:py-24">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-14 text-center">
+
             <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-sky-600">
               Quick Access
             </span>
+
             <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               How Can We Help?
             </h2>
+
             <div className="mx-auto h-1.5 w-20 rounded-full bg-amber-400" />
+
           </div>
 
           <div className="grid gap-7 md:grid-cols-3">
+
             {content.quickActions.map((action, index) => {
               const IconComponent = action.icon;
 
@@ -348,9 +379,11 @@ function Resources() {
                   to={action.link}
                   className="group relative rounded-3xl border border-gray-100 bg-white p-8 shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl"
                 >
+
                   <div className="absolute inset-0 translate-x-2 translate-y-2 rounded-3xl border-2 border-sky-100 transition group-hover:translate-x-1 group-hover:translate-y-1" />
 
                   <div className="relative">
+
                     <div
                       className={`${action.color} mb-6 flex h-16 w-16 items-center justify-center rounded-2xl shadow-lg transition group-hover:scale-110`}
                     >
@@ -369,42 +402,54 @@ function Resources() {
                       Get Help
                       <ArrowRight className="ml-2 h-4 w-4 transition group-hover:translate-x-1" />
                     </span>
+
                   </div>
                 </Link>
               );
             })}
+
           </div>
         </div>
       </section>
 
       {/* ACADEMIC SUPPORT */}
       <section className="bg-gradient-to-br from-emerald-50 via-teal-50 to-white px-5 py-16 md:px-8 md:py-20">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="rounded-[2rem] border border-emerald-100 bg-white/80 p-8 shadow-sm md:p-12">
+
             <div className="grid items-center gap-8 md:grid-cols-[auto_1fr]">
+
               <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-emerald-500 shadow-lg shadow-emerald-500/20">
                 <Lightbulb className="h-10 w-10 text-white" />
               </div>
 
               <div>
+
                 <span className="mb-3 block text-sm font-extrabold uppercase tracking-widest text-emerald-600">
                   Learning Assistance
                 </span>
+
                 <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-4xl">
                   Academic Support
                 </h2>
+
                 <p className="max-w-4xl text-lg leading-relaxed text-gray-600">
                   If your child is finding a subject hard, start with the class
                   teacher. They can suggest practice, arrange a check-in or
                   refer your child to learner support. For additional needs,
                   our inclusion team can help.
                 </p>
+
                 <Link
                   to="/contact"
                   className="mt-6 inline-flex items-center font-bold text-blue-700 hover:text-sky-600"
                 >
-                  Contact the school <ArrowRight className="ml-2 h-5 w-5" />
+                  Contact the school
+                  <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
+
               </div>
             </div>
           </div>
@@ -413,22 +458,30 @@ function Resources() {
 
       {/* TECHNICAL HELP */}
       <section className="bg-white px-5 py-20 md:px-8 md:py-24">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-14 text-center">
+
             <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-sky-600">
               Troubleshooting
             </span>
+
             <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               Technical Help
             </h2>
-            <div className="mx-auto mb-7 h-1.5 w-20 rounded-full text-center bg-amber-400" />
-            <p className="mx-auto w-full max-w-3xl text-lg text-gray-600" style={{ textAlign: 'center' }}>
+
+            <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
+
+            <p className="mx-auto text-lg text-gray-600">
               Having trouble with the platform? Find quick solutions to common
               technical problems below.
             </p>
+
           </div>
 
           <div className="grid gap-6 md:grid-cols-2">
+
             {content.technicalHelp.map((item, index) => {
               const IconComponent = item.icon;
               const accordionId = `tech-${index}`;
@@ -438,19 +491,24 @@ function Resources() {
                   key={accordionId}
                   className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-lg"
                 >
+
                   <button
                     type="button"
                     aria-expanded={openIndex === accordionId}
                     onClick={() => toggleAccordion(accordionId)}
                     className="flex w-full items-center justify-between gap-4 p-6 text-left transition hover:bg-sky-50"
                   >
+
                     <span className="flex items-center gap-4">
+
                       <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-100">
                         <IconComponent className="h-6 w-6 text-sky-700" />
                       </span>
+
                       <span className="text-lg font-bold text-blue-950">
                         {item.question}
                       </span>
+
                     </span>
 
                     {openIndex === accordionId ? (
@@ -458,6 +516,7 @@ function Resources() {
                     ) : (
                       <ChevronDown className="h-5 w-5 shrink-0 text-gray-500" />
                     )}
+
                   </button>
 
                   {openIndex === accordionId && (
@@ -467,12 +526,15 @@ function Resources() {
                       </div>
                     </div>
                   )}
+
                 </div>
               );
             })}
+
           </div>
 
           <div className="mt-8 rounded-2xl border border-sky-100 bg-sky-50 p-6">
+
             <p className="text-center leading-relaxed text-blue-900">
               Need further assistance? Email{' '}
               <a
@@ -480,31 +542,40 @@ function Resources() {
                 className="font-bold text-blue-700 hover:underline"
               >
                 farah@lmsathena.com
-              </a>
-              .
+              </a>.
             </p>
+
           </div>
+
         </div>
       </section>
 
       {/* PARENT GUIDES */}
       <section className="bg-gradient-to-br from-orange-50 via-rose-50 to-white px-5 py-20 md:px-8 md:py-24">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-14 text-center">
+
             <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-rose-600">
               Family Resources
             </span>
+
             <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               Guides for Parents
             </h2>
+
             <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
-            <p className="mx-auto max-w-3xl text-lg text-gray-600">
+
+            <p className="mx-auto text-lg text-gray-600">
               Practical guidance to help your family make online learning
               comfortable, organised and effective.
             </p>
+
           </div>
 
           <div className="overflow-hidden rounded-3xl border border-white bg-white shadow-xl">
+
             {content.parentGuides.map((guide, index) => {
               const accordionId = `guide-${index}`;
 
@@ -513,19 +584,24 @@ function Resources() {
                   key={accordionId}
                   className="border-b border-gray-100 last:border-0"
                 >
+
                   <button
                     type="button"
                     aria-expanded={openIndex === accordionId}
                     onClick={() => toggleAccordion(accordionId)}
                     className="flex w-full items-center justify-between gap-4 p-6 text-left transition hover:bg-rose-50 md:p-8"
                   >
+
                     <span className="flex items-center gap-4">
+
                       <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-rose-100">
                         <FileText className="h-6 w-6 text-rose-600" />
                       </span>
+
                       <span className="font-bold text-blue-950 md:text-lg">
                         {guide.question}
                       </span>
+
                     </span>
 
                     {openIndex === accordionId ? (
@@ -533,6 +609,7 @@ function Resources() {
                     ) : (
                       <ChevronDown className="h-5 w-5 shrink-0 text-gray-500" />
                     )}
+
                   </button>
 
                   {openIndex === accordionId && (
@@ -542,30 +619,39 @@ function Resources() {
                       </div>
                     </div>
                   )}
+
                 </div>
               );
             })}
+
           </div>
 
           <p className="mt-8 text-center text-sm font-semibold text-rose-600">
             [PLACEHOLDER: link each guide once written – these can be blog posts.]
           </p>
+
         </div>
       </section>
 
       {/* INFORMATION CARDS */}
       <section className="bg-gradient-to-br from-amber-50 via-yellow-50 to-white px-5 py-20 md:px-8 md:py-24">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-12 text-center">
+
             <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-amber-600">
               School Information
             </span>
+
             <h2 className="text-3xl font-bold text-blue-950 md:text-5xl">
               More Ways We Can Help
             </h2>
+
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
             {infoCards.map((card, index) => {
               const IconComponent = card.icon;
 
@@ -574,6 +660,7 @@ function Resources() {
                   key={index}
                   className="rounded-3xl border border-white bg-white p-7 shadow-lg transition hover:-translate-y-1 hover:shadow-xl"
                 >
+
                   <div
                     className={`${card.color} mb-5 flex h-14 w-14 items-center justify-center rounded-2xl shadow-md`}
                   >
@@ -593,157 +680,235 @@ function Resources() {
                       to="/contact"
                       className="mt-5 inline-flex items-center font-bold text-blue-700 hover:text-sky-600"
                     >
-                      Contact page <ArrowRight className="ml-2 h-4 w-4" />
+                      Contact page
+                      <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   )}
 
                   {card.title === 'For prospective families' && (
                     <div className="mt-5 flex flex-wrap gap-3">
+
                       <Link
                         to="/faq"
                         className="rounded-full bg-yellow-300 px-4 py-2 text-sm font-bold text-blue-950 transition hover:bg-yellow-400"
                       >
                         FAQs
                       </Link>
+
                       <Link
                         to="/fees"
                         className="rounded-full bg-sky-100 px-4 py-2 text-sm font-bold text-blue-800 transition hover:bg-sky-200"
                       >
                         View fees
                       </Link>
+
                     </div>
                   )}
+
                 </div>
               );
             })}
+
           </div>
         </div>
       </section>
 
       {/* POLICIES */}
       <section className="bg-white px-5 py-16 md:px-8">
+
         <div className="mx-auto max-w-7xl">
+
           <div className="mb-10 text-center">
+
             <span className="mb-3 block text-sm font-extrabold uppercase tracking-widest text-sky-600">
               School Information
             </span>
+
             <h2 className="text-3xl font-bold text-blue-950 md:text-4xl">
               Important School Policies
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-gray-600">
+
+            <p className="mx-auto text-gray-600">
               Find the policies that help families understand our practices,
               responsibilities and expectations.
             </p>
+
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
             {content.policies.map((policy, index) => (
+
               <div
                 key={index}
                 className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6 transition hover:-translate-y-1 hover:shadow-lg"
               >
+
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-sky-100">
                   <Shield className="h-6 w-6 text-sky-700" />
                 </div>
+
                 <h3 className="mb-2 font-bold text-blue-950">
                   {policy.title}
                 </h3>
+
                 <p className="text-sm leading-relaxed text-gray-600">
                   {policy.description}
                 </p>
+
               </div>
+
             ))}
+
           </div>
 
           <p className="mt-7 rounded-2xl border border-rose-100 bg-rose-50 p-5 text-center text-sm font-semibold text-rose-700">
             [PLACEHOLDER: links to the privacy policy, safeguarding policy, fee
             and refund policy, and code of conduct.]
           </p>
+
         </div>
       </section>
 
-      {/* CONTACT SUPPORT */}
-      <section className="help-support-contact relative overflow-hidden bg-blue-950 px-5 py-20 text-white md:px-8 md:py-24">
-        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-yellow-300/40 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-amber-300/40 blur-3xl" />
+      {/* CONTACT SUPPORT - NEW LIGHT THEME */}
+      <section className="help-support-contact relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-amber-50 px-5 py-20 md:px-8 md:py-24">
+
+        {/* BACKGROUND DECORATIONS */}
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-sky-200/40 blur-3xl" />
+
+        <div className="pointer-events-none absolute -bottom-40 -left-32 h-96 w-96 rounded-full bg-rose-200/40 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl">
+
+          {/* SECTION HEADING */}
           <div className="mb-14 text-center">
-            <span className="mb-4 block text-sm font-extrabold uppercase tracking-widest text-amber-700">
+
+            <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-sky-100 px-5 py-2 text-sm font-extrabold uppercase tracking-widest text-sky-700">
+              <LifeBuoy className="h-4 w-4" />
               Get in Touch
             </span>
-            <h2 className="help-support-contact-title mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
+
+            <h2 className="mb-4 text-3xl font-bold text-blue-950 md:text-5xl">
               Contact Support
             </h2>
+
             <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
-            <p className="help-support-intro mx-auto max-w-3xl text-center text-lg leading-relaxed text-slate-700">
+
+            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-gray-600">
               Need help with your child's learning or the platform? Reach out
-              to our support team.
+              to our support team. We're here to help you.
             </p>
+
           </div>
 
-          <div className="grid gap-7 md:grid-cols-2">
-            <div className="help-support-card rounded-3xl border border-amber-200 bg-white p-8 shadow-md transition hover:shadow-xl">
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-500">
-                <Mail className="h-8 w-8 text-white" />
+          {/* SUPPORT CARDS */}
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+
+            {/* EMAIL SUPPORT CARD */}
+            <div className="group rounded-3xl border border-sky-200/80 bg-gradient-to-br from-sky-50 to-white p-8 shadow-lg shadow-sky-100/60 transition duration-300 hover:-translate-y-2 hover:shadow-xl md:p-10">
+
+              <div className="mb-7 flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-100 transition group-hover:scale-110">
+                <Mail className="h-8 w-8 text-sky-700" />
               </div>
-              <h3 className="mb-4 text-2xl font-bold text-blue-950">Email Support</h3>
-              <p className="mb-6 leading-relaxed text-slate-600">
-                Email{' '}
+
+              <span className="mb-3 block text-sm font-bold uppercase tracking-wider text-sky-600">
+                Email Assistance
+              </span>
+
+              <h3 className="mb-4 text-2xl font-bold text-blue-950">
+                Email Support
+              </h3>
+
+              <p className="mb-7 leading-relaxed text-gray-600">
+                Have a question or need assistance? Send us an email at{' '}
                 <a
                   href="mailto:farah@lmsathena.com"
-                  className="font-bold text-blue-700 underline decoration-sky-300 underline-offset-4"
+                  className="font-bold text-sky-700 underline decoration-sky-300 underline-offset-4 transition hover:text-blue-950"
                 >
                   farah@lmsathena.com
                 </a>{' '}
                 or call our India or USA team. See the contact page for full
-                details. <span className="font-semibold">[PLACEHOLDER: support phone and hours.]</span>
+                details.
+                {' '}
+                <span className="font-semibold text-rose-600">
+                  [PLACEHOLDER: support phone and hours.]
+                </span>
               </p>
+
               <Link
                 to="/contact"
-                className="inline-flex items-center rounded-full bg-white px-6 py-3 font-bold text-blue-950 transition hover:bg-sky-100"
+                className="inline-flex items-center gap-2 rounded-full bg-yellow-300 px-7 py-3.5 font-bold text-blue-950 shadow-sm transition hover:bg-yellow-400 hover:shadow-md"
               >
-                Contact Us <ArrowRight className="ml-2 h-4 w-4" />
+                Contact Us
+                <ArrowRight className="h-4 w-4" />
               </Link>
+
             </div>
 
-            <div className="help-support-card rounded-3xl border border-amber-200 bg-white p-8 shadow-md transition hover:shadow-xl">
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-500">
-                <MessageCircle className="h-8 w-8 text-white" />
+            {/* FEEDBACK AND COMPLAINTS CARD */}
+            <div className="group rounded-3xl border border-rose-200/80 bg-gradient-to-br from-rose-50 to-white p-8 shadow-lg shadow-rose-100/60 transition duration-300 hover:-translate-y-2 hover:shadow-xl md:p-10">
+
+              <div className="mb-7 flex h-16 w-16 items-center justify-center rounded-2xl bg-rose-100 transition group-hover:scale-110">
+                <MessageCircle className="h-8 w-8 text-rose-600" />
               </div>
+
+              <span className="mb-3 block text-sm font-bold uppercase tracking-wider text-rose-600">
+                We Value Your Voice
+              </span>
+
               <h3 className="mb-4 text-2xl font-bold text-blue-950">
                 Feedback and Complaints
               </h3>
-              <p className="mb-6 leading-relaxed text-slate-600">
+
+              <p className="mb-7 leading-relaxed text-gray-600">
                 If something is not working, tell us. Start with the class
                 teacher. If the issue is not resolved, contact the pathway head
                 or school leadership through the contact page. We acknowledge
                 every concern and explain what we will do.
               </p>
+
               <Link
                 to="/contact"
-                className="inline-flex items-center rounded-full bg-white px-6 py-3 font-bold text-blue-950 transition hover:bg-sky-100"
+                className="inline-flex items-center gap-2 rounded-full bg-rose-100 px-7 py-3.5 font-bold text-rose-800 shadow-sm transition hover:bg-rose-200 hover:shadow-md"
               >
                 Contact School Leadership
-                <ArrowRight className="ml-2 h-4 w-4" />
+                <ArrowRight className="h-4 w-4" />
               </Link>
-              <p className="mt-5 text-sm text-slate-600">
+
+              <p className="mt-5 text-sm font-medium text-rose-600">
                 [PLACEHOLDER: link to the complaints policy.]
               </p>
+
             </div>
+
           </div>
+
+          {/* BOTTOM SUPPORT MESSAGE */}
+          <div className="mx-auto mt-10 max-w-5xl rounded-2xl border border-amber-200 bg-amber-50/80 px-6 py-5 text-center">
+
+            <p className="font-medium leading-relaxed text-blue-900">
+              Your child's learning journey matters to us. Our team is always
+              ready to help you make online learning a positive experience.
+            </p>
+
+          </div>
+
         </div>
       </section>
 
       {/* EXPLORE MORE */}
       <section className="bg-gradient-to-br from-orange-50 to-rose-50 px-5 py-16 md:px-8">
+
         <div className="mx-auto max-w-7xl">
+
           <h2 className="mb-7 text-3xl font-bold text-blue-950">
             Explore more
           </h2>
 
           <div className="flex flex-wrap gap-3">
+
             {exploreLinks.map((item) => (
+
               <Link
                 key={item.to}
                 to={item.to}
@@ -752,12 +917,16 @@ function Resources() {
                 {item.label}
                 <ArrowRight className="h-4 w-4" />
               </Link>
+
             ))}
+
           </div>
         </div>
       </section>
 
+      {/* ADMISSIONS CTA */}
       <AdmissionsCTA />
+
     </div>
   );
 }
