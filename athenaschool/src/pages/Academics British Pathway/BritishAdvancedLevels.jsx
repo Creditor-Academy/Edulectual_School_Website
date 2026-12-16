@@ -9,7 +9,7 @@ import {
   Lightbulb,
   Shield,
   ArrowRight,
-  Star,
+  Star, 
   Video,
   Award,
 } from "lucide-react";

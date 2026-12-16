@@ -8,11 +8,11 @@ import {
   MessageCircle,
   ShieldCheck,
   Users,
-  GraduationCap,
   CheckCircle2,
   Monitor,
   Star,
 } from "lucide-react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 const ValuesAndEthos = () => {
   const values = [
@@ -68,13 +68,13 @@ const ValuesAndEthos = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-900">
+    <div className="min-h-screen overflow-hidden bg-white font-['Nunito'] text-slate-800">
 
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 px-6 py-16 md:px-8 md:py-20">
-        <div className="mx-auto max-w-7xl">
-          <nav aria-label="Breadcrumb" className="mb-8 text-sm text-slate-600">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] px-5 py-10 md:py-14 lg:px-10">
+        <div className="relative z-10 mx-auto max-w-[1200px]">
+            <nav aria-label="Breadcrumb" className="mb-8 text-sm text-slate-500">
             <Link to="/" className="hover:text-blue-700">Home</Link>
             <span className="mx-2">›</span>
             <Link to="/about" className="hover:text-blue-700">About</Link>
@@ -84,42 +84,42 @@ const ValuesAndEthos = () => {
             </span>
           </nav>
 
-          <div className="grid items-center gap-12 lg:grid-cols-2">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.3fr_1fr] lg:gap-14">
             <div>
-              <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-sm font-bold uppercase tracking-wider text-blue-700">
+              <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/90 px-4 py-2 text-sm font-extrabold uppercase tracking-wider text-teal-700 shadow-sm">
                 <Star size={17} /> Mission, Vision and Values
               </span>
-              <h1 className="mb-6 text-4xl font-extrabold leading-tight text-blue-950 md:text-5xl">
+              <h1 className="mb-5 text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
                 Our Mission, Vision and Online School Values
               </h1>
-              <p className="text-lg leading-relaxed text-slate-700">
+              <p className="text-[14px] leading-[1.85] text-slate-600">
                 A school's values only matter if you can see them in its classes.
                 This page sets out what Athena AI School is trying to
                 do and the principles we use when we make decisions about
                 teaching, timetables, fees and support.
               </p>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-7 py-3.5 font-bold text-white shadow-lg transition free-trial-cta trial-cta-no-hover"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a free 2-week trial <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/apply-now#apply"
-                  className="rounded-xl border-2 border-blue-700 px-7 py-3.5 font-bold text-blue-800 transition hover:bg-blue-700 hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
+                  className="rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </Link>
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-xl">
+            <div className="relative mx-auto w-full max-w-[400px] lg:ml-auto">
               <div className="absolute -inset-4 rounded-[2.5rem] bg-white/50" />
               <img
                 src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
-                className="relative h-[360px] w-full rounded-[2rem] object-cover shadow-xl md:h-[440px]"
+                className="relative h-[260px] w-full rounded-[2rem] object-cover shadow-xl md:h-[320px]"
               />
               <div className="absolute -bottom-5 left-4 rounded-2xl bg-white p-4 shadow-lg md:left-8">
                 <div className="flex items-center gap-3">
@@ -142,9 +142,9 @@ const ValuesAndEthos = () => {
       </section>
 
       {/* Mission and Vision */}
-      <section className="bg-gradient-to-r from-emerald-50 to-teal-50 px-6 py-16 md:px-8 md:py-20">
-        <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2">
-          <article className="rounded-3xl border border-slate-100 bg-white p-8 shadow-sm transition hover:shadow-lg md:p-10">
+      <section className="bg-slate-50 px-5 py-16 md:py-20 lg:px-10">
+        <div className="mx-auto grid max-w-[1200px] gap-6 md:grid-cols-2">
+          <article className="rounded-3xl border border-slate-100 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg md:p-9">
             <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-white">
               <BookOpen size={27} />
             </div>
@@ -156,12 +156,12 @@ const ValuesAndEthos = () => {
             </p>
           </article>
 
-          <article className="rounded-3xl border border-teal-100 bg-teal-700 p-8 text-white shadow-sm transition hover:shadow-lg md:p-10">
-            <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-teal-700">
+          <article className="rounded-3xl border border-slate-100 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-lg md:p-9">
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E7F8ED] text-[#26965C]">
               <Lightbulb size={27} />
             </div>
-            <h2 className="mb-5 text-3xl font-bold">Our vision</h2>
-            <p className="text-lg leading-relaxed text-teal-50">
+            <h2 className="mb-5 text-3xl font-bold text-[#14215B]">Our vision</h2>
+            <p className="text-lg leading-relaxed text-slate-600">
               A world where a family's location, job or circumstances never
               decide the quality of a child's education.
             </p>
@@ -170,16 +170,16 @@ const ValuesAndEthos = () => {
       </section>
 
       {/* Values */}
-      <section className="bg-gradient-to-b from-orange-50/70 to-white px-6 py-16 md:px-8 md:py-20">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-white px-5 py-16 md:py-20 lg:px-10">
+        <div className="mx-auto max-w-[1200px]">
           <div className="mb-14 text-center">
-            <span className="mb-3 inline-flex rounded-full bg-orange-100 px-4 py-2 text-sm font-bold uppercase tracking-wider text-orange-700">
+              <span className="mb-3 inline-flex rounded-full bg-blue-50 px-4 py-2 text-sm font-bold uppercase tracking-wider text-blue-700">
               What guides us
             </span>
             <h2 className="text-3xl font-bold text-blue-950 md:text-4xl">
               Our values
             </h2>
-            <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-slate-600">
+            <p className="mx-auto leading-relaxed text-slate-600">
               The principles that shape our classrooms, decisions and
               relationships with every learner and family.
             </p>
@@ -189,7 +189,7 @@ const ValuesAndEthos = () => {
             {values.map((value) => (
               <article
                 key={value.title}
-                className="group rounded-3xl border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+                className="group rounded-3xl border border-slate-100 bg-slate-50 p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
               >
                 <div
                   className={`mb-6 flex h-14 w-14 items-center justify-center rounded-2xl ${value.color} text-white shadow-sm transition group-hover:scale-105`}
@@ -209,8 +209,8 @@ const ValuesAndEthos = () => {
       </section>
 
       {/* How we live our values */}
-      <section className="bg-slate-50 px-6 py-16 md:px-8 md:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+      <section className="bg-[#f8fafc] px-5 py-16 md:py-20 lg:px-10">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-10 md:grid-cols-2">
           <div>
             <span className="mb-3 inline-flex rounded-full bg-blue-100 px-4 py-2 text-sm font-bold uppercase tracking-wider text-blue-700">
               Our actions
@@ -244,9 +244,9 @@ const ValuesAndEthos = () => {
       </section>
 
       {/* When we get it wrong */}
-      <section className="px-6 py-16 md:px-8 md:py-20">
-        <div className="mx-auto max-w-5xl">
-          <div className="rounded-3xl border-l-4 border-amber-400 bg-amber-50 p-8 md:p-12">
+      <section className="px-5 py-16 md:py-20 lg:px-10">
+        <div className="mx-auto max-w-[1200px]">
+          <div className="rounded-3xl border border-amber-100 bg-[#fff7e8] p-8 shadow-sm md:p-10">
             <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-400 text-blue-950">
               <MessageCircle size={26} />
             </div>
@@ -264,8 +264,8 @@ const ValuesAndEthos = () => {
       </section>
 
       {/* Explore more */}
-      <section className="bg-orange-50 px-6 py-12 md:px-8">
-        <div className="mx-auto max-w-7xl">
+      <section className="bg-slate-50 px-5 py-12 lg:px-10">
+        <div className="mx-auto max-w-[1200px]">
           <h2 className="mb-6 text-2xl font-bold text-blue-950">Explore more</h2>
           <div className="flex flex-wrap gap-3">
             {[
@@ -286,50 +286,7 @@ const ValuesAndEthos = () => {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="px-6 py-16 md:px-8 md:py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-gradient-to-r from-blue-700 to-sky-500 p-8 text-white md:p-12">
-          <div className="grid items-center gap-8 lg:grid-cols-2">
-            <div>
-              <h2 className="mb-5 text-3xl font-bold md:text-4xl">
-                Admissions for 2027-28 are open
-              </h2>
-              <p className="mb-4 text-lg leading-relaxed text-blue-50">
-                Try a free 2-week trial class with our teachers, then apply when
-                you are ready. The <strong>₹999 / USD 12</strong> registration
-                fee is waived during our launch.
-              </p>
-              <p className="mb-7 font-semibold">
-                Annual fees from ₹71,000 (India) / USD 2,200 (international
-                families).{" "}
-                <Link to="/fees" className="underline underline-offset-2">
-                  See full fees →
-                </Link>
-              </p>
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="rounded-xl bg-white px-7 py-3.5 font-bold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                </Link>
-                <Link
-                  to="/apply-now#apply"
-                  className="rounded-xl border-2 border-white px-7 py-3.5 font-bold text-white transition hover:bg-white hover:text-blue-700 apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-            <img
-              src="/assets/images/boy-wave.jpg"
-              alt="Boy waving to his online class"
-              loading="lazy"
-              className="h-64 w-full rounded-2xl object-cover shadow-xl md:h-80"
-            />
-          </div>
-        </div>
-      </section>
+      <AdmissionsCTA />
 
       {/* Shared footer is managed by the site's layout. */}
     </div>

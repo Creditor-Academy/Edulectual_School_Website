@@ -118,6 +118,19 @@
   background: #f1f6ff;
 }
 
+#root .leaders-page a.leaders-apply-yellow {
+  border-color: #e0a800;
+  background: #ffc928;
+  color: #172554;
+  box-shadow: 0 4px 0 #d9a500;
+}
+
+#root .leaders-page a.leaders-apply-yellow:hover {
+  border-color: #d9a500;
+  background: #ffd84d;
+  color: #172554;
+}
+
 .leaders-page .btn-light {
   border-color: #fff;
   background: #fff;
@@ -184,9 +197,9 @@
 }
 
 .leaders-page .founder-badge {
-  position: absolute;
-  right: 0;
-  bottom: 0;
+  position: relative;
+  width: fit-content;
+  margin: 40px 0 0 auto;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -344,6 +357,11 @@
   padding: 26px;
   background: #fff;
   box-shadow: 0 8px 25px rgba(20, 43, 89, 0.06);
+}
+
+.leaders-page :is(.leader, .card),
+.leaders-page :is(.leader, .card) :is(h1, h2, h3, h4, h5, h6, p, summary, blockquote, figcaption) {
+  text-align: left !important;
 }
 
 .leaders-page .leader {
