@@ -417,7 +417,7 @@ const AcademicCrew = () => {
           </p>
 
           <a
-            href="mailto:admin@lmsathena.com"
+            href="mailto:hr@edulectual.com"
             className="inline-flex items-center gap-3 px-8 py-4 bg-sky-500 text-white rounded-full font-bold hover:bg-sky-600 transition-all duration-300"
           >
             Send Your CV

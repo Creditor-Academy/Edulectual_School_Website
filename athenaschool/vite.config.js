@@ -10,9 +10,10 @@ import { resolveSiteUrl, siteUrlPlugin } from "./scripts/site-url.mjs";
 
 
 
-export default defineConfig(({ mode }) => {
+export default defineConfig(({ mode, isSsrBuild }) => {
 
-  const siteUrl = resolveSiteUrl(loadEnv(mode, process.cwd(), ""));
+  const env = loadEnv(mode, process.cwd(), "");
+  const siteUrl = resolveSiteUrl(env);
 
   return {
 
@@ -22,19 +23,18 @@ export default defineConfig(({ mode }) => {
 
     tailwindcss(),
 
-    siteUrlPlugin(siteUrl),
+    siteUrlPlugin(siteUrl, env.VITE_GSC_VERIFICATION || ""),
 
-    visualizer({
-
-      filename: "dist/stats.html",
-
-      open: false,
-
-      gzipSize: true,
-
-      brotliSize: true,
-
-    }),
+    ...(isSsrBuild
+      ? []
+      : [
+          visualizer({
+            filename: "dist/stats.html",
+            open: false,
+            gzipSize: true,
+            brotliSize: true,
+          }),
+        ]),
 
     {
 
@@ -202,6 +202,11 @@ export default defineConfig(({ mode }) => {
 
     devSourcemap: false,
 
+  },
+
+  ssr: {
+    // CommonJS packages that Node cannot import by name; bundle them into the SSR build.
+    noExternal: ['react-helmet-async'],
   },
 
   publicDir: 'public',

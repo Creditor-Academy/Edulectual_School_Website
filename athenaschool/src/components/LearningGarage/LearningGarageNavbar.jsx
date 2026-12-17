@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Menu, X, Home, BookOpen, Phone, Mail, MapPin } from 'lucide-react';
 
 const LearningGarageNavbar = () => {

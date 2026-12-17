@@ -1,6 +1,7 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
 import { SITE_URL } from "../config/siteUrl";
+import { canonicalPath, SITE_NAME } from "../seo/routeMeta";
 
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",
@@ -14,12 +15,13 @@ const SEO = ({
 
   noindex = false,
   noCanonical = false,
+  jsonLd = [],
 }) => {
 
   // Generate a clean, absolute URL.
-  const normalizedPath = path.startsWith("/")
-    ? path
-    : `/${path}`;
+  const normalizedPath = canonicalPath(
+    path.startsWith("/") ? path : `/${path}`
+  );
 
   const canonicalURL =
     `${SITE_URL}${normalizedPath === "/" ? "/" : normalizedPath}`;
@@ -52,10 +54,9 @@ const SEO = ({
   <link rel="canonical" href={canonicalURL} />
 )}
       {/* Open Graph Metadata */}
-      <meta
-        property="og:type"
-        content="website"
-      />
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content={SITE_NAME} />
+      <meta property="og:locale" content="en" />
 
       <meta
         property="og:url"
@@ -103,6 +104,11 @@ const SEO = ({
         content={imageURL}
       />
 
+      {(Array.isArray(jsonLd) ? jsonLd : [jsonLd]).filter(Boolean).map((data, index) => (
+        <script key={index} type="application/ld+json">
+          {JSON.stringify(data)}
+        </script>
+      ))}
     </Helmet>
   );
 };
