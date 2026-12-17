@@ -19,8 +19,8 @@ const textExtensions = new Set([
 const oldDomains = [
   /athenaschool\.in/i,
   /edulectualk12school\.in/i,
-  /k12onlineschool\.edulectual\.com/i,
 ];
+const hostScopedExtensions = new Set([".html", ".xml", ".txt"]);
 
 function walk(dir) {
   const files = [];
@@ -55,6 +55,13 @@ for (const file of walk(dist)) {
   }
   for (const pattern of oldDomains) {
     if (pattern.test(next)) problems.push(`${relative} contains an old site domain (${pattern})`);
+  }
+  if (
+    hostScopedExtensions.has(path.extname(file).toLowerCase()) &&
+    siteUrl !== "https://www.edulectual.com" &&
+    next.includes("https://www.edulectual.com")
+  ) {
+    problems.push(`${relative} still points at https://www.edulectual.com`);
   }
 }
 

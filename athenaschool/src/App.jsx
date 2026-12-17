@@ -1,8 +1,10 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import { useEffect, Suspense, lazy } from "react";
 
-import { SITE_URL } from "./config/siteUrl";
+import { currentSiteUrl } from "./config/siteUrl";
 import Navigation from "./components/Navigation";
+import RouteHead from "./components/RouteHead";
+import { CourseJsonLd, OrganizationJsonLd } from "./components/StructuredData";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
 import BlogComingSoon from "./pages/BeingAthenaAI/BlogCommingSoon";
@@ -221,12 +223,15 @@ function ScrollToTopWrapper({ children }) {
     );
 
     if (location.pathname === "/") {
+      const href = `${currentSiteUrl()}/`;
       if (!defaultCanonical) {
         const canonical = document.createElement("link");
         canonical.rel = "canonical";
-        canonical.href = `${SITE_URL}/`;
+        canonical.href = href;
         canonical.setAttribute("data-default-canonical", "true");
         document.head.appendChild(canonical);
+      } else {
+        defaultCanonical.href = href;
       }
     } else {
       defaultCanonical?.remove();
@@ -247,6 +252,8 @@ function Page({ children }) {
   return (
     <ScrollToTopWrapper>
       {children}
+      <RouteHead />
+      <CourseJsonLd />
     </ScrollToTopWrapper>
   );
 }
@@ -273,6 +280,8 @@ function App() {
   return (
     <ErrorBoundary>
       <div className="min-h-screen bg-white">
+
+        <OrganizationJsonLd />
 
         {/* Main Navigation */}
         <Navigation />

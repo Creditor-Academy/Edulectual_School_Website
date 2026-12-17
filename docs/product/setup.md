@@ -17,7 +17,8 @@ npm ci
 ```
 
 **Environment variables (names only)**
-None used by the code (only Vite's built-in dev/prod flags).
+- `VITE_SITE_URL`: public origin baked into canonicals, the sitemap, robots.txt, and prerendered pages. When unset, the build uses https://k12onlineschool.edulectual.com. Set this only when this same app is published on a different host.
+- `VITE_GTM_ID`: Google Tag Manager container ID. When unset, no tracking snippet is rendered.
 
 **Services:** None; there is no backend in this repo.
 
@@ -42,7 +43,7 @@ None used by the code (only Vite's built-in dev/prod flags).
 | Priority | Requirement |
 |---|---|
 | HIGH | Prerender all routes at build time so crawlers get real H1 and text, not a "Loading" shell |
-| HIGH | Unknown URLs return a real 404 (nginx try_files + 404 page), not 200 |
+| HIGH | Unknown URLs return a real 404 (nginx try_files + 404 page), not 200. The live host config is `athenaschool/nginx.conf`. |
 | HIGH | robots.txt for this site, pointing to our sitemap |
 | HIGH | /sitemap.xml exists, is XML, and every listed URL returns 200 |
 | HIGH | Canonical tag per route; og:url points to this domain |
