@@ -24,12 +24,6 @@
 
     <!-- Admissions -->
     <url>
-        <loc>%SITE_URL%/admissions</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
         <loc>%SITE_URL%/apply-now</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
@@ -92,7 +86,7 @@
 
     <!-- Cambridge Pathway -->
     <url>
-        <loc>%SITE_URL%/cambridge-international</loc>
+        <loc>%SITE_URL%/cambridge-international-uk</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -110,12 +104,6 @@
     </url>
 
     <!-- Edexcel Pathway -->
-    <url>
-        <loc>%SITE_URL%/edexcel-international</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
     <url>
         <loc>%SITE_URL%/edexcel-international-gcse</loc>
         <changefreq>monthly</changefreq>
@@ -136,7 +124,7 @@
     </url>
 
     <url>
-        <loc>%SITE_URL%/learning-approach</loc>
+        <loc>%SITE_URL%/learning-culture</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -191,15 +179,9 @@
         <priority>0.8</priority>
     </url>
 
-    <!-- Team and Student Life -->
+    <!-- Team -->
     <url>
-        <loc>%SITE_URL%/our-team</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>%SITE_URL%/student-life</loc>
+        <loc>%SITE_URL%/meet-our-academic-crew</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -226,7 +208,7 @@
 
     <!-- Testimonials -->
     <url>
-        <loc>%SITE_URL%/testimonials</loc>
+        <loc>%SITE_URL%/wall-of-love</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
