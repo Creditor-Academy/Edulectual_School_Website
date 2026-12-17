@@ -1,9 +1,6 @@
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-
-const GOOGLE_SCRIPT_URL =
-  import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL ||
-  "https://script.google.com/macros/s/AKfycbyrjTGlz4-LeQHSyaei5LW7bWzs5AMYYk-qxPRh6g9vZV9dO-JdsG4zeJ1nKbhtRWJTYw/exec";
+import { ENQUIRY_SOURCE, submitEnquiry } from "../lib/submitEnquiry";
 
 function EnquiryForm() {
   const [formData, setFormData] = useState({
@@ -18,7 +15,6 @@ function EnquiryForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
-  const awaitingReply = useRef(false);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -29,37 +25,46 @@ function EnquiryForm() {
     }));
   };
 
-  const handleSubmit = (e) => {
-    if (!consent) {
-      e.preventDefault();
-      setError("Please accept the terms and privacy policy.");
-      return;
-    }
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (isSubmitting) return;
 
-    if (!GOOGLE_SCRIPT_URL) {
-      e.preventDefault();
-      setError("This form is not connected yet. Please try again later.");
+    if (!consent) {
+      setError("Please accept the terms and privacy policy.");
       return;
     }
 
     setError("");
     setIsSubmitting(true);
-    awaitingReply.current = true;
-  };
 
-  const handleFrameLoad = () => {
-    if (!awaitingReply.current) return;
-    awaitingReply.current = false;
-    setIsSubmitting(false);
-    setSubmitted(true);
-    setFormData({
-      firstName: "",
-      lastName: "",
-      countryCode: "+91",
-      phone: "",
-      email: "",
-    });
-    setConsent(false);
+    try {
+      await submitEnquiry({
+        firstName: formData.firstName.trim(),
+        lastName: formData.lastName.trim(),
+        countryCode: formData.countryCode,
+        phone: formData.phone.trim(),
+        email: formData.email.trim(),
+        consent: "Yes",
+        source: ENQUIRY_SOURCE,
+      });
+      setSubmitted(true);
+      setFormData({
+        firstName: "",
+        lastName: "",
+        countryCode: "+91",
+        phone: "",
+        email: "",
+      });
+      setConsent(false);
+    } catch (submitError) {
+      setError(
+        submitError instanceof Error
+          ? submitError.message
+          : "We could not send your enquiry. Please try again, or email admin@lmsathena.com."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const inputStyles =
@@ -92,9 +97,6 @@ function EnquiryForm() {
 
   return (
     <form
-      action={GOOGLE_SCRIPT_URL}
-      method="POST"
-      target="enquiry-sheets-frame"
       onSubmit={handleSubmit}
       className="flex flex-col"
     >
@@ -229,12 +231,6 @@ function EnquiryForm() {
             {isSubmitting ? "Sending…" : "Enquire now"}
             {!isSubmitting && <ArrowRight size={18} />}
           </button>
-      <iframe
-        name="enquiry-sheets-frame"
-        title="Enquiry submission"
-        className="hidden"
-        onLoad={handleFrameLoad}
-      />
     </form>
   );
 }
