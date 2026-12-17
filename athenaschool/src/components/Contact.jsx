@@ -1,4 +1,6 @@
-import React from "react";
+import React, { useRef, useState } from "react";
+import { isValidEmail, splitParentName, splitPhone } from "../lib/enquiryFields";
+import { ENQUIRY_SOURCE, submitEnquiry } from "../lib/submitEnquiry";
 import {
   Mail,
   Phone,
@@ -18,6 +20,79 @@ import pawelImage from "../assets/optimized/pawel-czerwinski--0xCCPIbl3M-unsplas
 const Contact = () => {
   const inputClass =
     "w-full px-4 py-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-100 outline-none transition-all";
+  const submittingRef = useRef(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (submittingRef.current) return;
+
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    const parentName = String(data.get("parentName") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const phoneRaw = String(data.get("phone") || "").trim();
+    const country = String(data.get("country") || "").trim();
+    const grade = String(data.get("grade") || "").trim();
+    const pathway = String(data.get("pathway") || "").trim();
+    const message = String(data.get("message") || "").trim();
+    const consent = Boolean(form.elements.consent?.checked);
+    const name = splitParentName(parentName);
+    const phone = splitPhone(phoneRaw, country);
+
+    if (!name.firstName) {
+      setError("Enter the parent or guardian name.");
+      return;
+    }
+    if (!isValidEmail(email)) {
+      setError("Enter a valid email address.");
+      return;
+    }
+    if (!phone) {
+      setError("Enter a phone number with a country code, such as +91 9876543210.");
+      return;
+    }
+    if (!country || !grade || !pathway) {
+      setError("Choose a country, grade and pathway.");
+      return;
+    }
+    if (!consent) {
+      setError("Please agree to be contacted about admissions.");
+      return;
+    }
+
+    submittingRef.current = true;
+    setIsSubmitting(true);
+    setError("");
+
+    try {
+      await submitEnquiry({
+        firstName: name.firstName,
+        lastName: name.lastName,
+        countryCode: phone.countryCode,
+        phone: phone.phone,
+        email,
+        consent: "Yes",
+        source: ENQUIRY_SOURCE,
+        country,
+        grade,
+        pathway,
+        message,
+      });
+      setSubmitted(true);
+    } catch (submitError) {
+      setError(
+        submitError instanceof Error
+          ? submitError.message
+          : "We could not send your enquiry. Please try again, or email admin@lmsathena.com."
+      );
+    } finally {
+      submittingRef.current = false;
+      setIsSubmitting(false);
+    }
+  };
 
   const socialLinks = [
     {
@@ -312,9 +387,25 @@ const Contact = () => {
                 within one working day.
               </p>
 
+              {submitted ? (
+                <div role="status" className="rounded-2xl border border-sky-100 bg-sky-50 px-6 py-8 text-center">
+                  <h3 className="text-2xl font-extrabold text-blue-950">Enquiry received</h3>
+                  <p className="mt-3 text-slate-600 leading-relaxed">
+                    Thank you. We will get back to you within one working day.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setSubmitted(false)}
+                    className="mt-6 inline-flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold text-lg shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1"
+                  >
+                    Send another enquiry
+                    <ArrowRight className="w-5 h-5" />
+                  </button>
+                </div>
+              ) : (
               <form
                 className="space-y-6"
-                onSubmit={(e) => e.preventDefault()}
+                onSubmit={handleSubmit}
               >
                 {/* Parent Name */}
                 <div>
@@ -496,15 +587,23 @@ const Contact = () => {
                   </span>
                 </label>
 
+                {error && (
+                  <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm font-medium text-red-700">
+                    {error}
+                  </p>
+                )}
+
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold text-lg shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1"
+                  disabled={isSubmitting}
+                  className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold text-lg shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1 disabled:cursor-wait disabled:opacity-70 disabled:hover:translate-y-0"
                 >
-                  Send Enquiry
-                  <ArrowRight className="w-5 h-5" />
+                  {isSubmitting ? "Sending…" : "Send Enquiry"}
+                  {!isSubmitting && <ArrowRight className="w-5 h-5" />}
                 </button>
               </form>
+              )}
             </div>
 
             {/* SIDE CONTENT */}

@@ -1,6 +1,8 @@
 /**
- * Google Apps Script endpoint for src/components/EnquiryForm.jsx.
- * Bind this script to the Google Sheet that should receive enquiries.
+ * Google Apps Script endpoint for the enquiry tab and the contact page form.
+ * Bind this script to the Google Sheet that should receive enquiries, then redeploy
+ * the web app. Both forms post the same source value. Country, grade, pathway and
+ * message are optional and are stored when the contact form sends them.
  */
 
 const ENQUIRY_SHEET_NAME = "Enquiries";
@@ -14,6 +16,10 @@ const ENQUIRY_HEADERS = [
   "Email",
   "Consent",
   "Source",
+  "Country",
+  "Grade",
+  "Pathway",
+  "Message",
 ];
 
 /** Receives URL-encoded form fields and appends one row to the Enquiries tab. */
@@ -32,6 +38,10 @@ function doPost(e) {
       email: cleanText(params.email).toLowerCase(),
       consent: cleanText(params.consent),
       source: cleanText(params.source),
+      country: cleanText(params.country),
+      grade: cleanText(params.grade),
+      pathway: cleanText(params.pathway),
+      message: cleanText(params.message),
     };
 
     if (
@@ -61,6 +71,10 @@ function doPost(e) {
       safeCell(enquiry.email),
       "Yes",
       ENQUIRY_FORM_SOURCE,
+      safeCell(enquiry.country),
+      safeCell(enquiry.grade),
+      safeCell(enquiry.pathway),
+      safeCell(enquiry.message),
     ]);
 
     return jsonResponse({ ok: true, message: "Enquiry saved." });
@@ -75,13 +89,26 @@ function doPost(e) {
 function getEnquirySheet(spreadsheet) {
   let sheet = spreadsheet.getSheetByName(ENQUIRY_SHEET_NAME);
   if (!sheet) sheet = spreadsheet.insertSheet(ENQUIRY_SHEET_NAME);
+  ensureHeaders(sheet);
+  return sheet;
+}
 
+function ensureHeaders(sheet) {
+  const width = ENQUIRY_HEADERS.length;
   if (sheet.getLastRow() === 0) {
-    sheet.getRange(1, 1, 1, ENQUIRY_HEADERS.length).setValues([ENQUIRY_HEADERS]);
+    sheet.getRange(1, 1, 1, width).setValues([ENQUIRY_HEADERS]);
     sheet.setFrozenRows(1);
+    return;
   }
 
-  return sheet;
+  const current = sheet.getRange(1, 1, 1, width).getValues()[0];
+  let changed = false;
+  const next = ENQUIRY_HEADERS.map((header, index) => {
+    if (current[index]) return current[index];
+    changed = true;
+    return header;
+  });
+  if (changed) sheet.getRange(1, 1, 1, width).setValues([next]);
 }
 
 function cleanText(value) {
@@ -95,7 +122,12 @@ function safeCell(value) {
 }
 
 function jsonResponse(payload) {
-  return ContentService.createTextOutput(JSON.stringify(payload)).setMimeType(
-    ContentService.MimeType.JSON
-  );
+  const saved = payload.ok === true;
+  return ContentService.createTextOutput(
+    JSON.stringify({
+      ok: saved,
+      success: saved,
+      message: payload.message || "",
+    })
+  ).setMimeType(ContentService.MimeType.JSON);
 }
