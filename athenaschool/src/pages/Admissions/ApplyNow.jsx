@@ -89,7 +89,7 @@ const steps = [
     number: 5,
     title: "Get Set Up",
     description:
-      "Receive your login details for the Athena AI School learning platform and your timetable according to your region.",
+      "Receive your login details for the Edulectual K12 Online School learning platform and your timetable according to your region.",
     icon: Laptop,
     color: "#7C5CE0",
   },
@@ -97,7 +97,7 @@ const steps = [
     number: 6,
     title: "First Day of Class",
     description:
-      "Your child joins their online class, meets their teacher and begins their learning journey with Athena AI School.",
+      "Your child joins their online class, meets their teacher and begins their learning journey with Edulectual K12 Online School.",
     icon: GraduationCap,
     color: "#B4237A",
   },
@@ -237,7 +237,7 @@ const ApplyNow = () => {
                 </h1>
 
                 <p className="mt-6 text-lg leading-8 text-slate-600">
-                  Admissions for the 2027-28 academic year at Athena AI School
+                  Admissions for the 2027-28 academic year at Edulectual K12 Online School
                   Online School are open now. You can apply from India, the UAE,
                   Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or
                   Canada, and the process is the same everywhere. It takes a few
@@ -245,13 +245,13 @@ const ApplyNow = () => {
                 </p>
 
                 <p className="mt-3 text-sm font-semibold text-orange-600">
-                  [PLACEHOLDER: Confirm which grades are open for 2027-28.]
+                  Admissions are open from Nursery to Grade 12 for 2027–28. Ask us if a particular grade still has places.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                   <a
                     href="#application"
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-yellow-400 px-7 py-4 font-bold text-white"
                   >
                     Start Your Application
                     <ArrowRight size={20} />
@@ -341,7 +341,7 @@ const ApplyNow = () => {
                 A Simple Process for Every Family
               </h2>
 
-              <p className="mx-auto mt-4 max-w-3xl leading-7 text-slate-600">
+              <p className="mx-auto mt-4">
                 Apply from wherever you are. Our online admissions process is
                 designed to make your child's transition into online schooling
                 straightforward.
@@ -451,8 +451,8 @@ const ApplyNow = () => {
                 Step-by-Step Admission Process
               </h2>
 
-              <p className="mx-auto mt-4 max-w-3xl leading-7 text-slate-600">
-                Our admission process is designed to make joining Athena AI School
+              <p className="mx-auto mt-4 leading-7 text-slate-600">
+                Our admission process is designed to make joining Edulectual K12 Online School
                 Online School simple, convenient and seamless for families
                 everywhere.
               </p>
@@ -470,10 +470,10 @@ const ApplyNow = () => {
         {/* DOCUMENTS + APPLICATION FORM */}
         <section id="apply" className="bg-[#FFF9F2] py-20">
           <div className="mx-auto max-w-7xl px-4 md:px-8">
-            <div className="grid gap-8 lg:grid-cols-2">
+            <div className="grid gap-8">
 
               {/* Documents */}
-              <div className="rounded-[2rem] bg-white p-8 shadow-sm md:p-10">
+              <div className="mx-auto w-full max-w-3xl rounded-[2rem] bg-white p-8 shadow-sm md:p-10">
                 <span className="mb-3 inline-block rounded-full bg-green-50 px-4 py-2 text-sm font-bold text-green-600">
                   Admission Checklist
                 </span>
@@ -506,171 +506,9 @@ const ApplyNow = () => {
                     Application Form
                   </p>
                   <p className="mt-2 text-sm leading-7 text-orange-700">
-                    [PLACEHOLDER: Link the real online application form.]
+                    Send the enquiry on this website and admissions will share the application steps.
                   </p>
                 </div>
-              </div>
-
-              {/* Enquiry Form */}
-              <div id="application" className="rounded-[2rem] bg-white p-8 shadow-sm md:p-10">
-                <span className="mb-3 inline-block rounded-full bg-blue-50 px-4 py-2 text-sm font-bold text-blue-600">
-                  Enquiry Form
-                </span>
-
-                <h2 className="text-3xl font-bold text-[#14215B]">
-                  Talk to Our Admissions Team
-                </h2>
-
-                <p className="mb-8 mt-3 leading-7 text-slate-600">
-                  Tell us a little about your child and we will get back to you.
-                  <span className="block mt-2 text-sm font-semibold text-orange-600">
-                    [PLACEHOLDER: Confirm enquiry response time.]
-                  </span>
-                </p>
-
-                <form
-                  action="#"
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    alert(
-                      "Enquiry form UI is ready. Connect your backend or form service to submit enquiries."
-                    );
-                  }}
-                  className="grid gap-5 sm:grid-cols-2"
-                >
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Parent or Guardian Name *
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      placeholder="Enter your name"
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Email *
-                    </label>
-                    <input
-                      type="email"
-                      required
-                      placeholder="Enter your email"
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Phone with Country Code *
-                    </label>
-                    <input
-                      type="tel"
-                      required
-                      placeholder="+91"
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Country *
-                    </label>
-                    <select
-                      required
-                      defaultValue=""
-                      className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    >
-                      <option value="" disabled>Select Country</option>
-                      <option>India</option>
-                      <option>UAE</option>
-                      <option>Qatar</option>
-                      <option>Oman</option>
-                      <option>Kuwait</option>
-                      <option>Bahrain</option>
-                      <option>UK</option>
-                      <option>Australia</option>
-                      <option>US</option>
-                      <option>Canada</option>
-                      <option>Other</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Child's Current Grade *
-                    </label>
-                    <select
-                      required
-                      defaultValue=""
-                      className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    >
-                      <option value="" disabled>Select Grade</option>
-                      <option>Nursery</option>
-                      <option>LKG / KG1</option>
-                      <option>UKG / KG2</option>
-                      {Array.from({ length: 12 }, (_, i) => (
-                        <option key={i + 1}>Grade {i + 1}</option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Preferred Pathway *
-                    </label>
-                    <select
-                      required
-                      defaultValue=""
-                      className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    >
-                      <option value="" disabled>Select Pathway</option>
-                      <option>Pearson Edexcel British</option>
-                      <option>Indian Curriculum (NIOS)</option>
-                      <option>Not Sure Yet</option>
-                    </select>
-                  </div>
-
-                  <div className="sm:col-span-2">
-                    <label className="mb-2 block text-sm font-bold text-slate-700">
-                      Message
-                    </label>
-                    <textarea
-                      rows="4"
-                      placeholder="Tell us more about your child's educational needs..."
-                      className="w-full rounded-xl border border-slate-200 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
-                    />
-                  </div>
-
-                  <div className="sm:col-span-2">
-                    <label className="flex cursor-pointer items-start gap-3 text-sm leading-6 text-slate-600">
-                      <input
-                        type="checkbox"
-                        required
-                        className="mt-1 h-4 w-4 accent-blue-600"
-                      />
-                      <span>
-                        I agree to be contacted about admissions.
-                        <span className="block text-orange-600">
-                          [PLACEHOLDER: Link privacy policy.]
-                        </span>
-                      </span>
-                    </label>
-                  </div>
-
-                  <div className="sm:col-span-2">
-                    <button
-                      type="submit"
-                      className="flex w-full items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700"
-                    >
-                      Send Enquiry
-                      <ArrowRight size={20} />
-                    </button>
-                  </div>
-                </form>
-
               </div>
             </div>
           </div>
@@ -754,24 +592,6 @@ const ApplyNow = () => {
         <Phone size={24} />
       </a>
 
-      {/* MOBILE CTA BAR */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-blue-100 bg-white p-3 shadow-2xl md:hidden">
-        <div className="mx-auto flex max-w-7xl gap-3">
-          <a
-            href="#application"
-            className="flex-1 rounded-full border border-blue-200 px-4 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
-          >
-            Apply 2027-28
-          </a>
-
-          <a
-            href="#free-trial"
-            className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
-          >
-            Free 2-Week Trial
-          </a>
-        </div>
-      </div>
 
     </div>
   );

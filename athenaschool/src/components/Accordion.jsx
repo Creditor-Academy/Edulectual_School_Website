@@ -22,12 +22,12 @@ function Accordion() {
       icon: HelpCircle,
       items: [
         {
-          question: 'Is Athena AI School a fully online school?',
+          question: 'Is Edulectual K12 Online School a fully online school?',
           answer:
-            'Yes. Athena AI School is a fully online school. All teaching happens online, so your child learns from home. There is no campus to attend.',
+            'Yes. Edulectual K12 Online School is a fully online school. All teaching happens online, so your child learns from home. There is no campus to attend.',
         },
         {
-          question: 'Which grades can join Athena AI School?',
+          question: 'Which grades can join Edulectual K12 Online School?',
           answer:
             'The admissions team can confirm the current details for your child.',
         },
@@ -143,7 +143,7 @@ function Accordion() {
           </h2>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Find answers to common questions about Athena AI School,
+            Find answers to common questions about Edulectual K12 Online School,
             our programmes, learning pathways and admissions for 2027-28.
           </p>
         </div>

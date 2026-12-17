@@ -12,7 +12,6 @@ import {
   Lightbulb,
   CheckCircle,
   ShieldCheck,
-  GraduationCap,
   ChevronRight,
   Activity,
   Monitor,
@@ -137,11 +136,7 @@ const WhyOnlineSchool = () => {
     "Live group lessons and breakout groups for collaboration.",
     "Online clubs, a learner council and a student podcast.",
     <>
-      Learning Garage workshops for hands-on making{" "}
-      <span className="text-orange-600 font-semibold">
-        [PLACEHOLDER: confirm locations]
-      </span>
-      .
+      Learning Garage workshops for hands-on making. Ask admissions which workshops are open this term.
     </>,
     "Guidance for parents on routines, movement and social time.",
   ];
@@ -186,38 +181,6 @@ const WhyOnlineSchool = () => {
         "Yes. Group work, clubs and student-led activities help children build friendships, and we encourage families to plan in-person activities too.",
     },
   ];
-
-  /* ================= FOOTER LINKS ================= */
-
-  const footerLinks = {
-    Programmes: [
-      { label: "Early Years", href: "/early-years" },
-      { label: "British Primary", href: "/british-primary" },
-      { label: "Indian Primary", href: "/primary" },
-      { label: "Middle School", href: "/middle" },
-      { label: "IGCSE", href: "/british-upper-secondary" },
-      { label: "A Levels", href: "/british-advanced-levels" },
-      { label: "NIOS Senior School", href: "/senior-school" },
-    ],
-
-    Admissions: [
-      { label: "Fees 2027-28", href: "/fees" },
-      { label: "How to apply", href: "/apply-now" },
-      { label: "Class timings", href: "/batch-timings" },
-      { label: "Refer a family", href: "/refer-a-parent" },
-      { label: "FAQs", href: "/faq" },
-    ],
-
-    School: [
-      { label: "About us", href: "/about" },
-      { label: "Our leaders", href: "/our-leaders" },
-      { label: "Our values", href: "/values-and-ethos" },
-      { label: "How it works", href: "/how-it-works" },
-      { label: "Special education", href: "/special-education" },
-      { label: "Contact", href: "/contact" },
-    ],
-  };
-
   return (
     <div className="why-online-school-page min-h-screen bg-white font-sans text-slate-900">
 
@@ -292,11 +255,11 @@ const WhyOnlineSchool = () => {
                 </Link>
 
                 <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center justify-center border-2 border-blue-950 text-blue-950 hover:bg-blue-950 hover:text-white font-bold px-6 py-4 rounded-xl transition-all apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
+  to="/apply-now#apply"
+  className="inline-flex items-center justify-center bg-yellow-400 border-2 border-yellow-400 text-blue-950 hover:bg-yellow-500 hover:border-yellow-500 font-bold px-6 py-4 rounded-xl transition-all shadow-md apply-2027-28-cta"
+>
+  Apply for 2027-28
+</Link>
 
               </div>
             </div>
@@ -437,7 +400,7 @@ const WhyOnlineSchool = () => {
               The trade-offs to think about
             </h2>
 
-            <p className="max-w-2xl mx-auto text-slate-600 mt-5 leading-relaxed">
+            <p className=" mx-auto text-slate-600 mt-5 leading-relaxed">
               Online learning offers flexibility, but it also requires a
               supportive home environment and a few practical arrangements.
             </p>
@@ -500,7 +463,7 @@ const WhyOnlineSchool = () => {
                     </th>
 
                     <th className="p-5 text-left">
-                      Online school (Athena AI School)
+                      Online school (Edulectual K12 Online School)
                     </th>
 
                     <th className="p-5 text-left">
@@ -560,7 +523,7 @@ const WhyOnlineSchool = () => {
             <div>
 
               <h2 className="text-2xl md:text-3xl font-black text-blue-950 mb-4">
-                How Athena AI School handles the trade-offs
+                How Edulectual K12 Online School handles the trade-offs
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
@@ -615,7 +578,7 @@ const WhyOnlineSchool = () => {
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
-                Athena AI School has no campus, and that is by
+                Edulectual K12 Online School has no campus, and that is by
                 design. Every class, assessment and parent meeting happens
                 online. This page explains why we chose to be fully online
                 rather than adding online classes to a physical school.
@@ -879,257 +842,6 @@ const WhyOnlineSchool = () => {
 
       <AdmissionsCTA />
 
-
-
-      {/* ================= FOOTER ================= */}
-
-      <footer className="bg-blue-950 text-white pt-16 pb-8">
-
-        <div className="container mx-auto px-6">
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
-
-            {/* Brand */}
-
-            <div>
-
-              <div className="flex items-center gap-3 mb-6">
-
-                <div className="w-10 h-10 rounded-xl bg-blue-500 flex items-center justify-center">
-                  <GraduationCap size={22} className="text-white" />
-                </div>
-
-                <div>
-                  <p className="font-black text-lg">
-                    Athena AI School
-                  </p>
-
-                  <p className="text-xs text-blue-300 tracking-widest">
-                    ONLINE SCHOOL
-                  </p>
-                </div>
-
-              </div>
-
-              <p className="text-sm text-blue-200 leading-relaxed">
-                Athena AI School is a fully online school for
-                Nursery to Grade 12, teaching the Pearson Edexcel British
-                pathway and the Indian curriculum with NIOS exams to families
-                in India, the Gulf, the UK, North America and Australia.
-              </p>
-
-            </div>
-
-            {/* Footer Link Columns */}
-
-            {Object.entries(footerLinks).map(([heading, links]) => (
-              <div key={heading}>
-
-                <h4 className="font-black text-lg mb-5">
-                  {heading}
-                </h4>
-
-                <ul className="space-y-3">
-
-                  {links.map((link) => (
-                    <li key={link.label}>
-
-                      <Link
-                        to={link.href}
-                        className="text-sm text-blue-200 hover:text-white transition-colors"
-                      >
-                        {link.label}
-                      </Link>
-
-                    </li>
-                  ))}
-
-                </ul>
-
-              </div>
-            ))}
-
-            {/* Contact */}
-
-            <div>
-
-              <h4 className="font-black text-lg mb-5">
-                Contact
-              </h4>
-
-              <ul className="space-y-3 text-sm text-blue-200">
-
-                <li>
-                  <strong className="text-white">
-                    India:
-                  </strong>{" "}
-                  +91 98117 73207
-                </li>
-
-                <li>
-                  <strong className="text-white">
-                    USA:
-                  </strong>{" "}
-                  +1 (425) 400-9246
-                </li>
-
-                <li>
-                  <strong className="text-white">
-                    Email:
-                  </strong>{" "}
-                  <a
-                    href="mailto:farah@lmsathena.com"
-                    className="hover:text-white break-all"
-                  >
-                    farah@lmsathena.com
-                  </a>
-                </li>
-
-                <li>
-                  <strong className="text-white">
-                    WhatsApp:
-                  </strong>{" "}
-                  <a
-                    href="https://wa.me/919811773207"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-white"
-                  >
-                    +91 98117 73207
-                  </a>
-                </li>
-
-                <li>
-                  <strong className="text-white">
-                    India Office:
-                  </strong>{" "}
-                  GF-20, Omaxe Square, Jasola District Centre, New Delhi – 110025
-                </li>
-
-                <li>
-                  <strong className="text-white">
-                    USA Office:
-                  </strong>{" "}
-                  600 1st Ave, Seattle, WA 98104
-                </li>
-
-              </ul>
-
-              <p className="text-xs text-blue-300 mt-5 leading-relaxed">
-                Athena AI School is a fully online school. Our offices handle
-                administration only.
-              </p>
-
-              {/* Social Links */}
-
-              <div className="mt-6">
-
-                <h4 className="font-bold mb-4">
-                  Follow us
-                </h4>
-
-                <div className="flex gap-3">
-
-                  {/* YouTube */}
-
-                  <a
-                    href="https://www.youtube.com/@edulectualk12"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School on YouTube"
-                    className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center hover:scale-110 transition"
-                  >
-                    <svg
-                      viewBox="0 0 24 24"
-                      width="20"
-                      height="20"
-                      aria-hidden="true"
-                      fill="currentColor"
-                    >
-                      <path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z" />
-                    </svg>
-                  </a>
-
-                  {/* LinkedIn */}
-
-                  <a
-                    href="https://www.linkedin.com/company/edulectual-k12/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School on LinkedIn"
-                    className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center hover:scale-110 transition"
-                  >
-                    <svg
-                      viewBox="0 0 24 24"
-                      width="20"
-                      height="20"
-                      aria-hidden="true"
-                      fill="currentColor"
-                    >
-                      <path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z" />
-                    </svg>
-                  </a>
-
-                </div>
-
-              </div>
-
-            </div>
-
-          </div>
-
-          {/* Footer Bottom */}
-
-          <div className="border-t border-blue-800 mt-12 pt-8 flex flex-col gap-5 text-sm text-blue-300">
-
-            <div className="flex flex-col md:flex-row justify-between gap-4">
-
-              <p>
-                © 2026 Athena AI School. All rights reserved.
-              </p>
-
-              <p>
-                Privacy <span>[PLACEHOLDER: link]</span> · Terms{" "}
-                <span>[PLACEHOLDER: link]</span> · Refunds{" "}
-                <span>[PLACEHOLDER: link]</span> · Safeguarding{" "}
-                <span>[PLACEHOLDER: link]</span>
-              </p>
-
-            </div>
-
-            <p className="text-xs">
-              Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations.{" "}
-              <span>
-                [PLACEHOLDER: registered legal entity name]
-              </span>
-            </p>
-
-          </div>
-
-        </div>
-
-      </footer>
-
-      {/* ================= MOBILE CTA ================= */}
-
-      <div className="fixed bottom-0 left-0 right-0 z-50 bg-white shadow-[0_-4px_20px_rgba(0,0,0,0.1)] border-t border-slate-100 p-3 flex gap-3 md:hidden">
-
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 text-center bg-white border border-blue-950 text-blue-950 font-bold py-3 rounded-xl apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-950 text-white font-bold py-3 rounded-xl free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-
-      </div>
 
     </div>
   );

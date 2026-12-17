@@ -30,51 +30,8 @@ import { Link } from 'react-router-dom';
 import AdmissionsCTA from '../../components/AdmissionsCTA';
 
 function Fees() {
-  const [selectedLearner, setSelectedLearner] = useState('indian');
-  const [selectedGrade, setSelectedGrade] = useState('grade1');
-  const [selectedBatch, setSelectedBatch] = useState('standard');
-  const [selectedPayment, setSelectedPayment] = useState('annual');
-  const [selectedLearning, setSelectedLearning] = useState('capstone');
-  const [selectedSchoolType, setSelectedSchoolType] = useState('21kschool');
-  const [expandedFAQ, setExpandedFAQ] = useState(null);
+  // FAQ Accordion State
   const [expandedFeesFAQ, setExpandedFeesFAQ] = useState(null);
-
-  const grades = [
-    'Nursery',
-    'KG 1',
-    'KG 2',
-    'Grade 1',
-    'Grade 2',
-    'Grade 3',
-    'Grade 4',
-    'Grade 5',
-    'Grade 6',
-    'Grade 7',
-    'Grade 8',
-    'Grade 9',
-    'Grade 10',
-    'Grade 11',
-    'Grade 12',
-  ];
-
-  const indianFees = {
-    tuition: 67100,
-    learning: 5000,
-    assessment: 3000,
-    textbooks: 2900,
-    activities: 1500,
-    total: 79500,
-  };
-
-  const britishFees = {
-    tuition: 97500,
-    learning: 7500,
-    assessment: 4500,
-    textbooks: 6900,
-    activities: 3000,
-    cambridge: 3500,
-    total: 122900,
-  };
 
   const feeRows = [
     {
@@ -138,7 +95,7 @@ function Fees() {
     },
     {
       q: 'How does the referral reward work?',
-      a: 'When a family you refer joins Athena AI School, both families receive a fee credit of ₹5,000 / USD 60.',
+      a: 'When a family you refer joins Edulectual K12 Online School, both families receive a fee credit of ₹5,000 / USD 60.',
     },
     {
       q: 'Do you offer scholarships?',
@@ -146,7 +103,7 @@ function Fees() {
     },
     {
       q: 'What does tuition cover?',
-      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Athena AI School learning platform for the full academic year.',
+      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Edulectual K12 Online School learning platform for the full academic year.',
     },
     {
       q: 'Can I pay in instalments?',
@@ -160,8 +117,8 @@ function Fees() {
       a: 'Capstone Programs are specialized courses in Financial Literacy, AI, Public Speaking, and more. They help students develop essential 21st-century skills beyond traditional academics.',
     },
     {
-      q: 'Who can enroll in Athena AI School Learning programmes?',
-      a: 'Athena AI School Learning programmes are open to all students - both Athena AI School students and learners from other schools who want to enhance their skills and knowledge.',
+      q: 'Who can enroll in Edulectual K12 Online School Learning programmes?',
+      a: 'Edulectual K12 Online School Learning programmes are open to all students - both Edulectual K12 Online School students and learners from other schools who want to enhance their skills and knowledge.',
     },
     {
       q: 'How does One-on-One Tutoring work?',
@@ -172,8 +129,8 @@ function Fees() {
       a: 'Yes! You can enroll in multiple programs simultaneously. Many students combine Capstone Programs with Language courses or Mastery Pathway for comprehensive learning.',
     },
     {
-      q: 'What are Athena AI School Learning programmes?',
-      a: 'Athena AI School Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
+      q: 'What are Edulectual K12 Online School Learning programmes?',
+      a: 'Edulectual K12 Online School Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
     },
     {
       q: 'How do Mastery Pathway help learners improve academically?',
@@ -193,7 +150,7 @@ function Fees() {
     },
     {
       q: 'Do these programmes run alongside regular school learning?',
-      a: 'Yes, all Athena AI School Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
+      a: 'Yes, all Edulectual K12 Online School Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
     },
   ];
 
@@ -203,34 +160,35 @@ function Fees() {
 
 
       {/* HERO */}
-      <section className="bg-[#f5f8fc] px-5 py-16 lg:px-10 lg:py-24">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] px-5 pb-24 pt-10 md:pt-14 lg:px-10 lg:pb-28">
+        <div className="absolute -right-28 -top-24 h-[380px] w-[380px] rounded-full bg-[#ffe9c8] opacity-90" />
+        <div className="absolute -bottom-16 -left-20 h-64 w-64 rounded-full bg-[#ccefe9] opacity-80" />
+        <div className="relative z-10 mx-auto grid max-w-[1200px] items-center gap-10 lg:grid-cols-2 lg:gap-14">
         <div className="relative z-10 flex w-full max-w-xl flex-col justify-center">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-blue-700 shadow-sm">
-            <Star size={18} />
-            Fees 2027-28
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.08em] text-teal-700 shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-teal-500" />
+            Admissions open for 2027-28
           </div>
 
-          <h1 className="mb-5 text-4xl font-extrabold leading-tight tracking-tight text-[#172554] sm:text-5xl lg:text-[3.5rem]">
-            Online School
-            <span className="mt-2 block text-blue-600">Fees 2027-28</span>
+          <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px]">
+            Online School Fees for 2027-28
           </h1>
 
-          <p className="max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
-            Admissions are open for the 2027-28 academic year at Athena AI School.
+          <p className="mt-5 max-w-xl text-[14px] leading-[1.85] text-slate-600 sm:text-base">
+            Admissions are open for the 2027-28 academic year at Edulectual K12 Online School.
             Tuition depends on your child's grade, the pathway you choose and the country you live in.
           </p>
 
-          <p className="mt-4 text-base leading-7 text-slate-600 sm:text-lg">
+          <p className="mt-3 max-w-xl text-[13px] leading-[1.85] text-slate-600 sm:text-sm">
             Annual tuition starts from{' '}
             <strong className="text-blue-700">₹71,000</strong> in India and{' '}
             <strong className="text-blue-700">USD 2,200</strong> for international families.
           </p>
 
-          <div className="mt-7 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-3">
             <a
               href="/apply-now#free-trial"
-              className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-6 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+              className="inline-flex items-center gap-2 rounded-full bg-[#ffc928] px-5 py-3 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
             >
               Book a free 2-week trial
               <ArrowRight size={20} />
@@ -238,13 +196,13 @@ function Fees() {
 
             <a
               href="/apply-now#application"
-              className="inline-flex items-center justify-center rounded-full border border-blue-600 bg-blue-600 px-6 py-3.5 text-sm font-extrabold text-white transition hover:bg-blue-700 apply-2027-28-cta"
+              className="inline-flex items-center justify-center rounded-full border-[1.5px] border-blue-600 bg-white px-5 py-3 text-sm font-extrabold text-blue-700 transition hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
             >
               Apply for 2027-28
             </a>
           </div>
 
-          <div className="mt-7 flex flex-wrap gap-6 text-sm font-semibold text-slate-600">
+          <div className="mt-5 flex flex-wrap gap-2 text-xs font-bold text-slate-700">
             <div className="flex items-center gap-2">
               <Monitor size={18} />
               Live online classes
@@ -256,33 +214,20 @@ function Fees() {
           </div>
         </div>
 
-        <div className="relative min-h-[360px] w-full max-w-[560px] overflow-hidden rounded-[1.75rem] shadow-xl sm:min-h-[460px] lg:ml-auto">
-          <img
-            src="/assets/images/family-gulf.jpg"
-            alt="Father and son looking at a laptop together at home"
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-
-          <div className="absolute inset-0 bg-blue-950/10"></div>
-
-          <div className="absolute bottom-8 left-8 right-8 md:left-auto md:right-10 md:max-w-sm">
-            <div className="bg-white rounded-2xl p-6 shadow-2xl">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center">
-                  <Sparkles className="text-pink-500" size={24} />
-                </div>
-                <div>
-                  <div className="font-black text-blue-950">Admissions Open</div>
-                  <div className="text-slate-500 text-sm">Academic year 2027-28</div>
-                </div>
+        <div className="relative mx-auto mt-5 w-full max-w-[520px] lg:ml-auto lg:mt-0">
+          <div className="relative mx-auto aspect-square w-full max-w-[460px] rounded-full bg-gradient-to-br from-[#0878a8] via-[#236fa5] to-[#91c84c] p-[10px] shadow-lg">
+            <div className="h-full w-full rounded-full bg-white p-[6px]">
+              <div className="h-full w-full overflow-hidden rounded-full">
+                <img src="/assets/images/family-gulf.jpg" alt="Father and son looking at a laptop together at home" className="h-full w-full object-cover" />
               </div>
-              <div className="text-4xl font-black text-blue-950 mb-2">
-                25% OFF
-              </div>
-              <p className="text-slate-500 text-sm">
-                Founding family offer available until 31 March 2027.
-              </p>
             </div>
+          </div>
+          <div className="absolute left-0 top-[15%] z-20 flex max-w-[205px] items-center gap-3 rounded-2xl bg-white p-3 shadow-xl sm:left-[-15px]">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100"><Monitor className="text-rose-500" size={20} /></div>
+            <div><div className="text-xs font-extrabold text-slate-800">Live online classes</div><div className="text-[10px] text-slate-500">With qualified teachers</div></div>
+          </div>
+          <div className="absolute bottom-[10%] right-0 z-20 rounded-2xl bg-white p-4 shadow-xl sm:right-[-8px]">
+            <div className="flex items-center gap-3"><div className="flex h-10 w-10 items-center justify-center rounded-xl bg-pink-100"><Sparkles className="text-pink-500" size={20} /></div><div><div className="text-xs font-extrabold text-blue-950">Founding family offer</div><div className="text-lg font-black text-blue-600">25% OFF</div></div></div>
           </div>
         </div>
         </div>
@@ -320,7 +265,7 @@ function Fees() {
             <h2 className="text-3xl font-extrabold text-[#172554] lg:text-4xl">
               Annual Tuition 2027-28
             </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
+            <p className="mx-auto mt-4 text-base leading-7 text-slate-600 sm:text-lg">
               Transparent annual tuition for Indian and international families.
               Choose the pathway that best suits your child's educational goals.
             </p>
@@ -424,78 +369,57 @@ function Fees() {
       </section>
 
       {/* FOUNDING FAMILY OFFER */}
-      <section id="offers" className="bg-white px-5 py-20 lg:px-10">
-          <div className="mx-auto max-w-[1200px]">
-          <div className="bg-blue-950 rounded-[2rem] overflow-hidden shadow-2xl">
-            <div className="p-8 md:p-12 text-white">
-              <div className="inline-flex items-center gap-2 bg-blue-300 text-blue-950 px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest mb-6">
-                <Star size={16} />
+      <section id="offers" className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] px-5 py-20 lg:px-10">
+          <div className="absolute -right-20 top-0 h-72 w-72 rounded-full bg-[#ccefe9]/70 blur-2xl" />
+          <div className="absolute -bottom-20 -left-16 h-80 w-80 rounded-full bg-[#ffe9c8]/80 blur-2xl" />
+          <div className="relative mx-auto max-w-[1200px]">
+          <div className="overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-2xl">
+            <div className="bg-gradient-to-r from-[#eaf2ff] via-[#f4f0ff] to-[#e9faf5] p-8 text-[#14215B] md:p-12">
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-xs font-black uppercase tracking-widest text-blue-700 ring-1 ring-blue-100">
+                <Star size={16} className="text-amber-500" />
                 Founding Family Offer
               </div>
 
-              <h2 className="text-3xl md:text-5xl font-black mb-4">
+              <h2 className="mb-4 text-3xl font-black text-[#14215B] md:text-5xl">
                 25% Off Year 1
               </h2>
-              <p className="text-blue-200 text-xl font-bold mb-4">
+              <p className="mb-4 text-xl font-bold text-teal-700">
                 Fee locked for 3 years
               </p>
-              <p className="text-blue-100 max-w-3xl leading-relaxed">
+              <p className="max-w-3xl leading-relaxed text-slate-600">
                 Enrol by 31 March 2027 to join as a founding family.
                 Enjoy 25% off your first year's tuition.
               </p>
             </div>
 
-            <div className="bg-white p-6 md:p-10">
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[750px] text-left">
-                  <thead>
-                    <tr className="bg-slate-100 text-blue-950">
-                      <th className="p-4 rounded-tl-xl">Stage</th>
-                      <th className="p-4">Indian Pathway</th>
-                      <th className="p-4">Edexcel Pathway</th>
-                      <th className="p-4 rounded-tr-xl">International</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {feeRows.map((row, index) => (
-                      <tr
-                        key={row.stage}
-                        className={`${index % 2 === 0 ? 'bg-white' : 'bg-slate-50'} border-b border-slate-100`}
-                      >
-                        <td className="p-4 font-bold text-blue-950">{row.stage}</td>
-                        <td className="p-4">
-                          <span className="block text-slate-400 line-through text-sm">
-                            {row.indian}
-                          </span>
-                          <span className="font-black text-green-700">
-                            {row.foundingIndian}
-                          </span>
-                        </td>
-                        <td className="p-4">
-                          <span className="block text-slate-400 line-through text-sm">
-                            {row.british}
-                          </span>
-                          <span className="font-black text-green-700">
-                            {row.foundingBritish}
-                          </span>
-                        </td>
-                        <td className="p-4">
-                          <span className="block text-slate-400 line-through text-sm">
-                            {row.international}
-                          </span>
-                          <span className="font-black text-green-700">
-                            {row.foundingInternational}
-                          </span>
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+            <div className="bg-gradient-to-br from-[#f8fbff] via-[#fffaff] to-[#f4fffb] p-5 md:p-10">
+              <div className="grid gap-5 md:grid-cols-2">
+                {feeRows.map((row) => (
+                  <article key={row.stage} className="overflow-hidden rounded-3xl border border-white bg-white/95 p-6 shadow-md ring-1 ring-blue-100/70 transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div className="mb-5 flex items-start justify-between gap-3">
+                      <div><h3 className="text-lg font-black text-blue-950">{row.stage}</h3><p className="mt-1 text-sm text-slate-500">{row.subtitle}</p></div>
+                      <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-black text-emerald-700">25% OFF</span>
+                    </div>
+                    <div className="grid gap-3 sm:grid-cols-3">
+                      {[
+                        { label: 'Indian pathway', original: row.indian, offer: row.foundingIndian },
+                        { label: 'Edexcel pathway', original: row.british, offer: row.foundingBritish },
+                        { label: 'International', original: row.international, offer: row.foundingInternational },
+                      ].map((price) => (
+                        <div key={price.label} className={`rounded-2xl p-4 ${price.label === 'Indian pathway' ? 'bg-blue-50' : price.label === 'Edexcel pathway' ? 'bg-violet-50' : 'bg-emerald-50'}`}>
+                          <div className="text-xs font-bold text-slate-500">{price.label}</div>
+                          <div className="mt-3 text-sm text-slate-400 line-through">{price.original}</div>
+                          <div className="mt-1 text-lg font-black text-emerald-700">{price.offer}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </article>
+                ))}
               </div>
             </div>
 
-            <div className="px-8 md:px-12 py-8 text-blue-200 text-sm">
-              <p className="font-bold text-white mb-2">
+            <div className="bg-gradient-to-r from-[#eef5ff] via-[#f6f2ff] to-[#edfbf6] px-8 py-8 text-sm text-slate-600 md:px-12">
+              <p className="mb-2 font-bold text-blue-950">
                 Limited founding seats
               </p>
               Places are limited to the first 200 students.
@@ -598,7 +522,7 @@ function Fees() {
               </h2>
               <p className="text-slate-600 leading-relaxed mb-8">
                 Tuition covers live online classes, teacher feedback, assessments
-                and progress reports, and access to the Athena AI School learning
+                and progress reports, and access to the Edulectual K12 Online School learning
                 platform for the full academic year.
               </p>
 
@@ -619,7 +543,7 @@ function Fees() {
               </div>
 
               <p className="mt-8 text-sm text-amber-700 bg-amber-50 p-4 rounded-xl">
-                [PLACEHOLDER: confirm whether the learning kit and books are included.]
+                Ask admissions whether books or a learning kit are included for your child's stage.
               </p>
             </div>
 
@@ -636,7 +560,7 @@ function Fees() {
                 directly to the exam centre where your child sits the exam.
               </p>
               <p className="mt-6 text-sm text-amber-700 bg-amber-50 p-4 rounded-xl">
-                [PLACEHOLDER: confirm whether NIOS exam fees are also paid separately.]
+                NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
               </p>
             </div>
           </div>
@@ -712,8 +636,7 @@ function Fees() {
             <p className="text-amber-900 leading-relaxed">
               <strong>Exam entry fees are separate:</strong> Pearson Edexcel exam
               entry fees are paid directly to the exam centre and are not part
-              of tuition. [PLACEHOLDER: confirm whether NIOS exam fees are also
-              paid separately.]
+              of tuition. NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
             </p>
           </div>
         </div>
@@ -736,7 +659,7 @@ function Fees() {
                 first invoice.
               </p>
               <p className="text-sm text-amber-700 bg-amber-50 rounded-xl p-4 mt-6">
-                [PLACEHOLDER: instalment options and accepted payment methods.]
+                Ask admissions about instalments and the payment methods we accept.
               </p>
             </div>
           </div>
@@ -813,22 +736,6 @@ function Fees() {
       </section>
 
       <AdmissionsCTA />
-
-      {/* MOBILE STICKY CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 shadow-2xl">
-        <a
-          href="/apply-now#application"
-          className="flex-1 rounded-full border border-blue-200 bg-white py-3 text-center text-sm font-extrabold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </a>
-        <a
-          href="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#ffc928] py-3 text-center text-sm font-extrabold text-[#172554] free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </a>
-      </div>
 
     </div>
   );

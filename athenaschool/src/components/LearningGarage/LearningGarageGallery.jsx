@@ -20,7 +20,7 @@ const LearningGarageGallery = () => {
         <div className="mb-12 text-center">
           <span className="mb-3 inline-block text-xs font-extrabold uppercase tracking-[0.15em] text-blue-600">Inside the garage</span>
           <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">Gallery</h2>
-          <p className="mx-auto mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
+          <p className="mx-auto sm:text-lg">
             Take a peek inside our vibrant Learning Garages where imagination comes to life.
           </p>
         </div>

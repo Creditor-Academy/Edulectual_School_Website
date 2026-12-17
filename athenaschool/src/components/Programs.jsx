@@ -141,8 +141,8 @@ const Programs = () => {
   return (
     <main className="programmes-page w-full overflow-hidden bg-white font-sans text-[#172554]">
       <SEO
-        title="Online School Programs | Athena AI School"
-        description="Explore Athena AI School online school programs from Nursery to Grade 12, including Early Years, Primary, Middle School and Senior School."
+        title="Online School Programs | Edulectual K12 Online School"
+        description="Explore Edulectual K12 Online School online school programs from Nursery to Grade 12, including Early Years, Primary, Middle School and Senior School."
         path="/programs"
       />
 

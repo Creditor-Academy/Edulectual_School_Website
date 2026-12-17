@@ -25,14 +25,14 @@ function Accordion() {
       icon: HelpCircle,
       items: [
         {
-          question: 'What is Athena AI School?',
+          question: 'What is Edulectual K12 Online School?',
           answer:
-            'Athena AI School is a fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.',
+            'Edulectual K12 Online School is a fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.',
         },
         {
           question: 'Who leads the school?',
           answer:
-            'Athena AI School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page for more information.',
+            'Edulectual K12 Online School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page for more information.',
         },
         {
           question: 'Is the school recognised?',
@@ -42,7 +42,7 @@ function Accordion() {
         {
           question: 'Is there a campus?',
           answer:
-            'No. Athena AI School is fully online. Our India and USA offices handle administration only.',
+            'No. Edulectual K12 Online School is fully online. Our India and USA offices handle administration only.',
         },
         {
           question: 'Which countries do you serve?',
@@ -57,7 +57,7 @@ function Accordion() {
         {
           question: 'Is it only for homeschooling families?',
           answer:
-            'No. Athena AI School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.',
+            'No. Edulectual K12 Online School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.',
         },
         {
           question:
@@ -311,7 +311,7 @@ function Accordion() {
           </h2>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Find answers to common questions about Athena AI School.
+            Find answers to common questions about Edulectual K12 Online School.
             For details that depend on your child’s programme or current
             availability, contact our admissions team.
           </p>

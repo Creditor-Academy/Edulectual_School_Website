@@ -39,7 +39,7 @@ export default function SpecialEducation() {
       title: "Remedial and small-group sessions",
       description:
         "Short, focused sessions to strengthen reading, writing or maths skills.",
-      placeholder: "Confirm availability and any extra cost.",
+      placeholder: "Ask admissions about availability and whether extra support has a separate cost.",
     },
     {
       title: "Review",
@@ -82,7 +82,7 @@ export default function SpecialEducation() {
               </h1>
               <p className="text-lg leading-relaxed text-gray-700">
                 Every child deserves to be taught in a way that works for them.
-                At Athena AI School, our inclusion team works with
+                At Edulectual K12 Online School, our inclusion team works with
                 families, teachers and, where needed, outside specialists to
                 support children with special educational needs (SEN) and other
                 learning differences. For some children, learning online at home
@@ -163,8 +163,7 @@ export default function SpecialEducation() {
             <p className="text-gray-700">
               <strong>Support eligibility:</strong>{" "}
               <span className="font-semibold text-amber-800">
-                [PLACEHOLDER: confirm the range of needs the team can currently
-                support.]
+                Tell us about your child's needs and we will say clearly whether we can support them well.
               </span>
             </p>
           </section>
@@ -216,7 +215,7 @@ export default function SpecialEducation() {
                   )}
                   {step.placeholder && (
                     <p className="mt-4 rounded-xl bg-amber-50 p-4 text-sm font-semibold text-amber-900">
-                      [PLACEHOLDER: {step.placeholder}]
+                      {step.placeholder}
                     </p>
                   )}
                 </article>

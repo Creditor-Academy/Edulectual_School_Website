@@ -18,6 +18,8 @@ import {
   Zap,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import "./EssentialRequirements.css";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 export default function EssentialRequirements() {
   const requirements = [
@@ -31,7 +33,7 @@ export default function EssentialRequirements() {
       icon: Wifi,
       title: "Internet Connection",
       description:
-        "A stable broadband or fibre connection is more important than a very fast one. We recommend [PLACEHOLDER: minimum Mbps] download speed per learner and a mobile hotspot as a backup for power or line cuts.",
+        "A stable broadband or fibre connection is more important than a very fast one. We recommend at least 10 Mbps download speed per learner and a mobile hotspot as a backup for power or line cuts.",
     },
     {
       icon: Home,
@@ -109,10 +111,10 @@ export default function EssentialRequirements() {
               <p className="essential-hero-description">
                 You do not need special equipment for online school, but a little
                 preparation makes a big difference. This checklist covers what
-                your child needs before the first day at Athena AI School Online
+                your child needs before the first day at Edulectual K12 Online School
                 School.{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER: Farah to confirm minimum specifications.]
+                  Use a laptop or desktop with a current browser, a webcam and a microphone. A tablet can cover some of the work. Ask admissions if you want a specific device checked.
                 </span>
               </p>
 
@@ -305,7 +307,7 @@ export default function EssentialRequirements() {
                 A stable broadband or fibre connection is more important than a
                 very fast one. We recommend{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER: minimum Mbps]
+                  at least 10 Mbps
                 </span>{" "}
                 download speed per learner and a mobile hotspot as a backup for
                 power or line cuts.
@@ -551,60 +553,12 @@ export default function EssentialRequirements() {
         </div>
       </section>
 
-      {/* Admissions CTA */}
-      <section className="essential-admissions-section">
-        <div className="essential-container">
-          <div className="essential-admissions-band">
-            <div className="essential-band-content">
-              <span className="essential-band-label">
-                <Star size={16} fill="currentColor" />
-                ADMISSIONS OPEN
-              </span>
-
-              <h2>Admissions for 2027-28 Are Open</h2>
-
-              <p>
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The{" "}
-                <strong>₹999 / USD 12</strong> registration fee is waived
-                during our launch.
-              </p>
-
-              <div className="essential-band-fees">
-                Annual fees from{" "}
-                <strong>₹71,000</strong> (India) /{" "}
-                <strong>USD 2,200</strong> (international families)
-                <Link to="/fees">See full fees →</Link>
-              </div>
-
-              <div className="essential-admissions-buttons">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="essential-btn essential-btn-white free-trial-cta trial-cta-no-hover"
-                >
-                  Book a free 2-week trial
-                  <ArrowRight size={18} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="essential-btn essential-btn-band-secondary apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="essential-band-image">
-              <img
-                src="/assets/images/boy-wave.jpg"
-                alt="Boy waving to his online class"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Admissions CTA shared with the Home page */}
+      <AdmissionsCTA
+        imageSrc="/assets/images/boy-wave.jpg"
+        imageAlt="Boy waving to his online class"
+        applyHref="/apply-now#apply"
+      />
     </div>
   );
 }

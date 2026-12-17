@@ -63,7 +63,7 @@ const FlowwEnrollmentUI = () => {
         <div className="max-w-7xl mx-auto">
 
           {/* Section Header */}
-          <div className="max-w-3xl mb-12">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
 
             <span className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider text-blue-700 shadow-sm mb-5">
               <GraduationCap size={16} />
@@ -75,7 +75,7 @@ const FlowwEnrollmentUI = () => {
               <span className="text-blue-600">Enrol?</span>
             </h2>
 
-            <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl">
+            <p className="mx-auto  text-base leading-relaxed text-slate-600 md:text-lg">
               FLOWW is designed to support different types of learners,
               helping every child discover their potential, strengthen
               their understanding and develop skills for the future.
@@ -147,7 +147,7 @@ const FlowwEnrollmentUI = () => {
               </h2>
 
               <p className="text-slate-600 text-base leading-relaxed mb-8">
-                Whether they study with Athena AI School or any other
+                Whether they study with Edulectual K12 Online School or any other
                 school, FLOWW complements formal schooling irrespective
                 of the curriculum or board. It helps children develop
                 future-ready skills and a deeper understanding of
@@ -265,21 +265,21 @@ const FlowwEnrollmentUI = () => {
 
         <div className="max-w-7xl mx-auto">
 
-          <div className="bg-gradient-to-r from-blue-700 to-teal-700 rounded-3xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 shadow-md">
+          <div className="flex flex-col items-start justify-between gap-8 rounded-3xl border border-white/20 bg-gradient-to-r from-[#1755e8] via-[#0879a8] to-[#078375] p-8 text-white shadow-xl md:flex-row md:items-center md:p-12">
 
-            <div className="max-w-2xl">
+            <div className="w-full max-w-2xl text-left">
 
               <span className="text-xs font-bold uppercase tracking-widest text-yellow-300">
                 Start your learning journey
               </span>
 
-              <h3 className="text-2xl md:text-3xl font-bold mt-3 mb-4">
+              <h3 className="!mt-3 !mb-4 !text-left !text-white text-2xl font-bold md:text-3xl">
                 Give your child more opportunities to grow.
               </h3>
 
-              <p className="text-sm md:text-base text-blue-50 leading-relaxed">
-                Discover how FLOWW can complement your child's
-                education and help them build skills for tomorrow.
+              <p className="!text-left text-sm leading-relaxed !text-white/90 md:text-base">
+                Discover how FLOWW can complement your child's education and
+                help them build skills for tomorrow.
               </p>
 
             </div>

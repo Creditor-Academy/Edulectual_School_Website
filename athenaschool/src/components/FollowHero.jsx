@@ -2,17 +2,17 @@ import React, { memo } from 'react';
 
 const FollowHero = () => {
   return (
-    <section className="relative overflow-hidden bg-[#f2f6ff] px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] px-5 py-12 sm:px-8 md:py-16 lg:px-10 lg:py-20">
       
       {/* Background Decorative Shapes */}
       <div className="absolute top-0 right-0 w-72 h-72 bg-[#ffe8c5] rounded-full blur-3xl opacity-60 -translate-y-1/2 translate-x-1/3" />
       <div className="absolute bottom-0 left-0 w-72 h-72 bg-[#c9f0e8] rounded-full blur-3xl opacity-60 -translate-x-1/3 translate-y-1/2" />
 
-      <div className="max-w-7xl mx-auto relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-12 lg:gap-16">
+      <div className="relative z-10 mx-auto max-w-[1200px]">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
 
           {/* LEFT CONTENT */}
-          <div className="max-w-2xl">
+          <div className="max-w-xl">
 
             {/* Label */}
             <div className="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 shadow-sm mb-6">
@@ -23,22 +23,22 @@ const FollowHero = () => {
             </div>
 
             {/* Heading */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.1] text-[#14234f] mb-6">
-              Athena AI School
+            <h1 className="!text-left text-4xl font-extrabold leading-[1.12] tracking-tight text-[#172554] sm:text-5xl lg:text-[48px] mb-6">
+              Edulectual K12 Online School
               <span className="block text-blue-600 mt-2">
                 Learning FLOWW
               </span>
             </h1>
 
             {/* Subtitle */}
-            <h2 className="text-base sm:text-lg font-bold text-teal-700 mb-5 tracking-wide">
+            <h2 className="!text-left text-base font-bold tracking-wide text-teal-700 sm:text-lg mb-5">
               Fundamental Learning of Working Ways
             </h2>
 
             {/* Description */}
-            <p className="text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl mb-8">
+            <p className="!text-left max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg mb-8">
               Foundational and future skills for learners who want to grow
-              beyond the classroom. Athena AI School FLOWW prepares children
+              beyond the classroom. Edulectual K12 Online School FLOWW prepares children
               with strong foundational and future skills without requiring
               them to leave the comfort of their existing schools.
             </p>
@@ -66,24 +66,18 @@ const FollowHero = () => {
           </div>
 
           {/* RIGHT VISUAL */}
-          <div className="relative flex justify-center items-center min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]">
+          <div className="relative flex min-h-[300px] items-center justify-center sm:min-h-[400px] lg:min-h-[460px]">
 
             {/* Outer Decorative Shape */}
             <div className="absolute w-[90%] h-[80%] bg-[#f6c34a] rounded-[45%_55%_50%_50%] rotate-[-8deg]" />
 
-            {/* Middle Shape */}
-            <div className="absolute w-[85%] h-[75%] bg-teal-600 rounded-[55%_45%_45%_55%] rotate-[5deg]" />
-
-            {/* Inner Shape */}
-            <div className="relative w-[80%] h-[70%] bg-white rounded-[50%] overflow-hidden shadow-xl flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-100 via-white to-teal-100" />
-
-              {/* FLOWW Illustration Placeholder */}
-              <div className="relative z-10 text-center px-6">
+            {/* Image fills the green shape while retaining its organic silhouette */}
+            <div className="absolute w-[85%] h-[75%] overflow-hidden rounded-[55%_45%_45%_55%] rotate-[5deg] border-[10px] border-teal-700 bg-white p-2 shadow-xl">
+              <div className="h-full w-full overflow-hidden rounded-[55%_45%_45%_55%] bg-white">
                 <img
                   src="/assets/images/child.webp"
                   alt="A child learning with an AI robot"
-                  className="w-40 h-40 sm:w-120 sm:h-90 mx-auto rounded-full border-4 border-teal-600 object-cover shadow-lg"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
             </div>

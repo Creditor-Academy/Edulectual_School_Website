@@ -23,7 +23,7 @@ const PerformanceMonitor = () => {
       if (!isDevelopment) return;
 
       console.info(
-        `[Athena AI School Performance] ${metric}: ${value.toFixed(2)} ${unit}`
+        `[Edulectual K12 Online School Performance] ${metric}: ${value.toFixed(2)} ${unit}`
       );
     };
 

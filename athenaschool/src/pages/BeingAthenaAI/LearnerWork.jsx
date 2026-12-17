@@ -177,7 +177,7 @@ const LearnerWork = () => {
 
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-white/90 md:text-lg">
             Culture is what happens in a school when nobody is making a speech
-            about it. At Athena AI School, it is the way teachers
+            about it. At Edulectual K12 Online School, it is the way teachers
             greet children at the start of a session, how classmates respond to
             a wrong answer and how families are treated when they ask for help.
             This page describes the culture we work to build in every online
@@ -638,7 +638,7 @@ const LearnerWork = () => {
             <div>
               <div className="mb-5">
                 <h3 className="font-['Fredoka',sans-serif] text-2xl font-bold">
-                  Athena AI School
+                  Edulectual K12 Online School
                 </h3>
                 <p className="text-xs tracking-widest text-blue-200">
                   ONLINE SCHOOL
@@ -646,7 +646,7 @@ const LearnerWork = () => {
               </div>
 
               <p className="text-sm leading-relaxed text-blue-100">
-                Athena AI School is a fully online school for
+                Edulectual K12 Online School is a fully online school for
                 Nursery to Grade 12, teaching the Pearson Edexcel British
                 pathway and the Indian curriculum with NIOS exams to families
                 in India, the Gulf, the UK, North America and Australia.
@@ -726,10 +726,10 @@ const LearnerWork = () => {
                 <li>
                   Email:{" "}
                   <a
-                    href="mailto:farah@lmsathena.com"
+                    href="mailto:admin@lmsathena.com"
                     className="break-all hover:text-white"
                   >
-                    farah@lmsathena.com
+                    admin@lmsathena.com
                   </a>
                 </li>
                 <li>
@@ -756,7 +756,7 @@ const LearnerWork = () => {
                 </p>
 
                 <p className="mt-3 text-xs text-blue-200">
-                  Athena AI School is a fully online school. Our offices handle
+                  Edulectual K12 Online School is a fully online school. Our offices handle
                   administration only.
                 </p>
               </div>
@@ -770,7 +770,7 @@ const LearnerWork = () => {
                     href="https://www.youtube.com/@edulectualk12"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Athena AI School on YouTube"
+                    aria-label="Edulectual K12 Online School on YouTube"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition hover:bg-red-500"
                   >
                     <Play size={17} />
@@ -780,7 +780,7 @@ const LearnerWork = () => {
                     href="https://www.linkedin.com/company/edulectual-k12/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Athena AI School on LinkedIn"
+                    aria-label="Edulectual K12 Online School on LinkedIn"
                     className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-sm font-bold transition hover:bg-blue-500"
                   >
                     in
@@ -807,35 +807,18 @@ const LearnerWork = () => {
           {/* Footer Bottom */}
           <div className="mt-12 border-t border-white/10 pt-6 text-sm text-blue-200">
             <p className="mb-3">
-              © 2026 Athena AI School. All rights reserved. ·
-              Privacy [PLACEHOLDER: link] · Terms [PLACEHOLDER: link] · Refunds
-              [PLACEHOLDER: link] · Safeguarding [PLACEHOLDER: link]
+              © 2026 Edulectual K12 Online School. All rights reserved. ·
+              Privacy · Terms · Refunds · Safeguarding
             </p>
 
             <p className="text-xs">
               Pearson Edexcel and NIOS qualifications are awarded by those
-              organisations. [PLACEHOLDER: registered legal entity name]
+              organisations.
             </p>
           </div>
         </div>
       </footer>
 
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-lg backdrop-blur md:hidden">
-        <a
-          href="/apply-now#apply"
-          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </a>
-
-        <a
-          href="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </a>
-      </div>
     </div>
   );
 };

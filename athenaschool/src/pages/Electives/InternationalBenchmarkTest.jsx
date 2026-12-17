@@ -44,7 +44,7 @@ const InternationalBenchmarkTest = () => {
           {/* Introduction */}
           <div className="text-center mb-12">
             <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto mb-6">
-              Athena AI School has adopted the International Benchmark Test (IBT) conducted by one of the world's leading educational research centres, Australian Council for Educational Research (ACER), to diagnose, analyse and compare learner learning against global bench-marks.
+              Edulectual K12 Online School has adopted the International Benchmark Test (IBT) conducted by one of the world's leading educational research centres, Australian Council for Educational Research (ACER), to diagnose, analyse and compare learner learning against global bench-marks.
             </p>
 
             <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto mb-6">

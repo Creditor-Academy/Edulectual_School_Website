@@ -34,7 +34,7 @@ const LearningGaragePricing = () => {
           <h2 className="text-3xl font-extrabold text-slate-900 lg:text-4xl">
             Access & Pricing
           </h2>
-          <p className="mx-auto mt-4 mb-8 max-w-3xl text-left text-sm leading-7 text-slate-600 sm:text-base">
+          <p className="mx-auto text-slate-600 sm:text-base">
   How Learning Garage Works: 1 session = 90 minutes. Max 2 sessions per day. Attend any Garage, at any available slot. Certificates earned through outcomes.
 </p>
           
@@ -52,7 +52,7 @@ const LearningGaragePricing = () => {
               <p className="text-2xl font-bold text-blue-900">₹400 + 18% GST</p>
             </div>
             <div className="rounded-[1.5rem] border border-blue-100 bg-blue-50 p-6">
-              <h4 className="text-lg font-bold text-blue-900 mb-2">Athena AI School Learners & Alumni</h4>
+              <h4 className="text-lg font-bold text-blue-900 mb-2">Edulectual K12 Online School Learners & Alumni</h4>
               <p className="text-2xl font-bold text-blue-900">₹320 + 18% GST</p>
             </div>
           </div>
@@ -73,7 +73,7 @@ const LearningGaragePricing = () => {
                   <th className="px-6 py-4 text-left">Pass</th>
                   <th className="px-6 py-4 text-left">Validity</th>
                   <th className="px-6 py-4 text-left">Learners from other schools</th>
-                  <th className="px-6 py-4 text-left">Athena AI School & Alumni</th>
+                  <th className="px-6 py-4 text-left">Edulectual K12 Online School & Alumni</th>
                 </tr>
               </thead>
               <tbody>

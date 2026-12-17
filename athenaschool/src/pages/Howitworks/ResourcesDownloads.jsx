@@ -23,11 +23,11 @@ const ResourcesDownloads = () => {
     {
       title: "Prospectus 2027-28",
       description:
-        "Explore Athena AI School, our curriculum pathways, learning stages, online classes, fees, offers and admissions process.",
+        "Explore Edulectual K12 Online School, our curriculum pathways, learning stages, online classes, fees, offers and admissions process.",
       icon: BookOpen,
       color: "bg-blue-500",
       file: null,
-      placeholder: "[PLACEHOLDER: link to real PDF]",
+      placeholder: "Ask admissions and we will send this to you. Fees for 2027–28 are also on the Fees page.",
     },
     {
       title: "Fee Sheet 2027-28",
@@ -36,7 +36,7 @@ const ResourcesDownloads = () => {
       icon: FileText,
       color: "bg-pink-500",
       file: null,
-      placeholder: "[PLACEHOLDER: link, publish once fees are final]",
+      placeholder: "Ask admissions and we will send this to you. Fees for 2027–28 are also on the Fees page.",
     },
     {
       title: "Pathway Guide",
@@ -45,7 +45,7 @@ const ResourcesDownloads = () => {
       icon: Users,
       color: "bg-purple-500",
       file: null,
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
     {
       title: "Academic Calendar 2027-28",
@@ -54,7 +54,7 @@ const ResourcesDownloads = () => {
       icon: CalendarDays,
       color: "bg-orange-500",
       file: null,
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
   ];
 
@@ -64,14 +64,14 @@ const ResourcesDownloads = () => {
       description:
         "Find the documents and information required to complete your child's admission application.",
       icon: FileText,
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
     {
       title: "Device and Internet Requirements",
       description:
         "Check the device, connectivity and technical requirements needed for a smooth online learning experience.",
       icon: Monitor,
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
   ];
 
@@ -82,7 +82,7 @@ const ResourcesDownloads = () => {
         "See a sample of how student learning, progress and academic performance may be reported.",
       icon: FileText,
       color: "bg-blue-500",
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
     {
       title: "Transfer Certificate Request Form",
@@ -90,15 +90,15 @@ const ResourcesDownloads = () => {
         "Use the transfer certificate request form to request student academic documentation.",
       icon: FileText,
       color: "bg-purple-500",
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
     {
       title: "Parent Handbook",
       description:
-        "Access helpful information, guidance and expectations for families enrolled at Athena AI School.",
+        "Access helpful information, guidance and expectations for families enrolled at Edulectual K12 Online School.",
       icon: BookOpen,
       color: "bg-orange-500",
-      placeholder: "[PLACEHOLDER: link]",
+      placeholder: "Ask admissions and we will send this to you.",
     },
   ];
 
@@ -106,11 +106,11 @@ const ResourcesDownloads = () => {
     {
       title: "Certificates",
       description:
-        "View certificates and registrations held by Athena AI School, with issuing organisations and certificate details.",
+        "View certificates and registrations held by Edulectual K12 Online School, with issuing organisations and certificate details.",
       icon: Award,
       color: "bg-blue-500",
       placeholder:
-        "[PLACEHOLDER: only certificates Athena AI School actually holds, e.g. exam-board registration, with issuer and number.]",
+        "Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.",
     },
     {
       title: "Can't Find What You Need?",
@@ -122,7 +122,7 @@ const ResourcesDownloads = () => {
     {
       title: "Using the Prospectus",
       description:
-        "The prospectus gives a full overview of Athena AI School: our two pathways, the stages from Nursery to Grade 12, how online classes work, fees and offers for 2027-28 and how to apply. It is a useful document to share with other family members who are part of the decision.",
+        "The prospectus gives a full overview of Edulectual K12 Online School: our two pathways, the stages from Nursery to Grade 12, how online classes work, fees and offers for 2027-28 and how to apply. It is a useful document to share with other family members who are part of the decision.",
       icon: BookOpen,
       color: "bg-purple-500",
     },
@@ -147,7 +147,7 @@ const ResourcesDownloads = () => {
       icon: Lightbulb,
       color: "bg-indigo-500",
       placeholder:
-        "[PLACEHOLDER: confirm whether printed copies are available.]",
+        "Ask admissions if you would like a printed prospectus.",
     },
   ];
 
@@ -241,7 +241,7 @@ const ResourcesDownloads = () => {
               </h1>
 
               <p className="max-w-xl text-lg leading-8 text-slate-600">
-                Download the documents you need to learn about Athena AI School
+                Download the documents you need to learn about Edulectual K12 Online School
                 Online School or to complete your child's admission. All files
                 are PDFs unless stated, and we update them for each academic
                 year.
@@ -258,7 +258,7 @@ const ResourcesDownloads = () => {
 
                 <Link
                   to="/apply-now#free-trial"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-blue-600 bg-white px-7 py-4 font-extrabold text-blue-700 transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl  bg-yellow-400 px-7 r"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="h-4 w-4" />
@@ -319,7 +319,7 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Prospective Families
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+            <p className="mx-auto leading-7 text-slate-600">
               Explore the key documents that introduce our school, explain our
               pathways and help you plan for the 2027-28 academic year.
             </p>
@@ -347,7 +347,7 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Admission
             </h2>
-            <p className="mt-3 max-w-2xl leading-7 text-slate-600">
+            <p className=" leading-7 text-slate-600">
               Prepare the information and technical requirements needed before
               starting your child's application.
             </p>
@@ -399,9 +399,9 @@ const ResourcesDownloads = () => {
             <h2 className="font-['Fredoka'] text-3xl font-bold text-slate-900 md:text-4xl">
               For Current Families
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
+            <p className="mx-auto  leading-7 text-slate-600">
               Helpful documents and forms for families who are already part of
-              the Athena AI School community.
+              the Edulectual K12 Online School community.
             </p>
           </div>
 
@@ -437,7 +437,7 @@ const ResourcesDownloads = () => {
               </div>
 
               <span className="rounded-xl border border-dashed border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-800">
-                [PLACEHOLDER: links]
+                Ask admissions and we will send this to you.
               </span>
             </div>
           </div>

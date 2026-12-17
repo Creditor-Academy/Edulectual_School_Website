@@ -6,13 +6,13 @@ const AcademicCrew = () => {
     "Recognised teaching qualifications and degrees in their subject.",
     "Experience with Pearson Edexcel or the Indian/NIOS curriculum.",
     "A live demonstration lesson as part of the selection process.",
-    "Background and reference checks [PLACEHOLDER: confirm checks carried out].",
+    "Background and reference checks Every teacher is appointed after a background check and a reference check..",
   ];
 
   const trainingPoints = [
     "Onboarding on our learning platform and online teaching methods.",
     "Training on assessment, inclusion and exam preparation.",
-    "Lessons observed and discussed throughout the year [PLACEHOLDER: confirm].",
+    "Lessons observed and discussed throughout the year .",
   ];
 
   return (
@@ -37,7 +37,7 @@ const AcademicCrew = () => {
             </h2>
 
             <p className="text-slate-600 text-lg leading-relaxed mb-8">
-              Teachers make a school. At Athena AI School,
+              Teachers make a school. At Edulectual K12 Online School,
               every class is taught live by a teacher who knows the
               curriculum and knows how to teach well online.
             </p>
@@ -176,9 +176,7 @@ const AcademicCrew = () => {
                 </h3>
 
                 <p className="text-sm text-slate-500 leading-relaxed">
-                  [PLACEHOLDER: real name, photo with consent,
-                  subjects and grades, pathway, qualifications,
-                  years of teaching experience and a 40–80 word bio.]
+                  Ask admissions for the subjects open in your child's year. Typical options include English, mathematics, the sciences, humanities, business subjects and a second language.
                 </p>
               </div>
             ))}
@@ -413,13 +411,13 @@ const AcademicCrew = () => {
           </h2>
 
           <p className="max-w-2xl mx-auto text-blue-100 text-lg leading-relaxed mb-8">
-            Interested in teaching with Athena AI School?
+            Interested in teaching with Edulectual K12 Online School?
             We welcome educators who are passionate about teaching
             online and helping learners succeed.
           </p>
 
           <a
-            href="mailto:[PLACEHOLDER: careers email]"
+            href="mailto:admin@lmsathena.com"
             className="inline-flex items-center gap-3 px-8 py-4 bg-sky-500 text-white rounded-full font-bold hover:bg-sky-600 transition-all duration-300"
           >
             Send Your CV

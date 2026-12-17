@@ -106,7 +106,7 @@ const Navigation = memo(() => {
     {
       title: "About",
       links: [
-        { text: "About Athena AI School", href: "/about" },
+        { text: "About Edulectual K12 Online School", href: "/about" },
         { text: "Our Leaders", href: "/our-leaders" },
         { text: "Our Teachers", href: "/meet-our-academic-crew" },
         { text: "Mission, Vision and Values", href: "/values-and-ethos" },
@@ -165,7 +165,7 @@ const Navigation = memo(() => {
 
           <Link
             to="/fees"
-            className="home-admissions-banner-link font-extrabold underline underline-offset-2"
+            className="home-admissions-banner-link font-extrabold text-white underline underline-offset-2"
           >
             See fees and offers →
           </Link>

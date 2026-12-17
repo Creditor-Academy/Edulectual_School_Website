@@ -52,7 +52,7 @@ const MusicArtsPartner = () => {
     {
       title: 'Track Progress',
       description:
-        '[PLACEHOLDER: confirm whether partner progress appears in the parent dashboard and whether fees are paid to the partner or to the school.]',
+        'Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.',
       number: '03',
     },
   ];
@@ -124,7 +124,7 @@ const MusicArtsPartner = () => {
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 md:text-lg">
                 Creative subjects help children express themselves, build
                 discipline and enjoy learning. Alongside the school timetable,
-                Athena AI School gives learners access to music,
+                Edulectual K12 Online School gives learners access to music,
                 dance and art classes through partner academies. Families
                 choose the activity, and classes are scheduled around the
                 school day.
@@ -193,34 +193,6 @@ const MusicArtsPartner = () => {
 
       <div className="academics-content mx-auto max-w-7xl px-5">
 
-        {/* NAVIGATION */}
-        <div className="academics-nav my-10 flex flex-wrap justify-center gap-3">
-          <a href="/academics/learning-culture" className="nav-link">
-            Learning Culture
-          </a>
-          <a href="/academics/primary" className="nav-link">
-            Primary
-          </a>
-          <a href="/academics/pre-primary" className="nav-link">
-            Pre Primary
-          </a>
-          <a href="/academics/middle" className="nav-link">
-            Middle
-          </a>
-          <a href="/academics/senior-school" className="nav-link">
-            Senior School
-          </a>
-          <a href="/academics/our-partners" className="nav-link">
-            Our Partners
-          </a>
-          <a
-            href="/academics/music-arts-partner"
-            className="nav-link active"
-          >
-            Music &amp; Arts
-          </a>
-        </div>
-
         {/* INTRODUCTION */}
         <section className="my-14 md:my-20">
           <div className="rounded-3xl border border-blue-100 bg-white p-8 shadow-sm transition-shadow duration-300 hover:shadow-lg md:p-12">
@@ -254,7 +226,7 @@ const MusicArtsPartner = () => {
               What Children Can Learn
             </h2>
 
-            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">
+            <p className="mx-auto text-slate-700 md:text-lg">
               Children can explore a variety of creative activities, develop
               new skills and discover their interests through guided learning
               experiences.
@@ -292,7 +264,7 @@ const MusicArtsPartner = () => {
 
           <p className="mt-7 rounded-xl border border-yellow-200 bg-yellow-50 p-4 text-sm leading-relaxed text-slate-700">
             <strong className="text-yellow-800">Please note:</strong>{' '}
-            [PLACEHOLDER: confirm the activities actually available.]
+            Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.
           </p>
         </section>
 
@@ -313,17 +285,14 @@ const MusicArtsPartner = () => {
               </h2>
 
               <p className="text-base leading-relaxed text-slate-700 md:text-lg">
-                Athena AI School connects families with partner academies offering
+                Edulectual K12 Online School connects families with partner academies offering
                 creative learning opportunities. Families can explore
                 activities and learn more about available classes as
                 partnerships are confirmed.
               </p>
 
               <p className="mt-6 rounded-xl border border-yellow-300 bg-yellow-50 p-5 text-sm leading-relaxed text-slate-700">
-                [PLACEHOLDER: Farah to list confirmed partners with permission
-                to name them, their city, the activities they teach and whether
-                classes are online or in person. Do not reuse the current list
-                until each partnership is confirmed.]
+                Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.
               </p>
             </div>
           </div>
@@ -340,7 +309,7 @@ const MusicArtsPartner = () => {
               How It Works
             </h2>
 
-            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-700 md:text-lg">
+            <p className="mx-auto text-slate-700 md:text-lg">
               Getting started with a creative activity is easy. Our team helps
               families find the right activity and plan classes around their
               child's learning schedule.

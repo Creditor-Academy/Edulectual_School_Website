@@ -12,7 +12,7 @@ function CTA() {
             <h2>Ready to help your child find their path?</h2>
             <p>
               We know choosing the best for your child is important to you. Speak to
-              Athena AI School counsellors to understand how online
+              Edulectual K12 Online School counsellors to understand how online
               school can help you and your children.
             </p>
 

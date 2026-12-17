@@ -47,7 +47,7 @@ export default function WhyOnlineOnly() {
             <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto">
               Online school has become a deliberate choice for families looking
               for flexibility, continuity and access to quality education.
-              Athena AI School brings learning to children wherever
+              Edulectual K12 Online School brings learning to children wherever
               they live, with live lessons, structured learning and opportunities
               to grow academically and socially.
             </p>
@@ -349,7 +349,7 @@ export default function WhyOnlineOnly() {
             </h2>
 
             <p className="text-gray-700 leading-relaxed mb-8">
-              Athena AI School has no campus, and that is by design.
+              Edulectual K12 Online School has no campus, and that is by design.
               Every class, assessment and parent meeting happens online. We
               chose to be fully online rather than adding online classes to a
               physical school, so our teachers, timetable and resources are

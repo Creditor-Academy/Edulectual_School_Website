@@ -216,9 +216,9 @@ const BritishPrimary = () => {
 
 
       {/* Hero */}
-      <section className="relative min-h-[600px] lg:min-h-[680px] bg-gradient-to-br from-[#EAF5FF] via-[#93C5FD] to-[#14215B] overflow-hidden flex items-center">
-        <div className="absolute -top-32 -right-32 w-96 h-96 bg-white/30 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -left-32 w-96 h-96 bg-blue-300/30 rounded-full blur-3xl" />
+      <section className="relative min-h-[600px] lg:min-h-[680px] bg-gradient-to-br from-[#eef3ff] via-[#f8f1ff] to-[#fff2e8] overflow-hidden flex items-center">
+        <div className="absolute -top-32 -right-32 w-96 h-96 bg-[#ffe9c8]/70 rounded-full blur-3xl" />
+        <div className="absolute -bottom-32 -left-32 w-96 h-96 bg-[#ccefe9]/70 rounded-full blur-3xl" />
 
         <div className="absolute top-24 left-[46%] hidden lg:grid grid-cols-5 gap-3 opacity-30">
           {Array.from({ length: 25 }).map((_, i) => (
@@ -226,9 +226,9 @@ const BritishPrimary = () => {
           ))}
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-10 py-16">
+        <div className="relative z-10 max-w-[1200px] mx-auto w-full px-5 lg:px-10 py-10 md:py-14">
           {/* Breadcrumb */}
-          <div className="text-sm text-blue-950/80 mb-8">
+          <div className="text-sm text-slate-600 mb-8">
             <a href="/" className="hover:text-blue-700">
               Home
             </a>
@@ -243,22 +243,22 @@ const BritishPrimary = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Hero Text */}
             <div className="text-left">
-              <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/70 backdrop-blur-sm border border-white/60 text-blue-900 text-sm font-bold mb-6 shadow-sm">
+              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-white text-teal-700 text-xs uppercase tracking-wide font-extrabold mb-6 shadow-sm">
                 <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
                 British Primary (Grades 1–5)
               </span>
 
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#14215B] leading-tight mb-6">
+              <h1 className="text-4xl sm:text-5xl lg:text-[48px] font-extrabold text-[#172554] leading-[1.15] tracking-tight mb-6">
                 British Primary
-                <span className="block text-blue-800 mt-2">
+                <span className="block text-blue-600 mt-2">
                   School Online
                 </span>
-                <span className="block text-2xl md:text-3xl text-blue-950/80 mt-3">
+                <span className="block text-xl md:text-2xl text-slate-600 mt-3">
                   Grades 1–5 | Ages 5–11
                 </span>
               </h1>
 
-              <p className="text-lg md:text-xl text-blue-950/80 leading-relaxed mb-8 max-w-2xl">
+              <p className="text-[14px] md:text-base text-slate-600 leading-[1.85] mb-8 max-w-2xl">
                 Our British Primary programme gives children in Grades 1–5,
                 roughly ages 5 to 11, a strong start on the Pearson Edexcel
                 British pathway. Lessons are taught live online by our teachers,
@@ -270,7 +270,7 @@ const BritishPrimary = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <button
                   onClick={handleTrialClick}
-                  className="px-8 py-4 bg-[#14215B] text-white font-bold rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2 free-trial-cta trial-cta-no-hover"
+                  className="px-5 py-3 bg-[#ffc928] text-[#172554] text-sm font-extrabold rounded-full shadow-[0_4px_0_#d9a500] transition flex items-center justify-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
                 >
                   Book a Free 2-Week Trial
                   <ArrowRight className="w-5 h-5" />
@@ -278,7 +278,7 @@ const BritishPrimary = () => {
 
                 <button
                   onClick={handleApplyClick}
-                  className="px-8 py-4 bg-white text-[#14215B] border-2 border-blue-200 font-bold rounded-xl hover:bg-blue-50 hover:-translate-y-1 transition-all duration-300 apply-2027-28-cta apply-2027-28-cta-blue"
+                  className="px-5 py-3 bg-white text-blue-700 border-[1.5px] border-blue-600 text-sm font-extrabold rounded-full hover:bg-blue-50 transition apply-2027-28-cta apply-2027-28-cta-blue"
                 >
                   Apply for 2027-28
                 </button>
@@ -372,7 +372,7 @@ const BritishPrimary = () => {
       </section>
 
       {/* Subjects */}
-      <section className="py-16 md:py-20 bg-gradient-to-b from-sky-50 to-white">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wide text-sm">
@@ -459,29 +459,29 @@ const BritishPrimary = () => {
               </div>
             </div>
 
-            <div className="relative bg-blue-700 rounded-[2.5rem] p-8 md:p-10 text-white shadow-xl overflow-hidden">
+            <div className="relative overflow-hidden rounded-[2.5rem] border border-blue-100 bg-[#f3f6fc] p-8 text-[#14215B] shadow-sm md:p-10">
 
               <div className="relative z-10">
-                <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                  <Laptop className="w-7 h-7 text-white" />
+                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-blue-700">
+                  <Laptop className="w-7 h-7 text-blue-700" />
                 </div>
 
-                <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
+                <h3 className="mb-8 text-2xl font-bold text-[#14215B] md:text-3xl">
                   A Balanced Learning Experience
                 </h3>
 
                 <div className="space-y-6">
                   {learningExperience.map((item, index) => (
                     <div key={index} className="flex gap-4 items-start">
-                      <div className="w-10 h-10 rounded-full bg-white/25 flex items-center justify-center shrink-0">
-                        <Star className="w-5 h-5 text-yellow-300 fill-yellow-300" />
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue-100">
+                        <Star className="h-5 w-5 fill-blue-600 text-blue-600" />
                       </div>
 
                       <div>
-                        <h4 className="font-bold text-lg text-white mb-1">
+                        <h4 className="mb-1 text-lg font-bold text-[#14215B]">
                           {item.title}
                         </h4>
-                        <p className="text-white text-sm leading-relaxed">
+                        <p className="text-sm leading-relaxed text-slate-600">
                           {item.description}
                         </p>
                       </div>
@@ -495,7 +495,7 @@ const BritishPrimary = () => {
       </section>
 
       {/* Features */}
-      <section className="py-16 md:py-20 bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wide text-sm">
@@ -518,7 +518,7 @@ const BritishPrimary = () => {
               return (
                 <div
                   key={index}
-                  className="bg-blue-100 rounded-2xl p-7 shadow-sm hover:shadow-xl border border-blue-200 transition-all duration-300 hover:-translate-y-1"
+                  className="bg-white rounded-[1.5rem] p-7 shadow-sm hover:shadow-xl border border-slate-100 transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-5">
                     <Icon className="w-7 h-7 text-white" />
@@ -539,7 +539,7 @@ const BritishPrimary = () => {
       </section>
 
       {/* Assessment */}
-      <section className="py-16 md:py-20 bg-gradient-to-b from-indigo-50 to-blue-50">
+      <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wide text-sm">
@@ -564,7 +564,7 @@ const BritishPrimary = () => {
               return (
                 <div
                   key={index}
-                  className="bg-blue-100 p-8 rounded-3xl shadow-md border border-blue-200 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+                  className="bg-white p-8 rounded-[1.75rem] shadow-sm border border-slate-100 text-center hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
                 >
                   <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center mb-5">
                     <Icon className="w-8 h-8 text-white" />
@@ -594,18 +594,18 @@ const BritishPrimary = () => {
       {/* Progression */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <div className="relative overflow-hidden bg-blue-700 rounded-[2.5rem] p-8 md:p-12 text-white shadow-xl">
+          <div className="relative overflow-hidden rounded-[2.5rem] border border-blue-100 bg-[#f3f6fc] p-8 text-[#14215B] shadow-sm md:p-12">
 
             <div className="relative z-10 max-w-4xl mx-auto text-center">
-              <div className="w-16 h-16 mx-auto bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <GraduationCap className="w-8 h-8 text-white" />
+              <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100">
+                <GraduationCap className="h-8 w-8 text-blue-700" />
               </div>
 
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+              <h2 className="mb-6 text-3xl font-bold text-[#14215B] md:text-4xl">
                 Moving On to Lower Secondary
               </h2>
 
-              <p className="text-white text-lg leading-relaxed mb-8">
+              <p className="mb-8 text-lg leading-relaxed text-slate-600">
                 At the end of Grade 5, children move up to our British Lower
                 Secondary programme for Grades 6–8 without changing school.
                 This transition helps learners continue building academic
@@ -614,7 +614,7 @@ const BritishPrimary = () => {
 
               <a
                 href="/british-lower-secondary"
-                className="inline-flex items-center gap-2 px-7 py-3 bg-white text-blue-900 font-bold rounded-xl hover:bg-blue-50 transition-all"
+                className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-7 py-3 font-bold !text-white hover:!text-white"
               >
                 Explore Lower Secondary
                 <ArrowRight className="w-5 h-5" />
@@ -625,7 +625,7 @@ const BritishPrimary = () => {
       </section>
 
       {/* Fees */}
-      <section className="py-16 md:py-20 bg-gradient-to-b from-sky-50 to-white">
+      <section className="py-16 md:py-20 bg-[#f5f8fc]">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <span className="text-blue-600 font-bold uppercase tracking-wide text-sm">

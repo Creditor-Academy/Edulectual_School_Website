@@ -1,5 +1,6 @@
 
 import React, { useState } from "react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 import {
   Award,
   CheckCircle,
@@ -19,7 +20,7 @@ const AffiliationsAccreditation = () => {
 
   const faqs = [
     {
-      question: "Is Athena AI School recognised?",
+      question: "Is Edulectual K12 Online School recognised?",
       answer:
         "Our students take qualifications from Pearson Edexcel and NIOS, and those certificates are issued by the boards themselves. The school's own accreditation status and affiliations will be published here once confirmed and supported by evidence.",
     },
@@ -81,7 +82,7 @@ const AffiliationsAccreditation = () => {
 
               <p className="text-lg text-[#526078] leading-relaxed">
                 Parents rightly ask whether an online school's
-                qualifications are recognised. At Athena AI School the
+                qualifications are recognised. At Edulectual K12 Online School the
                 answer rests on the exam boards our students sit, so
                 this page sets out exactly how each pathway leads to
                 a recognised certificate. We only list affiliations
@@ -198,7 +199,7 @@ const AffiliationsAccreditation = () => {
             </h2>
 
             <p className="text-lg text-[#526078] leading-relaxed mb-4">
-              At Athena AI School, our academic pathways
+              At Edulectual K12 Online School, our academic pathways
               are built around recognised examination boards. Students
               follow their chosen curriculum and work towards
               qualifications issued by the respective examination
@@ -274,8 +275,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Athena AI School's Pearson centre
-                  or partner status, with reference number.]
+                  Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
                 </p>
 
               </div>
@@ -339,8 +339,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Athena AI School's NIOS accredited
-                  institution status and code, if any.]
+                  NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
                 </p>
 
               </div>
@@ -388,9 +387,7 @@ const AffiliationsAccreditation = () => {
               </div>
 
               <p className="text-[#526078] leading-relaxed">
-                [PLACEHOLDER: any other accreditation, membership
-                or quality certification, with certificate number
-                and issuing body.]
+                Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
               </p>
 
             </div>
@@ -411,8 +408,7 @@ const AffiliationsAccreditation = () => {
               </div>
 
               <p className="text-[#526078] leading-relaxed">
-                [PLACEHOLDER: data protection or information
-                security certification, if held.]
+                Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
               </p>
 
             </div>
@@ -642,89 +638,16 @@ const AffiliationsAccreditation = () => {
 
       </section>
 
-      {/* Admissions CTA */}
-      <section className="py-16 md:py-24 bg-white">
-
-        <div className="max-w-7xl mx-auto px-5 md:px-10">
-
-          <div className="relative overflow-hidden rounded-[2.5rem] bg-[#14215B] text-white">
-
-            {/* Decorative elements */}
-            <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#60A5FA] rounded-full opacity-20" />
-            <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-[#F9A8D4] rounded-full opacity-20" />
-
-            <div className="relative z-10 grid lg:grid-cols-2 items-center">
-
-              {/* CTA Content */}
-              <div className="p-8 md:p-14 lg:p-16">
-
-                <span className="inline-block bg-white/10 text-blue-200 px-5 py-2 rounded-full font-bold text-sm mb-6">
-                  Admissions Open
-                </span>
-
-                <h2 className="font-['Fredoka',sans-serif] text-3xl md:text-5xl font-bold leading-tight mb-6">
-                  Admissions for 2027-28 Are Open
-                </h2>
-
-                <p className="text-blue-100 text-lg leading-relaxed mb-6">
-                  Try a free 2-week trial class with our teachers,
-                  then apply when you are ready. The ₹999 / USD 12
-                  registration fee is waived during our launch.
-                </p>
-
-                <p className="text-blue-200 leading-relaxed mb-8">
-                  Annual fees from ₹71,000 (India) / USD 2,200
-                  (international families).
-                </p>
-
-                <div className="flex flex-col sm:flex-row gap-4">
-
-                  <button
-                    onClick={handleTrialClick}
-                    className="bg-white text-[#14215B] px-7 py-4 rounded-full font-bold transition flex items-center justify-center gap-2 free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                  >
-                    Book a free 2-week trial
-                    <ArrowRight size={18} />
-                  </button>
-
-                  <button
-                    onClick={handleApplyClick}
-                    className="border-2 border-white text-white px-7 py-4 rounded-full font-bold hover:bg-white hover:text-[#14215B] transition apply-2027-28-cta"
-                  >
-                    Apply for 2027-28
-                  </button>
-
-                </div>
-
-                <a
-                  href="/fees"
-                  className="inline-block mt-6 text-blue-200 font-bold underline underline-offset-4 hover:text-white"
-                >
-                  See full fees →
-                </a>
-
-              </div>
-
-              {/* CTA Image */}
-              <div className="h-full min-h-[300px] lg:min-h-[550px]">
-
-                <img
-                  src="/assets/images/family-gulf.jpg"
-                  alt="Family learning together at home"
-                  className="w-full h-full object-cover"
-                />
-
-              </div>
+{/* Admissions CTA */}
+        <AdmissionsCTA
+          imageSrc="/assets/images/family-gulf.jpg"
+          imageAlt="Father and son looking at a laptop together at home"
+        />
+             
 
             </div>
 
-          </div>
-
-        </div>
-
-      </section>
-
-    </div>
+          
   );
 };
 

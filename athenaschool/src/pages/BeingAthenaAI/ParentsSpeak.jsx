@@ -15,19 +15,19 @@ const ParentsSpeak = () => {
 
   const parentVideos = [
     {
-      title: "Hear what parents think about Athena AI School",
+      title: "Hear what parents think about Edulectual K12 Online School",
       img: "https://images.unsplash.com/photo-1581579186913-45ac3e6efe93?auto=format&fit=crop&q=80&w=600",
     },
     {
-      title: "Hear what parents think about Athena AI School",
+      title: "Hear what parents think about Edulectual K12 Online School",
       img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=600",
     },
     {
-      title: "Let's hear what parents think about Athena AI School",
+      title: "Let's hear what parents think about Edulectual K12 Online School",
       img: "https://images.unsplash.com/photo-1484981138541-3d074aa97716?auto=format&fit=crop&q=80&w=600",
     },
     {
-      title: "Let's hear what parents think about Athena AI School",
+      title: "Let's hear what parents think about Edulectual K12 Online School",
       img: "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=600",
     },
   ];
@@ -63,7 +63,7 @@ const ParentsSpeak = () => {
               <div className="mt-12 space-y-4">
                 <div className="border-t-4 border-t-[#FFB400] pt-4">
                   <p className="text-[11px] italic text-gray-600 mb-6 text-center leading-relaxed">
-                    "How do your classes prepare you for the future? Athena AI School
+                    "How do your classes prepare you for the future? Edulectual K12 Online School
                     School + Stride student answers."
                   </p>
                 </div>
@@ -80,7 +80,7 @@ const ParentsSpeak = () => {
               <nav className="text-[11px] mb-8 flex items-center gap-2 font-bold uppercase tracking-widest text-gray-400">
                 <span>Home</span>
                 <span className="text-gray-300">&gt;</span>
-                <span className="text-gray-400">Being Athena AI School</span>
+                <span className="text-gray-400">Being Edulectual K12 Online School</span>
                 <span className="text-gray-300">&gt;</span>
                 <span className="text-[#074D8D]">Parents Speak</span>
               </nav>

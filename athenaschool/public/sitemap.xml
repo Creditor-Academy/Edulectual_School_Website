@@ -3,129 +3,233 @@
 
     <!-- Homepage -->
     <url>
-        <loc>https://athenaschool.in/</loc>
+        <loc>%SITE_URL%/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <!-- About -->
     <url>
-        <loc>https://athenaschool.in/about</loc>
+        <loc>%SITE_URL%/about</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
-    <!-- Academic Programs -->
+    <!-- Trust and Accreditation -->
     <url>
-        <loc>https://athenaschool.in/primary</loc>
+        <loc>%SITE_URL%/affiliations-accreditation</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/british-lower-secondary</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/middle</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/igcse</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/a-levels</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/nios-senior</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-
-    <!-- Special Education -->
-    <url>
-        <loc>https://athenaschool.in/special-education</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <!-- Curriculum -->
-    <url>
-        <loc>https://athenaschool.in/ial</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/ncf-india</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/computational-thinking</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/habits-of-mind</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-
-    <url>
-        <loc>https://athenaschool.in/languages</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
     </url>
 
     <!-- Admissions -->
     <url>
-        <loc>https://athenaschool.in/how-it-works</loc>
+        <loc>%SITE_URL%/apply-now</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/batch-timings</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://athenaschool.in/essential-requirements</loc>
+        <loc>%SITE_URL%/fees</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Academic Programmes -->
+    <url>
+        <loc>%SITE_URL%/early-years</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/primary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/british-primary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/middle</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/british-lower-secondary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/british-upper-secondary</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/senior-school</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Cambridge Pathway -->
+    <url>
+        <loc>%SITE_URL%/cambridge-international-uk</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/cambridge-igcse</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/cambridge-advanced-level</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Edexcel Pathway -->
+    <url>
+        <loc>%SITE_URL%/edexcel-international-gcse</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/edexcel-international-advanced-level</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Curriculum and Learning -->
+    <url>
+        <loc>%SITE_URL%/pathway</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/learning-culture</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/languages</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://athenaschool.in/batch-timings</loc>
+        <loc>%SITE_URL%/computational-thinking</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
-    <!-- Referral -->
     <url>
-        <loc>https://athenaschool.in/refer-a-family</loc>
+        <loc>%SITE_URL%/learning-garage</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/music-arts-partner</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/international-benchmark-test</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- How It Works and Technology -->
+    <url>
+        <loc>%SITE_URL%/how-it-works</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/technology</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Special Education -->
+    <url>
+        <loc>%SITE_URL%/special-education</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Team -->
+    <url>
+        <loc>%SITE_URL%/meet-our-academic-crew</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Programmes Index -->
+    <url>
+        <loc>%SITE_URL%/programmes</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Blog and Resources -->
+    <url>
+        <loc>%SITE_URL%/blog</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>%SITE_URL%/resources</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Testimonials -->
+    <url>
+        <loc>%SITE_URL%/wall-of-love</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
 
-    <!-- Resources -->
+    <!-- FAQ -->
     <url>
-        <loc>https://athenaschool.in/resources</loc>
+        <loc>%SITE_URL%/faq</loc>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Why Online School -->
+    <url>
+        <loc>%SITE_URL%/why-online-school</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <!-- Contact -->
     <url>
-        <loc>https://athenaschool.in/contact</loc>
+        <loc>%SITE_URL%/contact</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

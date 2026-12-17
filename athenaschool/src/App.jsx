@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import { useEffect, Suspense, lazy } from "react";
 
+import { SITE_URL } from "./config/siteUrl";
 import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -33,6 +34,18 @@ const EssentialRequirements = lazy(
   () => import("./pages/Admissions/EssentialRequirements")
 );
 const Fees = lazy(() => import("./pages/Admissions/Fees"));
+const PrivacyPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.PrivacyPolicy }))
+);
+const TermsOfUse = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.TermsOfUse }))
+);
+const RefundsPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.RefundsPolicy }))
+);
+const SafeguardingPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.SafeguardingPolicy }))
+);
 
 // How It Works
 const HowItWorks = lazy(
@@ -211,7 +224,7 @@ function ScrollToTopWrapper({ children }) {
       if (!defaultCanonical) {
         const canonical = document.createElement("link");
         canonical.rel = "canonical";
-        canonical.href = "https://athenaschool.in/";
+        canonical.href = `${SITE_URL}/`;
         canonical.setAttribute("data-default-canonical", "true");
         document.head.appendChild(canonical);
       }
@@ -389,6 +402,10 @@ function App() {
 
             <Route path="/our-leaders" element={<Page><OurLeaders /></Page>} />
             <Route path="/habits-of-mind" element={<Page><HabitsOfMind /></Page>} />
+            <Route path="/privacy" element={<Page><PrivacyPolicy /></Page>} />
+            <Route path="/terms" element={<Page><TermsOfUse /></Page>} />
+            <Route path="/refunds" element={<Page><RefundsPolicy /></Page>} />
+            <Route path="/safeguarding" element={<Page><SafeguardingPolicy /></Page>} />
 
             {/* Blog */}
             <Route

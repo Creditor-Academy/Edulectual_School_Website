@@ -41,7 +41,7 @@ function Stats() {
         {/* Section heading */}
         <div className="mb-12 text-center">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#218F83]">
-            Athena AI School
+            Edulectual K12 Online School
           </span>
 
           <h2 className="mt-3 text-3xl font-extrabold text-[#172554] md:text-4xl">

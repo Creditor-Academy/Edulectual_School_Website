@@ -1,8 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  Plus,
-  Minus,
   CheckCircle2,
   Send,
   RotateCcw,
@@ -13,17 +11,15 @@ import {
   GraduationCap,
   Sparkles,
   MessageCircle,
-  Clock,
-  ShieldCheck,
   BadgeCheck,
 } from "lucide-react";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 import ReferParentImg1 from "../../assets/optimized/refer-page-image1.webp";
 import ReferParentImg2 from "../../assets/optimized/refer-page-image2.webp";
 import RewardImg from "../../assets/optimized/rewards.webp";
 
 const ReferAParent = () => {
-  const [isTermsOpen, setIsTermsOpen] = useState(false);
   const [email, setEmail] = useState("");
   const [formMessage, setFormMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -40,7 +36,7 @@ const ReferAParent = () => {
       number: "01",
       title: "Get your referral code",
       description:
-        "Current Athena AI School families can find their personal referral code on the parent dashboard or request one from the admissions team.",
+        "Current Edulectual K12 Online School families can find their personal referral code on the parent dashboard or request one from the admissions team.",
       icon: Gift,
       color: "bg-blue-100 text-[#074D8D]",
     },
@@ -71,13 +67,13 @@ const ReferAParent = () => {
   ];
 
   const terms = [
-    "The referred family must be new to Athena AI School.",
+    "The referred family must be new to Edulectual K12 Online School.",
     "The referral code must be provided during the application process to qualify for the programme.",
     "The referral is complete once the referred child's place is confirmed and their first fee payment is made.",
     "Both families receive a ₹5,000 / USD 60 tuition fee credit.",
-    "The credit is applied against tuition fees and cannot be exchanged for cash. [PLACEHOLDER: confirm]",
-    "Referral credit can be combined with other offers within the 35% overall discount cap. [PLACEHOLDER: confirm how the credit counts toward the cap]",
-    "Any limit on the number of referrals is subject to confirmation. [PLACEHOLDER: confirm whether there is a cap]",
+    "The credit is applied against tuition fees and cannot be exchanged for cash. ",
+    "Referral credit can be combined with other offers within the 35% overall discount cap. Ask admissions if you plan to refer more than one family.",
+    "Any limit on the number of referrals is subject to confirmation. Ask admissions if you plan to refer more than one family.",
     "The referral programme is subject to the school's applicable admissions and fee policies.",
   ];
 
@@ -90,27 +86,27 @@ const ReferAParent = () => {
     {
       question: "When is the referral credit applied?",
       answer:
-        "The credit is applied after the referred family's place is confirmed and their first fee payment is made. [PLACEHOLDER: confirm exact timing.]",
+        "The credit is applied after the referred family's place is confirmed and their first fee payment is made. Admissions confirms when the credit is applied.",
     },
     {
       question: "Can I refer more than one family?",
       answer:
-        "[PLACEHOLDER: confirm whether there is a limit on the number of families you can refer.]",
+        "Ask admissions if you plan to refer more than one family.",
     },
     {
       question: "Who can refer a family?",
       answer:
-        "Any parent or guardian of a current Athena AI School learner can refer another family.",
+        "Any parent or guardian of a current Edulectual K12 Online School learner can refer another family.",
     },
     {
       question: "Can the referral credit be exchanged for cash?",
       answer:
-        "The credit is intended to be applied against tuition fees and cannot be exchanged for cash. [PLACEHOLDER: confirm.]",
+        "The credit is intended to be applied against tuition fees and cannot be exchanged for cash. ",
     },
     {
       question: "Is there a referral reward amount for Gulf families?",
       answer:
-        "The current published reward is ₹5,000 / USD 60 for each family. [PLACEHOLDER: AED amount for Gulf families.]",
+        "The current published reward is ₹5,000 / USD 60 for each family. Gulf families can ask admissions for the reward in AED.",
     },
   ];
 
@@ -123,7 +119,7 @@ const ReferAParent = () => {
     }
 
     setFormMessage(
-      "Thank you! Please contact the admissions team to request your referral code. [PLACEHOLDER: connect referral-code request form.]"
+      "Thank you! Please contact the admissions team to request your referral code. Use the enquiry form and ask admissions for a referral code."
     );
   };
 
@@ -171,7 +167,7 @@ const ReferAParent = () => {
 
               <p className="mb-9 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
                 If you know a family looking for a flexible, well-structured
-                school, introduce them to Athena AI School. When
+                school, introduce them to Edulectual K12 Online School. When
                 their child joins, both families receive a fee credit of{" "}
                 <strong className="text-[#074D8D]">₹5,000 / USD 60</strong>.
                 It is our way of thanking you for spreading the word.
@@ -197,7 +193,7 @@ const ReferAParent = () => {
               <div className="flex flex-wrap gap-4">
                 <a
                   href="#referral-code"
-                  className="group inline-flex items-center gap-3 rounded-xl bg-[#074D8D] px-7 py-4 text-xs font-black uppercase tracking-widest text-white shadow-xl transition-all hover:-translate-y-1 hover:bg-[#063d70]"
+                  className="group inline-flex items-center gap-3 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-[#FFD54F]"
                 >
                   Get My Referral Code
                   <ArrowRight
@@ -271,7 +267,7 @@ const ReferAParent = () => {
             </h2>
 
             <p className="mb-6 max-w-xl text-base leading-8 text-gray-500">
-              Current Athena AI School families can find their personal referral
+              Current Edulectual K12 Online School families can find their personal referral
               code on the parent dashboard or request one from the admissions
               team.
             </p>
@@ -310,7 +306,7 @@ const ReferAParent = () => {
               </h3>
 
               <p className="mb-7 text-sm leading-6 text-gray-500">
-                Enter the email address registered with Athena AI School.
+                Enter the email address registered with Edulectual K12 Online School.
               </p>
 
               <form onSubmit={handleSubmit}>
@@ -371,8 +367,7 @@ const ReferAParent = () => {
               </form>
 
               <p className="mt-5 text-[10px] leading-5 text-gray-400">
-                [PLACEHOLDER: connect this form to the referral-code request
-                workflow before publishing.]
+                Use the enquiry form and ask admissions for a referral code.
               </p>
             </div>
           </div>
@@ -452,11 +447,11 @@ const ReferAParent = () => {
             <h2 className="mb-7 text-3xl font-black leading-tight text-[#074D8D] sm:text-4xl">
               Who Can <span className="text-[#FFC107]">Refer?</span>
               <br />
-              Our Athena AI School Families.
+              Our Edulectual K12 Online School Families.
             </h2>
 
             <p className="text-base leading-8 text-gray-500">
-              Any parent or guardian of a current Athena AI School learner can
+              Any parent or guardian of a current Edulectual K12 Online School learner can
               refer another family. If you know someone who could benefit from
               flexible, structured online learning, share your referral code
               with them.
@@ -465,7 +460,7 @@ const ReferAParent = () => {
             <p className="mt-5 text-base leading-8 text-gray-500">
               There is no limit on how many families you refer{" "}
               <span className="font-bold text-[#074D8D]">
-                [PLACEHOLDER: confirm whether there is a cap].
+                Ask admissions if you plan to refer more than one family..
               </span>
             </p>
 
@@ -501,7 +496,7 @@ const ReferAParent = () => {
               </p>
 
               <p>
-                If Athena AI School has been the right choice for your family,
+                If Edulectual K12 Online School has been the right choice for your family,
                 your recommendation can help another family discover a learning
                 environment that fits their needs.
               </p>
@@ -518,7 +513,7 @@ const ReferAParent = () => {
           <div className="order-1 md:order-2">
             <img
               src={RewardImg}
-              alt="Athena AI School referral programme reward"
+              alt="Edulectual K12 Online School referral programme reward"
               loading="lazy"
               className="h-[320px] w-full rounded-[2.5rem] object-cover shadow-2xl sm:h-[420px]"
             />
@@ -540,33 +535,14 @@ const ReferAParent = () => {
           </div>
 
           <div className="overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-sm">
-            <button
-              type="button"
-              aria-expanded={isTermsOpen}
-              aria-controls="referral-terms-content"
-              onClick={() => setIsTermsOpen(!isTermsOpen)}
-              className="flex w-full items-center justify-between gap-5 p-6 text-left transition-colors hover:bg-gray-50 sm:p-8"
-            >
+            <div className="flex w-full items-center justify-between gap-5 p-6 text-left sm:p-8">
               <span className="text-sm font-black uppercase tracking-widest text-[#074D8D] sm:text-base">
                 Referral Terms &amp; Conditions and FAQs
               </span>
 
-              <span
-                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-all ${
-                  isTermsOpen
-                    ? "rotate-180 bg-[#074D8D] text-white"
-                    : "bg-blue-50 text-[#074D8D]"
-                }`}
-              >
-                {isTermsOpen ? <Minus size={20} /> : <Plus size={20} />}
-              </span>
-            </button>
+            </div>
 
-            {isTermsOpen && (
-              <div
-                id="referral-terms-content"
-                className="border-t border-gray-100 p-6 sm:p-8"
-              >
+            <div className="border-t border-gray-100 p-6 sm:p-8">
                 <div className="mb-12">
                   <h3 className="mb-6 text-xl font-black text-[#074D8D]">
                     Terms in Brief
@@ -601,19 +577,14 @@ const ReferAParent = () => {
                         key={index}
                         className="rounded-2xl border border-gray-100 bg-gray-50/70 p-6"
                       >
-                        <h4 className="mb-3 font-black leading-6 text-[#074D8D]">
+                        <h4 className="font-black leading-6 text-[#074D8D]">
                           {faq.question}
                         </h4>
-
-                        <p className="text-sm leading-7 text-gray-500">
-                          {faq.answer}
-                        </p>
                       </div>
                     ))}
                   </div>
                 </div>
-              </div>
-            )}
+            </div>
           </div>
 
           <p className="mt-5 text-center text-xs leading-6 text-gray-400">
@@ -631,7 +602,7 @@ const ReferAParent = () => {
           </h2>
 
           <p className="mb-8 text-sm text-gray-500">
-            Explore more about Athena AI School and our admissions process.
+            Explore more about Edulectual K12 Online School and our admissions process.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3">
@@ -653,87 +624,8 @@ const ReferAParent = () => {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="px-6 py-20">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-[#074D8D] px-7 py-16 shadow-2xl sm:px-14 sm:py-20 lg:px-20">
-          <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-400/20 blur-2xl" />
-          <div className="absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-[#FFC107]/20 blur-2xl" />
-
-          <div className="relative z-10 grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-8">
-              <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2 text-xs font-black uppercase tracking-widest text-amber-300">
-                <Clock size={15} />
-                Admissions Open
-              </span>
-
-              <h2 className="mb-7 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl">
-                Admissions for{" "}
-                <span className="text-[#FFC107]">2027-28</span> Are Open
-              </h2>
-
-              <p className="mb-6 max-w-2xl text-base leading-8 text-blue-100">
-                Try a free 2-week trial class with our teachers, then apply
-                when you are ready. The ₹999 / USD 12 registration fee is
-                waived during our launch.
-              </p>
-
-              <p className="mb-8 text-sm font-bold leading-7 text-white">
-                Annual fees from{" "}
-                <span className="text-[#FFC107]">₹71,000</span> (India) /{" "}
-                <span className="text-[#FFC107]">USD 2,200</span>{" "}
-                (international families).
-                <Link
-                  to="/fees"
-                  className="ml-2 inline-flex items-center gap-1 text-amber-300 underline underline-offset-4 transition-colors hover:text-white"
-                >
-                  See full fees <ArrowRight size={15} />
-                </Link>
-              </p>
-
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/apply-now#free-trial"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FFC107] px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-                >
-                  Book a Free 2-Week Trial
-                  <ArrowRight size={16} />
-                </Link>
-
-                <Link
-                  to="/apply-now#apply"
-                  className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-4 text-xs font-black uppercase tracking-widest text-[#074D8D] shadow-xl transition-all hover:-translate-y-1 hover:bg-blue-50 apply-2027-28-cta apply-2027-28-cta-blue"
-                >
-                  Apply for 2027-28
-                </Link>
-              </div>
-            </div>
-
-            <div className="hidden lg:col-span-4 lg:block">
-              <div className="rounded-[2rem] border border-white/20 bg-white/10 p-7 backdrop-blur-sm">
-                <div className="mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#FFC107] text-[#074D8D]">
-                  <Gift size={32} />
-                </div>
-
-                <h3 className="mb-3 text-xl font-black text-white">
-                  Share the opportunity
-                </h3>
-
-                <p className="text-sm leading-7 text-blue-100">
-                  Introduce a family to Athena AI School and help them discover
-                  flexible online learning.
-                </p>
-
-                <div className="mt-6 flex items-center gap-3 border-t border-white/20 pt-5">
-                  <ShieldCheck className="text-[#FFC107]" size={25} />
-                  <span className="text-xs font-bold text-white">
-                    A thank-you credit for both families
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+            {/* Final admissions card shared with the Home page */}
+      <AdmissionsCTA applyHref="/apply-now#apply" />
     </main>
   );
 };

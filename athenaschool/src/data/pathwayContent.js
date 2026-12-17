@@ -2,24 +2,24 @@ export const pathwayContent = {
   hero: {
     title: "British and Indian Pathway",
     subtitle: "Excellence Delivered, Consistently",
-    schoolName: "Athena AI School"
+    schoolName: "Edulectual K12 Online School"
   },
   
   academicCrew: {
     title: "Meet Our Academic Team",
-    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At Athena AI School, our leadership and mentors are committed to guiding learners on their unique learning paths.",
+    description: "Building the future of learning needs a team of 325+ passionate educators and innovators. At Edulectual K12 Online School, our leadership and mentors are committed to guiding learners on their unique learning paths.",
     cta: "Meet The Team"
   },
 
   philosophy: {
     title: "Different Minds, Different Goals",
     subtitle: "One Tailored Path to Success",
-    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, learners at Athena AI School have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
+    description: "Our alumni are proof that unique journeys lead to extraordinary destinations. From diverse goals to tailored paths, learners at Edulectual K12 Online School have gone on to thrive in top colleges and careers, showcasing the power of personalized inclusive education."
   },
 
   faqs: [
     {
-      question: "Is Athena AI School affiliated?",
+      question: "Is Edulectual K12 Online School affiliated?",
       answer: "The British pathway follows Pearson Edexcel programmes and the Indian pathway prepares learners for NIOS examinations.",
       category: "Accreditation"
     },
@@ -29,32 +29,32 @@ export const pathwayContent = {
       category: "Curriculum"
     },
     {
-      question: "How does Athena AI School promote equal education?",
+      question: "How does Edulectual K12 Online School promote equal education?",
       answer: "Please contact the school to discuss the learning support and inclusion arrangements currently available.",
       category: "Philosophy"
     },
     {
-      question: "How much does Athena AI School cost?",
+      question: "How much does Edulectual K12 Online School cost?",
       answer: "Tuition varies by grade and pathway. The fees page lists the 2027-28 annual fees and available offers.",
       category: "Admissions"
     },
     {
-      question: "How to enroll in Athena AI School?",
+      question: "How to enroll in Edulectual K12 Online School?",
       answer: "Book a trial or apply online, complete the placement process, review the offer and confirm enrolment.",
       category: "Admissions"
     },
     {
-      question: "How does Athena AI School work?",
+      question: "How does Edulectual K12 Online School work?",
       answer: "Learners attend live online classes on the school platform and complete guided work, assessments and projects.",
       category: "Operations"
     },
     {
-      question: "How to pay Athena AI School fees?",
+      question: "How to pay Edulectual K12 Online School fees?",
       answer: "Payment methods and instalment options are shown during enrolment and confirmed in the family’s fee offer.",
       category: "Admissions"
     },
     {
-      question: "What are the benefits of choosing Athena AI School?",
+      question: "What are the benefits of choosing Edulectual K12 Online School?",
       answer: "Every programme combines live teaching, structured learning materials, assessments and learner support.",
       category: "Benefits"
     }

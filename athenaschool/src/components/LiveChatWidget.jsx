@@ -6,7 +6,7 @@ function LiveChatWidget() {
   const [messages, setMessages] = useState([
     {
       id: 1,
-      text: "Hello! 👋 Welcome to Athena AI School. How can we help you today?",
+      text: "Hello! 👋 Welcome to Edulectual K12 Online School. How can we help you today?",
       sender: 'bot',
       timestamp: new Date(),
     },
@@ -77,7 +77,7 @@ function LiveChatWidget() {
 
               <div>
                 <h3 className="font-bold text-sm">
-                  Athena AI School
+                  Edulectual K12 Online School
                 </h3>
 
                 <div className="flex items-center gap-1.5 text-xs text-blue-100 mt-1">

@@ -1,11 +1,11 @@
-# Robots.txt for Athena AI School
-# https://athenaschool.in
+# Robots.txt for Edulectual K12 Online School
+# %SITE_URL%
 
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://athenaschool.in/sitemap.xml
+Sitemap: %SITE_URL%/sitemap.xml
 
 # Crawl delay
 Crawl-delay: 1

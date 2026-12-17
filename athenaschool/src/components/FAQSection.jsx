@@ -20,7 +20,7 @@ const FAQSection = () => {
       icon: HelpCircle,
       color: "bg-blue-600",
       faqs: [
-        "What is Athena AI School?",
+        "What is Edulectual K12 Online School?",
         "Who leads the school?",
         "Is this a full-time school?",
         "Is there a campus?",
@@ -111,7 +111,7 @@ const FAQSection = () => {
 
     return (
       existingFaq?.answer ||
-      "Please contact the Athena AI School admissions team for more information about this question."
+      "Please contact the Edulectual K12 Online School admissions team for more information about this question."
     );
   };
 
@@ -202,7 +202,7 @@ const FAQSection = () => {
 
           <div className="flex flex-wrap gap-3">
             {[
-              "About Athena AI School",
+              "About Edulectual K12 Online School",
               "Our programmes",
               "Fees and admissions",
               "Online learning",

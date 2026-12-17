@@ -23,13 +23,6 @@ import "../../Academics.css";
 import "./OurLeaders.css";
 
 const OurLeaders = () => {
-  const categories = [
-    "What sets us apart?",
-    "Values & Ethos",
-    "Our Leaders",
-    "Habits of Mind",
-  ];
-
   const coFounders = [
     {
       name: "PaulMichael Rowland",
@@ -38,7 +31,7 @@ const OurLeaders = () => {
       description:
         "PaulMichael is a visionary leader with over 15 years of experience in educational technology. He is passionate about creating learning solutions that transform lives and bridge the gap between traditional and digital education. He is also a co-founder of Athena LMS, the learning platform company behind our technology.",
       image: "/assets/images/founder-paulmichael.jpg",
-      alt: "PaulMichael Rowland, Co-Founder of Athena AI School",
+      alt: "PaulMichael Rowland, Co-Founder of Edulectual K12 Online School",
     },
     {
       name: "Javed Irshad",
@@ -47,26 +40,26 @@ const OurLeaders = () => {
       description:
         "An education specialist with 25 years of experience, including 8 years in e-learning and content writing. An expert in designing engaging learning experiences that captivate and educate, and a co-founder of Athena LMS.",
       image: "/assets/images/founder-javed.jpg",
-      alt: "Javed Irshad, Co-Founder of Athena AI School",
+      alt: "Javed Irshad, Co-Founder of Edulectual K12 Online School",
     },
   ];
 
   const schoolLeaders = [
     {
       title: "Head of School",
-      description: "[PLACEHOLDER: name, qualifications, short bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of British Pathway (Pearson Edexcel)",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of Indian Pathway (NIOS)",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of Learner Support and Inclusion",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
   ];
 
@@ -78,7 +71,7 @@ const OurLeaders = () => {
 
   const exploreLinks = [
     {
-      title: "About Athena AI School",
+      title: "About Edulectual K12 Online School",
       link: "/about",
     },
     {
@@ -126,7 +119,7 @@ const OurLeaders = () => {
                 Our Leaders
               </span>
 
-              <h1>Athena AI School Leadership Team</h1>
+              <h1>Edulectual K12 Online School Leadership Team</h1>
 
               <p className="lead" style={{ marginTop: "22px" }}>
                 Our leaders bring together long experience in education
@@ -149,7 +142,7 @@ const OurLeaders = () => {
 
                 <Link
                   to="/apply-now#apply"
-                  className="btn btn-secondary apply-2027-28-cta apply-2027-28-cta-blue"
+                  className="btn btn-secondary leaders-apply-yellow"
                 >
                   Apply for 2027-28
                 </Link>
@@ -219,38 +212,6 @@ const OurLeaders = () => {
 
       </section>
 
-      {/* About Navigation */}
-      <section className="academics-navigation-section">
-        <div className="container">
-
-          <div className="academics-nav">
-
-            {categories.map((category, index) => {
-              const links = [
-                "/what-sets-us-apart",
-                "/values-and-ethos",
-                "/our-leaders",
-                "/habits-of-mind",
-              ];
-
-              return (
-                <Link
-                  key={index}
-                  to={links[index]}
-                  className={`nav-link ${
-                    category === "Our Leaders" ? "active" : ""
-                  }`}
-                >
-                  {category}
-                </Link>
-              );
-            })}
-
-          </div>
-
-        </div>
-      </section>
-
       {/* Co-Founders Section */}
       <section className="sec">
 
@@ -268,7 +229,7 @@ const OurLeaders = () => {
             </h2>
 
             <p>
-              Meet the people behind Athena AI School and the vision
+              Meet the people behind Edulectual K12 Online School and the vision
               shaping our approach to online education.
             </p>
 
@@ -396,11 +357,8 @@ const OurLeaders = () => {
               <p>
                 Parents can raise questions with the class teacher first,
                 then with the pathway head, and finally with school
-                leadership. We aim to answer every query within{" "}
-                <span className="ph">
-                  [PLACEHOLDER: response time]
-                </span>
-                . Feedback from parents and learners is reviewed every
+                leadership. We aim to answer every query within one working day.
+                Feedback from parents and learners is reviewed every
                 term and used to improve the timetable, teaching and
                 support.
               </p>
@@ -433,10 +391,10 @@ const OurLeaders = () => {
               </p>
 
               <a
-                href="mailto:farah@lmsathena.com"
+                href="mailto:admin@lmsathena.com"
                 className="mail"
               >
-                farah@lmsathena.com
+                admin@lmsathena.com
                 <ArrowUpRight size={16} />
               </a>
 
@@ -450,7 +408,7 @@ const OurLeaders = () => {
 
               <h3>Where to Find Us</h3>
 
-              <p>
+              <p> 
                 Our leadership team can be reached through the contact
                 page. Parents are welcome to request a call with a
                 pathway head about their child's learning.
@@ -498,225 +456,7 @@ const OurLeaders = () => {
 
       <AdmissionsCTA />
 
-      {/* Footer */}
-      {/* <footer className="academics-footer">
-
-        <div className="container">
-
-          <div className="f-grid f5"> */}
-
-            {/* Brand */}
-            {/* <div>
-
-              <div className="logo" style={{ marginBottom: "16px" }}>
-                <span className="logo-mark"></span>
-
-                <span className="logo-text">
-                  Athena AI School
-                  <small>ONLINE SCHOOL</small>
-                </span>
-              </div>
-
-              <p style={{ fontSize: "14.5px" }}>
-                Athena AI School is a fully online school
-                for Nursery to Grade 12, teaching the Pearson Edexcel
-                British pathway and the Indian curriculum with NIOS
-                exams to families in India, the Gulf, the UK, North
-                America and Australia.
-              </p>
-
-            </div> */}
-
-            {/* Programmes */}
-            {/* <div>
-
-              <h4>Programmes</h4>
-
-              <ul>
-                <li><Link to="/early-years">Early Years</Link></li>
-                <li><Link to="/british-primary">British Primary</Link></li>
-                <li><Link to="/primary">Indian Primary</Link></li>
-                <li><Link to="/middle">Middle School</Link></li>
-                <li><Link to="/british-upper-secondary">IGCSE</Link></li>
-                <li><Link to="/british-advanced-levels">A Levels</Link></li>
-                <li><Link to="/senior-school">NIOS Senior School</Link></li>
-              </ul>
-
-            </div>
-
-            {/* Admissions */}
-            {/* <div>
-
-              <h4>Admissions</h4>
-
-              <ul>
-                <li><Link to="/fees">Fees 2027-28</Link></li>
-                <li><Link to="/apply-now">How to apply</Link></li>
-                <li><Link to="/batch-timings">Class timings</Link></li>
-                <li><Link to="/refer-a-parent">Refer a family</Link></li>
-                <li><Link to="/faq">FAQs</Link></li>
-              </ul>
-
-            </div> */}
-
-            {/* School */}
-            {/* <div>
-
-              <h4>School</h4>
-
-              <ul>
-                <li><Link to="/about">About us</Link></li>
-                <li><Link to="/our-leaders">Our leaders</Link></li>
-                <li><Link to="/values-and-ethos">Our values</Link></li>
-                <li><Link to="/how-it-works">How it works</Link></li>
-                <li><Link to="/special-education">Special education</Link></li>
-                <li><Link to="/contact">Contact</Link></li>
-              </ul>
-
-            </div> */}
-
-            {/* Contact */}
-            {/* <div>
-
-              <h4>Contact</h4>
-
-              <ul style={{ fontSize: "14px" }}>
-
-                <li>
-                  Phone (India): +91 98117 73207
-                </li>
-
-                <li>
-                  Phone (USA): +1 (425) 400-9246
-                </li>
-
-                <li>
-                  Email:{" "}
-                  <a
-                    className="mail"
-                    href="mailto:farah@lmsathena.com"
-                  >
-                    farah@lmsathena.com
-                  </a>
-                </li>
-
-                <li>
-                  WhatsApp:{" "}
-                  <a
-                    className="mail"
-                    href="https://wa.me/919811773207"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    +91 98117 73207
-                  </a>
-                </li>
-
-                <li>
-                  India office: GF-20, Omaxe Square, Jasola District
-                  Centre, New Delhi – 110025
-                </li>
-
-                <li>
-                  USA office: 600 1st Ave, Seattle, WA 98104
-                </li>
-
-              </ul>
-
-              <p style={{ fontSize: "13px", marginTop: "8px" }}>
-                Athena AI School is a fully online school. Our offices
-                handle administration only.
-              </p>
-
-              {/* Social Links */}
-              {/* <div className="socials">
-
-                <h4 style={{ margin: "14px 0 8px" }}>
-                  Follow Us
-                </h4>
-
-                <div className="soc-row">
-
-                  <a
-                    className="soc soc-youtube"
-                    href="https://www.youtube.com/@edulectualk12"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School on YouTube"
-                  >
-                    <PlayCircle size={19} />
-                  </a>
-
-                  <a
-                    className="soc soc-linkedin"
-                    href="https://www.linkedin.com/company/edulectual-k12/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Athena AI School on LinkedIn"
-                  >
-                    <Globe size={19} />
-                  </a>
-
-                  <span
-                    className="soc soc-off"
-                    title="Instagram link coming soon [PLACEHOLDER: Instagram URL]"
-                    aria-disabled="true"
-                  >
-                    <Heart size={19} />
-                  </span>
-
-                  <span
-                    className="soc soc-off"
-                    title="X link coming soon [PLACEHOLDER: X URL]"
-                    aria-disabled="true"
-                  >
-                    <ArrowUpRight size={19} />
-                  </span>
-
-                  <span
-                    className="soc soc-off"
-                    title="Facebook link coming soon [PLACEHOLDER: Facebook URL]"
-                    aria-disabled="true"
-                  >
-                    <Users size={19} />
-                  </span>
-
-                </div>
-
-              </div>
-
-            </div> */}
-
-          {/* </div> */}
-
-          {/* Footer Bottom */}
-          {/* <div className="f-bottom">
-
-            <span>
-              © 2026 Athena AI School. All rights reserved.
-              {" · "}
-              Privacy <span className="ph">[PLACEHOLDER: link]</span>
-              {" · "}
-              Terms <span className="ph">[PLACEHOLDER: link]</span>
-              {" · "}
-              Refunds <span className="ph">[PLACEHOLDER: link]</span>
-              {" · "}
-              Safeguarding <span className="ph">[PLACEHOLDER: link]</span>
-            </span>
-
-            <span>
-              Pearson Edexcel and NIOS qualifications are awarded by
-              those organisations.{" "}
-              <span className="ph">
-                [PLACEHOLDER: registered legal entity name]
-              </span>
-            </span>
-
-          </div> */}
-{/* 
-        </div> */}
-
-      {/* </footer> */}
+    
 
       {/* Mobile CTA */}
       <div className="mcta">

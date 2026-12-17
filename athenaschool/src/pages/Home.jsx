@@ -23,7 +23,7 @@ const Home = () => {
 
   const faqs = [
     {
-      question: "Is Athena AI School a fully online school?",
+      question: "Is Edulectual K12 Online School a fully online school?",
       answer:
         "Yes. All teaching happens online, so your child learns from home with qualified teachers in live online classes. There is no campus to attend.",
     },
@@ -77,7 +77,7 @@ const Home = () => {
       details: [
         {
           label: "Both pathways",
-          text: "Short, playful sessions that build language, number sense and confidence.",
+          text: "Playful sessions for language, numbers and confidence.",
         },
       ],
     },
@@ -89,18 +89,18 @@ const Home = () => {
       alt: "Primary student watching a lesson on a laptop",
       details: [
         { label: "British", text: "Edexcel Primary" },
-        { label: "Indian", text: "Indian curriculum primary" },
+        { label: "Indian", text: "Indian curriculum" },
       ],
     },
     {
       number: "03",
-      title: "Lower Secondary / Middle",
-      grades: "Grades 6–8",
+      title: "Lower Secondary",
+      grades: "Grades 6–8 · Middle",
       image: "/assets/images/stage-lower.jpg",
       alt: "Middle-school student learning on a tablet",
       details: [
         { label: "British", text: "Edexcel Lower Secondary" },
-        { label: "Indian", text: "Indian curriculum middle grades" },
+        { label: "Indian", text: "Indian middle school" },
       ],
     },
     {
@@ -111,7 +111,7 @@ const Home = () => {
       alt: "Grade 10 student studying with a laptop and headphones",
       details: [
         { label: "British", text: "International GCSE" },
-        { label: "Indian", text: "NIOS Secondary (Class 10)" },
+        { label: "Indian", text: "NIOS Class 10" },
       ],
     },
     {
@@ -122,7 +122,7 @@ const Home = () => {
       alt: "Senior student studying online on a laptop",
       details: [
         { label: "British", text: "International A Level" },
-        { label: "Indian", text: "NIOS Senior Secondary (Class 12)" },
+        { label: "Indian", text: "NIOS Class 12" },
       ],
     },
   ];
@@ -148,7 +148,7 @@ const Home = () => {
     {
       icon: Users,
       title: "Small online classes",
-      text: "[PLACEHOLDER: confirm maximum class size per batch]",
+      text: "Classes stay small enough for every child to be heard. Ask admissions for the current batch size.",
     },
     {
       icon: Clock,
@@ -160,7 +160,7 @@ const Home = () => {
     {
       icon: GraduationCap,
       title: "Parent involvement",
-      text: "Regular progress updates and parent–teacher meetings online. [PLACEHOLDER: confirm reporting frequency]",
+      text: "Regular progress updates and parent–teacher meetings online. Families receive progress updates through the year.",
     },
     {
       icon: Monitor,
@@ -180,8 +180,8 @@ const Home = () => {
   return (
     <main className="g-home overflow-hidden bg-white text-slate-800">
       <SEO
-        title="Athena AI School | Nursery to Grade 12"
-        description="Athena AI School is an online school offering live, teacher-led education from Nursery to Grade 12."
+        title="Edulectual K12 Online School | Nursery to Grade 12"
+        description="Edulectual K12 Online School is an online school offering live, teacher-led education from Nursery to Grade 12."
         path="/"
         noCanonical={true}
       />
@@ -225,7 +225,7 @@ const Home = () => {
               </h1>
 
               <p className="text-[14px] leading-[1.85] text-slate-600 mt-5">
-                Athena AI School is a fully online school for children from Nursery to Grade 12. Your child learns from home with qualified teachers in live online classes, follows one clear curriculum and works towards recognised qualifications. Admissions are now open for the 2027–28 academic year.
+                Edulectual K12 Online School is a fully online school for children from Nursery to Grade 12. Your child learns from home with qualified teachers in live online classes, follows one clear curriculum and works towards recognised qualifications. Admissions are now open for the 2027–28 academic year.
               </p>
 
               <p className="text-[13px] leading-[1.85] text-slate-600 mt-3">
@@ -592,7 +592,7 @@ const Home = () => {
             <h2 className="text-center text-3xl lg:text-4xl font-extrabold text-slate-900 mt-4">
               Growing through every stage of learning.
             </h2>
-            <p className="text-left text-slate-600 leading-7 mt-5">
+            <p className="text-center text-slate-600 leading-7 mt-5">
               Early Years (Nursery and Kindergarten) builds language, number sense and confidence through short, playful sessions. Primary (Grades 1–5) develops strong reading, writing and maths. Lower Secondary or Middle School (Grades 6–8) broadens into science, humanities, languages and computing. In Grades 9–12, students prepare for International GCSE and A Level, or for NIOS Secondary and Senior Secondary exams.
             </p>
           </div>
@@ -602,9 +602,9 @@ const Home = () => {
             {stages.map((stage) => (
               <article
                 key={stage.number}
-                className="group rounded-3xl border border-slate-200 bg-white overflow-hidden hover:shadow-xl transition duration-300"
+                className="group flex flex-col rounded-3xl border border-slate-200 bg-white overflow-hidden hover:shadow-xl transition duration-300"
               >
-                <div className="relative h-48 overflow-hidden">
+                <div className="relative h-40 overflow-hidden">
                   <img
                     src={stage.image}
                     alt={stage.alt}
@@ -612,28 +612,27 @@ const Home = () => {
                     className="home-stage-card-image w-full h-full object-cover group-hover:scale-105 transition duration-500"
                   />
 
-                  <div className="absolute top-4 left-4 bg-white rounded-xl px-3 py-2 text-sm font-extrabold text-blue-600 shadow-sm">
+                  <div className="absolute top-3 left-3 flex h-8 w-8 items-center justify-center rounded-full bg-white text-xs font-extrabold text-blue-600 shadow-sm">
                     {stage.number}
                   </div>
                 </div>
 
-                <div className="p-5">
-                  <h3 className="text-lg font-extrabold text-slate-900">
+                <div className="flex flex-1 flex-col p-4">
+                  <h3 className="min-h-[2.6em] text-base font-extrabold leading-snug text-slate-900">
                     {stage.title}
                   </h3>
 
-                  <div className="text-sm font-semibold text-blue-600 mt-2">
+                  <p className="mt-1 text-xs font-semibold text-blue-600">
                     {stage.grades}
-                  </div>
+                  </p>
 
-                  <div className="mt-5 space-y-3">
+                  <div className="mt-4 space-y-2 border-t border-slate-100 pt-3">
                     {stage.details.map((detail, index) => (
-                      <div key={`${stage.number}-${index}`} className="text-sm text-slate-600 border-l-2 border-slate-200 pl-3">
-                        <span className="block font-bold text-slate-800 mb-1">
-                          {detail.label}
-                        </span>
+                      <p key={`${stage.number}-${index}`} className="text-xs leading-5 text-slate-600">
+                        <span className="font-bold text-slate-800">{detail.label}</span>
+                        <span className="text-slate-300"> · </span>
                         {detail.text}
-                      </div>
+                      </p>
                     ))}
                   </div>
                 </div>
@@ -896,26 +895,6 @@ const Home = () => {
       </section>
 
       <AdmissionsCTA />
-
-      {/* ================= MOBILE STICKY CTA ================= */}
-
-      <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 lg:hidden">
-
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 text-center py-3 rounded-full border border-blue-200 text-blue-700 font-bold text-sm"
-        >
-          Apply 2027–28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center py-3 rounded-full bg-[#ffc928] text-[#172554] font-bold text-sm free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-
-      </div>
 
     </main>
   );

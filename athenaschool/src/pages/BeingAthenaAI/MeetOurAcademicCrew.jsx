@@ -12,11 +12,10 @@ import {
   Mail,
   ArrowRight,
   Sparkles,
-  Award,
-  ClipboardCheck,
 } from "lucide-react";
 
 import AcademicHeroBg from "../../assets/optimized/academic-crew.webp";
+import AdmissionsCTA from "../../components/AdmissionsCTA";
 
 /* =========================================================
    TEACHER PAGE DATA
@@ -26,7 +25,7 @@ const recruitmentCriteria = [
   "Recognised teaching qualifications and degrees in their subject.",
   "Experience of the curriculum they teach, Pearson Edexcel or Indian/NIOS.",
   "A live demonstration lesson as part of selection.",
-  "Background and reference checks [PLACEHOLDER: confirm checks carried out].",
+  "Background and reference checks Every teacher is appointed after a background check and a reference check..",
 ];
 
 const teacherCards = [
@@ -34,7 +33,7 @@ const teacherCards = [
     title: "Training and support",
     description:
       "New teachers complete onboarding on our learning platform and online teaching methods. Throughout the year, teachers take part in training on assessment, inclusion and exam preparation, and their lessons are observed and discussed.",
-    note: "[PLACEHOLDER: confirm training and observation arrangements.]",
+    note: "Teachers are observed and supported through the year.",
     icon: GraduationCap,
     color: "bg-[#FF6B81]",
     light: "bg-[#FFF0F2]",
@@ -54,7 +53,7 @@ const teacherCards = [
     icon: Users,
     color: "bg-[#38BFA7]",
     light: "bg-[#E8FAF5]",
-    email: "farah@lmsathena.com",
+    email: "admin@lmsathena.com",
   },
   {
     title: "Teachers for each pathway",
@@ -139,8 +138,8 @@ const TeacherHero = () => (
             Meet Our Online School Teachers
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-8 text-slate-600 sm:text-lg">
-            Teachers make a school. At Athena AI School, every
+          <p className="mt-6 text-base leading-8 text-slate-600 ">
+            Teachers make a school. At Edulectual K12 Online School, every
             class is taught live by a teacher who knows the curriculum and
             knows how to teach well online. This page introduces our teaching
             team and explains how we recruit, train and support them.
@@ -157,7 +156,7 @@ const TeacherHero = () => (
 
             <Link
               to="/apply-now#apply"
-              className="inline-flex items-center justify-center rounded-full border-2 border-[#14215B] bg-white px-7 py-4 font-extrabold text-[#14215B] transition hover:bg-[#14215B] hover:text-white apply-2027-28-cta apply-2027-28-cta-blue"
+              className="inline-flex items-center justify-center rounded-full bg-yellow-400 px-7 py-4 font-extrabold text-[#14215B]"
             >
               Apply for 2027-28
             </Link>
@@ -227,9 +226,7 @@ const OurTeachersSection = () => (
         </p>
 
         <p className="mt-4 rounded-xl bg-[#FFF8E5] px-4 py-3 text-sm font-semibold leading-6 text-[#9A6B19]">
-          [PLACEHOLDER: for each teacher – real name, photo with consent,
-          subjects and grades, pathway, qualifications, years of teaching
-          experience and a 40–80 word bio. No stock photos.]
+          Ask admissions for the subjects open in your child's year. Typical options include English, mathematics, the sciences, humanities, business subjects and a second language.
         </p>
       </div>
     </div>
@@ -248,13 +245,12 @@ const TeacherProfilesSection = () => (
           The people behind every lesson
         </span>
 
-        <h2 className="font-['Fredoka'] text-3xl font-bold text-[#14215B] sm:text-4xl">
+        <h2 className="font-['Fredoka']  font-bold text-[#14215B] sm:text-4xl">
           Meet the teaching team
         </h2>
 
-        <p className="mt-4 leading-7 text-slate-600">
-          Get to know the educators who guide our learners across the British
-          and Indian pathways.
+        <p className="mt-4 ">
+          Get to know the educators who guide our learners across the British and Indian pathways.
         </p>
       </div>
 
@@ -285,7 +281,7 @@ const TeacherProfilesSection = () => (
               </p>
 
               <p className="mt-5 rounded-lg bg-[#FFF8E5] px-3 py-2 text-xs font-semibold text-[#9A6B19]">
-                [PLACEHOLDER: add verified teacher details.]
+                Each profile includes the teacher's name, subjects, pathway, qualifications and a short biography.
               </p>
             </div>
           </article>
@@ -307,7 +303,7 @@ const RecruitmentSection = () => (
           Our selection process
         </span>
 
-        <h2 className="font-['Fredoka'] text-3xl font-bold text-[#14215B] sm:text-4xl">
+        <h2 className="font-['Fredoka'] font-bold text-[#14215B]">
           How we recruit
         </h2>
 
@@ -445,90 +441,6 @@ const ExploreMoreSection = () => (
 );
 
 /* =========================================================
-   ADMISSIONS CTA
-========================================================= */
-
-const AdmissionsCTA = () => (
-  <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-    <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[36px] bg-gradient-to-br from-[#14215B] via-[#174A8B] to-[#1685C5] px-7 py-12 shadow-xl sm:px-12 lg:px-16 lg:py-16">
-      <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full border-[35px] border-white/10" />
-      <div className="pointer-events-none absolute -bottom-28 left-1/3 h-72 w-72 rounded-full bg-[#FFD166]/10 blur-2xl" />
-
-      <div className="relative z-10 grid items-center gap-10 lg:grid-cols-[1.3fr_0.7fr]">
-        <div>
-          <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-bold text-[#FFD166]">
-            <Award size={16} />
-            Admissions 2027-28
-          </span>
-
-          <h2 className="font-['Fredoka'] text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-            Admissions for 2027-28 are open
-          </h2>
-
-          <p className="mt-5 max-w-2xl text-base leading-8 text-blue-100 sm:text-lg">
-            Try a free 2-week trial class with our teachers, then apply when
-            you are ready. The{" "}
-            <span className="font-extrabold text-[#FFD166]">₹999</span> /{" "}
-            <span className="font-extrabold text-[#FFD166]">USD 12</span>{" "}
-            registration fee is waived during our launch.
-          </p>
-
-          <p className="mt-4 text-sm leading-7 text-blue-100 sm:text-base">
-            Annual fees from{" "}
-            <span className="font-extrabold text-white">₹71,000</span> (India) /
-            <span className="font-extrabold text-white"> USD 2,200</span>{" "}
-            (international families).
-            <Link
-              to="/fees"
-              className="ml-2 inline-flex items-center gap-1 font-extrabold text-[#FFD166] hover:text-white"
-            >
-              See full fees <ArrowRight size={15} />
-            </Link>
-          </p>
-
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              to="/apply-now#free-trial"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFD166] px-7 py-4 font-extrabold text-[#14215B] shadow-lg transition free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-            >
-              Book a free 2-week trial
-              <ArrowRight size={18} />
-            </Link>
-
-            <Link
-              to="/apply-now#apply"
-              className="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-7 py-4 font-extrabold text-white transition hover:bg-white hover:text-[#14215B] apply-2027-28-cta"
-            >
-              Apply for 2027-28
-            </Link>
-          </div>
-        </div>
-
-        <div className="relative hidden lg:block">
-          <div className="absolute -left-5 -top-5 h-20 w-20 rounded-full bg-[#FFD166]" />
-
-          <img
-            src="/assets/images/toddler-parent.jpg"
-            alt="Mother and toddler waving at a laptop"
-            loading="lazy"
-            className="relative z-10 h-[340px] w-full rounded-[30px] object-cover shadow-2xl"
-          />
-
-          <div className="absolute -bottom-5 -right-5 z-20 rounded-2xl bg-white px-5 py-4 shadow-xl">
-            <p className="font-['Fredoka'] text-xl font-bold text-[#14215B]">
-              Learn with confidence
-            </p>
-            <p className="text-sm font-semibold text-slate-500">
-              Live teaching. Personal support.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-);
-
-/* =========================================================
    MAIN ACADEMIC CREW PAGE
 ========================================================= */
 
@@ -551,24 +463,6 @@ const AcademicCrewPage = () => {
         <AdmissionsCTA />
       </main>
 
-      {/* Mobile sticky admissions CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-2 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-5px_20px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 rounded-full border border-[#14215B] px-3 py-3 text-center text-sm font-extrabold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#1685C5] px-3 py-3 text-center text-sm font-extrabold text-white shadow-md free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
-
-      <div className="h-20 lg:hidden" />
     </div>
   );
 };

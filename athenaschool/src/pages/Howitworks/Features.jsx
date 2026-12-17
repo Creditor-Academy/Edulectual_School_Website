@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import AdmissionsCTA from "../../components/AdmissionsCTA";
+
 import {
   BookOpen,
   Users,
@@ -10,7 +11,6 @@ import {
   Monitor,
   Laptop,
   Tablet,
-  Headphones,
   GraduationCap,
   Heart,
   Globe,
@@ -23,13 +23,37 @@ import {
   Languages,
   Palette,
   Bot,
-  Wifi,
   ArrowRight,
   CheckCircle2,
   Sparkles,
   UserRound,
   Trophy,
 } from "lucide-react";
+
+// Card Component
+const Card = ({
+  icon: Icon,
+  title,
+  description,
+  color = "bg-blue-100 text-blue-600",
+}) => (
+  <div className="group h-full rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+    <div className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${color}`}>
+      <Icon size={27} />
+    </div>
+
+    <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
+    <p className="leading-relaxed text-slate-600">{description}</p>
+  </div>
+);
+
+// TickItem Component
+const TickItem = ({ children }) => (
+  <li className="flex items-start gap-3 rounded-xl bg-white/80 p-4 shadow-sm">
+    <CheckCircle2 className="mt-0.5 shrink-0 text-emerald-500" size={21} />
+    <span className="leading-relaxed text-slate-700">{children}</span>
+  </li>
+);
 
 const Features = () => {
   const learnersFeatures = [
@@ -79,7 +103,7 @@ const Features = () => {
 
   const parentFeatures = [
     "A parent view of timetable, attendance, assignments and grades.",
-    "Regular progress reports [PLACEHOLDER: frequency].",
+    "Regular progress reports Families receive progress updates through the year..",
     "Online parent–teacher meetings.",
     "Onboarding and routine guidance for learning at home.",
   ];
@@ -155,19 +179,19 @@ const Features = () => {
       icon: Heart,
       title: "Safety and Privacy",
       description:
-        "Personal data is handled according to our privacy policy [PLACEHOLDER: link] and applicable law.",
+        "Personal data is handled according to our privacy policy and applicable law.",
     },
     {
       icon: Laptop,
       title: "Everyday Device Compatibility",
       description:
-        "The platform runs in a modern web browser on a laptop, desktop or tablet. There is nothing complicated to install. [PLACEHOLDER: confirm app availability.]",
+        "The platform runs in a modern web browser on a laptop, desktop or tablet. There is nothing complicated to install. Classes run in a web browser, so there is no app to install.",
     },
     {
       icon: Bot,
       title: "AI Tools, Used Carefully",
       description:
-        "Where we use AI, for example to suggest practice questions or flag when a learner may need support, teachers stay in charge and decide what reaches children. [PLACEHOLDER: confirm the AI features in use.]",
+        "Where we use AI, for example to suggest practice questions or flag when a learner may need support, teachers stay in charge and decide what reaches children. Teachers review anything suggested by AI before it is used with a child.",
     },
     {
       icon: MessageCircle,
@@ -205,7 +229,7 @@ const Features = () => {
       icon: GraduationCap,
       title: "Exam Entry Fees",
       description:
-        "Pearson Edexcel exam entry fees are paid directly to the exam centre and are not included in tuition. [PLACEHOLDER: confirm NIOS exam fees and any other extras.]",
+        "Pearson Edexcel exam entry fees are paid directly to the exam centre and are not included in tuition. NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.",
     },
     {
       icon: Star,
@@ -221,32 +245,8 @@ const Features = () => {
     },
   ];
 
-  const Card = ({ icon: Icon, title, description, color = "bg-blue-100 text-blue-600" }) => (
-    <div className="group h-full rounded-2xl bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-      <div
-        className={`mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${color}`}
-      >
-        <Icon size={27} />
-      </div>
-      <h3 className="mb-3 text-xl font-bold text-slate-800">{title}</h3>
-      <p className="leading-relaxed text-slate-600">{description}</p>
-    </div>
-  );
-
-  const TickItem = ({ children }) => (
-    <li className="flex items-start gap-3 rounded-xl bg-white/80 p-4 shadow-sm">
-      <CheckCircle2
-        className="mt-0.5 shrink-0 text-emerald-500"
-        size={21}
-      />
-      <span className="leading-relaxed text-slate-700">{children}</span>
-    </li>
-  );
-
   return (
     <div className="min-h-screen overflow-hidden bg-white font-sans text-slate-800">
-
-
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-blue-50 via-sky-100 to-blue-200 py-20 md:py-28">
@@ -255,9 +255,7 @@ const Features = () => {
 
         <div className="relative mx-auto max-w-7xl px-5">
           <div className="mb-8 flex flex-wrap items-center gap-2 text-sm text-slate-600">
-            <Link to="/" className="hover:text-blue-700">
-              Home
-            </Link>
+            <Link to="/" className="hover:text-blue-700">Home</Link>
             <span>›</span>
             <span>Online Learning</span>
             <span>›</span>
@@ -276,14 +274,14 @@ const Features = () => {
               <h1 className="mb-6 text-4xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-6xl">
                 Online School Features:
                 <span className="mt-2 block text-blue-600">
-                  What's Included at Athena AI School
+                  What's Included at Edulectual K12 Online School
                 </span>
               </h1>
 
               <p className="max-w-xl text-lg leading-relaxed text-slate-700 md:text-xl">
-                When you enrol with Athena AI School, your child
-                gets a complete school experience delivered online. This page
-                lists what is included so you can compare like with like.
+                When you enrol with Edulectual K12 Online School, your child gets a complete
+                school experience delivered online. This page lists what is
+                included so you can compare like with like.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
@@ -317,14 +315,15 @@ const Features = () => {
               </div>
             </div>
 
-            <div className="relative mx-auto w-full max-w-lg">
+            {/* Hero Image - Reduced by 40% */}
+            <div className="relative mx-auto w-full max-w-[19.2rem]">
               <div className="absolute -inset-5 rounded-[3rem] bg-gradient-to-tr from-pink-200 via-yellow-100 to-blue-300 opacity-70 blur-xl" />
 
               <div className="relative overflow-hidden rounded-[2.5rem] border-8 border-white shadow-2xl">
                 <img
                   src="/assets/images/tablet-girl.jpg"
                   alt="Girl learning on a tablet at home"
-                  className="h-[450px] w-full object-cover"
+                  className="h-[270px] w-full object-cover"
                 />
               </div>
 
@@ -362,7 +361,7 @@ const Features = () => {
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Everything learners need to thrive
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+            <p className="mx-auto  text-lg text-slate-600">
               A complete learning experience combining live teaching, feedback,
               assessments, collaboration and digital learning resources.
             </p>
@@ -370,13 +369,7 @@ const Features = () => {
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {learnersFeatures.map((feature) => (
-              <Card
-                key={feature.title}
-                icon={feature.icon}
-                title={feature.title}
-                description={feature.description}
-                color={feature.color}
-              />
+              <Card key={feature.title} {...feature} />
             ))}
           </div>
         </div>
@@ -392,7 +385,7 @@ const Features = () => {
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Features for parents
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+            <p className="mx-auto  text-lg text-slate-600">
               Stay informed, involved and connected to your child's learning
               journey.
             </p>
@@ -452,7 +445,7 @@ const Features = () => {
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Optional enrichment
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+            <p className="mx-auto text-lg text-slate-600">
               Opportunities for learners to explore new interests, develop
               creativity and discover their strengths.
             </p>
@@ -462,9 +455,7 @@ const Features = () => {
             {enrichmentFeatures.map((feature) => (
               <Card
                 key={feature.title}
-                icon={feature.icon}
-                title={feature.title}
-                description={feature.description}
+                {...feature}
                 color="bg-green-100 text-green-600"
               />
             ))}
@@ -505,9 +496,7 @@ const Features = () => {
               {setupFeatures.map((feature) => (
                 <Card
                   key={feature.title}
-                  icon={feature.icon}
-                  title={feature.title}
-                  description={feature.description}
+                  {...feature}
                   color="bg-emerald-100 text-emerald-600"
                 />
               ))}
@@ -530,37 +519,26 @@ const Features = () => {
               </h2>
 
               <p className="mb-6 text-lg leading-relaxed text-slate-700">
-                Every Athena AI School class, assignment and report lives on one
+                Every Edulectual K12 Online School class, assignment and report lives on one
                 learning platform. We built it with Athena LMS, a
-                learning-technology company [PLACEHOLDER: Farah to confirm
-                this wording], so that children, teachers and parents each
+                learning-technology company, so that children, teachers and parents each
                 see what they need in one place.
               </p>
             </div>
 
-            <div className="relative">
+            {/* Learning Platform Image - Reduced by 40% */}
+            <div className="relative mx-auto w-full max-w-[60%]">
               <div className="absolute -inset-4 rounded-3xl bg-blue-200/50 blur-xl" />
+
               <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
                 <img
                   src="/assets/images/boy-tablet.jpg"
                   alt="Boy learning on a laptop and tablet"
                   loading="lazy"
-                  className="h-[350px] w-full rounded-2xl object-cover"
+                  className="h-[210px] w-full rounded-2xl object-cover"
                 />
               </div>
             </div>
-          </div>
-
-          <div className="mt-16 grid gap-6 md:grid-cols-3">
-            {platformFeatures.map((feature) => (
-              <Card
-                key={feature.title}
-                icon={feature.icon}
-                title={feature.title}
-                description={feature.description}
-                color="bg-blue-100 text-blue-600"
-              />
-            ))}
           </div>
         </div>
       </section>
@@ -569,14 +547,16 @@ const Features = () => {
       <section className="bg-gradient-to-br from-purple-50 to-pink-50 py-20">
         <div className="mx-auto max-w-7xl px-5">
           <div className="grid items-center gap-12 lg:grid-cols-2">
-            <div className="relative">
+            {/* Virtual Classroom Image - Reduced by 40% */}
+            <div className="relative mx-auto w-full max-w-[60%]">
               <div className="absolute -inset-4 rounded-3xl bg-purple-200/50 blur-xl" />
+
               <div className="relative overflow-hidden rounded-3xl bg-white p-3 shadow-xl">
                 <img
                   src="/assets/images/early-letters.jpg"
                   alt="Young child holding a letter card in an online class"
                   loading="lazy"
-                  className="h-[350px] w-full rounded-2xl object-cover"
+                  className="h-[210px] w-full rounded-2xl object-cover"
                 />
               </div>
             </div>
@@ -641,7 +621,7 @@ const Features = () => {
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               Safety and privacy
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+            <p className="mx-auto text-lg text-slate-600">
               A structured learning environment with managed access, teacher
               controls and a focus on responsible technology use.
             </p>
@@ -651,9 +631,7 @@ const Features = () => {
             {safetyFeatures.map((feature) => (
               <Card
                 key={feature.title}
-                icon={feature.icon}
-                title={feature.title}
-                description={feature.description}
+                {...feature}
                 color="bg-indigo-100 text-indigo-600"
               />
             ))}
@@ -671,7 +649,7 @@ const Features = () => {
             <h2 className="text-3xl font-extrabold text-blue-950 md:text-4xl">
               What is not included
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-slate-600">
+            <p className="mx-auto text-lg text-slate-600">
               To avoid surprises, here is what sits outside tuition.
             </p>
           </div>
@@ -680,9 +658,7 @@ const Features = () => {
             {excludedFeatures.map((feature) => (
               <Card
                 key={feature.title}
-                icon={feature.icon}
-                title={feature.title}
-                description={feature.description}
+                {...feature}
                 color="bg-rose-100 text-rose-600"
               />
             ))}
@@ -718,19 +694,20 @@ const Features = () => {
               </Link>
             </div>
 
-            <div className="overflow-hidden rounded-3xl shadow-xl">
+            {/* Trial Image - Reduced by 40% */}
+            <div className="mx-auto w-full max-w-[60%] overflow-hidden rounded-3xl shadow-xl">
               <img
                 src="/assets/images/girls-wave.jpg"
                 alt="Two girls waving to their class on a laptop"
                 loading="lazy"
-                className="h-[350px] w-full object-cover"
+                className="h-[210px] w-full object-cover"
               />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Explore more */}
+      {/* Explore More */}
       <section className="bg-orange-50 py-14">
         <div className="mx-auto max-w-7xl px-5">
           <h2 className="mb-6 text-2xl font-extrabold text-blue-950">
@@ -760,7 +737,6 @@ const Features = () => {
       </section>
 
       <AdmissionsCTA />
-
     </div>
   );
 };

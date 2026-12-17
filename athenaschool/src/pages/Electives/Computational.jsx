@@ -73,7 +73,7 @@ const Computational = () => {
     {
       title: "Grades 9–12",
       description:
-        "Programming in a text language and, on the British pathway, Computer Science as an International GCSE or A Level option [PLACEHOLDER: confirm].",
+        "Programming in a text language and, on the British pathway, Computer Science as an International GCSE or A Level option .",
       icon: GraduationCap,
       color: "bg-[#EEEAFE]",
       iconColor: "text-[#7C3AED]",
@@ -164,7 +164,7 @@ const Computational = () => {
               <p className="max-w-2xl text-lg leading-8 text-[#445577] md:text-xl">
                 Computational thinking is a way of solving problems that computer
                 scientists use, but it is useful everywhere: in maths, science,
-                writing and everyday life. At Athena AI School,
+                writing and everyday life. At Edulectual K12 Online School,
                 children learn it step by step, first through puzzles and games
                 and later through real programming.
               </p>

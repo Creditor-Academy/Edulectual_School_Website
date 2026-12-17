@@ -145,7 +145,7 @@ function TrustElements() {
             </h3>
 
             <p className="text-gray-600 leading-relaxed mb-8">
-              Athena AI School brings together teachers, structured learning
+              Edulectual K12 Online School brings together teachers, structured learning
               and student support to create an online school experience
               that goes beyond individual lessons.
             </p>
@@ -220,7 +220,7 @@ function TrustElements() {
         {/* Bottom CTA */}
         <div className="mt-20 text-center">
           <h3 className="text-2xl md:text-3xl font-bold text-[#172554] mb-5">
-            Discover the Athena AI School Experience
+            Discover the Edulectual K12 Online School Experience
           </h3>
 
           <p className="text-gray-600 max-w-2xl mx-auto mb-8">
