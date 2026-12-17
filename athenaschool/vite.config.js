@@ -12,7 +12,8 @@ import { resolveSiteUrl, siteUrlPlugin } from "./scripts/site-url.mjs";
 
 export default defineConfig(({ mode, isSsrBuild }) => {
 
-  const siteUrl = resolveSiteUrl(loadEnv(mode, process.cwd(), ""));
+  const env = loadEnv(mode, process.cwd(), "");
+  const siteUrl = resolveSiteUrl(env);
 
   return {
 
@@ -22,7 +23,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
 
     tailwindcss(),
 
-    siteUrlPlugin(siteUrl),
+    siteUrlPlugin(siteUrl, env.VITE_GSC_VERIFICATION || ""),
 
     ...(isSsrBuild
       ? []

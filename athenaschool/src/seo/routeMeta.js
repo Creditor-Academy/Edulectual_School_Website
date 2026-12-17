@@ -448,6 +448,48 @@ export function getRouteMeta(pathname = "/") {
   return BY_PATH.get(canonicalPath(pathname)) || null;
 }
 
+const COURSE_PATHS = new Set([
+  "/early-years",
+  "/pre-primary",
+  "/primary",
+  "/british-primary",
+  "/middle",
+  "/british-lower-secondary",
+  "/british-upper-secondary",
+  "/cambridge-igcse",
+  "/edexcel-international-gcse",
+  "/british-advanced-levels",
+  "/cambridge-advanced-level",
+  "/edexcel-international-advanced-level",
+  "/senior-school",
+  "/edexcel-uk",
+  "/computational-thinking",
+  "/languages",
+  "/follow",
+  "/learning-garage",
+  "/music-arts-partner",
+  "/special-education",
+]);
+
+export function isCoursePath(pathname = "/") {
+  return COURSE_PATHS.has(canonicalPath(pathname));
+}
+
+export function courseJsonLd(siteUrl, meta) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: meta.title,
+    description: meta.description,
+    url: siteUrl + meta.path,
+    provider: {
+      "@type": "EducationalOrganization",
+      name: SITE_NAME,
+      url: siteUrl + "/",
+    },
+  };
+}
+
 export function organizationJsonLd(siteUrl) {
   return {
     "@context": "https://schema.org",
@@ -459,6 +501,8 @@ export function organizationJsonLd(siteUrl) {
         url: siteUrl + "/",
         description:
           "Fully online school for Nursery to Grade 12 with live, teacher-led classes on a Pearson Edexcel British pathway and an Indian curriculum pathway with NIOS exams.",
+        email: "hr@edulectual.com",
+        telephone: ["+91 98117 73207", "+1 (425) 400-9246"],
         sameAs: [
           "https://www.youtube.com/@edulectualk12",
           "https://www.linkedin.com/company/edulectual-k12/",

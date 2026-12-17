@@ -28,10 +28,15 @@ if (notListed.length > 0) {
   process.exit(1);
 }
 
+const omitted = [...routes].filter((pathname) => !locations.includes(pathname));
 const missing = locations.filter((pathname) => !routes.has(pathname));
 const duplicates = locations.filter((pathname, index) => locations.indexOf(pathname) !== index);
 
-if (missing.length > 0 || duplicates.length > 0) {
+if (omitted.length > 0 || missing.length > 0 || duplicates.length > 0) {
+  if (omitted.length > 0) {
+    console.error("Public routes missing from sitemap.xml:");
+    for (const pathname of omitted) console.error(`  ${pathname}`);
+  }
   if (missing.length > 0) {
     console.error("Sitemap URLs with no route in App.jsx:");
     for (const pathname of missing) console.error(`  ${pathname}`);

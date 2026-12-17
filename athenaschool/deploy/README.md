@@ -18,4 +18,4 @@ The browser then hydrates the page, so the site behaves as before.
 The default public origin is `https://k12onlineschool.edulectual.com`, the host this site is served on. Canonical, Open Graph, sitemap and robots URLs all use it. Set `VITE_SITE_URL` at build time only to override it (for example, if the school later moves to another host with redirects in place).
 
 ## Optional tracking
-Set `VITE_GTM_ID` and/or `VITE_CLARITY_ID` at build time (see `.env.example`). Nothing loads when they are unset.
+Set `VITE_GTM_ID` and/or `VITE_CLARITY_ID` at build time (see `.env.example`). Nothing loads when they are unset. Set `VITE_GSC_VERIFICATION` to the Search Console token to add the verification meta tag; it is omitted when unset.

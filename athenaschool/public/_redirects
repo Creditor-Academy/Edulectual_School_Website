@@ -1,1 +1,3 @@
-/*    /index.html   200
+# Prerendered routes are real files.
+# Unknown URLs must not rewrite to /index.html, because that returns HTTP 200.
+# Netlify serves /404.html with status 404 when no file matches.

@@ -12,11 +12,27 @@ export function applySiteUrl(text, siteUrl) {
   return String(text).split(SITE_URL_TOKEN).join(siteUrl);
 }
 
-export function siteUrlPlugin(siteUrl) {
+const GSC_TOKEN = /^[A-Za-z0-9_-]{8,128}$/;
+
+/** Search Console content value only. Empty when missing or not a token. */
+export function gscVerificationMeta(token) {
+  const value = String(token || "").trim();
+  if (!value || !GSC_TOKEN.test(value)) return "";
+  return `<meta name="google-site-verification" content="${value}" />`;
+}
+
+export function siteUrlPlugin(siteUrl, gscToken = "") {
+  const gsc = gscVerificationMeta(gscToken);
+  if (String(gscToken || "").trim() && !gsc) {
+    console.warn("VITE_GSC_VERIFICATION is not a Search Console token, so no meta tag was added.");
+  }
+
   return {
     name: "site-url",
     transformIndexHtml(html) {
-      return applySiteUrl(html, siteUrl);
+      const next = applySiteUrl(html, siteUrl);
+      if (!gsc) return next;
+      return next.replace("</head>", `  ${gsc}\n</head>`);
     },
     configureServer(server) {
       const publicDir = server.config.publicDir;

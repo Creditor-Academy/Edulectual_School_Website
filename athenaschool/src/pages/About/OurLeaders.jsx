@@ -391,10 +391,10 @@ const OurLeaders = () => {
               </p>
 
               <a
-                href="mailto:admin@lmsathena.com"
+                href="mailto:hr@edulectual.com"
                 className="mail"
               >
-                admin@lmsathena.com
+                hr@edulectual.com
                 <ArrowUpRight size={16} />
               </a>
 

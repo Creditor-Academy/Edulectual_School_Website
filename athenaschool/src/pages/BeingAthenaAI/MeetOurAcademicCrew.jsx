@@ -53,7 +53,7 @@ const teacherCards = [
     icon: Users,
     color: "bg-[#38BFA7]",
     light: "bg-[#E8FAF5]",
-    email: "admin@lmsathena.com",
+    email: "hr@edulectual.com",
   },
   {
     title: "Teachers for each pathway",

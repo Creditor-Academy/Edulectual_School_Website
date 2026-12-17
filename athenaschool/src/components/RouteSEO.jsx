@@ -10,6 +10,8 @@ import {
   normalizePath,
   canonicalPath,
   organizationJsonLd,
+  isCoursePath,
+  courseJsonLd,
 } from "../seo/routeMeta";
 
 /**
@@ -37,10 +39,9 @@ const RouteSEO = () => {
   }
 
   const canonical = canonicalPath(path);
-  const jsonLd = [];
-  if (canonical === "/") {
-    jsonLd.push(organizationJsonLd(SITE_URL));
-  } else {
+  const pageMeta = getRouteMeta(canonical) || meta;
+  const jsonLd = [organizationJsonLd(SITE_URL)];
+  if (canonical !== "/") {
     jsonLd.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -55,6 +56,7 @@ const RouteSEO = () => {
       ],
     });
   }
+  if (isCoursePath(canonical)) jsonLd.push(courseJsonLd(SITE_URL, pageMeta));
 
   return (
     <SEO

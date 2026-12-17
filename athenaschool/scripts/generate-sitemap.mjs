@@ -1,8 +1,7 @@
-// Writes public/sitemap.xml from src/seo/routeMeta.js, so the sitemap lists exactly the
-// main (canonical) pages and never an alias, redirect or missing route.
+// Writes public/sitemap.xml from every public route in App.jsx, including aliases.
+// Aliases stay in the sitemap; their canonical tags still point at the main page.
 import fs from "node:fs";
 import path from "node:path";
-import { ROUTE_META } from "../src/seo/routeMeta.js";
 
 const priority = (p) => {
   if (p === "/") return "1.0";
@@ -11,8 +10,13 @@ const priority = (p) => {
   return "0.8";
 };
 
-const urls = ROUTE_META.map(
-  ({ path: p }) =>
+const appSource = fs.readFileSync(path.join(process.cwd(), "src/App.jsx"), "utf8");
+const routes = [...new Set([...appSource.matchAll(/path="([^"]+)"/g)].map((match) => match[1]))]
+  .filter((route) => route !== "*")
+  .sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)));
+
+const urls = routes.map(
+  (p) =>
     "  <url>\n    <loc>%SITE_URL%" + (p === "/" ? "/" : p) + "</loc>\n    <changefreq>" +
     (p === "/" ? "weekly" : "monthly") + "</changefreq>\n    <priority>" + priority(p) + "</priority>\n  </url>"
 );
@@ -24,4 +28,4 @@ const xml =
   "\n</urlset>\n";
 
 fs.writeFileSync(path.join(process.cwd(), "public/sitemap.xml"), xml);
-console.log("Sitemap written: " + ROUTE_META.length + " URLs.");
+console.log("Sitemap written: " + routes.length + " URLs.");
