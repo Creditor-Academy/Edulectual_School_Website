@@ -11,7 +11,7 @@ The browser then hydrates the page, so the site behaves as before.
 ## Steps for the web team
 1. Build with the same environment as before (`npm ci && npm run build`). Set `VITE_SITE_URL` only if the public origin should differ from the default.
 2. Publish `dist/` as the web root.
-3. Install `deploy/nginx.conf` (adjust host, certificate paths and root), run `nginx -t`, reload. Without it, unknown addresses keep returning the homepage with a 200 status, and HTML/JS/CSS stay uncompressed.
+3. Install `deploy/nginx.conf` (adjust host, certificate paths and root), run `nginx -t`, reload. Without it, unknown addresses keep returning the homepage with a 200 status, and JS and CSS stay uncompressed.
 4. Re-submit `/sitemap.xml` in Google Search Console and Bing Webmaster Tools for the live origin.
 
 ## Canonical origin
