@@ -6,7 +6,7 @@ const LearningGarageHero = () => (
       <div className="max-w-xl">
         <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.12em] text-teal-700 shadow-sm">
           <span className="h-2 w-2 rounded-full bg-teal-500" />
-          By Athena AI School
+          By Edulectual K12 Online School
         </span>
 
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-[#172554] sm:text-5xl lg:text-[3.5rem]">

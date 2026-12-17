@@ -226,7 +226,7 @@ const EdexcelInternationalAdvancedLevel = () => {
                 Edexcel International GCSE
               </Link>
               <Link to="/edexcel-uk">
-                Pearson Edexcel at Athena AI School
+                Pearson Edexcel at Edulectual K12 Online School
               </Link>
               <Link to="/fees">Fees for 2027-28</Link>
             </div>

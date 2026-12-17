@@ -221,7 +221,7 @@ const EarlyYears = () => {
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-10">
                 Our Early Years programme is for children roughly 3 to 5 years
                 old, in Nursery and Kindergarten. At this age, learning should
-                feel like play. Sessions at Athena AI School are short, lively
+                feel like play. Sessions at Edulectual K12 Online School are short, lively
                 and hands-on, and a parent or carer stays close by to help.
                 Children build the early skills that make starting Grade 1 feel
                 easy.
@@ -325,7 +325,7 @@ const EarlyYears = () => {
               </p>
 
               <p className="text-gray-600 leading-relaxed">
-                Sessions at Athena AI School are short, lively and hands-on.
+                Sessions at Edulectual K12 Online School are short, lively and hands-on.
                 Children are encouraged to participate, express themselves,
                 explore activities and develop the skills needed for their next
                 stage of learning.

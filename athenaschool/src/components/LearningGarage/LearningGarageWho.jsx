@@ -6,18 +6,18 @@ const LearningGarageWho = () => {
   const whoCanJoin = [
     {
       title: "Learners aged 5–18",
-      description: "K-12 learners from Athena AI School and beyond."
+      description: "K-12 learners from Edulectual K12 Online School and beyond."
     },
     {
-      title: "Athena AI School Learners",
-      description: "Special benefits for Athena AI School Learners."
+      title: "Edulectual K12 Online School Learners",
+      description: "Special benefits for Edulectual K12 Online School Learners."
     },
     {
       title: "Learners from other schools",
       description: "Everyone is welcome to join our garages."
     },
     {
-      title: "Athena AI School Alumni",
+      title: "Edulectual K12 Online School Alumni",
       description: "Our Alumni are welcome to join."
     }
   ];

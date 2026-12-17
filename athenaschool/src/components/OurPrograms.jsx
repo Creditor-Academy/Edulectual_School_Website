@@ -244,7 +244,7 @@ const OurPrograms = () => {
               </h1>
 
               <p className="text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mb-8">
-                This page brings together every programme at Athena AI School
+                This page brings together every programme at Edulectual K12 Online School
                 Online School. Start with your child's age or grade, then
                 choose the pathway that fits your plans: the Pearson Edexcel
                 British pathway or the Indian curriculum pathway with NIOS.

@@ -79,7 +79,7 @@ class ErrorBoundary extends React.Component {
 
                 <p className="text-[#F4C542] text-xs
                 font-semibold uppercase tracking-widest mb-2">
-                  Athena AI School
+                  Edulectual K12 Online School
                 </p>
 
                 <h1 className="text-2xl sm:text-3xl
@@ -158,7 +158,7 @@ class ErrorBoundary extends React.Component {
             border-t border-[#E5EAF5]">
 
               <p className="text-xs text-[#14204B]/60 text-center">
-                Athena AI School · Online School
+                Edulectual K12 Online School · Online School
               </p>
             </div>
 

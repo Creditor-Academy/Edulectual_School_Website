@@ -106,7 +106,7 @@ const Navigation = memo(() => {
     {
       title: "About",
       links: [
-        { text: "About Athena AI School", href: "/about" },
+        { text: "About Edulectual K12 Online School", href: "/about" },
         { text: "Our Leaders", href: "/our-leaders" },
         { text: "Our Teachers", href: "/meet-our-academic-crew" },
         { text: "Mission, Vision and Values", href: "/values-and-ethos" },

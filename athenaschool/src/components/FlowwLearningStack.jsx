@@ -73,7 +73,7 @@ const FlowwLearningStack = () => {
       icon: GraduationCap,
       title: 'How FLOWW fits with school',
       description:
-        'For Athena AI School learners, FLOWW can support regular lessons or targeted support or revision. Families outside the school can join for specific needs, without replacing their school curriculum. FLOWW is designed to fit alongside school, not become another full-time timetable.',
+        'For Edulectual K12 Online School learners, FLOWW can support regular lessons or targeted support or revision. Families outside the school can join for specific needs, without replacing their school curriculum. FLOWW is designed to fit alongside school, not become another full-time timetable.',
       color: 'blue',
     },
     {

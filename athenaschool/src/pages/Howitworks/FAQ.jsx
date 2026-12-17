@@ -29,14 +29,14 @@ const FAQ = () => {
       icon: Globe,
       questions: [
         {
-          question: "What is Athena AI School?",
+          question: "What is Edulectual K12 Online School?",
           answer:
             "A fully online school for children from Nursery to Grade 12. We teach two pathways, the Pearson Edexcel British curriculum and the Indian curriculum with NIOS examinations, and each follows the same curriculum in every country we serve.",
         },
         {
           question: "Who leads the school?",
           answer:
-            "Athena AI School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page.",
+            "Edulectual K12 Online School is led by co-founders PaulMichael Rowland and Javed Irshad, who also co-founded Athena LMS. See our leadership page.",
         },
         {
           question: "Is the school recognised?",
@@ -61,7 +61,7 @@ const FAQ = () => {
         {
           question: "Is it only for homeschooling families?",
           answer:
-            "No. Athena AI School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.",
+            "No. Edulectual K12 Online School is a full-time school. It suits relocating families, young athletes and artists, children who learn better at home, and homeschoolers who want structure and recognised exams.",
         },
         {
           question:
@@ -360,7 +360,7 @@ const FAQ = () => {
               <h1>Online School FAQs</h1>
 
               <p className="faq-hero-description">
-                Find answers to common questions about Athena AI School Online
+                Find answers to common questions about Edulectual K12 Online School
                 School. For details that depend on your child’s programme or
                 current availability, contact our admissions team.
               </p>

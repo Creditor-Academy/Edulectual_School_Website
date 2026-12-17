@@ -7,10 +7,10 @@ const LearningGarageAbout = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
-            What is the Athena AI School Learning Garage?
+            What is the Edulectual K12 Online School Learning Garage?
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            The Athena AI School Learning Garage is a hands-on learning space where children learn by doing.
+            The Edulectual K12 Online School Learning Garage is a hands-on learning space where children learn by doing.
             Learners build real projects, explore new ideas, and gain confidence through guided, practical experiences.
           </p>
         </div>
@@ -50,7 +50,7 @@ const LearningGarageAbout = () => {
             </div>
             <div className="flex items-center gap-2">
               <Check size={18} className="text-green-600" strokeWidth={2.5} aria-hidden="true" />
-              <span>Trusted by families in the Athena AI School community and beyond</span>
+              <span>Trusted by families in the Edulectual K12 Online School community and beyond</span>
             </div>
           </div>
         </div>
