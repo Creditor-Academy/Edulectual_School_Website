@@ -1,4 +1,4 @@
-export const DEFAULT_SITE_URL = "https://www.edulectual.com";
+export const DEFAULT_SITE_URL = "https://k12onlineschool.edulectual.com";
 
 /** Origin only, with no trailing slash. Invalid values fall back to the production site. */
 export function normalizeSiteUrl(value) {

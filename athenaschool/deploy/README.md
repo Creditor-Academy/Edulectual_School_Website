@@ -4,7 +4,7 @@
 
 - `dist/index.html`, `dist/fees/index.html`, `dist/about/index.html` ... one file per route in `src/App.jsx`, each with its own title, description, canonical, robots, Open Graph, Twitter tags and JSON-LD already in the HTML.
 - `dist/404.html` for unknown addresses.
-- `dist/sitemap.xml` and `dist/robots.txt` (origin stamped from `VITE_SITE_URL`, default `https://www.edulectual.com`).
+- `dist/sitemap.xml` and `dist/robots.txt` (origin stamped from `VITE_SITE_URL`, default `https://k12onlineschool.edulectual.com`).
 
 The browser then hydrates the page, so the site behaves as before.
 
@@ -15,7 +15,7 @@ The browser then hydrates the page, so the site behaves as before.
 4. Re-submit `/sitemap.xml` in Google Search Console and Bing Webmaster Tools for the live origin.
 
 ## Canonical origin
-The repo deliberately uses one public origin, `https://www.edulectual.com` (commit "use www.edulectual.com as the only public site origin"). Canonical, Open Graph and sitemap URLs follow `VITE_SITE_URL`. If this site stays on its own host for now, set `VITE_SITE_URL` to that host at build time so canonicals point at pages that exist there.
+The default public origin is `https://k12onlineschool.edulectual.com`, the host this site is served on. Canonical, Open Graph, sitemap and robots URLs all use it. Set `VITE_SITE_URL` at build time only to override it (for example, if the school later moves to another host with redirects in place).
 
 ## Optional tracking
 Set `VITE_GTM_ID` and/or `VITE_CLARITY_ID` at build time (see `.env.example`). Nothing loads when they are unset.
