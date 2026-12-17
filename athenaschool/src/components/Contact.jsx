@@ -85,11 +85,7 @@ const Contact = () => {
                 Whether you are choosing a pathway, checking fees, starting an
                 application or need help with a class, our team is here to help.
                 Choose the option that suits you below. We aim to reply to every
-                message within{" "}
-                <span className="text-blue-700 font-semibold">
-                  [PLACEHOLDER: response time, e.g. one working day]
-                </span>
-                .
+                message within one working day.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4 mt-9">
@@ -206,10 +202,10 @@ const Contact = () => {
                     Email
                   </p>
                   <a
-                    href="mailto:farah@lmsathena.com"
+                    href="mailto:admin@lmsathena.com"
                     className="text-slate-800 font-semibold hover:text-blue-600 transition-colors break-all"
                   >
-                    farah@lmsathena.com
+                    admin@lmsathena.com
                   </a>
                 </div>
 
@@ -244,11 +240,11 @@ const Contact = () => {
               </p>
 
               <a
-                href="mailto:farah@lmsathena.com"
+                href="mailto:admin@lmsathena.com"
                 className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
               >
                 <Mail className="w-5 h-5 shrink-0" />
-                farah@lmsathena.com
+                admin@lmsathena.com
               </a>
             </div>
 
@@ -263,7 +259,7 @@ const Contact = () => {
               </h3>
 
               <p className="text-slate-600 leading-relaxed mb-6">
-                Athena AI School is a fully online school. Our offices handle
+                Edulectual K12 Online School is a fully online school. Our offices handle
                 administration only and are not teaching campuses.
               </p>
 
@@ -313,11 +309,7 @@ const Contact = () => {
 
               <p className="text-slate-600 leading-relaxed mb-8">
                 Tell us a little about your child and we will get back to you
-                within{" "}
-                <span className="font-semibold text-blue-700">
-                  [PLACEHOLDER: response time, e.g. one working day]
-                </span>
-                .
+                within one working day.
               </p>
 
               <form
@@ -497,10 +489,10 @@ const Contact = () => {
                   />
 
                   <span>
-                    I agree to be contacted about admissions.{" "}
-                    <span className="text-blue-600">
-                      [PLACEHOLDER: link to privacy policy]
-                    </span>
+                    I agree to be contacted about admissions. See our{" "}
+                    <a href="/privacy" className="text-blue-700 underline">
+                      privacy policy
+                    </a>
                   </span>
                 </label>
 
@@ -530,7 +522,7 @@ const Contact = () => {
                 </div>
 
                 <p className="text-slate-600 leading-relaxed">
-                  [PLACEHOLDER: office hours in IST, GST and other time zones.]
+                  We reply on working days. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA), or email admin@lmsathena.com.
                 </p>
               </div>
 

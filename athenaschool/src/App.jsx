@@ -33,6 +33,18 @@ const EssentialRequirements = lazy(
   () => import("./pages/Admissions/EssentialRequirements")
 );
 const Fees = lazy(() => import("./pages/Admissions/Fees"));
+const PrivacyPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.PrivacyPolicy }))
+);
+const TermsOfUse = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.TermsOfUse }))
+);
+const RefundsPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.RefundsPolicy }))
+);
+const SafeguardingPolicy = lazy(() =>
+  import("./pages/Legal/LegalPage").then((module) => ({ default: module.SafeguardingPolicy }))
+);
 
 // How It Works
 const HowItWorks = lazy(
@@ -389,6 +401,10 @@ function App() {
 
             <Route path="/our-leaders" element={<Page><OurLeaders /></Page>} />
             <Route path="/habits-of-mind" element={<Page><HabitsOfMind /></Page>} />
+            <Route path="/privacy" element={<Page><PrivacyPolicy /></Page>} />
+            <Route path="/terms" element={<Page><TermsOfUse /></Page>} />
+            <Route path="/refunds" element={<Page><RefundsPolicy /></Page>} />
+            <Route path="/safeguarding" element={<Page><SafeguardingPolicy /></Page>} />
 
             {/* Blog */}
             <Route
