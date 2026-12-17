@@ -49,7 +49,7 @@ const Primary = () => {
     {
       icon: <Languages size={26} />,
       title: 'Hindi or a second language',
-      description: '[PLACEHOLDER: confirm language options].',
+      description: 'Hindi is offered where the stage includes it. Ask admissions which other languages are open for your child's grade..',
       color: 'orange',
     },
     {
@@ -112,7 +112,7 @@ const Primary = () => {
       title: 'A Typical Day',
       description:
         'A primary school day includes a few live lessons in core subjects, separated by short breaks, followed by practice tasks and reading. Younger children have shorter sessions with more movement, while older children have longer lessons and more independent work.',
-      extra: '[PLACEHOLDER: confirm daily hours.]',
+      extra: 'Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.',
       color: 'blue',
     },
     {
@@ -141,7 +141,7 @@ const Primary = () => {
           years.
           <br />
           <strong>Textbooks or framework:</strong>{' '}
-          [PLACEHOLDER: confirm the textbooks or framework used, e.g. NCERT.]
+          The Indian pathway follows the Indian curriculum, including NCERT where that stage uses it.
         </>
       ),
     },

@@ -33,7 +33,7 @@ const BritishAdvancedLevels = () => {
     {
       question: "Can my child join for Grade 12 only?",
       answer:
-        "Sometimes, if their Grade 11 subjects match ours. Contact admissions to check. [PLACEHOLDER: confirm.]",
+        "Sometimes, if their Grade 11 subjects match ours. Contact admissions to check. ",
     },
     {
       question: "Are A Level exam fees included?",
@@ -99,7 +99,7 @@ const BritishAdvancedLevels = () => {
                     maxWidth: "700px",
                   }}
                 >
-                  Grades 11 and 12 at Athena AI School are our online sixth form.
+                  Grades 11 and 12 at Edulectual K12 Online School are our online sixth form.
                   Students specialise in three or four subjects at International
                   A Level on the Pearson Edexcel British pathway. A Levels are
                   the main entry qualification for universities in the UK and are
@@ -379,8 +379,7 @@ const BritishAdvancedLevels = () => {
                     textAlign: "left",
                   }}
                 >
-                  <strong>Subject List:</strong> [PLACEHOLDER: confirm the A
-                  Level subjects offered.]
+                  <strong>Subject List:</strong> Ask admissions for the subjects open in your child's year. Typical options include English, mathematics, the sciences, humanities, business subjects and a second language.
                 </p>
               </div>
             </div>
@@ -525,7 +524,7 @@ const BritishAdvancedLevels = () => {
                   textAlign: "left",
                 }}
               >
-                [PLACEHOLDER: confirm counselling support offered.]
+                Senior students can ask for guidance on subject choices and what comes after Grade 12.
               </p>
             </div>
           </div>

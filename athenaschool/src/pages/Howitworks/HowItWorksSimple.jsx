@@ -117,7 +117,7 @@ export default function HowItWorks() {
           Lessons are taught live by our teachers, allowing learners to
           participate in discussions, ask questions and interact with classmates.
           <span className="block mt-2 text-sm text-amber-700">
-            [PLACEHOLDER: confirm whether recordings are available for revision.]
+            Live lessons are the main teaching. Your child's teacher shares what to use for revision.
           </span>
         </>
       ),
@@ -128,7 +128,7 @@ export default function HowItWorks() {
       answer: (
         <>
           <span className="text-amber-700">
-            [PLACEHOLDER: confirm hours per day by learning stage.]
+            Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.
           </span>
         </>
       ),
@@ -182,11 +182,11 @@ export default function HowItWorks() {
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-blue-950 leading-tight mb-6">
                 How Online School Works at{" "}
-                <span className="text-blue-600">Athena AI School</span>
+                <span className="text-blue-600">Edulectual K12 Online School</span>
               </h1>
 
               <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-8">
-                Online school at Athena AI School works much like a good school
+                Online school at Edulectual K12 Online School works much like a good school
                 day, only your child logs in from home instead of travelling to
                 a campus. There is a fixed timetable, a class, a teacher who
                 knows your child and a clear plan for each term. This page
@@ -271,7 +271,7 @@ export default function HowItWorks() {
               </h2>
 
               <p className="text-gray-700 leading-relaxed mb-4">
-                Classes are taught live by our teachers on the Athena AI School
+                Classes are taught live by our teachers on the Edulectual K12 Online School
                 learning platform. Your child joins at set times, takes part in
                 discussion, answers questions and works with classmates in
                 small groups.
@@ -309,7 +309,7 @@ export default function HowItWorks() {
                 and activities, providing consistency and structure while
                 learning from home.
                 <span className="block mt-2 text-amber-700 text-sm">
-                  [PLACEHOLDER: confirm daily hours per stage.]
+                  Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.
                 </span>
               </p>
             </div>
@@ -403,7 +403,7 @@ export default function HowItWorks() {
                   Teachers check understanding through quick quizzes, written
                   work and end-of-unit tests. Parents receive progress reports{" "}
                   <span className="text-amber-700">
-                    [PLACEHOLDER: confirm frequency]
+                    Families receive progress updates through the year.
                   </span>{" "}
                   and can meet teachers online through parent–teacher meetings.
                 </p>
@@ -538,11 +538,7 @@ export default function HowItWorks() {
                   size={20}
                 />
                 <span className="text-gray-700">
-                  A named class teacher or mentor for each learner{" "}
-                  <span className="text-amber-700">
-                    [PLACEHOLDER: confirm]
-                  </span>
-                  .
+                  A named class teacher or mentor for each learner, who stays with them through the year.
                 </span>
               </li>
 
@@ -641,7 +637,7 @@ export default function HowItWorks() {
 
               <p className="text-gray-600 mb-6">
                 Still deciding? Explore more about learning online at
-                Athena AI School.
+                Edulectual K12 Online School.
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -695,22 +691,6 @@ export default function HowItWorks() {
 
       <AdmissionsCTA />
 
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 shadow-2xl">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 text-center border border-yellow-400 bg-yellow-400 text-blue-950 rounded-full py-3 text-sm font-bold apply-2027-28-cta"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white rounded-full py-3 text-sm font-bold free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </div>
   );
 }

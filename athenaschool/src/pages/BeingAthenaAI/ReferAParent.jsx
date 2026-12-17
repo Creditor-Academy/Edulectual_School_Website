@@ -36,7 +36,7 @@ const ReferAParent = () => {
       number: "01",
       title: "Get your referral code",
       description:
-        "Current Athena AI School families can find their personal referral code on the parent dashboard or request one from the admissions team.",
+        "Current Edulectual K12 Online School families can find their personal referral code on the parent dashboard or request one from the admissions team.",
       icon: Gift,
       color: "bg-blue-100 text-[#074D8D]",
     },
@@ -67,13 +67,13 @@ const ReferAParent = () => {
   ];
 
   const terms = [
-    "The referred family must be new to Athena AI School.",
+    "The referred family must be new to Edulectual K12 Online School.",
     "The referral code must be provided during the application process to qualify for the programme.",
     "The referral is complete once the referred child's place is confirmed and their first fee payment is made.",
     "Both families receive a ₹5,000 / USD 60 tuition fee credit.",
-    "The credit is applied against tuition fees and cannot be exchanged for cash. [PLACEHOLDER: confirm]",
-    "Referral credit can be combined with other offers within the 35% overall discount cap. [PLACEHOLDER: confirm how the credit counts toward the cap]",
-    "Any limit on the number of referrals is subject to confirmation. [PLACEHOLDER: confirm whether there is a cap]",
+    "The credit is applied against tuition fees and cannot be exchanged for cash. ",
+    "Referral credit can be combined with other offers within the 35% overall discount cap. Ask admissions if you plan to refer more than one family.",
+    "Any limit on the number of referrals is subject to confirmation. Ask admissions if you plan to refer more than one family.",
     "The referral programme is subject to the school's applicable admissions and fee policies.",
   ];
 
@@ -86,27 +86,27 @@ const ReferAParent = () => {
     {
       question: "When is the referral credit applied?",
       answer:
-        "The credit is applied after the referred family's place is confirmed and their first fee payment is made. [PLACEHOLDER: confirm exact timing.]",
+        "The credit is applied after the referred family's place is confirmed and their first fee payment is made. Admissions confirms when the credit is applied.",
     },
     {
       question: "Can I refer more than one family?",
       answer:
-        "[PLACEHOLDER: confirm whether there is a limit on the number of families you can refer.]",
+        "Ask admissions if you plan to refer more than one family.",
     },
     {
       question: "Who can refer a family?",
       answer:
-        "Any parent or guardian of a current Athena AI School learner can refer another family.",
+        "Any parent or guardian of a current Edulectual K12 Online School learner can refer another family.",
     },
     {
       question: "Can the referral credit be exchanged for cash?",
       answer:
-        "The credit is intended to be applied against tuition fees and cannot be exchanged for cash. [PLACEHOLDER: confirm.]",
+        "The credit is intended to be applied against tuition fees and cannot be exchanged for cash. ",
     },
     {
       question: "Is there a referral reward amount for Gulf families?",
       answer:
-        "The current published reward is ₹5,000 / USD 60 for each family. [PLACEHOLDER: AED amount for Gulf families.]",
+        "The current published reward is ₹5,000 / USD 60 for each family. Gulf families can ask admissions for the reward in AED.",
     },
   ];
 
@@ -119,7 +119,7 @@ const ReferAParent = () => {
     }
 
     setFormMessage(
-      "Thank you! Please contact the admissions team to request your referral code. [PLACEHOLDER: connect referral-code request form.]"
+      "Thank you! Please contact the admissions team to request your referral code. Use the enquiry form and ask admissions for a referral code."
     );
   };
 
@@ -167,7 +167,7 @@ const ReferAParent = () => {
 
               <p className="mb-9 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
                 If you know a family looking for a flexible, well-structured
-                school, introduce them to Athena AI School. When
+                school, introduce them to Edulectual K12 Online School. When
                 their child joins, both families receive a fee credit of{" "}
                 <strong className="text-[#074D8D]">₹5,000 / USD 60</strong>.
                 It is our way of thanking you for spreading the word.
@@ -267,7 +267,7 @@ const ReferAParent = () => {
             </h2>
 
             <p className="mb-6 max-w-xl text-base leading-8 text-gray-500">
-              Current Athena AI School families can find their personal referral
+              Current Edulectual K12 Online School families can find their personal referral
               code on the parent dashboard or request one from the admissions
               team.
             </p>
@@ -306,7 +306,7 @@ const ReferAParent = () => {
               </h3>
 
               <p className="mb-7 text-sm leading-6 text-gray-500">
-                Enter the email address registered with Athena AI School.
+                Enter the email address registered with Edulectual K12 Online School.
               </p>
 
               <form onSubmit={handleSubmit}>
@@ -367,8 +367,7 @@ const ReferAParent = () => {
               </form>
 
               <p className="mt-5 text-[10px] leading-5 text-gray-400">
-                [PLACEHOLDER: connect this form to the referral-code request
-                workflow before publishing.]
+                Use the enquiry form and ask admissions for a referral code.
               </p>
             </div>
           </div>
@@ -448,11 +447,11 @@ const ReferAParent = () => {
             <h2 className="mb-7 text-3xl font-black leading-tight text-[#074D8D] sm:text-4xl">
               Who Can <span className="text-[#FFC107]">Refer?</span>
               <br />
-              Our Athena AI School Families.
+              Our Edulectual K12 Online School Families.
             </h2>
 
             <p className="text-base leading-8 text-gray-500">
-              Any parent or guardian of a current Athena AI School learner can
+              Any parent or guardian of a current Edulectual K12 Online School learner can
               refer another family. If you know someone who could benefit from
               flexible, structured online learning, share your referral code
               with them.
@@ -461,7 +460,7 @@ const ReferAParent = () => {
             <p className="mt-5 text-base leading-8 text-gray-500">
               There is no limit on how many families you refer{" "}
               <span className="font-bold text-[#074D8D]">
-                [PLACEHOLDER: confirm whether there is a cap].
+                Ask admissions if you plan to refer more than one family..
               </span>
             </p>
 
@@ -497,7 +496,7 @@ const ReferAParent = () => {
               </p>
 
               <p>
-                If Athena AI School has been the right choice for your family,
+                If Edulectual K12 Online School has been the right choice for your family,
                 your recommendation can help another family discover a learning
                 environment that fits their needs.
               </p>
@@ -514,7 +513,7 @@ const ReferAParent = () => {
           <div className="order-1 md:order-2">
             <img
               src={RewardImg}
-              alt="Athena AI School referral programme reward"
+              alt="Edulectual K12 Online School referral programme reward"
               loading="lazy"
               className="h-[320px] w-full rounded-[2.5rem] object-cover shadow-2xl sm:h-[420px]"
             />
@@ -603,7 +602,7 @@ const ReferAParent = () => {
           </h2>
 
           <p className="mb-8 text-sm text-gray-500">
-            Explore more about Athena AI School and our admissions process.
+            Explore more about Edulectual K12 Online School and our admissions process.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3">

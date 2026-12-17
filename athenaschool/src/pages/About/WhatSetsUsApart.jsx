@@ -160,13 +160,13 @@ const WhatSetsUsApart = () => {
               <h1 className="text-[#172554] text-4xl sm:text-5xl lg:text-[48px] leading-[1.15] font-extrabold tracking-tight mb-6">
                 Why Choose{" "}
                 <span className="text-blue-700">
-                  Athena AI School?
+                  Edulectual K12 Online School?
                 </span>
               </h1>
 
               <p className="text-[15px] md:text-base text-slate-600 leading-[1.85] max-w-xl">
                 There are many ways to learn online. Here is what is specific
-                to Athena AI School, so you can compare us fairly
+                to Edulectual K12 Online School, so you can compare us fairly
                 with other options.
               </p>
 
@@ -302,7 +302,7 @@ const WhatSetsUsApart = () => {
             </h2>
 
             <p className="text-slate-600 ">
-              At Athena AI School, we combine recognised
+              At Edulectual K12 Online School, we combine recognised
               curricula, live teaching, flexible regional timetables and
               technology to create a learning experience designed around
               children and families.
@@ -555,25 +555,6 @@ const WhatSetsUsApart = () => {
       {/* ================= ADMISSIONS CTA ================= */}
       <div className="py-8">
         <AdmissionsCTA />
-      </div>
-
-      {/* ================= MOBILE CTA ================= */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white border-t border-slate-200 p-3 flex gap-3 shadow-2xl">
-
-        <Link
-          to="/admissions#apply"
-          className="flex-1 text-center bg-white border-2 border-blue-600 text-blue-700 rounded-full py-3 font-extrabold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/admissions#free-trial"
-          className="flex-1 text-center bg-[#ffc928] text-[#172554] rounded-full py-3 font-extrabold text-sm free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-
       </div>
 
     </main>

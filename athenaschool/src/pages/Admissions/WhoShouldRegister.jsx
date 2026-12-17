@@ -137,7 +137,7 @@ function WhoShouldRegister() {
               </h1>
 
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                Athena AI School works well for many families, but
+                Edulectual K12 Online School works well for many families, but
                 not for everyone. Here are the situations where online school
                 tends to help most, followed by what your child will need to do
                 well.
@@ -223,7 +223,7 @@ function WhoShouldRegister() {
                 </h2>
 
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Athena AI School is designed for families seeking
+                  Edulectual K12 Online School is designed for families seeking
                   a flexible, structured and quality education that fits their
                   circumstances. Whether your family moves frequently, your
                   child pursues specialist activities or you simply want a
@@ -470,22 +470,6 @@ function WhoShouldRegister() {
       {/* ADMISSIONS CTA: shared with the Home page */}
       <AdmissionsCTA imageSrc="/assets/images/girls-wave.jpg" imageAlt="Two girls waving to their class on a laptop" applyHref="/apply-now#apply" />
 
-      {/* MOBILE STICKY CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-t border-gray-200 p-3 flex gap-3 md:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 text-center bg-yellow-400 text-blue-950 rounded-xl py-3 font-bold transition-colors hover:bg-yellow-300 apply-2027-28-cta"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white rounded-xl py-3 font-bold free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
 
     </div>
   );

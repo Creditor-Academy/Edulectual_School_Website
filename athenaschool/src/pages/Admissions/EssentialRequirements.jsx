@@ -33,7 +33,7 @@ export default function EssentialRequirements() {
       icon: Wifi,
       title: "Internet Connection",
       description:
-        "A stable broadband or fibre connection is more important than a very fast one. We recommend [PLACEHOLDER: minimum 10 Mbps] download speed per learner and a mobile hotspot as a backup for power or line cuts.",
+        "A stable broadband or fibre connection is more important than a very fast one. We recommend at least 10 Mbps download speed per learner and a mobile hotspot as a backup for power or line cuts.",
     },
     {
       icon: Home,
@@ -111,10 +111,10 @@ export default function EssentialRequirements() {
               <p className="essential-hero-description">
                 You do not need special equipment for online school, but a little
                 preparation makes a big difference. This checklist covers what
-                your child needs before the first day at Athena AI School Online
+                your child needs before the first day at Edulectual K12 Online School
                 School.{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER: Farah to confirm minimum specifications.]
+                  Use a laptop or desktop with a current browser, a webcam and a microphone. A tablet can cover some of the work. Ask admissions if you want a specific device checked.
                 </span>
               </p>
 
@@ -307,7 +307,7 @@ export default function EssentialRequirements() {
                 A stable broadband or fibre connection is more important than a
                 very fast one. We recommend{" "}
                 <span className="essential-placeholder">
-                  [PLACEHOLDER: minimum 10 Mbps]
+                  at least 10 Mbps
                 </span>{" "}
                 download speed per learner and a mobile hotspot as a backup for
                 power or line cuts.

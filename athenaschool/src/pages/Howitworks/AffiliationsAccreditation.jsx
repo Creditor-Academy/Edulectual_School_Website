@@ -20,7 +20,7 @@ const AffiliationsAccreditation = () => {
 
   const faqs = [
     {
-      question: "Is Athena AI School recognised?",
+      question: "Is Edulectual K12 Online School recognised?",
       answer:
         "Our students take qualifications from Pearson Edexcel and NIOS, and those certificates are issued by the boards themselves. The school's own accreditation status and affiliations will be published here once confirmed and supported by evidence.",
     },
@@ -82,7 +82,7 @@ const AffiliationsAccreditation = () => {
 
               <p className="text-lg text-[#526078] leading-relaxed">
                 Parents rightly ask whether an online school's
-                qualifications are recognised. At Athena AI School the
+                qualifications are recognised. At Edulectual K12 Online School the
                 answer rests on the exam boards our students sit, so
                 this page sets out exactly how each pathway leads to
                 a recognised certificate. We only list affiliations
@@ -199,7 +199,7 @@ const AffiliationsAccreditation = () => {
             </h2>
 
             <p className="text-lg text-[#526078] leading-relaxed mb-4">
-              At Athena AI School, our academic pathways
+              At Edulectual K12 Online School, our academic pathways
               are built around recognised examination boards. Students
               follow their chosen curriculum and work towards
               qualifications issued by the respective examination
@@ -275,8 +275,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Athena AI School's Pearson centre
-                  or partner status, with reference number.]
+                  Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
                 </p>
 
               </div>
@@ -340,8 +339,7 @@ const AffiliationsAccreditation = () => {
                 </h4>
 
                 <p className="text-[#526078] leading-relaxed text-sm">
-                  [PLACEHOLDER: Athena AI School's NIOS accredited
-                  institution status and code, if any.]
+                  NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
                 </p>
 
               </div>
@@ -389,9 +387,7 @@ const AffiliationsAccreditation = () => {
               </div>
 
               <p className="text-[#526078] leading-relaxed">
-                [PLACEHOLDER: any other accreditation, membership
-                or quality certification, with certificate number
-                and issuing body.]
+                Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
               </p>
 
             </div>
@@ -412,8 +408,7 @@ const AffiliationsAccreditation = () => {
               </div>
 
               <p className="text-[#526078] leading-relaxed">
-                [PLACEHOLDER: data protection or information
-                security certification, if held.]
+                Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
               </p>
 
             </div>

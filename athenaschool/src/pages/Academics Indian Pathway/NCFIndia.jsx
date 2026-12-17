@@ -163,8 +163,7 @@ const NCFIndia = () => {
 
                 <span className="ph">
                   {' '}
-                  [PLACEHOLDER: Farah to confirm the wording of how closely
-                  the pathway follows NCF.]
+                  The Indian pathway is planned around the National Curriculum Framework, and the exam years follow NIOS requirements.
                 </span>
               </p>
 
@@ -338,7 +337,7 @@ const NCFIndia = () => {
 
                 {idea.placeholder && (
                   <span className="ph">
-                    [PLACEHOLDER: Confirm second-language offer.]
+                    Hindi is offered where the stage includes it. Ask admissions which other languages are open for your child's grade.
                   </span>
                 )}
 

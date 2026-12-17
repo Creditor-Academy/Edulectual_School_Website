@@ -31,7 +31,7 @@ const OurLeaders = () => {
       description:
         "PaulMichael is a visionary leader with over 15 years of experience in educational technology. He is passionate about creating learning solutions that transform lives and bridge the gap between traditional and digital education. He is also a co-founder of Athena LMS, the learning platform company behind our technology.",
       image: "/assets/images/founder-paulmichael.jpg",
-      alt: "PaulMichael Rowland, Co-Founder of Athena AI School",
+      alt: "PaulMichael Rowland, Co-Founder of Edulectual K12 Online School",
     },
     {
       name: "Javed Irshad",
@@ -40,26 +40,26 @@ const OurLeaders = () => {
       description:
         "An education specialist with 25 years of experience, including 8 years in e-learning and content writing. An expert in designing engaging learning experiences that captivate and educate, and a co-founder of Athena LMS.",
       image: "/assets/images/founder-javed.jpg",
-      alt: "Javed Irshad, Co-Founder of Athena AI School",
+      alt: "Javed Irshad, Co-Founder of Edulectual K12 Online School",
     },
   ];
 
   const schoolLeaders = [
     {
       title: "Head of School",
-      description: "[PLACEHOLDER: name, qualifications, short bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of British Pathway (Pearson Edexcel)",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of Indian Pathway (NIOS)",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
     {
       title: "Head of Learner Support and Inclusion",
-      description: "[PLACEHOLDER: name, bio, photo]",
+      description: "We will introduce the person in this role here, with qualifications and a short biography.",
     },
   ];
 
@@ -71,7 +71,7 @@ const OurLeaders = () => {
 
   const exploreLinks = [
     {
-      title: "About Athena AI School",
+      title: "About Edulectual K12 Online School",
       link: "/about",
     },
     {
@@ -119,7 +119,7 @@ const OurLeaders = () => {
                 Our Leaders
               </span>
 
-              <h1>Athena AI School Leadership Team</h1>
+              <h1>Edulectual K12 Online School Leadership Team</h1>
 
               <p className="lead" style={{ marginTop: "22px" }}>
                 Our leaders bring together long experience in education
@@ -229,7 +229,7 @@ const OurLeaders = () => {
             </h2>
 
             <p>
-              Meet the people behind Athena AI School and the vision
+              Meet the people behind Edulectual K12 Online School and the vision
               shaping our approach to online education.
             </p>
 
@@ -357,11 +357,8 @@ const OurLeaders = () => {
               <p>
                 Parents can raise questions with the class teacher first,
                 then with the pathway head, and finally with school
-                leadership. We aim to answer every query within{" "}
-                <span className="ph">
-                  [PLACEHOLDER: response time]
-                </span>
-                . Feedback from parents and learners is reviewed every
+                leadership. We aim to answer every query within one working day.
+                Feedback from parents and learners is reviewed every
                 term and used to improve the timetable, teaching and
                 support.
               </p>
@@ -394,10 +391,10 @@ const OurLeaders = () => {
               </p>
 
               <a
-                href="mailto:farah@lmsathena.com"
+                href="mailto:admin@lmsathena.com"
                 className="mail"
               >
-                farah@lmsathena.com
+                admin@lmsathena.com
                 <ArrowUpRight size={16} />
               </a>
 

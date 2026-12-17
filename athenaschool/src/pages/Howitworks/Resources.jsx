@@ -35,7 +35,7 @@ function Resources() {
     hero: {
       title: 'Help and Support for Online School Families',
       description:
-        "This page is the starting point for current Athena AI School families who need help. It covers your child's learning, the platform and everyday life as an online school family. Prospective parents will find most answers on our FAQ page.",
+        "This page is the starting point for current Edulectual K12 Online School families who need help. It covers your child's learning, the platform and everyday life as an online school family. Prospective parents will find most answers on our FAQ page.",
     },
 
     quickActions: [
@@ -86,7 +86,7 @@ function Resources() {
       {
         question: 'Still stuck?',
         answer:
-          'Contact support with a screenshot. Email farah@lmsathena.com. [PLACEHOLDER: support phone and hours.]',
+          'Contact support with a screenshot. Email admin@lmsathena.com. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA) on working days.',
         icon: MessageCircle,
       },
     ],
@@ -139,8 +139,7 @@ function Resources() {
       title: 'Policies',
       description: (
         <>
-          [PLACEHOLDER: links to the privacy policy, safeguarding policy, fee
-          and refund policy, and code of conduct.]
+          
         </>
       ),
       icon: Star,
@@ -152,10 +151,10 @@ function Resources() {
         <>
           Email{' '}
           <a
-            href="mailto:farah@lmsathena.com"
+            href="mailto:admin@lmsathena.com"
             className="font-bold text-blue-700 hover:underline"
           >
-            farah@lmsathena.com
+            admin@lmsathena.com
           </a>{' '}
           or call our India or USA team. See the contact page for full details.
         </>
@@ -172,7 +171,7 @@ function Resources() {
           leadership through the contact page. We acknowledge every concern
           and explain what we will do.{' '}
           <span className="font-semibold text-rose-600">
-            [PLACEHOLDER: link to the complaints policy.]
+            Email admin@lmsathena.com and we will review it with you.
           </span>
         </>
       ),
@@ -192,7 +191,7 @@ function Resources() {
         <>
           Support hours are arranged to cover our main regions.{' '}
           <span className="font-semibold text-rose-600">
-            [PLACEHOLDER: confirm support hours by region.]
+            Call +91 98117 73207 (India and Gulf) or +1 (425) 400-9246 (USA) on working days.
           </span>
         </>
       ),
@@ -538,10 +537,10 @@ function Resources() {
             <p className="text-center leading-relaxed text-blue-900">
               Need further assistance? Email{' '}
               <a
-                href="mailto:farah@lmsathena.com"
+                href="mailto:admin@lmsathena.com"
                 className="font-bold text-blue-700 hover:underline"
               >
-                farah@lmsathena.com
+                admin@lmsathena.com
               </a>.
             </p>
 
@@ -627,7 +626,7 @@ function Resources() {
           </div>
 
           <p className="mt-8 text-center text-sm font-semibold text-rose-600">
-            [PLACEHOLDER: link each guide once written – these can be blog posts.]
+            Start with How it works, Fees and Apply now on this website.
           </p>
 
         </div>
@@ -763,8 +762,7 @@ function Resources() {
           </div>
 
           <p className="mt-7 rounded-2xl border border-rose-100 bg-rose-50 p-5 text-center text-sm font-semibold text-rose-700">
-            [PLACEHOLDER: links to the privacy policy, safeguarding policy, fee
-            and refund policy, and code of conduct.]
+            
           </p>
 
         </div>
@@ -822,16 +820,16 @@ function Resources() {
               <p className="mb-7 leading-relaxed text-gray-600">
                 Have a question or need assistance? Send us an email at{' '}
                 <a
-                  href="mailto:farah@lmsathena.com"
+                  href="mailto:admin@lmsathena.com"
                   className="font-bold text-sky-700 underline decoration-sky-300 underline-offset-4 transition hover:text-blue-950"
                 >
-                  farah@lmsathena.com
+                  admin@lmsathena.com
                 </a>{' '}
                 or call our India or USA team. See the contact page for full
                 details.
                 {' '}
                 <span className="font-semibold text-rose-600">
-                  [PLACEHOLDER: support phone and hours.]
+                  Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA) on working days.
                 </span>
               </p>
 
@@ -876,7 +874,7 @@ function Resources() {
               </Link>
 
               <p className="mt-5 text-sm font-medium text-rose-600">
-                [PLACEHOLDER: link to the complaints policy.]
+                Email admin@lmsathena.com and we will review it with you.
               </p>
 
             </div>

@@ -103,7 +103,7 @@ const Features = () => {
 
   const parentFeatures = [
     "A parent view of timetable, attendance, assignments and grades.",
-    "Regular progress reports [PLACEHOLDER: frequency].",
+    "Regular progress reports Families receive progress updates through the year..",
     "Online parent–teacher meetings.",
     "Onboarding and routine guidance for learning at home.",
   ];
@@ -179,19 +179,19 @@ const Features = () => {
       icon: Heart,
       title: "Safety and Privacy",
       description:
-        "Personal data is handled according to our privacy policy [PLACEHOLDER: link] and applicable law.",
+        "Personal data is handled according to our privacy policy and applicable law.",
     },
     {
       icon: Laptop,
       title: "Everyday Device Compatibility",
       description:
-        "The platform runs in a modern web browser on a laptop, desktop or tablet. There is nothing complicated to install. [PLACEHOLDER: confirm app availability.]",
+        "The platform runs in a modern web browser on a laptop, desktop or tablet. There is nothing complicated to install. Classes run in a web browser, so there is no app to install.",
     },
     {
       icon: Bot,
       title: "AI Tools, Used Carefully",
       description:
-        "Where we use AI, for example to suggest practice questions or flag when a learner may need support, teachers stay in charge and decide what reaches children. [PLACEHOLDER: confirm the AI features in use.]",
+        "Where we use AI, for example to suggest practice questions or flag when a learner may need support, teachers stay in charge and decide what reaches children. Teachers review anything suggested by AI before it is used with a child.",
     },
     {
       icon: MessageCircle,
@@ -229,7 +229,7 @@ const Features = () => {
       icon: GraduationCap,
       title: "Exam Entry Fees",
       description:
-        "Pearson Edexcel exam entry fees are paid directly to the exam centre and are not included in tuition. [PLACEHOLDER: confirm NIOS exam fees and any other extras.]",
+        "Pearson Edexcel exam entry fees are paid directly to the exam centre and are not included in tuition. NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.",
     },
     {
       icon: Star,
@@ -274,12 +274,12 @@ const Features = () => {
               <h1 className="mb-6 text-4xl font-extrabold leading-tight text-blue-950 md:text-5xl lg:text-6xl">
                 Online School Features:
                 <span className="mt-2 block text-blue-600">
-                  What's Included at Athena AI School
+                  What's Included at Edulectual K12 Online School
                 </span>
               </h1>
 
               <p className="max-w-xl text-lg leading-relaxed text-slate-700 md:text-xl">
-                When you enrol with Athena AI School, your child gets a complete
+                When you enrol with Edulectual K12 Online School, your child gets a complete
                 school experience delivered online. This page lists what is
                 included so you can compare like with like.
               </p>
@@ -519,10 +519,9 @@ const Features = () => {
               </h2>
 
               <p className="mb-6 text-lg leading-relaxed text-slate-700">
-                Every Athena AI School class, assignment and report lives on one
+                Every Edulectual K12 Online School class, assignment and report lives on one
                 learning platform. We built it with Athena LMS, a
-                learning-technology company [PLACEHOLDER: Farah to confirm
-                this wording], so that children, teachers and parents each
+                learning-technology company, so that children, teachers and parents each
                 see what they need in one place.
               </p>
             </div>

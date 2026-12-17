@@ -95,7 +95,7 @@ function Fees() {
     },
     {
       q: 'How does the referral reward work?',
-      a: 'When a family you refer joins Athena AI School, both families receive a fee credit of ₹5,000 / USD 60.',
+      a: 'When a family you refer joins Edulectual K12 Online School, both families receive a fee credit of ₹5,000 / USD 60.',
     },
     {
       q: 'Do you offer scholarships?',
@@ -103,7 +103,7 @@ function Fees() {
     },
     {
       q: 'What does tuition cover?',
-      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Athena AI School learning platform for the full academic year.',
+      a: 'Tuition covers live online classes, teacher feedback, assessments and progress reports, and access to the Edulectual K12 Online School learning platform for the full academic year.',
     },
     {
       q: 'Can I pay in instalments?',
@@ -117,8 +117,8 @@ function Fees() {
       a: 'Capstone Programs are specialized courses in Financial Literacy, AI, Public Speaking, and more. They help students develop essential 21st-century skills beyond traditional academics.',
     },
     {
-      q: 'Who can enroll in Athena AI School Learning programmes?',
-      a: 'Athena AI School Learning programmes are open to all students - both Athena AI School students and learners from other schools who want to enhance their skills and knowledge.',
+      q: 'Who can enroll in Edulectual K12 Online School Learning programmes?',
+      a: 'Edulectual K12 Online School Learning programmes are open to all students - both Edulectual K12 Online School students and learners from other schools who want to enhance their skills and knowledge.',
     },
     {
       q: 'How does One-on-One Tutoring work?',
@@ -129,8 +129,8 @@ function Fees() {
       a: 'Yes! You can enroll in multiple programs simultaneously. Many students combine Capstone Programs with Language courses or Mastery Pathway for comprehensive learning.',
     },
     {
-      q: 'What are Athena AI School Learning programmes?',
-      a: 'Athena AI School Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
+      q: 'What are Edulectual K12 Online School Learning programmes?',
+      a: 'Edulectual K12 Online School Learning programmes are supplementary educational programs designed to enhance traditional schooling. They focus on skill development, practical knowledge, and personalized learning approaches.',
     },
     {
       q: 'How do Mastery Pathway help learners improve academically?',
@@ -150,7 +150,7 @@ function Fees() {
     },
     {
       q: 'Do these programmes run alongside regular school learning?',
-      a: 'Yes, all Athena AI School Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
+      a: 'Yes, all Edulectual K12 Online School Learning programs are designed to complement regular schooling. Flexible scheduling ensures they enhance rather than conflict with academic commitments.',
     },
   ];
 
@@ -175,7 +175,7 @@ function Fees() {
           </h1>
 
           <p className="mt-5 max-w-xl text-[14px] leading-[1.85] text-slate-600 sm:text-base">
-            Admissions are open for the 2027-28 academic year at Athena AI School.
+            Admissions are open for the 2027-28 academic year at Edulectual K12 Online School.
             Tuition depends on your child's grade, the pathway you choose and the country you live in.
           </p>
 
@@ -522,7 +522,7 @@ function Fees() {
               </h2>
               <p className="text-slate-600 leading-relaxed mb-8">
                 Tuition covers live online classes, teacher feedback, assessments
-                and progress reports, and access to the Athena AI School learning
+                and progress reports, and access to the Edulectual K12 Online School learning
                 platform for the full academic year.
               </p>
 
@@ -543,7 +543,7 @@ function Fees() {
               </div>
 
               <p className="mt-8 text-sm text-amber-700 bg-amber-50 p-4 rounded-xl">
-                [PLACEHOLDER: confirm whether the learning kit and books are included.]
+                Ask admissions whether books or a learning kit are included for your child's stage.
               </p>
             </div>
 
@@ -560,7 +560,7 @@ function Fees() {
                 directly to the exam centre where your child sits the exam.
               </p>
               <p className="mt-6 text-sm text-amber-700 bg-amber-50 p-4 rounded-xl">
-                [PLACEHOLDER: confirm whether NIOS exam fees are also paid separately.]
+                NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
               </p>
             </div>
           </div>
@@ -636,8 +636,7 @@ function Fees() {
             <p className="text-amber-900 leading-relaxed">
               <strong>Exam entry fees are separate:</strong> Pearson Edexcel exam
               entry fees are paid directly to the exam centre and are not part
-              of tuition. [PLACEHOLDER: confirm whether NIOS exam fees are also
-              paid separately.]
+              of tuition. NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
             </p>
           </div>
         </div>
@@ -660,7 +659,7 @@ function Fees() {
                 first invoice.
               </p>
               <p className="text-sm text-amber-700 bg-amber-50 rounded-xl p-4 mt-6">
-                [PLACEHOLDER: instalment options and accepted payment methods.]
+                Ask admissions about instalments and the payment methods we accept.
               </p>
             </div>
           </div>
@@ -737,22 +736,6 @@ function Fees() {
       </section>
 
       <AdmissionsCTA />
-
-      {/* MOBILE STICKY CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 p-3 flex gap-3 shadow-2xl">
-        <a
-          href="/apply-now#application"
-          className="flex-1 rounded-full border border-blue-200 bg-white py-3 text-center text-sm font-extrabold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </a>
-        <a
-          href="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#ffc928] py-3 text-center text-sm font-extrabold text-[#172554] free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </a>
-      </div>
 
     </div>
   );

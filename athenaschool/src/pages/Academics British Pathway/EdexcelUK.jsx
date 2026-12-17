@@ -64,9 +64,7 @@ const EdexcelUK = () => {
       text: (
         <>
           <span className="edx-placeholder">
-            [PLACEHOLDER: Farah to confirm Athena AI School's status with Pearson,
-            e.g. approved centre number or partner status. Do not publish any
-            logo or claim until this is confirmed.]
+            Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
           </span>{" "}
           Where we are not the exam centre, students sit exams at a
           Pearson-approved centre near them, and entry fees are paid directly
@@ -78,7 +76,7 @@ const EdexcelUK = () => {
     {
       icon: <Globe size={26} />,
       title: "Same Curriculum in Every Country",
-      text: "Whether your family lives in the UAE, India, Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or Canada, the Edexcel pathway at Athena AI School follows the same curriculum and standards. If you move, your child keeps the same school and the same teachers.",
+      text: "Whether your family lives in the UAE, India, Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or Canada, the Edexcel pathway at Edulectual K12 Online School follows the same curriculum and standards. If you move, your child keeps the same school and the same teachers.",
       color: "edx-card-two",
     },
     {
@@ -99,8 +97,7 @@ const EdexcelUK = () => {
           <br />
           <br />
           <span className="edx-placeholder">
-            [PLACEHOLDER: Confirm whether Pearson iPrimary and iLowerSecondary
-            achievement tests are used.]
+            Ask admissions which assessments and exam series apply to your child's year.
           </span>
         </>
       ),
@@ -165,7 +162,7 @@ const EdexcelUK = () => {
               </h1>
 
               <p className="edx-lead">
-                Athena AI School builds its British pathway on
+                Edulectual K12 Online School builds its British pathway on
                 Pearson Edexcel, a UK awarding organisation that offers
                 qualifications to schools around the world. This page explains
                 why we chose Edexcel and how the pathway fits together from
@@ -397,18 +394,6 @@ const EdexcelUK = () => {
         imageAlt="Two girls waving to their class on a laptop"
       />
 
-      {/* Mobile Sticky CTA */}
-      <div className="edx-mobile-cta">
-        <Link to="/apply-now#apply" className="edx-btn edx-btn-secondary apply-2027-28-cta">
-          Apply 2027-28
-        </Link>
-        <Link
-          to="/apply-now#free-trial"
-          className="edx-btn edx-btn-primary free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </div>
   );
 };

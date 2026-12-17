@@ -89,7 +89,7 @@ const steps = [
     number: 5,
     title: "Get Set Up",
     description:
-      "Receive your login details for the Athena AI School learning platform and your timetable according to your region.",
+      "Receive your login details for the Edulectual K12 Online School learning platform and your timetable according to your region.",
     icon: Laptop,
     color: "#7C5CE0",
   },
@@ -97,7 +97,7 @@ const steps = [
     number: 6,
     title: "First Day of Class",
     description:
-      "Your child joins their online class, meets their teacher and begins their learning journey with Athena AI School.",
+      "Your child joins their online class, meets their teacher and begins their learning journey with Edulectual K12 Online School.",
     icon: GraduationCap,
     color: "#B4237A",
   },
@@ -237,7 +237,7 @@ const ApplyNow = () => {
                 </h1>
 
                 <p className="mt-6 text-lg leading-8 text-slate-600">
-                  Admissions for the 2027-28 academic year at Athena AI School
+                  Admissions for the 2027-28 academic year at Edulectual K12 Online School
                   Online School are open now. You can apply from India, the UAE,
                   Qatar, Oman, Kuwait, Bahrain, the UK, Australia, the US or
                   Canada, and the process is the same everywhere. It takes a few
@@ -245,7 +245,7 @@ const ApplyNow = () => {
                 </p>
 
                 <p className="mt-3 text-sm font-semibold text-orange-600">
-                  [PLACEHOLDER: Confirm which grades are open for 2027-28.]
+                  Admissions are open from Nursery to Grade 12 for 2027–28. Ask us if a particular grade still has places.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-4 sm:flex-row">
@@ -452,7 +452,7 @@ const ApplyNow = () => {
               </h2>
 
               <p className="mx-auto mt-4 leading-7 text-slate-600">
-                Our admission process is designed to make joining Athena AI School
+                Our admission process is designed to make joining Edulectual K12 Online School
                 Online School simple, convenient and seamless for families
                 everywhere.
               </p>
@@ -506,7 +506,7 @@ const ApplyNow = () => {
                     Application Form
                   </p>
                   <p className="mt-2 text-sm leading-7 text-orange-700">
-                    [PLACEHOLDER: Link the real online application form.]
+                    Send the enquiry on this website and admissions will share the application steps.
                   </p>
                 </div>
               </div>
@@ -592,24 +592,6 @@ const ApplyNow = () => {
         <Phone size={24} />
       </a>
 
-      {/* MOBILE CTA BAR */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-blue-100 bg-white p-3 shadow-2xl md:hidden">
-        <div className="mx-auto flex max-w-7xl gap-3">
-          <a
-            href="#application"
-            className="flex-1 rounded-full border border-blue-200 px-4 py-3 text-center text-sm font-bold text-blue-700 apply-2027-28-cta apply-2027-28-cta-blue"
-          >
-            Apply 2027-28
-          </a>
-
-          <a
-            href="#free-trial"
-            className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
-          >
-            Free 2-Week Trial
-          </a>
-        </div>
-      </div>
 
     </div>
   );

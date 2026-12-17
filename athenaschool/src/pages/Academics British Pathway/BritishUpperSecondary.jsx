@@ -98,7 +98,7 @@ const BritishUpperSecondary = () => {
               </h1>
 
               <p className="mt-5 text-sm leading-[1.85] text-slate-600 sm:text-base">
-                British Upper Secondary at Athena AI School covers Grades 9 and
+                British Upper Secondary at Edulectual K12 Online School covers Grades 9 and
                 10, when students study for International GCSE qualifications.
                 These are the first formal qualifications on the British
                 pathway. Universities, sixth forms and employers look at them
@@ -215,11 +215,7 @@ const BritishUpperSecondary = () => {
 
               <p className="text-gray-600 leading-relaxed">
                 <span className="text-orange-600 font-semibold">
-                  [PLACEHOLDER: confirm the subject list, e.g. English
-                  Language, English Literature, Mathematics, Further Pure
-                  Mathematics, Biology, Chemistry, Physics, Computer Science,
-                  Economics, Business, Geography, History and a second
-                  language.]
+                  Hindi is offered where the stage includes it. Ask admissions which other languages are open for your child's grade.
                 </span>
               </p>
             </div>

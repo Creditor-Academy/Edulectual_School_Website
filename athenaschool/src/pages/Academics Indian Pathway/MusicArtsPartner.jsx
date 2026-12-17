@@ -52,7 +52,7 @@ const MusicArtsPartner = () => {
     {
       title: 'Track Progress',
       description:
-        '[PLACEHOLDER: confirm whether partner progress appears in the parent dashboard and whether fees are paid to the partner or to the school.]',
+        'Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.',
       number: '03',
     },
   ];
@@ -124,7 +124,7 @@ const MusicArtsPartner = () => {
               <p className="max-w-2xl text-base leading-relaxed text-slate-700 md:text-lg">
                 Creative subjects help children express themselves, build
                 discipline and enjoy learning. Alongside the school timetable,
-                Athena AI School gives learners access to music,
+                Edulectual K12 Online School gives learners access to music,
                 dance and art classes through partner academies. Families
                 choose the activity, and classes are scheduled around the
                 school day.
@@ -264,7 +264,7 @@ const MusicArtsPartner = () => {
 
           <p className="mt-7 rounded-xl border border-yellow-200 bg-yellow-50 p-4 text-sm leading-relaxed text-slate-700">
             <strong className="text-yellow-800">Please note:</strong>{' '}
-            [PLACEHOLDER: confirm the activities actually available.]
+            Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.
           </p>
         </section>
 
@@ -285,17 +285,14 @@ const MusicArtsPartner = () => {
               </h2>
 
               <p className="text-base leading-relaxed text-slate-700 md:text-lg">
-                Athena AI School connects families with partner academies offering
+                Edulectual K12 Online School connects families with partner academies offering
                 creative learning opportunities. Families can explore
                 activities and learn more about available classes as
                 partnerships are confirmed.
               </p>
 
               <p className="mt-6 rounded-xl border border-yellow-300 bg-yellow-50 p-5 text-sm leading-relaxed text-slate-700">
-                [PLACEHOLDER: Farah to list confirmed partners with permission
-                to name them, their city, the activities they teach and whether
-                classes are online or in person. Do not reuse the current list
-                until each partnership is confirmed.]
+                Admissions confirms which partner activities are open, how progress is shared and who the fee is paid to.
               </p>
             </div>
           </div>

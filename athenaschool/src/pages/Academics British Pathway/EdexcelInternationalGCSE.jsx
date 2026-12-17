@@ -36,8 +36,7 @@ const EdexcelInternationalGCSE = () => {
           series they enter.
           <br />
           <span className="igcse-placeholder">
-            [PLACEHOLDER: Confirm which series Athena AI School students usually
-            enter.]
+            Ask admissions which assessments and exam series apply to your child's year.
           </span>
         </>
       ),
@@ -222,7 +221,7 @@ const EdexcelInternationalGCSE = () => {
             <span className="igcse-eyebrow">Exam guidance</span>
             <h2>Exam Centres and Entries for Online Students</h2>
             <p>
-              Because Athena AI School is an online school, students sit their
+              Because Edulectual K12 Online School is an online school, students sit their
               exams in person at a Pearson-approved exam centre, often a local
               school or British Council office that accepts external candidates.
               We will:
@@ -322,7 +321,7 @@ const EdexcelInternationalGCSE = () => {
                 Edexcel International A Level
               </Link>
               <Link to="/edexcel-uk">
-                Pearson Edexcel at Athena AI School
+                Pearson Edexcel at Edulectual K12 Online School
               </Link>
               <Link to="/fees">Online school fees</Link>
             </div>
@@ -342,18 +341,6 @@ const EdexcelInternationalGCSE = () => {
       {/* Admissions */}
       <AdmissionsCTA />
 
-      {/* Mobile Sticky CTA */}
-      <div className="igcse-mobile-cta">
-        <Link to="/apply-now#apply" className="igcse-btn igcse-btn-secondary apply-2027-28-cta">
-          Apply 2027-28
-        </Link>
-        <Link
-          to="/apply-now#free-trial"
-          className="igcse-btn igcse-btn-primary free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </div>
   );
 };

@@ -63,7 +63,7 @@ const BritishLowerSecondary = () => {
     },
     {
       title: "Additional Languages and the Arts",
-      description: "[PLACEHOLDER: confirm options.]",
+      description: "Optional subjects are confirmed with admissions for your child's grade.",
       icon: Languages,
       color: "#BE185D",
       bg: "#FCE7F3",
@@ -82,7 +82,7 @@ const BritishLowerSecondary = () => {
       title: "Assessment and reporting",
       description:
         "Teachers use regular quizzes, written tasks and end-of-term assessments. Parents receive reports and can meet teachers online.",
-      note: "[PLACEHOLDER: confirm whether learners take Pearson Edexcel iLowerSecondary achievement tests.]",
+      note: "Ask admissions which assessments and exam series apply to your child's year.",
       icon: ClipboardCheck,
       color: "#F59E0B",
     },
@@ -104,7 +104,7 @@ const BritishLowerSecondary = () => {
       question:
         "Can my child join in Grade 7 or 8 from another curriculum?",
       answer:
-        "Yes. We use a placement check and may suggest some bridging work. [PLACEHOLDER: confirm.]",
+        "Yes. We use a placement check and may suggest some bridging work. ",
     },
     {
       question: "What comes after Grade 8?",
@@ -215,7 +215,7 @@ const BritishLowerSecondary = () => {
                   color: "#334155",
                 }}
               >
-                British Lower Secondary at Athena AI School covers Grades 6–8,
+                British Lower Secondary at Edulectual K12 Online School covers Grades 6–8,
                 roughly ages 11 to 14. These are the years when students move
                 from learning the basics to thinking like a scientist, a
                 historian or a writer. Our Pearson Edexcel-based curriculum

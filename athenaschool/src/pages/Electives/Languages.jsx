@@ -154,11 +154,11 @@ const Languages = () => {
               </span>
 
               <h1 className="mb-6 font-['Fredoka',sans-serif] text-4xl font-bold leading-tight text-[#14215B] md:text-5xl lg:text-6xl">
-                Online Language Classes for Kids at Athena AI School
+                Online Language Classes for Kids at Edulectual K12 Online School
               </h1>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                English is the main language of teaching at Athena AI School
+                English is the main language of teaching at Edulectual K12 Online School
                 Online School on both pathways. Learning another language as
                 well helps children think flexibly, connect with their heritage
                 and open doors for study and work later. This page explains our
@@ -249,8 +249,7 @@ const Languages = () => {
                 </p>
 
                 <p className="mt-4 rounded-xl bg-yellow-50 p-4 text-sm italic text-gray-600">
-                  [PLACEHOLDER: Farah to confirm the list, e.g. Hindi, a
-                  regional Indian language, Arabic, French, Spanish, German.]
+                  Hindi is offered where the stage includes it. Ask admissions which other languages are open for your child's grade.
                 </p>
               </div>
             </div>
@@ -431,22 +430,6 @@ const Languages = () => {
 
       <AdmissionsCTA />
 
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-lg backdrop-blur md:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 rounded-full border-2 border-[#14215B] px-4 py-3 text-center text-sm font-bold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </div>
   );
 };

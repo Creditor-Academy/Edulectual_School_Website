@@ -25,7 +25,7 @@ const exploreLinks = [
     href: "/computational-thinking",
   },
   {
-    label: "Athena AI School and skills",
+    label: "Edulectual K12 Online School and skills",
     href: "/about",
   },
   {
@@ -132,25 +132,6 @@ const LearningGarage = () => {
         <AdmissionsCTA />
       </main>
 
-      {/* Mobile sticky admissions buttons */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-2 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-5px_20px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 rounded-full border border-[#14215B] px-3 py-3 text-center text-sm font-extrabold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#1685C5] px-3 py-3 text-center text-sm font-extrabold text-white shadow-md free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
-
-      {/* Bottom spacing for the mobile sticky CTA */}
-      <div className="h-20 lg:hidden" />
     </div>
   );
 };

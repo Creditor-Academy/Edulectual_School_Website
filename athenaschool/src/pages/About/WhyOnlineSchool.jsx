@@ -136,11 +136,7 @@ const WhyOnlineSchool = () => {
     "Live group lessons and breakout groups for collaboration.",
     "Online clubs, a learner council and a student podcast.",
     <>
-      Learning Garage workshops for hands-on making{" "}
-      <span className="text-orange-600 font-semibold">
-        [PLACEHOLDER: confirm locations]
-      </span>
-      .
+      Learning Garage workshops for hands-on making. Ask admissions which workshops are open this term.
     </>,
     "Guidance for parents on routines, movement and social time.",
   ];
@@ -467,7 +463,7 @@ const WhyOnlineSchool = () => {
                     </th>
 
                     <th className="p-5 text-left">
-                      Online school (Athena AI School)
+                      Online school (Edulectual K12 Online School)
                     </th>
 
                     <th className="p-5 text-left">
@@ -527,7 +523,7 @@ const WhyOnlineSchool = () => {
             <div>
 
               <h2 className="text-2xl md:text-3xl font-black text-blue-950 mb-4">
-                How Athena AI School handles the trade-offs
+                How Edulectual K12 Online School handles the trade-offs
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
@@ -582,7 +578,7 @@ const WhyOnlineSchool = () => {
               </h2>
 
               <p className="text-slate-600 leading-relaxed">
-                Athena AI School has no campus, and that is by
+                Edulectual K12 Online School has no campus, and that is by
                 design. Every class, assessment and parent meeting happens
                 online. This page explains why we chose to be fully online
                 rather than adding online classes to a physical school.
@@ -846,26 +842,6 @@ const WhyOnlineSchool = () => {
 
       <AdmissionsCTA />
 
-
-      {/* ================= MOBILE CTA ================= */}
-
-      <div className="fixed bottom-0 left-0 right-0 z-50 bg-white shadow-[0_-4px_20px_rgba(0,0,0,0.1)] border-t border-slate-100 p-3 flex gap-3 md:hidden">
-
-        <Link
-  to="/apply-now#apply"
-  className="flex-1 text-center bg-yellow-400 border border-yellow-400 text-blue-950 font-bold py-3 rounded-xl hover:bg-yellow-500 transition-all apply-2027-28-cta"
->
-  Apply 2027-28
-</Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-950 text-white font-bold py-3 rounded-xl free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-
-      </div>
 
     </div>
   );

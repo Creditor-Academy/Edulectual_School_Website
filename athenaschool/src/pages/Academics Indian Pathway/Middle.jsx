@@ -59,7 +59,7 @@ const Middle = () => {
     {
       icon: Languages,
       title: "Hindi or another language",
-      description: "[PLACEHOLDER: confirm options].",
+      description: "Optional subjects are confirmed with admissions for your child's grade..",
       color: "bg-[#FDEBF0]",
       iconColor: "text-[#D64D79]",
     },
@@ -93,7 +93,7 @@ const Middle = () => {
       title: "Assessment",
       description:
         "Regular class tests, assignments and term exams show progress. Parents get reports and can meet teachers online.",
-      note: "[PLACEHOLDER: confirm number of term exams.]",
+      note: "Teachers check progress during the term and with term assessments.",
       color: "bg-[#F3EAFE]",
     },
     {
@@ -117,7 +117,7 @@ const Middle = () => {
         <>
           Yes. We use a placement check and plan any catch-up.{" "}
           <span className="text-sm font-semibold text-[#D97736]">
-            [PLACEHOLDER: confirm.]
+            
           </span>
         </>
       ),
@@ -165,7 +165,7 @@ const Middle = () => {
 
               <p className="max-w-2xl text-base leading-8 text-[#596887] md:text-lg">
                 Middle school is where children start to study subjects in
-                depth. On the Athena AI School Indian curriculum pathway, Grades
+                depth. On the Edulectual K12 Online School Indian curriculum pathway, Grades
                 6, 7 and 8 bring separate science and social science topics,
                 more demanding maths and more independent work. The programme
                 is taught live online and prepares students for Grades 9–12,
@@ -422,7 +422,7 @@ const Middle = () => {
               </p>
 
               <p className="!text-left mt-4 text-sm font-bold text-[#D97736]">
-                [PLACEHOLDER: confirm daily hours.]
+                Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.
               </p>
             </article>
 
@@ -583,23 +583,6 @@ const Middle = () => {
       </section>
 
       <AdmissionsCTA />
-
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-3 border-t border-[#E6EAF4] bg-white/95 p-3 shadow-[0_-5px_20px_rgba(20,33,91,0.08)] backdrop-blur md:hidden">
-        <Link
-          to={applyLink}
-          className="flex-1 rounded-full border-2 border-[#ffc928] bg-[#ffc928] px-3 py-3 text-center text-sm font-extrabold text-[#172554] shadow-sm"
-        >
-          Apply 2027–28
-        </Link>
-
-        <Link
-          to={trialLink}
-          className="flex-1 rounded-full bg-[#4056B4] px-3 py-3 text-center text-sm font-extrabold text-white free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
 
     </div>
   );

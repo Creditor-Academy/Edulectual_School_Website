@@ -148,9 +148,9 @@ const K12OnlineSchoolPage = () => {
         "K12 refers to the complete school education journey, from Kindergarten through Grade 12.",
     },
     {
-      question: "Is Athena AI School a full-time school?",
+      question: "Is Edulectual K12 Online School a full-time school?",
       answer:
-        "Yes. Athena AI School is designed as a full-time online school, not just tuition or an after-school course. Students follow structured learning programmes and work towards their chosen academic pathway.",
+        "Yes. Edulectual K12 Online School is designed as a full-time online school, not just tuition or an after-school course. Students follow structured learning programmes and work towards their chosen academic pathway.",
     },
     {
       question: "What curriculum pathways are available?",
@@ -212,7 +212,7 @@ const K12OnlineSchoolPage = () => {
               "K12" means the whole of school, from Kindergarten through to
               Grade 12. A K12 online school teaches all of those years online
               as a full-time school, not as tuition or an after-school course.
-              Athena AI School is a K12 online school with two
+              Edulectual K12 Online School is a K12 online school with two
               complete pathways and one consistent curriculum for every country
               we serve.
             </p>
@@ -614,8 +614,6 @@ const K12OnlineSchoolPage = () => {
           imageAlt="Father and son looking at a laptop together at home"
         />
 
-      {/* MOBILE CTA SPACING */}
-      <div className="h-20 md:hidden" />
     </main>
   );
 };

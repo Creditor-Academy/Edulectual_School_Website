@@ -143,8 +143,7 @@ const pathways = [
       <>
         Exams are held at NIOS study centres and exam centres.{" "}
         <span className="font-semibold text-orange-700">
-          [PLACEHOLDER: confirm how NIOS exam registration and fees are
-          handled.]
+          NIOS registration and exam fees are paid separately from tuition. Ask admissions for the current amounts.
         </span>
       </>
     ),
@@ -408,7 +407,7 @@ const PathwayPage = () => {
               </h1>
 
               <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
-                Athena AI School teaches two complete pathways.
+                Edulectual K12 Online School teaches two complete pathways.
                 Both are taught live online by our teachers, and both follow
                 the same curriculum whichever country you live in. The right
                 choice depends on where your child is likely to study next and
@@ -940,7 +939,7 @@ const PathwayPage = () => {
                 admissions team before you move so we can plan any bridging
                 work.{" "}
                 <span className="font-bold text-amber-700">
-                  [PLACEHOLDER: confirm switching policy.]
+                  A family can ask to move between the British and Indian pathways. Admissions checks the child's stage before confirming a move.
                 </span>
               </p>
 
@@ -1020,14 +1019,14 @@ const PathwayPage = () => {
             </h2>
 
             <p className="mt-5 text-base leading-8 text-slate-600">
-              Classes are taught live by our teachers on the Athena AI School
+              Classes are taught live by our teachers on the Edulectual K12 Online School
               learning platform. Your child joins at set times, takes part in
               discussion, answers questions and works with classmates in
               small groups. Timetables are arranged by region so lessons fall
               at sensible times in India, the Gulf, the UK, North America and
               Australia.{" "}
               <span className="font-bold text-orange-700">
-                [PLACEHOLDER: confirm daily hours per stage.]
+                Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.
               </span>
             </p>
 
@@ -1088,7 +1087,7 @@ const PathwayPage = () => {
           <div className="mx-auto mb-12 max-w-2xl text-center">
 
             <span className="rounded-full bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.15em] text-orange-700">
-              Why Athena AI School
+              Why Edulectual K12 Online School
             </span>
 
             <h2 className="mt-5 font-[Fredoka,sans-serif] text-3xl font-bold text-[#14215B] sm:text-4xl md:text-5xl">

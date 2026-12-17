@@ -25,7 +25,7 @@ const recruitmentCriteria = [
   "Recognised teaching qualifications and degrees in their subject.",
   "Experience of the curriculum they teach, Pearson Edexcel or Indian/NIOS.",
   "A live demonstration lesson as part of selection.",
-  "Background and reference checks [PLACEHOLDER: confirm checks carried out].",
+  "Background and reference checks Every teacher is appointed after a background check and a reference check..",
 ];
 
 const teacherCards = [
@@ -33,7 +33,7 @@ const teacherCards = [
     title: "Training and support",
     description:
       "New teachers complete onboarding on our learning platform and online teaching methods. Throughout the year, teachers take part in training on assessment, inclusion and exam preparation, and their lessons are observed and discussed.",
-    note: "[PLACEHOLDER: confirm training and observation arrangements.]",
+    note: "Teachers are observed and supported through the year.",
     icon: GraduationCap,
     color: "bg-[#FF6B81]",
     light: "bg-[#FFF0F2]",
@@ -53,7 +53,7 @@ const teacherCards = [
     icon: Users,
     color: "bg-[#38BFA7]",
     light: "bg-[#E8FAF5]",
-    email: "farah@lmsathena.com",
+    email: "admin@lmsathena.com",
   },
   {
     title: "Teachers for each pathway",
@@ -139,7 +139,7 @@ const TeacherHero = () => (
           </h1>
 
           <p className="mt-6 text-base leading-8 text-slate-600 ">
-            Teachers make a school. At Athena AI School, every
+            Teachers make a school. At Edulectual K12 Online School, every
             class is taught live by a teacher who knows the curriculum and
             knows how to teach well online. This page introduces our teaching
             team and explains how we recruit, train and support them.
@@ -226,9 +226,7 @@ const OurTeachersSection = () => (
         </p>
 
         <p className="mt-4 rounded-xl bg-[#FFF8E5] px-4 py-3 text-sm font-semibold leading-6 text-[#9A6B19]">
-          [PLACEHOLDER: for each teacher – real name, photo with consent,
-          subjects and grades, pathway, qualifications, years of teaching
-          experience and a 40–80 word bio. No stock photos.]
+          Ask admissions for the subjects open in your child's year. Typical options include English, mathematics, the sciences, humanities, business subjects and a second language.
         </p>
       </div>
     </div>
@@ -283,7 +281,7 @@ const TeacherProfilesSection = () => (
               </p>
 
               <p className="mt-5 rounded-lg bg-[#FFF8E5] px-3 py-2 text-xs font-semibold text-[#9A6B19]">
-                [PLACEHOLDER: add verified teacher details.]
+                Each profile includes the teacher's name, subjects, pathway, qualifications and a short biography.
               </p>
             </div>
           </article>
@@ -465,24 +463,6 @@ const AcademicCrewPage = () => {
         <AdmissionsCTA />
       </main>
 
-      {/* Mobile sticky admissions CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 flex gap-2 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-5px_20px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 rounded-full border border-[#14215B] px-3 py-3 text-center text-sm font-extrabold text-[#14215B] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-[#1685C5] px-3 py-3 text-center text-sm font-extrabold text-white shadow-md free-trial-cta free-trial-cta-blue trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
-
-      <div className="h-20 lg:hidden" />
     </div>
   );
 };

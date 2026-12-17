@@ -273,12 +273,12 @@ const About = () => {
               </span>
 
               <h1 className="text-[#172554] text-4xl sm:text-5xl lg:text-[48px] leading-[1.15] font-extrabold tracking-tight mt-5">
-                About Athena AI School{" "}
+                About Edulectual K12 Online School{" "}
                 <span className="text-[#2563EB]">Online School</span>
               </h1>
 
               <p className="text-[14px] text-slate-600 leading-[1.85] mt-5">
-                Athena AI School is an online school for children
+                Edulectual K12 Online School is an online school for children
                 from Nursery to Grade 12. We teach two pathways, the Pearson
                 Edexcel British curriculum and the Indian curriculum with NIOS
                 examinations, and each one follows the same curriculum in every
@@ -410,7 +410,7 @@ const About = () => {
             </p>
 
             <p className="text-gray-600 leading-8 mb-5">
-              We built Athena AI School for them: a structured school day
+              We built Edulectual K12 Online School for them: a structured school day
               delivered online, with real teachers, a clear curriculum and
               recognised exams at the end of it.
             </p>
@@ -432,7 +432,7 @@ const About = () => {
           <SectionHeading
             eyebrow="The People Behind Athena"
             title="Our Founders"
-            description="Athena AI School is led by the co-founders of Athena LMS, the learning platform company behind our technology."
+            description="Edulectual K12 Online School is led by the co-founders of Athena LMS, the learning platform company behind our technology."
           />
 
           <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
@@ -443,7 +443,7 @@ const About = () => {
                 <div className="w-full overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-paulmichael.jpg"
-                    alt="PaulMichael Rowland, Co-Founder of Athena AI School"
+                    alt="PaulMichael Rowland, Co-Founder of Edulectual K12 Online School"
                     loading="lazy"
                     className="w-full h-56 sm:h-full sm:min-h-[300px] object-cover"
                   />
@@ -474,7 +474,7 @@ const About = () => {
                 <div className="w-full overflow-hidden rounded-2xl">
                   <img
                     src="/assets/images/founder-javed.jpg"
-                    alt="Javed Irshad, Co-Founder of Athena AI School"
+                    alt="Javed Irshad, Co-Founder of Edulectual K12 Online School"
                     loading="lazy"
                     className="w-full h-56 sm:h-full sm:min-h-[300px] object-cover"
                   />
@@ -564,13 +564,13 @@ const About = () => {
                 </h2>
 
                 <p className="text-gray-600 leading-8">
-                  Athena AI School is fully online, and we do not run a physical
+                  Edulectual K12 Online School is fully online, and we do not run a physical
                   campus. Our team is reachable through our India and USA
                   offices{" "}
                   <span className="text-orange-600 font-semibold">
-                    [PLACEHOLDER: Farah to confirm the addresses shown on the contact page]
+                    Our India office is GF-20, Omaxe Square, Jasola District Centre, New Delhi 110025. Our USA office is 600 1st Ave, Seattle, WA 98104. Teaching is fully online, and these offices handle administration.
                   </span>
-                  . Families join us from India, the UAE, Qatar, Oman, Kuwait,
+                  {" "}Families join us from India, the UAE, Qatar, Oman, Kuwait,
                   Bahrain, the UK, Australia, the US and Canada.
                 </p>
               </div>
@@ -583,7 +583,7 @@ const About = () => {
       <section className="py-20 md:py-24 px-6 bg-[#F1F8F4]">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
-            eyebrow="Athena AI School"
+            eyebrow="Edulectual K12 Online School"
             title="Facts at a glance"
           />
 
@@ -630,7 +630,7 @@ const About = () => {
             </h2>
 
             <p className="text-gray-600 leading-relaxed mb-8">
-              Still deciding? Explore more about Athena AI School and find
+              Still deciding? Explore more about Edulectual K12 Online School and find
               answers to common questions.
             </p>
 
@@ -654,7 +654,7 @@ const About = () => {
               className="group border border-gray-200 rounded-2xl p-6 hover:border-blue-200 transition"
             >
               <summary className="font-bold text-[#14215B] cursor-pointer list-none flex items-center justify-between gap-4">
-                Does Athena AI School have a campus?
+                Does Edulectual K12 Online School have a campus?
                 <span className="text-blue-600 text-xl group-open:rotate-45 transition-transform">
                   +
                 </span>
@@ -668,7 +668,7 @@ const About = () => {
 
             <details className="group border border-gray-200 rounded-2xl p-6 hover:border-blue-200 transition">
               <summary className="font-bold text-[#14215B] cursor-pointer list-none flex items-center justify-between gap-4">
-                Who founded Athena AI School?
+                Who founded Edulectual K12 Online School?
                 <span className="text-blue-600 text-xl group-open:rotate-45 transition-transform">
                   +
                 </span>
@@ -699,29 +699,12 @@ const About = () => {
 
       <AdmissionsCTA />
 
-      {/* ================= MOBILE STICKY CTA ================= */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white shadow-[0_-5px_20px_rgba(0,0,0,0.1)] p-3 flex gap-3">
-        <a
-          href="/apply-now#apply"
-          className="flex-1 text-center border-2 border-blue-600 text-blue-600 rounded-full py-3 font-bold text-sm apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </a>
-
-        <a
-          href="/apply-now#free-trial"
-          className="flex-1 text-center bg-blue-600 text-white rounded-full py-3 font-bold text-sm free-trial-cta"
-        >
-          Free 2-week trial
-        </a>
-      </div>
-
       {/* ================= FLOATING WHATSAPP ================= */}
       <a
         href="https://wa.me/919811773207"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contact Athena AI School on WhatsApp"
+        aria-label="Contact Edulectual K12 Online School on WhatsApp"
         className="fixed bottom-24 md:bottom-6 right-5 bg-green-500 text-white p-4 rounded-full shadow-xl hover:bg-green-600 hover:scale-110 transition-all duration-300 z-50"
       >
         <MessageCircle size={28} />

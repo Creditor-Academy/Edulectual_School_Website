@@ -111,8 +111,7 @@ const PrePrimary = () => {
         <>
           English is the main language of teaching.{" "}
           <span className="text-blue-700 font-medium">
-            [PLACEHOLDER: confirm whether Hindi or a regional language is
-            offered in Pre-Primary.]
+            Hindi is offered where the stage includes it. Ask admissions which other languages are open for your child's grade.
           </span>
         </>
       ),
@@ -126,8 +125,7 @@ const PrePrimary = () => {
           learning carries on away from the screen. Parents receive a short
           weekly note with ideas to practise.{" "}
           <span className="text-blue-700 font-medium">
-            [PLACEHOLDER: confirm whether an activity kit is posted to
-            families.]
+            Ask admissions if a home activity kit is sent for your child's stage.
           </span>
         </>
       ),
@@ -208,7 +206,7 @@ const PrePrimary = () => {
       answer: (
         <>
           <span className="text-blue-700 font-medium">
-            [PLACEHOLDER: session length.]
+            Live lessons are shorter for younger children and longer in the senior years. Ask admissions for your child's timetable.
           </span>{" "}
           They are kept short, with breaks.
         </>
@@ -295,7 +293,7 @@ const PrePrimary = () => {
               </h1>
 
               <p className="mb-9 max-w-2xl text-[14px] leading-[1.85] text-slate-600 md:text-base">
-                Pre-Primary at Athena AI School is the Indian curriculum start to
+                Pre-Primary at Edulectual K12 Online School is the Indian curriculum start to
                 school: Nursery, LKG (Lower Kindergarten) and UKG (Upper
                 Kindergarten). Children learn through play, songs, stories and
                 activities, in short live online sessions designed for little
@@ -387,7 +385,7 @@ const PrePrimary = () => {
             </h2>
 
             <p className="mt-6 text-lg leading-relaxed text-gray-600">
-              Pre-Primary at Athena AI School is the Indian curriculum starting
+              Pre-Primary at Edulectual K12 Online School is the Indian curriculum starting
               point for young learners. It includes Nursery, LKG (Lower
               Kindergarten) and UKG (Upper Kindergarten).
             </p>
@@ -831,23 +829,6 @@ const PrePrimary = () => {
       </section>
 
       <AdmissionsCTA />
-
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-3 border-t border-gray-200 bg-white/95 p-3 shadow-2xl backdrop-blur md:hidden">
-        <Link
-          to="/apply-now#apply"
-          className="flex-1 rounded-full bg-[#ffc928] px-3 py-3 text-center text-sm font-extrabold text-[#172554] apply-2027-28-cta apply-2027-28-cta-blue"
-        >
-          Apply 2027-28
-        </Link>
-
-        <Link
-          to="/apply-now#free-trial"
-          className="flex-1 rounded-full bg-blue-600 px-3 py-3 text-center text-sm font-extrabold text-white free-trial-cta trial-cta-no-hover"
-        >
-          Free 2-week trial
-        </Link>
-      </div>
     </main>
   );
 };

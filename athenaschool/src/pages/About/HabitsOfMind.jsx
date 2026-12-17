@@ -194,7 +194,7 @@ const HabitsOfMind = () => {
     keeping going, thinking flexibly, asking good questions
     and listening to others. Educators Arthur Costa and Bena
     Kallick described a set of such "habits of mind", and at
-    Athena AI School we use the idea to shape how children
+    Edulectual K12 Online School we use the idea to shape how children
     approach learning.
   </p>
 
@@ -352,9 +352,7 @@ const HabitsOfMind = () => {
 
                   {index === 2 && (
                     <p className="text-sm text-slate-500 mt-4 italic text-center">
-                      [PLACEHOLDER: only if Athena AI School holds any formal
-                      certification, add its name and issuer here; otherwise
-                      leave this section without certification claims.]
+                      Ask admissions for our current registration details. Pearson Edexcel and NIOS award the qualifications.
                     </p>
                   )}
                 </div>
