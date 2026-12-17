@@ -20,6 +20,14 @@ for (const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   locations.push(pathname.startsWith("/") ? pathname.replace(/\/+$/, "") || "/" : `/${pathname}`);
 }
 
+// Every canonical page in routeMeta must be in the sitemap.
+const { ROUTE_META } = await import("../src/seo/routeMeta.js");
+const notListed = ROUTE_META.map((m) => m.path).filter((p) => !locations.includes(p));
+if (notListed.length > 0) {
+  console.error("Pages in routeMeta.js but not in the sitemap:", notListed.join(", "));
+  process.exit(1);
+}
+
 const missing = locations.filter((pathname) => !routes.has(pathname));
 const duplicates = locations.filter((pathname, index) => locations.indexOf(pathname) !== index);
 

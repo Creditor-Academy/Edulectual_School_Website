@@ -70,7 +70,7 @@ function Pathway() {
     <>
       <SEO
         title="British vs Indian Curriculum | Edulectual K12 Online School"
-        description="Compare the British Pearson Edexcel and Indian NIOS online school pathways at Edulectual K12 Online School. Explore curricula, qualifications, exams and admissions for 2027-28."
+        description="Compare the Pearson Edexcel British and Indian NIOS pathways at Edulectual K12 Online School: curricula, qualifications, exams and 2027-28 admissions."
         path="/pathway"
       />
       <PathwayContent />

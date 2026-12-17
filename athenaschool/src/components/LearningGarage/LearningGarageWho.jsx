@@ -1,4 +1,3 @@
-import React from 'react';
 import { UsersRound, GraduationCap, School, ScrollText } from 'lucide-react';
 
 const LearningGarageWho = () => {

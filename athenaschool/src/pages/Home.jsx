@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
+import { faqJsonLd } from "../seo/routeMeta";
 import AdmissionsCTA from "../components/AdmissionsCTA";
 import {
   ArrowRight,
@@ -183,7 +184,7 @@ const Home = () => {
         title="Edulectual K12 Online School | Nursery to Grade 12"
         description="Edulectual K12 Online School is an online school offering live, teacher-led education from Nursery to Grade 12."
         path="/"
-        noCanonical={true}
+        jsonLd={[faqJsonLd(faqs)]}
       />
 
 
