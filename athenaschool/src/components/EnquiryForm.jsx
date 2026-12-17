@@ -1,8 +1,5 @@
-import { useState } from "react";
-import {
-  ArrowRight,
-  MessageCircle,
-} from "lucide-react";
+import { useRef, useState } from "react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 const GOOGLE_SCRIPT_URL =
   import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL ||
@@ -19,6 +16,9 @@ function EnquiryForm() {
 
   const [consent, setConsent] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState("");
+  const [submitted, setSubmitted] = useState(false);
+  const awaitingReply = useRef(false);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -29,97 +29,85 @@ function EnquiryForm() {
     }));
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-
+  const handleSubmit = (e) => {
     if (!consent) {
-      alert("Please accept the terms and privacy policy.");
+      e.preventDefault();
+      setError("Please accept the terms and privacy policy.");
       return;
     }
 
     if (!GOOGLE_SCRIPT_URL) {
-      alert("Google Sheets connection is not configured.");
+      e.preventDefault();
+      setError("This form is not connected yet. Please try again later.");
       return;
     }
 
+    setError("");
     setIsSubmitting(true);
-
-    const formPayload = new URLSearchParams();
-
-    formPayload.append("firstName", formData.firstName.trim());
-    formPayload.append("lastName", formData.lastName.trim());
-    formPayload.append("countryCode", formData.countryCode);
-    formPayload.append("phone", formData.phone.trim());
-    formPayload.append("email", formData.email.trim());
-    formPayload.append("consent", "Yes");
-    formPayload.append(
-      "source",
-      "Edulectual Website Enquiry Form"
-    );
-
-    try {
-      await fetch(GOOGLE_SCRIPT_URL, {
-        method: "POST",
-        mode: "no-cors",
-        body: formPayload,
-      });
-
-      // no-cors produces an opaque response.
-      // It cannot confirm whether Google Sheets saved the enquiry.
-      alert(
-        "Your enquiry has been submitted. Please contact admissions if you do not receive a follow-up."
-      );
-
-      setFormData({
-        firstName: "",
-        lastName: "",
-        countryCode: "+91",
-        phone: "",
-        email: "",
-      });
-
-      setConsent(false);
-
-    } catch (error) {
-      console.error("Enquiry submission error:", error);
-
-      alert(
-        "Unable to submit your enquiry. Please try again."
-      );
-    } finally {
-      setIsSubmitting(false);
-    }
+    awaitingReply.current = true;
   };
 
-  const inputStyles = `w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-100 transition-colors duration-200`;
+  const handleFrameLoad = () => {
+    if (!awaitingReply.current) return;
+    awaitingReply.current = false;
+    setIsSubmitting(false);
+    setSubmitted(true);
+    setFormData({
+      firstName: "",
+      lastName: "",
+      countryCode: "+91",
+      phone: "",
+      email: "",
+    });
+    setConsent(false);
+  };
+
+  const inputStyles =
+    "box-border block w-full rounded-lg border border-slate-200 bg-white text-[13px] leading-none text-slate-900 placeholder:text-slate-400 focus:border-[#1d4ed8] focus:outline-none focus:ring-2 focus:ring-blue-100";
+  const fieldStyle = { height: 40, padding: "0 12px", width: "100%", fontSize: 13 };
+
+  if (submitted) {
+    return (
+      <div className="px-1 py-6 text-center">
+        <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#172554] text-[#ffc928]">
+          <CheckCircle2 size={32} strokeWidth={2.25} />
+        </div>
+        <h3 className="mt-4 font-extrabold text-[#172554]" style={{ fontSize: 22, lineHeight: 1.2 }}>
+          Enquiry received
+        </h3>
+        <p className="mx-auto mt-2 max-w-[240px] text-slate-600" style={{ fontSize: 14, lineHeight: 1.5 }}>
+          Admissions will call or email you about the next step.
+        </p>
+        <button
+          type="button"
+          onClick={() => setSubmitted(false)}
+          className="mt-5 h-10 rounded-full bg-[#ffc928] px-5 font-extrabold text-[#172554]"
+          style={{ fontSize: 13 }}
+        >
+          Send another enquiry
+        </button>
+      </div>
+    );
+  }
 
   return (
-    <div className="mx-auto w-full max-w-[420px]">
-      <div className="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-[0_12px_35px_rgba(23,37,84,0.09)]">
+    <form
+      action={GOOGLE_SCRIPT_URL}
+      method="POST"
+      target="enquiry-sheets-frame"
+      onSubmit={handleSubmit}
+      className="flex flex-col"
+    >
+          <input type="hidden" name="consent" value={consent ? "Yes" : ""} />
+          <input type="hidden" name="source" value="Edulectual Website Enquiry Form" />
 
-        <div className="border-b border-slate-100 px-5 pb-4 pt-5 sm:px-6">
-          <div className="mb-2 inline-flex items-center gap-2 rounded-full bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-700">
-            <MessageCircle size={14} />
-            Admissions enquiry
-          </div>
-
-          <h3 className="text-xl font-extrabold leading-tight text-[#172554]">
-            Your details
-          </h3>
-
-          <p className="mt-1 text-sm leading-relaxed text-slate-600">
-            We’ll use these details to follow up about your child’s admission.
-          </p>
-        </div>
-
-        <form onSubmit={handleSubmit} className="space-y-5 p-5 sm:p-6">
-
-          <fieldset>
-            <legend className="mb-2 text-sm font-bold text-slate-800">
+          <div className="flex flex-col gap-3">
+          <fieldset className="min-w-0">
+            <legend className="mb-1 text-xs font-bold text-slate-800">
               Full name <span className="text-red-500">*</span>
             </legend>
 
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-2 gap-3">
               <input
                 type="text"
                 aria-label="First name"
@@ -129,6 +117,7 @@ function EnquiryForm() {
                 value={formData.firstName}
                 onChange={handleInputChange}
                 className={inputStyles}
+                style={fieldStyle}
                 required
               />
 
@@ -141,6 +130,7 @@ function EnquiryForm() {
                 value={formData.lastName}
                 onChange={handleInputChange}
                 className={inputStyles}
+                style={fieldStyle}
                 required
               />
             </div>
@@ -149,19 +139,19 @@ function EnquiryForm() {
           <div>
             <label
               htmlFor="enquiry-phone"
-              className="mb-2 block text-sm font-bold text-slate-800"
+              className="mb-1 block text-xs font-bold text-slate-800"
             >
               Phone Number <span className="text-red-500">*</span>
             </label>
 
-            <div className="flex gap-2">
+            <div className="grid grid-cols-[84px_minmax(0,1fr)] gap-2">
               <select
                 name="countryCode"
                 value={formData.countryCode}
                 onChange={handleInputChange}
                 aria-label="Country calling code"
-                className="shrink-0 rounded-xl border border-slate-300 bg-white px-2 text-sm font-bold text-slate-800 focus:border-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-100"
-                style={{ width: 82, flex: "0 0 82px", padding: "0 8px" }}
+                className="box-border h-12 rounded-xl border border-slate-200 bg-white px-2 text-sm font-bold text-slate-800 focus:border-[#1d4ed8] focus:outline-none focus:ring-4 focus:ring-blue-100"
+                style={{ width: 84, minWidth: 84, maxWidth: 84, height: 40, padding: "0 8px", fontSize: 13 }}
               >
                 <option value="+91">+91</option>
                 <option value="+1">+1</option>
@@ -169,7 +159,7 @@ function EnquiryForm() {
                 <option value="+61">+61</option>
               </select>
 
-              <div className="relative min-w-0 flex-1">
+              <div className="min-w-0">
                 <input
                   type="tel"
                   id="enquiry-phone"
@@ -179,6 +169,7 @@ function EnquiryForm() {
                   value={formData.phone}
                   onChange={handleInputChange}
                   className={inputStyles}
+                  style={fieldStyle}
                   required
                 />
               </div>
@@ -188,7 +179,7 @@ function EnquiryForm() {
           <div>
             <label
               htmlFor="enquiry-email"
-              className="mb-2 block text-sm font-bold text-slate-800"
+              className="mb-1 block text-xs font-bold text-slate-800"
             >
               Email Address <span className="text-red-500">*</span>
             </label>
@@ -202,45 +193,49 @@ function EnquiryForm() {
               value={formData.email}
               onChange={handleInputChange}
               className={inputStyles}
+              style={fieldStyle}
               required
             />
           </div>
 
-          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <label className="flex flex-col items-start text-xs leading-relaxed text-slate-700">
-              <input
-                type="checkbox"
-                name="consent"
-                checked={consent}
-                onChange={(e) => setConsent(e.target.checked)}
-                required
-                className="mb-3 h-4 w-4 shrink-0 cursor-pointer accent-blue-600"
-                style={{ width: 16, height: 16, padding: 0, flex: "0 0 16px" }}
-              />
+          {error && (
+            <p className="rounded-xl bg-red-50 px-3 py-2 text-sm font-medium text-red-700" role="alert">
+              {error}
+            </p>
+          )}
 
-              <span className="block w-full">
-                By submitting this form, I agree to Athena AI School's terms,
-                privacy policy and data usage policy.
-              </span>
-            </label>
+          <label className="grid grid-cols-[16px_minmax(0,1fr)] items-start gap-2 rounded-lg bg-slate-50 px-2.5 py-2 text-xs leading-4 text-slate-600">
+            <input
+              type="checkbox"
+              checked={consent}
+              onChange={(e) => {
+                setConsent(e.target.checked);
+                if (e.target.checked) setError("");
+              }}
+              className="cursor-pointer accent-[#172554]"
+              style={{ width: 14, height: 14, minWidth: 14, maxWidth: 14, padding: 0, margin: "1px 0 0" }}
+            />
+            <span className="block">
+              I agree to the terms, privacy policy, and data usage policy.
+            </span>
+          </label>
           </div>
 
           <button
             type="submit"
             disabled={isSubmitting}
-            className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#ffc928] px-5 py-3.5 text-sm font-extrabold text-[#172554] shadow-[0_4px_0_#d9a500] transition-colors hover:bg-[#f5bd16] disabled:cursor-not-allowed disabled:opacity-60"
+            className="mt-3 flex h-10 w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#ffc928] text-[13px] font-extrabold text-[#172554] transition hover:bg-[#f5bd16] disabled:cursor-wait disabled:opacity-70"
           >
-            {isSubmitting ? "Submitting..." : "Enquire Now"}
+            {isSubmitting ? "Sending…" : "Enquire now"}
             {!isSubmitting && <ArrowRight size={18} />}
           </button>
-
-          <p className="text-center text-xs leading-relaxed text-slate-500">
-            Admissions for the 2027–28 academic year are open.
-          </p>
-
-        </form>
-      </div>
-    </div>
+      <iframe
+        name="enquiry-sheets-frame"
+        title="Enquiry submission"
+        className="hidden"
+        onLoad={handleFrameLoad}
+      />
+    </form>
   );
 }
 
