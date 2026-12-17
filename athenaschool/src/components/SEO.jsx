@@ -1,7 +1,6 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
-
-const SITE_URL = "https://athenaschool.in";
+import { SITE_URL } from "../config/siteUrl";
 
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",

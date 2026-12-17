@@ -3,251 +3,251 @@
 
     <!-- Homepage -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/</loc>
+        <loc>%SITE_URL%/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <!-- About -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/about</loc>
+        <loc>%SITE_URL%/about</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Trust and Accreditation -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/affiliations-accreditation</loc>
+        <loc>%SITE_URL%/affiliations-accreditation</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Admissions -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/admissions</loc>
+        <loc>%SITE_URL%/admissions</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/apply-now</loc>
+        <loc>%SITE_URL%/apply-now</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/batch-timings</loc>
+        <loc>%SITE_URL%/batch-timings</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/fees</loc>
+        <loc>%SITE_URL%/fees</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Academic Programmes -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/early-years</loc>
+        <loc>%SITE_URL%/early-years</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/primary</loc>
+        <loc>%SITE_URL%/primary</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/british-primary</loc>
+        <loc>%SITE_URL%/british-primary</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/middle</loc>
+        <loc>%SITE_URL%/middle</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/british-lower-secondary</loc>
+        <loc>%SITE_URL%/british-lower-secondary</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/british-upper-secondary</loc>
+        <loc>%SITE_URL%/british-upper-secondary</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/senior-school</loc>
+        <loc>%SITE_URL%/senior-school</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Cambridge Pathway -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/cambridge-international</loc>
+        <loc>%SITE_URL%/cambridge-international</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/cambridge-igcse</loc>
+        <loc>%SITE_URL%/cambridge-igcse</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/cambridge-advanced-level</loc>
+        <loc>%SITE_URL%/cambridge-advanced-level</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Edexcel Pathway -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/edexcel-international</loc>
+        <loc>%SITE_URL%/edexcel-international</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/edexcel-international-gcse</loc>
+        <loc>%SITE_URL%/edexcel-international-gcse</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/edexcel-international-advanced-level</loc>
+        <loc>%SITE_URL%/edexcel-international-advanced-level</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Curriculum and Learning -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/pathway</loc>
+        <loc>%SITE_URL%/pathway</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/learning-approach</loc>
+        <loc>%SITE_URL%/learning-approach</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/languages</loc>
+        <loc>%SITE_URL%/languages</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/computational-thinking</loc>
+        <loc>%SITE_URL%/computational-thinking</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/learning-garage</loc>
+        <loc>%SITE_URL%/learning-garage</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/music-arts-partner</loc>
+        <loc>%SITE_URL%/music-arts-partner</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/international-benchmark-test</loc>
+        <loc>%SITE_URL%/international-benchmark-test</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- How It Works and Technology -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/how-it-works</loc>
+        <loc>%SITE_URL%/how-it-works</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/technology</loc>
+        <loc>%SITE_URL%/technology</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Special Education -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/special-education</loc>
+        <loc>%SITE_URL%/special-education</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Team and Student Life -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/our-team</loc>
+        <loc>%SITE_URL%/our-team</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/student-life</loc>
+        <loc>%SITE_URL%/student-life</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Programmes Index -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/programmes</loc>
+        <loc>%SITE_URL%/programmes</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Blog and Resources -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/blog</loc>
+        <loc>%SITE_URL%/blog</loc>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://k12onlineschool.edulectual.com/resources</loc>
+        <loc>%SITE_URL%/resources</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Testimonials -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/testimonials</loc>
+        <loc>%SITE_URL%/testimonials</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
 
     <!-- FAQ -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/faq</loc>
+        <loc>%SITE_URL%/faq</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <!-- Why Online School -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/why-online-school</loc>
+        <loc>%SITE_URL%/why-online-school</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Contact -->
     <url>
-        <loc>https://k12onlineschool.edulectual.com/contact</loc>
+        <loc>%SITE_URL%/contact</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

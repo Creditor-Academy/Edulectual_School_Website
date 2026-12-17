@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 
 import react from "@vitejs/plugin-react";
 
@@ -6,15 +6,23 @@ import tailwindcss from "@tailwindcss/vite";
 
 import { visualizer } from "rollup-plugin-visualizer";
 
+import { resolveSiteUrl, siteUrlPlugin } from "./scripts/site-url.mjs";
 
 
-export default defineConfig({
+
+export default defineConfig(({ mode }) => {
+
+  const siteUrl = resolveSiteUrl(loadEnv(mode, process.cwd(), ""));
+
+  return {
 
   plugins: [
 
     react(),
 
     tailwindcss(),
+
+    siteUrlPlugin(siteUrl),
 
     visualizer({
 
@@ -222,5 +230,5 @@ export default defineConfig({
 
   },
 
-});
+}; });
 

@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import { useEffect, Suspense, lazy } from "react";
 
+import { SITE_URL } from "./config/siteUrl";
 import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -223,7 +224,7 @@ function ScrollToTopWrapper({ children }) {
       if (!defaultCanonical) {
         const canonical = document.createElement("link");
         canonical.rel = "canonical";
-        canonical.href = "https://athenaschool.in/";
+        canonical.href = `${SITE_URL}/`;
         canonical.setAttribute("data-default-canonical", "true");
         document.head.appendChild(canonical);
       }
