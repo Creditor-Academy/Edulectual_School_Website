@@ -35,7 +35,7 @@ Repo notes:
 <!-- product-docs:start -->
 ## Product documents (what we are building)
 
-Edulectual K12 Online School public website (k12onlineschool.edulectual.com): online school for Nursery to Grade 12 with British (Pearson Edexcel) and Indian (NIOS) pathways. Copy, page list and SEO rules come from the website content docs.
+Edulectual K12 Online School public website (https://www.edulectual.com): online school for Nursery to Grade 12 with British (Pearson Edexcel) and Indian (NIOS) pathways. Copy, page list and SEO rules come from the website content docs.
 
 Read these before any task, and build only what they and the sprint task describe:
 - `docs/product/vision.md`: why this product exists and where it fits

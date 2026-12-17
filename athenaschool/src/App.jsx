@@ -1,5 +1,6 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Navigate, Routes, Route, useLocation } from "react-router-dom";
 import { useEffect, Suspense, lazy } from "react";
+import { LEGACY_REDIRECTS, pageUrl } from "./site";
 
 import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
@@ -203,6 +204,11 @@ const OurVision = lazy(
 // SCROLL TO TOP
 // ======================================================
 
+function LegacyRedirect({ to }) {
+  const { search, hash } = useLocation();
+  return <Navigate to={`${to}${search}${hash}`} replace />;
+}
+
 function ScrollToTopWrapper({ children }) {
   const location = useLocation();
 
@@ -223,7 +229,7 @@ function ScrollToTopWrapper({ children }) {
       if (!defaultCanonical) {
         const canonical = document.createElement("link");
         canonical.rel = "canonical";
-        canonical.href = "https://athenaschool.in/";
+        canonical.href = pageUrl("/");
         canonical.setAttribute("data-default-canonical", "true");
         document.head.appendChild(canonical);
       }
@@ -411,6 +417,14 @@ function App() {
               path="/blog"
               element={<Page><BlogComingSoon /></Page>}
             />
+
+            {Object.entries(LEGACY_REDIRECTS).map(([from, to]) => (
+              <Route
+                key={from}
+                path={from}
+                element={<LegacyRedirect to={to} />}
+              />
+            ))}
 
             {/* ==================================================
                 REAL CLIENT-SIDE 404 ROUTE

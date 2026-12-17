@@ -1,7 +1,6 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
-
-const SITE_URL = "https://athenaschool.in";
+import { pageUrl } from "../site";
 
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",
@@ -22,12 +21,11 @@ const SEO = ({
     ? path
     : `/${path}`;
 
-  const canonicalURL =
-    `${SITE_URL}${normalizedPath === "/" ? "/" : normalizedPath}`;
+  const canonicalURL = pageUrl(normalizedPath);
 
   const imageURL = image.startsWith("http")
     ? image
-    : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+    : pageUrl(image.startsWith("/") ? image : `/${image}`);
 
   const robotsContent = noindex
     ? "noindex, nofollow"

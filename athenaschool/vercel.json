@@ -1,4 +1,20 @@
 {
+    "redirects": [
+        { "source": "/admissions", "destination": "/apply-now", "permanent": true },
+        { "source": "/admissions/", "destination": "/apply-now", "permanent": true },
+        { "source": "/cambridge-international", "destination": "/cambridge-international-uk", "permanent": true },
+        { "source": "/cambridge-international/", "destination": "/cambridge-international-uk", "permanent": true },
+        { "source": "/edexcel-international", "destination": "/edexcel-uk", "permanent": true },
+        { "source": "/edexcel-international/", "destination": "/edexcel-uk", "permanent": true },
+        { "source": "/learning-approach", "destination": "/how-it-works", "permanent": true },
+        { "source": "/learning-approach/", "destination": "/how-it-works", "permanent": true },
+        { "source": "/our-team", "destination": "/meet-our-academic-crew", "permanent": true },
+        { "source": "/our-team/", "destination": "/meet-our-academic-crew", "permanent": true },
+        { "source": "/student-life", "destination": "/learning-culture", "permanent": true },
+        { "source": "/student-life/", "destination": "/learning-culture", "permanent": true },
+        { "source": "/testimonials", "destination": "/wall-of-love", "permanent": true },
+        { "source": "/testimonials/", "destination": "/wall-of-love", "permanent": true }
+    ],
     "rewrites": [
         {
             "source": "/(.*)",

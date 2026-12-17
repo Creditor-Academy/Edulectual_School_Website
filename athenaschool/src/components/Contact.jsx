@@ -1,4 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
+import {
+  CONTACT_FORM_SOURCE,
+  splitParentName,
+  splitPhone,
+  submitEnquiry,
+} from "../lib/submitEnquiry";
 import {
   Mail,
   Phone,
@@ -16,6 +22,49 @@ import {
 import pawelImage from "../assets/optimized/pawel-czerwinski--0xCCPIbl3M-unsplash.webp";
 
 const Contact = () => {
+  const [formStatus, setFormStatus] = useState("idle");
+  const [formError, setFormError] = useState("");
+
+  const handleEnquiry = async (event) => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const { firstName, lastName } = splitParentName(data.get("parentName"));
+    const phoneParts = splitPhone(data.get("phone"), data.get("country"));
+
+    if (!phoneParts) {
+      setFormStatus("error");
+      setFormError(
+        "Enter the phone number with its country code, for example +91 98765 43210."
+      );
+      return;
+    }
+
+    setFormStatus("sending");
+    setFormError("");
+
+    const result = await submitEnquiry({
+      firstName,
+      lastName,
+      countryCode: phoneParts.countryCode,
+      phone: phoneParts.phone,
+      email: String(data.get("email") || ""),
+      consent: "Yes",
+      source: CONTACT_FORM_SOURCE,
+      country: String(data.get("country") || ""),
+      grade: String(data.get("grade") || ""),
+      pathway: String(data.get("pathway") || ""),
+      message: String(data.get("message") || ""),
+    });
+
+    if (!result.ok) {
+      setFormStatus("error");
+      setFormError(result.message);
+      return;
+    }
+
+    setFormStatus("sent");
+  };
+
   const inputClass =
     "w-full px-4 py-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-100 outline-none transition-all";
 
@@ -84,8 +133,9 @@ const Contact = () => {
               <p className="text-lg sm:text-xl text-slate-600 leading-relaxed mt-6 max-w-xl">
                 Whether you are choosing a pathway, checking fees, starting an
                 application or need help with a class, our team is here to help.
-                Choose the option that suits you below. We aim to reply to every
-                message within one working day.
+                Choose the option that suits you below. Call or email us and we
+                aim to reply within one working day. The enquiry form confirms
+                when your message has been saved.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4 mt-9">
@@ -308,14 +358,30 @@ const Contact = () => {
               </h2>
 
               <p className="text-slate-600 leading-relaxed mb-8">
-                Tell us a little about your child and we will get back to you
-                within one working day.
+                Tell us a little about your child. You will see a confirmation
+                only after the enquiry is saved.
               </p>
 
-              <form
-                className="space-y-6"
-                onSubmit={(e) => e.preventDefault()}
-              >
+              {formStatus === "sent" ? (
+                <div
+                  role="status"
+                  className="rounded-2xl bg-sky-50 px-5 py-6 text-slate-700"
+                >
+                  <p className="text-lg font-bold text-blue-950">Enquiry saved</p>
+                  <p className="mt-2 leading-relaxed">
+                    Admissions has your message and aims to reply within one
+                    working day.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setFormStatus("idle")}
+                    className="mt-5 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 font-bold text-white"
+                  >
+                    Send another enquiry
+                  </button>
+                </div>
+              ) : (
+              <form className="space-y-6" onSubmit={handleEnquiry}>
                 {/* Parent Name */}
                 <div>
                   <label
@@ -484,6 +550,7 @@ const Contact = () => {
                   <input
                     type="checkbox"
                     name="consent"
+                    value="Yes"
                     required
                     className="mt-1 w-4 h-4 accent-blue-600 shrink-0"
                   />
@@ -496,15 +563,27 @@ const Contact = () => {
                   </span>
                 </label>
 
+                {formStatus === "error" && (
+                  <p
+                    role="alert"
+                    className="rounded-xl bg-red-50 px-4 py-3 text-sm font-medium leading-relaxed text-red-700"
+                  >
+                    {formError} You can also email admin@lmsathena.com or call
+                    +91 98117 73207 (India) or +1 (425) 400-9246 (USA).
+                  </p>
+                )}
+
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold text-lg shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1"
+                  disabled={formStatus === "sending"}
+                  className="w-full flex items-center justify-center gap-3 bg-blue-600 hover:bg-blue-700 text-white py-4 px-6 rounded-xl font-bold text-lg shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-1 disabled:cursor-wait disabled:opacity-70"
                 >
-                  Send Enquiry
-                  <ArrowRight className="w-5 h-5" />
+                  {formStatus === "sending" ? "Sending…" : "Send Enquiry"}
+                  {formStatus !== "sending" && <ArrowRight className="w-5 h-5" />}
                 </button>
               </form>
+              )}
             </div>
 
             {/* SIDE CONTENT */}
@@ -534,8 +613,7 @@ const Contact = () => {
 
                 <p className="text-slate-600 leading-relaxed">
                   Use the enquiry form to tell us your child's grade, your
-                  country and your preferred pathway, and an admissions adviser
-                  will get back to you.
+                  country and your preferred pathway.
                 </p>
               </div>
 

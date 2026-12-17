@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/check-sitemap.mjs && vite build",
+    "check:sitemap": "node scripts/check-sitemap.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

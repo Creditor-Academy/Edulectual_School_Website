@@ -1,9 +1,6 @@
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-
-const GOOGLE_SCRIPT_URL =
-  import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL ||
-  "https://script.google.com/macros/s/AKfycbyrjTGlz4-LeQHSyaei5LW7bWzs5AMYYk-qxPRh6g9vZV9dO-JdsG4zeJ1nKbhtRWJTYw/exec";
+import { ENQUIRY_FORM_SOURCE, submitEnquiry } from "../lib/submitEnquiry";
 
 function EnquiryForm() {
   const [formData, setFormData] = useState({
@@ -18,7 +15,6 @@ function EnquiryForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
-  const awaitingReply = useRef(false);
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -29,28 +25,33 @@ function EnquiryForm() {
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
+    e.preventDefault();
     if (!consent) {
-      e.preventDefault();
       setError("Please accept the terms and privacy policy.");
-      return;
-    }
-
-    if (!GOOGLE_SCRIPT_URL) {
-      e.preventDefault();
-      setError("This form is not connected yet. Please try again later.");
       return;
     }
 
     setError("");
     setIsSubmitting(true);
-    awaitingReply.current = true;
-  };
-
-  const handleFrameLoad = () => {
-    if (!awaitingReply.current) return;
-    awaitingReply.current = false;
+    const result = await submitEnquiry({
+      firstName: formData.firstName,
+      lastName: formData.lastName,
+      countryCode: formData.countryCode,
+      phone: formData.phone,
+      email: formData.email,
+      consent: "Yes",
+      source: ENQUIRY_FORM_SOURCE,
+    });
     setIsSubmitting(false);
+
+    if (!result.ok) {
+      setError(
+        `${result.message} Email admin@lmsathena.com or use the phone numbers on the contact page.`
+      );
+      return;
+    }
+
     setSubmitted(true);
     setFormData({
       firstName: "",
@@ -92,15 +93,9 @@ function EnquiryForm() {
 
   return (
     <form
-      action={GOOGLE_SCRIPT_URL}
-      method="POST"
-      target="enquiry-sheets-frame"
       onSubmit={handleSubmit}
       className="flex flex-col"
     >
-          <input type="hidden" name="consent" value={consent ? "Yes" : ""} />
-          <input type="hidden" name="source" value="Edulectual Website Enquiry Form" />
-
           <div className="flex flex-col gap-3">
           <fieldset className="min-w-0">
             <legend className="mb-1 text-xs font-bold text-slate-800">
@@ -229,12 +224,6 @@ function EnquiryForm() {
             {isSubmitting ? "Sending…" : "Enquire now"}
             {!isSubmitting && <ArrowRight size={18} />}
           </button>
-      <iframe
-        name="enquiry-sheets-frame"
-        title="Enquiry submission"
-        className="hidden"
-        onLoad={handleFrameLoad}
-      />
     </form>
   );
 }

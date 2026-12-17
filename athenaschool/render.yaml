@@ -5,6 +5,27 @@ services:
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
     routes:
+      - type: redirect
+        source: /admissions
+        destination: /apply-now
+      - type: redirect
+        source: /cambridge-international
+        destination: /cambridge-international-uk
+      - type: redirect
+        source: /edexcel-international
+        destination: /edexcel-uk
+      - type: redirect
+        source: /learning-approach
+        destination: /how-it-works
+      - type: redirect
+        source: /our-team
+        destination: /meet-our-academic-crew
+      - type: redirect
+        source: /student-life
+        destination: /learning-culture
+      - type: redirect
+        source: /testimonials
+        destination: /wall-of-love
       - type: rewrite
         source: /*
         destination: /index.html
