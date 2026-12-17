@@ -8,7 +8,7 @@ Make the K12 school site self-reference https://k12onlineschool.edulectual.com, 
 - [ ] Unknown URLs have a 404 page and nginx returns 404
 - [ ] JSON-LD: EducationalOrganization sitewide, Course on programme pages, FAQPage on /faq
 - [ ] VITE_GTM_ID renders nothing when unset
-- [ ] Contact email admin@lmsathena.com is unchanged
+- [ ] Public contact email is hr@edulectual.com
 ## Files touched (only these are relevant)
 - athenaschool/src/config/site.js, siteUrl.js – configurable origin
 - athenaschool/src/components/SEO.jsx, RouteHead.jsx, StructuredData.jsx – head tags and JSON-LD
@@ -29,4 +29,4 @@ Not done: deploy, GTM ID, and Search Console submission (team).
 ## Next step (one, concrete)
 Team Lead review. Do not merge from this branch until the nginx config is deployed with the existing certificate paths.
 ## Open questions
-- Team must confirm admin@lmsathena.com and supply VITE_GTM_ID.
+- Team supplies VITE_GTM_ID and VITE_GSC_VERIFICATION when those accounts are ready.

@@ -13,6 +13,14 @@ export function applySiteUrl(text, siteUrl) {
 }
 
 const GTM_ID = /^GTM-[A-Z0-9]+$/;
+const GSC_TOKEN = /^[A-Za-z0-9_-]{8,128}$/;
+
+/** Search Console content value only. Empty when missing or not a token. */
+export function gscVerificationMeta(token) {
+  const value = String(token || "").trim();
+  if (!value || !GSC_TOKEN.test(value)) return "";
+  return `<meta name="google-site-verification" content="${value}" />`;
+}
 
 /** Official container snippet. Empty when the id is missing or not a container id. */
 export function gtmSnippet(id) {
@@ -35,16 +43,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   return { head, body };
 }
 
-export function siteUrlPlugin(siteUrl, gtmId = "") {
+export function siteUrlPlugin(siteUrl, gtmId = "", gscToken = "") {
   const gtm = gtmSnippet(gtmId);
+  const gsc = gscVerificationMeta(gscToken);
   if (String(gtmId || "").trim() && !gtm.head) {
     console.warn("VITE_GTM_ID is not a GTM container ID, so no tag was added.");
+  }
+  if (String(gscToken || "").trim() && !gsc) {
+    console.warn("VITE_GSC_VERIFICATION is not a Search Console token, so no meta tag was added.");
   }
 
   return {
     name: "site-url",
     transformIndexHtml(html) {
       let next = applySiteUrl(html, siteUrl);
+      if (gsc) next = next.replace("</head>", `${gsc}\n</head>`);
       if (!gtm.head) return next;
       next = next.replace("</head>", `${gtm.head}\n</head>`);
       next = next.replace("<body>", `<body>\n${gtm.body}`);

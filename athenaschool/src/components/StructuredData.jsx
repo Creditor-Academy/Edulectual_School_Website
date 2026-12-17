@@ -31,7 +31,7 @@ export function OrganizationJsonLd() {
     url: `${siteUrl}/`,
     description:
       "Edulectual K12 Online School is an online school offering live, teacher-led education from Nursery to Grade 12.",
-    email: "admin@lmsathena.com",
+    email: "hr@edulectual.com",
     telephone: ["+91 98117 73207", "+1 (425) 400-9246"],
     areaServed: [
       "India",

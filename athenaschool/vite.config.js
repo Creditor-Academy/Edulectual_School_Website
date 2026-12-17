@@ -23,7 +23,7 @@ export default defineConfig(({ mode }) => {
 
     tailwindcss(),
 
-    siteUrlPlugin(siteUrl, env.VITE_GTM_ID || ""),
+    siteUrlPlugin(siteUrl, env.VITE_GTM_ID || "", env.VITE_GSC_VERIFICATION || ""),
 
     visualizer({
 
