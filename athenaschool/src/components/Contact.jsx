@@ -86,7 +86,7 @@ const Contact = () => {
       setError(
         submitError instanceof Error
           ? submitError.message
-          : "We could not send your enquiry. Please try again, or email admin@lmsathena.com."
+          : "We could not send your enquiry. Please try again, or email hr@edulectual.com."
       );
     } finally {
       submittingRef.current = false;
@@ -277,10 +277,10 @@ const Contact = () => {
                     Email
                   </p>
                   <a
-                    href="mailto:admin@lmsathena.com"
+                    href="mailto:hr@edulectual.com"
                     className="text-slate-800 font-semibold hover:text-blue-600 transition-colors break-all"
                   >
-                    admin@lmsathena.com
+                    hr@edulectual.com
                   </a>
                 </div>
 
@@ -315,11 +315,11 @@ const Contact = () => {
               </p>
 
               <a
-                href="mailto:admin@lmsathena.com"
+                href="mailto:hr@edulectual.com"
                 className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
               >
                 <Mail className="w-5 h-5 shrink-0" />
-                admin@lmsathena.com
+                hr@edulectual.com
               </a>
             </div>
 
@@ -621,7 +621,7 @@ const Contact = () => {
                 </div>
 
                 <p className="text-slate-600 leading-relaxed">
-                  We reply on working days. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA), or email admin@lmsathena.com.
+                  We reply on working days. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA), or email hr@edulectual.com.
                 </p>
               </div>
 

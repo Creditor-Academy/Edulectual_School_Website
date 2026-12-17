@@ -60,7 +60,7 @@ function EnquiryForm() {
       setError(
         submitError instanceof Error
           ? submitError.message
-          : "We could not send your enquiry. Please try again, or email admin@lmsathena.com."
+          : "We could not send your enquiry. Please try again, or email hr@edulectual.com."
       );
     } finally {
       setIsSubmitting(false);

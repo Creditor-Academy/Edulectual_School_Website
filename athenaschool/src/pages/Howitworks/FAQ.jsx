@@ -334,8 +334,36 @@ const FAQ = () => {
     setSearchTerm("");
   };
 
+  const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: Object.values(categories)
+      .flatMap((category) => category.questions)
+      .filter(
+        (item) =>
+          item?.question &&
+          item?.answer &&
+          !/\[PLACEHOLDER/i.test(item.question) &&
+          !/\[PLACEHOLDER/i.test(item.answer)
+      )
+      .map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+  };
+
   return (
     <div className="faq-page">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqStructuredData).replace(/</g, "\\u003c"),
+        }}
+      />
       {/* Hero */}
       <section className="faq-hero">
         <div className="faq-blob faq-blob-one" />

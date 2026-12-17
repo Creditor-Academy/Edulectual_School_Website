@@ -12,7 +12,8 @@ import { resolveSiteUrl, siteUrlPlugin } from "./scripts/site-url.mjs";
 
 export default defineConfig(({ mode }) => {
 
-  const siteUrl = resolveSiteUrl(loadEnv(mode, process.cwd(), ""));
+  const env = loadEnv(mode, process.cwd(), "");
+  const siteUrl = resolveSiteUrl(env);
 
   return {
 
@@ -22,7 +23,7 @@ export default defineConfig(({ mode }) => {
 
     tailwindcss(),
 
-    siteUrlPlugin(siteUrl),
+    siteUrlPlugin(siteUrl, env.VITE_GTM_ID || "", env.VITE_GSC_VERIFICATION || ""),
 
     visualizer({
 
@@ -78,7 +79,9 @@ export default defineConfig(({ mode }) => {
 
       treeshake: {
 
-        moduleSideEffects: false,
+        moduleSideEffects(id) {
+          return id.includes("node_modules/react/");
+        },
 
         propertyReadSideEffects: false,
 

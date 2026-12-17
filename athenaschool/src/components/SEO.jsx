@@ -1,6 +1,14 @@
-import React from "react";
+import React, { useLayoutEffect } from "react";
 import { Helmet } from "react-helmet-async";
-import { SITE_URL } from "../config/siteUrl";
+import { currentSiteUrl } from "../config/siteUrl";
+
+function activePath(path) {
+  const fallback = path && path.startsWith("/") ? path : `/${path || ""}`;
+  if (typeof window === "undefined") return fallback || "/";
+  const live = window.location.pathname || fallback;
+  if (live.length > 1 && live.endsWith("/")) return live.slice(0, -1);
+  return live || "/";
+}
 
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",
@@ -10,27 +18,32 @@ const SEO = ({
 
   path = "/",
 
-  image = "/og-image.jpg",
+  image = "/assets/images/hero.jpg",
 
   noindex = false,
   noCanonical = false,
 }) => {
 
-  // Generate a clean, absolute URL.
-  const normalizedPath = path.startsWith("/")
-    ? path
-    : `/${path}`;
+  const siteUrl = currentSiteUrl();
+  const normalizedPath = activePath(path);
 
   const canonicalURL =
-    `${SITE_URL}${normalizedPath === "/" ? "/" : normalizedPath}`;
+    `${siteUrl}${normalizedPath === "/" ? "/" : normalizedPath}`;
 
   const imageURL = image.startsWith("http")
     ? image
-    : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+    : `${siteUrl}${image.startsWith("/") ? image : `/${image}`}`;
 
   const robotsContent = noindex
     ? "noindex, nofollow"
     : "index, follow";
+
+  useLayoutEffect(() => {
+    document.documentElement.dataset.pageSeo = "1";
+    return () => {
+      delete document.documentElement.dataset.pageSeo;
+    };
+  });
 
   return (
     <Helmet>
