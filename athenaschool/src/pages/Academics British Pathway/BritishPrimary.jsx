@@ -504,7 +504,7 @@ const BritishPrimary = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-[#14215B] mt-4 mb-5">
               Learning Beyond the Screen
             </h2>
-            <p className="text-gray-600 text-lg">
+            <p className="text-gray-600 ">
               We combine live instruction, independent activities and
               collaborative learning to create a balanced online school
               experience.
@@ -550,7 +550,7 @@ const BritishPrimary = () => {
               Assessment
             </h2>
 
-            <p className="text-gray-600 text-lg leading-relaxed">
+            <p className="text-gray-600 mx-auto text-lg leading-relaxed">
               We believe assessment is an essential part of understanding
               every child's learning journey. Our teachers continuously
               monitor progress and provide feedback to support improvement.
@@ -632,7 +632,7 @@ const BritishPrimary = () => {
               Fee Information
             </span>
 
-            <h2 className="text-3xl md:text-4xl font-bold text-[#14215B] mt-4 mb-5">
+            <h2 className="text-3xl  font-bold text-[#14215B] mt-4 mb-5">
               Indicative Tuition Fees for 2027-28
             </h2>
 

@@ -257,7 +257,7 @@ const Middle = () => {
               Subjects
             </h2>
 
-            <p className="mt-4 leading-7 text-[#68769B]">
+            <p className="mx-auto leading-relaxed text-gray-600 mt-4 w-fulltext-[#68769B]">
               A broad range of subjects helps students build knowledge,
               confidence and the foundations for senior school.
             </p>

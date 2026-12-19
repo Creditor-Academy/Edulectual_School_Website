@@ -440,7 +440,7 @@ const PrePrimary = () => {
               The Three Years
             </h2>
 
-            <p className="mx-auto mt-4 max-w-3xl text-lg leading-relaxed text-gray-600">
+            <p className="mx-auto leading-relaxed text-gray-600">
               Each year builds on the previous one, helping children develop
               confidence, independence and foundational academic skills.
             </p>
@@ -657,7 +657,7 @@ const PrePrimary = () => {
               How Parents Can Help
             </h2>
 
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            <p className="mx-auto leading-relaxed text-gray-600">
               Your involvement helps your child feel comfortable, supported and
               confident in their online learning environment.
             </p>

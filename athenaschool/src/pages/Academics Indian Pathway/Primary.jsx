@@ -312,7 +312,7 @@ const Primary = () => {
               Subjects
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-slate-600">
+            <p className="mx-auto text-slate-600">
               A balanced learning experience that builds strong academic
               foundations while making room for creativity and curiosity.
             </p>
@@ -355,7 +355,7 @@ const Primary = () => {
               Growing through the primary years
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-slate-600">
+            <p className="mx-auto text-slate-600">
               Children build essential skills step by step, developing
               confidence and greater independence as they progress.
             </p>
@@ -578,8 +578,6 @@ const Primary = () => {
         </div>
       </section>
 
-      <AdmissionsCTA />
-
       {/* Social Highlights */}
       <section className="bg-sky-50 px-5 py-16">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
@@ -630,7 +628,7 @@ const Primary = () => {
 
         </div>
       </section>
-
+<AdmissionsCTA />
     </div>
   );
 };
