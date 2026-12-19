@@ -1,11 +1,11 @@
 # Robots.txt for Edulectual K12 Online School
-# %SITE_URL%
+# https://k12onlineschool.edulectual.com
 
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: %SITE_URL%/sitemap.xml
+Sitemap: https://k12onlineschool.edulectual.com/sitemap.xml
 
 # Crawl delay
 Crawl-delay: 1
