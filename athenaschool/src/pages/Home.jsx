@@ -179,14 +179,13 @@ const Home = () => {
 
   return (
     <main className="g-home overflow-hidden bg-white text-slate-800">
+
       <SEO
         title="Edulectual K12 Online School | Nursery to Grade 12"
         description="Edulectual K12 Online School is an online school offering live, teacher-led education from Nursery to Grade 12."
         path="/"
         noCanonical={true}
       />
-
-
 
       {/* ================= HERO ================= */}
 
@@ -298,7 +297,7 @@ const Home = () => {
 
               {/* FLOATING CLASS BADGE */}
 
-              <div className="absolute left-0 sm:left-[-15px] top-[15%] bg-white rounded-2xl shadow-xl p-3 flex items-center gap-3 max-w-[205px] z-20">
+              <div className="absolute left-0 sm:left-[-15px] top-[15%] bg-white rounded-2xl shadow-xl p-3 flex items-center gap-3 max-w-[205px] z-20 text-left">
 
                 <div className="w-10 h-10 rounded-xl bg-rose-100 flex items-center justify-center shrink-0">
                   <Laptop className="text-rose-500" size={20} />
@@ -317,7 +316,7 @@ const Home = () => {
 
               {/* FLOATING GRADE BADGE */}
 
-              <div className="absolute right-0 sm:right-[-10px] bottom-[15%] bg-white rounded-2xl shadow-xl p-3 flex items-center gap-3 max-w-[210px] z-20">
+              <div className="absolute right-0 sm:right-[-10px] bottom-[15%] bg-white rounded-2xl shadow-xl p-3 flex items-center gap-3 max-w-[210px] z-20 text-left">
 
                 <div className="w-10 h-10 rounded-xl bg-yellow-100 flex items-center justify-center shrink-0">
                   <GraduationCap className="text-yellow-600" size={20} />
@@ -371,7 +370,7 @@ const Home = () => {
 
             {/* BRITISH PATHWAY */}
 
-            <article className="group bg-white border border-slate-200 rounded-[2rem] overflow-hidden hover:shadow-2xl hover:shadow-blue-100 transition duration-300">
+            <article className="group bg-white border border-slate-200 rounded-[2rem] overflow-hidden text-left hover:shadow-2xl hover:shadow-blue-100 transition duration-300">
 
               <div className="relative h-72 overflow-hidden">
 
@@ -388,7 +387,7 @@ const Home = () => {
 
               </div>
 
-              <div className="p-7 lg:p-9">
+              <div className="p-7 lg:p-9 text-left">
 
                 <h3 className="text-2xl font-extrabold text-slate-900">
                   Pearson Edexcel British pathway
@@ -405,7 +404,10 @@ const Home = () => {
                     "International A Levels",
                     "Live online teaching",
                   ].map((item) => (
-                    <div key={item} className="flex items-center gap-2 bg-blue-50 rounded-xl p-3 text-sm font-medium text-slate-700">
+                    <div
+                      key={item}
+                      className="flex items-center gap-2 bg-blue-50 rounded-xl p-3 text-sm font-medium text-slate-700 text-left"
+                    >
                       <CheckCircle2 size={17} className="text-blue-600 shrink-0" />
                       {item}
                     </div>
@@ -435,7 +437,7 @@ const Home = () => {
 
             {/* INDIAN PATHWAY */}
 
-            <article className="group bg-white border border-slate-200 rounded-[2rem] overflow-hidden hover:shadow-2xl hover:shadow-orange-100 transition duration-300">
+            <article className="group bg-white border border-slate-200 rounded-[2rem] overflow-hidden text-left hover:shadow-2xl hover:shadow-orange-100 transition duration-300">
 
               <div className="relative h-72 overflow-hidden">
 
@@ -452,7 +454,7 @@ const Home = () => {
 
               </div>
 
-              <div className="p-7 lg:p-9">
+              <div className="p-7 lg:p-9 text-left">
 
                 <h3 className="text-2xl font-extrabold text-slate-900">
                   Indian curriculum pathway (NIOS)
@@ -469,7 +471,10 @@ const Home = () => {
                     "NIOS Senior Secondary",
                     "Live online teaching",
                   ].map((item) => (
-                    <div key={item} className="flex items-center gap-2 bg-orange-50 rounded-xl p-3 text-sm font-medium text-slate-700">
+                    <div
+                      key={item}
+                      className="flex items-center gap-2 bg-orange-50 rounded-xl p-3 text-sm font-medium text-slate-700 text-left"
+                    >
                       <CheckCircle2 size={17} className="text-orange-600 shrink-0" />
                       {item}
                     </div>
@@ -528,7 +533,7 @@ const Home = () => {
               A flexible school, built around real life.
             </h2>
 
-            <p className="text-slate-600 leading-7 mt-5">
+            <p className="text-slate-600 leading-7 mt-4">
               Flexible learning, structured teaching and a connected learning environment designed around your child's educational journey.
             </p>
 
@@ -542,32 +547,39 @@ const Home = () => {
               return (
                 <article
                   key={benefit.title}
-                  className="bg-white p-7 lg:p-8 rounded-[1.75rem] border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300"
+                  className="bg-white p-7 lg:p-8 rounded-[1.75rem] border border-slate-100 text-left hover:shadow-xl hover:-translate-y-1 transition duration-300"
                 >
-                  <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 ${
-                    index % 3 === 0
-                      ? "bg-blue-100 text-blue-600"
-                      : index % 3 === 1
-                        ? "bg-yellow-100 text-yellow-600"
-                        : "bg-emerald-100 text-emerald-600"
-                  }`}>
+
+                  <div
+                    className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 ${
+                      index % 3 === 0
+                        ? "bg-blue-100 text-blue-600"
+                        : index % 3 === 1
+                          ? "bg-yellow-100 text-yellow-600"
+                          : "bg-emerald-100 text-emerald-600"
+                    }`}
+                  >
                     <Icon size={26} />
                   </div>
 
-                  <h3 className="text-xl font-bold text-slate-900">
+                  <h3 className="text-xl font-bold text-slate-900 text-left">
                     {benefit.title}
                   </h3>
 
-                  <p className="text-slate-600 leading-7 mt-3">
+                  <p className="text-slate-600 leading-7 mt-3 text-left">
                     {benefit.text}
                   </p>
 
                   {benefit.link && (
-                    <Link to={benefit.link} className="inline-flex items-center gap-2 text-blue-600 font-bold mt-5">
+                    <Link
+                      to={benefit.link}
+                      className="inline-flex items-center gap-2 text-blue-600 font-bold mt-5"
+                    >
                       {benefit.linkText}
                       <ArrowRight size={16} />
                     </Link>
                   )}
+
                 </article>
               );
             })}
@@ -592,9 +604,11 @@ const Home = () => {
             <h2 className="text-center text-3xl lg:text-4xl font-extrabold text-slate-900 mt-4">
               Growing through every stage of learning.
             </h2>
-            <p className="text-center text-slate-600 leading-7 mt-5">
+
+            <p className="text-slate-600 leading-7 mt-5">
               Early Years (Nursery and Kindergarten) builds language, number sense and confidence through short, playful sessions. Primary (Grades 1–5) develops strong reading, writing and maths. Lower Secondary or Middle School (Grades 6–8) broadens into science, humanities, languages and computing. In Grades 9–12, students prepare for International GCSE and A Level, or for NIOS Secondary and Senior Secondary exams.
             </p>
+
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-12">
@@ -602,8 +616,9 @@ const Home = () => {
             {stages.map((stage) => (
               <article
                 key={stage.number}
-                className="group flex flex-col rounded-3xl border border-slate-200 bg-white overflow-hidden hover:shadow-xl transition duration-300"
+                className="group flex flex-col rounded-3xl border border-slate-200 bg-white overflow-hidden text-left hover:shadow-xl transition duration-300"
               >
+
                 <div className="relative h-40 overflow-hidden">
                   <img
                     src={stage.image}
@@ -617,25 +632,37 @@ const Home = () => {
                   </div>
                 </div>
 
-                <div className="flex flex-1 flex-col p-4">
-                  <h3 className="min-h-[2.6em] text-base font-extrabold leading-snug text-slate-900">
+                <div className="flex flex-1 flex-col p-4 text-left">
+
+                  <h3 className="min-h-[2.6em] text-base font-extrabold leading-snug text-slate-900 text-left">
                     {stage.title}
                   </h3>
 
-                  <p className="mt-1 text-xs font-semibold text-blue-600">
+                  <p className="mt-1 text-xs font-semibold text-blue-600 text-left">
                     {stage.grades}
                   </p>
 
-                  <div className="mt-4 space-y-2 border-t border-slate-100 pt-3">
+                  <div className="mt-4 space-y-2 border-t border-slate-100 pt-3 text-left">
+
                     {stage.details.map((detail, index) => (
-                      <p key={`${stage.number}-${index}`} className="text-xs leading-5 text-slate-600">
-                        <span className="font-bold text-slate-800">{detail.label}</span>
+                      <p
+                        key={`${stage.number}-${index}`}
+                        className="text-xs leading-5 text-slate-600 text-left"
+                      >
+                        <span className="font-bold text-slate-800">
+                          {detail.label}
+                        </span>
+
                         <span className="text-slate-300"> · </span>
+
                         {detail.text}
                       </p>
                     ))}
+
                   </div>
+
                 </div>
+
               </article>
             ))}
 
@@ -662,7 +689,7 @@ const Home = () => {
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
 
-            <div>
+            <div className="text-left">
 
               <span className="text-blue-600 text-sm font-bold uppercase tracking-[0.15em]">
                 Fees in ₹ and $
@@ -672,17 +699,20 @@ const Home = () => {
                 A clear starting point for your child's education.
               </h2>
 
-              <p className="text-slate-600 leading-7 mt-5">
+              <p className="text-slate-600 leading-7 mt-4 text-left">
                 Annual tuition depends on your child's grade, pathway and country. Fees start from <span className="font-bold text-slate-900">₹71,000</span> a year in India and <span className="font-bold text-slate-900">USD 2,200</span> a year for international families; see the fees page for every stage. Founding families who enrol by 31 March 2027 receive 25% off year-one tuition with fees locked for three years, and every family can start with a free 2-week trial class. Discounts can be combined up to a maximum of 35%.
               </p>
 
               <div className="flex flex-wrap gap-3 mt-6">
+
                 <div className="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-bold">
                   🇮🇳 India: INR ₹
                 </div>
+
                 <div className="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-bold">
                   🌍 International: USD $
                 </div>
+
               </div>
 
               <Link
@@ -695,40 +725,64 @@ const Home = () => {
 
             </div>
 
-            <div className="bg-white rounded-[2rem] border border-slate-200 shadow-xl overflow-hidden">
+            {/* FEES CARD */}
 
-              <div className="bg-blue-950 text-white p-6">
+            <div className="bg-white rounded-[2rem] border border-slate-200 shadow-xl overflow-hidden text-left">
+
+              <div className="bg-blue-950 text-white p-6 text-left">
+
                 <div className="text-sm text-blue-200 font-semibold">
                   ANNUAL TUITION · 2027–28
                 </div>
-                <h3 className="home-fees-highlight text-xl font-bold mt-2">
+
+                <h3 className="home-fees-highlight text-xl font-bold mt-2 text-left">
                   Founding families save 25% in year 1
                 </h3>
+
               </div>
 
-              <div className="divide-y divide-slate-100">
+              <div className="divide-y divide-slate-100 text-left">
+
                 {feeRows.map((row) => (
-                  <div key={row.grade} className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 p-5 hover:bg-slate-50 transition">
-                    <div className="font-bold text-slate-800">
+                  <div
+                    key={row.grade}
+                    className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 p-5 hover:bg-slate-50 transition text-left"
+                  >
+
+                    <div className="font-bold text-slate-800 text-left">
                       {row.grade}
                     </div>
 
                     <div className="flex gap-4">
-                      <div className="bg-blue-50 rounded-xl px-4 py-3 min-w-[110px]">
-                        <div className="text-xs text-blue-600 font-bold">INR</div>
-                        <div className="font-extrabold text-slate-900">{row.inr}</div>
+
+                      <div className="bg-blue-50 rounded-xl px-4 py-3 min-w-[110px] text-left">
+                        <div className="text-xs text-blue-600 font-bold">
+                          INR
+                        </div>
+
+                        <div className="font-extrabold text-slate-900">
+                          {row.inr}
+                        </div>
                       </div>
 
-                      <div className="bg-emerald-50 rounded-xl px-4 py-3 min-w-[110px]">
-                        <div className="text-xs text-emerald-600 font-bold">USD</div>
-                        <div className="font-extrabold text-slate-900">{row.usd}</div>
+                      <div className="bg-emerald-50 rounded-xl px-4 py-3 min-w-[110px] text-left">
+                        <div className="text-xs text-emerald-600 font-bold">
+                          USD
+                        </div>
+
+                        <div className="font-extrabold text-slate-900">
+                          {row.usd}
+                        </div>
                       </div>
+
                     </div>
+
                   </div>
                 ))}
+
               </div>
 
-              <div className="p-5 bg-slate-50 text-sm text-slate-500 leading-6">
+              <div className="p-5 bg-slate-50 text-sm text-slate-500 leading-6 text-left">
                 INR = Indian pathway in India (Edexcel pathway from ₹1,02,000). USD = international families (UK, US, Canada, Australia). Exam entry fees are paid separately.
               </div>
 
@@ -748,24 +802,29 @@ const Home = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
 
             <div className="relative">
+
               <div className="absolute inset-4 bg-emerald-200 rounded-[2.5rem] rotate-3" />
 
               <div className="relative h-[416px] rounded-[2.5rem] overflow-hidden border-[8px] border-white shadow-xl">
+
                 <img
                   src="/assets/images/girls-wave.jpg"
                   alt="Two girls waving to their class on a laptop"
                   loading="lazy"
                   className="home-trial-image w-full h-full object-cover"
                 />
+
               </div>
 
               <div className="absolute -bottom-5 right-5 bg-white rounded-2xl shadow-xl px-5 py-4 font-bold text-emerald-700 flex items-center gap-3">
                 <CheckCircle2 size={22} />
                 Free 2-week trial
               </div>
+
             </div>
 
             <div>
+
               <span className="text-emerald-700 text-sm font-bold uppercase tracking-[0.15em]">
                 Try it first
               </span>
@@ -779,6 +838,7 @@ const Home = () => {
               </p>
 
               <div className="flex flex-wrap gap-4 mt-8">
+
                 <Link
                   to="/apply-now#free-trial"
                   className="home-free-trial-link inline-flex items-center gap-3 bg-blue-600 px-6 py-4 rounded-2xl font-bold transition free-trial-cta trial-cta-no-hover"
@@ -793,7 +853,9 @@ const Home = () => {
                 >
                   How online school works
                 </Link>
+
               </div>
+
             </div>
 
           </div>
@@ -824,6 +886,7 @@ const Home = () => {
               </p>
 
               <div className="flex flex-col gap-3 mt-8">
+
                 {[
                   { label: "Compare the British and Indian pathways", to: "/pathway" },
                   { label: "Online school fees for 2027–28", to: "/fees" },
@@ -834,65 +897,81 @@ const Home = () => {
                   <Link
                     key={item.to}
                     to={item.to}
-                    className="flex items-center justify-between gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-100 hover:text-blue-600 transition"
+                    className="flex items-center justify-between gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl text-sm font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-100 hover:text-blue-600 transition text-left"
                   >
                     {item.label}
                     <ArrowRight size={16} />
                   </Link>
                 ))}
+
               </div>
 
-              <Link to="/faq" className="inline-flex items-center gap-2 mt-8 text-blue-600 font-bold">
+              <Link
+                to="/faq"
+                className="inline-flex items-center gap-2 mt-8 text-blue-600 font-bold"
+              >
                 View all FAQs
                 <ArrowRight size={18} />
               </Link>
 
             </div>
 
-            <div className="space-y-4">
+            {/* FAQ CARDS */}
+
+            <div className="space-y-4 text-left">
+
               {faqs.map((faq, index) => (
                 <div
                   key={faq.question}
-                  className={`border rounded-2xl overflow-hidden transition ${
+                  className={`border rounded-2xl overflow-hidden text-left transition ${
                     openFaq === index
                       ? "border-blue-200 bg-blue-50/50 shadow-sm"
                       : "border-slate-200 bg-white"
                   }`}
                 >
+
                   <button
                     type="button"
                     onClick={() => toggleFaq(index)}
                     aria-expanded={openFaq === index}
                     className="w-full flex items-center justify-between gap-5 p-5 lg:p-6 text-left"
                   >
-                    <span className="font-bold text-slate-900">
+
+                    <span className="font-bold text-slate-900 text-left">
                       {faq.question}
                     </span>
 
-                    <span className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition ${
-                      openFaq === index
-                        ? "bg-blue-600 text-white rotate-180"
-                        : "bg-slate-100 text-slate-500"
-                    }`}>
+                    <span
+                      className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition ${
+                        openFaq === index
+                          ? "bg-blue-600 text-white rotate-180"
+                          : "bg-slate-100 text-slate-500"
+                      }`}
+                    >
                       <ChevronDown size={18} />
                     </span>
+
                   </button>
 
                   {openFaq === index && (
-                    <div className="px-5 lg:px-6 pb-6">
-                      <p className="text-slate-600 leading-7">
+                    <div className="px-5 lg:px-6 pb-6 text-left">
+                      <p className="text-slate-600 leading-7 text-left">
                         {faq.answer}
                       </p>
                     </div>
                   )}
+
                 </div>
               ))}
+
             </div>
 
           </div>
 
         </div>
       </section>
+
+      {/* ================= ADMISSIONS CTA ================= */}
 
       <AdmissionsCTA />
 
