@@ -191,7 +191,7 @@ export default function BatchTimings() {
         <div className="bt-container">
           <div className="bt-section-intro">
             <h2>Batches by Region</h2>
-            <p>
+            <p text-lg max-w-full>
               Explore our live class batches across different regions and time
               zones. Choose the schedule that works best for your family.
             </p>

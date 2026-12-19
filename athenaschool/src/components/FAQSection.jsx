@@ -7,7 +7,7 @@ import {
   GraduationCap,
   Laptop,
   CreditCard,
-  ShieldCheck,
+  ArrowRight,
 } from "lucide-react";
 import { pathwayContent } from "../data/pathwayContent";
 
@@ -103,7 +103,6 @@ const FAQSection = () => {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  // Match existing FAQ data by question where possible
   const getFaqContent = (question) => {
     const existingFaq = pathwayContent?.faqs?.find(
       (faq) => faq.question.toLowerCase() === question.toLowerCase()
@@ -118,8 +117,8 @@ const FAQSection = () => {
   let faqIndex = 0;
 
   return (
-    <section className="bg-[#FFF7F0] py-20 px-6 md:px-10">
-      <div className="max-w-5xl mx-auto">
+    <section className="bg-[#FFF7F0] px-6 py-20 md:px-10">
+      <div className="mx-auto max-w-5xl">
 
         {/* FAQ Categories */}
         <div className="space-y-12">
@@ -130,14 +129,14 @@ const FAQSection = () => {
               <div key={categoryIndex}>
 
                 {/* Category Heading */}
-                <div className="flex items-center gap-3 mb-5">
+                <div className="mb-5 flex items-center gap-3">
                   <div
-                    className={`w-9 h-9 rounded-lg ${category.color} flex items-center justify-center text-white`}
+                    className={`flex h-9 w-9 items-center justify-center rounded-lg ${category.color} text-white`}
                   >
                     <Icon size={18} />
                   </div>
 
-                  <h3 className="text-xl md:text-2xl font-bold text-blue-950">
+                  <h3 className="text-xl font-bold text-blue-950 md:text-2xl">
                     {category.title}
                   </h3>
                 </div>
@@ -151,7 +150,7 @@ const FAQSection = () => {
                     return (
                       <div
                         key={questionIndex}
-                        className={`bg-white rounded-xl border transition-all duration-300 ${
+                        className={`rounded-xl border bg-white transition-all duration-300 ${
                           isOpen
                             ? "border-yellow-300 shadow-md"
                             : "border-slate-100 shadow-sm"
@@ -159,14 +158,15 @@ const FAQSection = () => {
                       >
                         <button
                           onClick={() => toggleFaq(currentIndex)}
-                          className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left"
+                          aria-expanded={isOpen}
+                          className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                         >
-                          <span className="font-semibold text-blue-950 text-sm md:text-base">
+                          <span className="text-sm font-semibold text-blue-950 md:text-base">
                             {question}
                           </span>
 
                           <div
-                            className={`w-7 h-7 shrink-0 rounded-full flex items-center justify-center ${
+                            className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full ${
                               isOpen
                                 ? "bg-yellow-400 text-blue-950"
                                 : "bg-sky-50 text-blue-600"
@@ -181,7 +181,7 @@ const FAQSection = () => {
                         </button>
 
                         {isOpen && (
-                          <div className="px-5 pb-5 pt-1 text-sm leading-relaxed text-gray-600 animate-fadeIn">
+                          <div className="animate-fadeIn px-5 pb-5 pt-1 text-sm leading-relaxed text-gray-600">
                             {getFaqContent(question)}
                           </div>
                         )}
@@ -196,7 +196,7 @@ const FAQSection = () => {
 
         {/* Explore More */}
         <div className="mt-16">
-          <h4 className="text-sm font-bold text-blue-950 mb-4">
+          <h4 className="mb-4 text-sm font-bold text-blue-950">
             Explore more
           </h4>
 
@@ -210,8 +210,14 @@ const FAQSection = () => {
             ].map((item, index) => (
               <a
                 key={index}
-                href={["/about", "/programmes", "/fees", "/how-it-works", "/contact"][index]}
-                className="px-5 py-2 bg-white rounded-full text-xs font-semibold text-blue-950 shadow-sm hover:bg-blue-50 hover:text-blue-600 transition"
+                href={[
+                  "/about",
+                  "/programmes",
+                  "/fees",
+                  "/how-it-works",
+                  "/contact",
+                ][index]}
+                className="rounded-full bg-white px-5 py-2 text-xs font-semibold text-blue-950 shadow-sm transition hover:bg-blue-50 hover:text-blue-600"
               >
                 {item}
               </a>
@@ -219,45 +225,46 @@ const FAQSection = () => {
           </div>
         </div>
 
-        {/* Still Have a Question CTA */}
-        <div className="mt-16 rounded-3xl overflow-hidden bg-gradient-to-r from-blue-700 to-teal-700 text-white p-8 md:p-12">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+        {/* STILL HAVE A QUESTION - REDESIGNED CTA */}
+        <div className="mt-16 overflow-hidden rounded-[2rem] bg-gradient-to-r from-[#1764E8] via-[#0879B5] to-[#078778] px-7 py-12 text-white shadow-xl shadow-blue-100/50 sm:px-10 md:px-12 md:py-16">
+
+          <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+
+            {/* LEFT CONTENT */}
+            <div className="max-w-3xl">
+
+              <span className="mb-5 inline-block text-xs font-extrabold uppercase tracking-[0.2em] text-yellow-300 sm:text-sm">
+                WE'RE HERE TO HELP
+              </span>
+
+              <h2 className="mb-4 font-[Fredoka,sans-serif] text-3xl font-bold leading-tight text-white sm:text-4xl md:text-[42px]">
                 Still have a question?
               </h2>
 
-              <p className="text-white/90 max-w-xl leading-relaxed">
-                If you haven't found the answer you're looking for,
-                our admissions team is happy to help you.
-              </p>
+             <p className="max-w-2xl leading-7 text-'#fff' sm:text-lg md:text-xl">
+  If you haven't found the answer you're looking for,
+  our admissions team is happy to help you.
+</p>
 
-              <div className="flex flex-wrap gap-4 mt-6">
-                <a
-                  href="/contact"
-                  className="px-6 py-3 rounded-full bg-yellow-400 text-blue-950 font-bold text-sm hover:bg-yellow-300 transition"
-                >
-                  Contact admissions
-                </a>
-
-                <a
-                  href="/admissions"
-                  className="px-6 py-3 rounded-full border border-white/60 text-white font-bold text-sm hover:bg-white/10 transition apply-2027-28-cta"
-                >
-                  Apply for 2027-28
-                </a>
-              </div>
             </div>
 
-            <div className="w-full md:w-64 text-center">
-              <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                <HelpCircle size={48} className="mx-auto text-yellow-400 mb-3" />
+            {/* RIGHT CTA BUTTON */}
+            <div className="shrink-0">
 
-                <p className="font-semibold">
-                  We're here to help your family.
-                </p>
-              </div>
+              <a
+                href="/contact"
+                className="group inline-flex items-center justify-center gap-4 whitespace-nowrap rounded-full bg-yellow-400 px-8 py-5 text-base font-extrabold text-[#1764D8] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-yellow-300 hover:shadow-xl"
+              >
+                Contact admissions
+
+                <ArrowRight
+                  size={21}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
+              </a>
+
             </div>
+
           </div>
         </div>
 

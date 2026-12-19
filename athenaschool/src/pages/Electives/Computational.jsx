@@ -260,7 +260,7 @@ const Computational = () => {
             <h2 className="text-3xl font-extrabold md:text-4xl">
               The Four Core Ideas
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-[#52648D]">
+            <p className="mx-auto  text-lg text-[#52648D]">
               Four simple ways of thinking that help children tackle challenges
               and become confident problem-solvers.
             </p>
@@ -311,7 +311,7 @@ const Computational = () => {
               What Children Do at Each Stage
             </h2>
 
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-[#52648D]">
+            <p className="mx-auto text-lg text-[#52648D]">
               Coding and computational thinking grow alongside children's
               abilities, starting with playful exploration and progressing
               towards real-world programming.

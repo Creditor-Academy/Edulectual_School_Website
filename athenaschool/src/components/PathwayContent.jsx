@@ -1094,7 +1094,7 @@ const PathwayPage = () => {
               Whichever pathway you choose
             </h2>
 
-            <p className="mt-4 leading-7 text-slate-500">
+            <p className="mt-4 max-w-full leading-7 text-slate-500">
               A consistent online learning experience with teaching,
               guidance and support across both pathways.
             </p>

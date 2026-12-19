@@ -246,7 +246,7 @@ const Programs = () => {
 
         <div className="mx-auto max-w-7xl">
 
-          <div className="mb-10">
+          <div className="mb-10 text-center">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#168477]">
               Learning pathways
             </span>
@@ -255,7 +255,7 @@ const Programs = () => {
               Programmes by stage
             </h2>
 
-            <p className="mt-4 max-w-2xl text-gray-600">
+            <p className="mx-auto mt-4 text-gray-600">
               Choose the learning stage that matches your child's age,
               academic level and educational goals.
             </p>
@@ -355,20 +355,20 @@ const Programs = () => {
 
         <div className="mx-auto max-w-7xl">
 
-          <div className="mb-10">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#168477]">
-              Beyond the curriculum
-            </span>
+          <div className="mb-10 text-center">
+  <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#168477]">
+    Beyond the curriculum
+  </span>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-[#172554] md:text-4xl">
-              Enrichment programmes
-            </h2>
+  <h2 className="mt-3 text-3xl font-extrabold text-[#172554] md:text-4xl">
+    Enrichment programmes
+  </h2>
 
-            <p className="mt-4 max-w-2xl text-gray-600">
-              Opportunities that help children explore their interests,
-              discover new skills and develop beyond academics.
-            </p>
-          </div>
+  <p className="mx-auto text-center text-gray-600">
+    Opportunities that help children explore their interests,
+    discover new skills and develop beyond academics.
+  </p>
+</div>
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
 
@@ -487,7 +487,7 @@ const Programs = () => {
 
         <div className="mx-auto max-w-7xl">
 
-          <div className="mb-7">
+          <div className="mb-7 text-center">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#168477]">
               Programme information
             </span>
