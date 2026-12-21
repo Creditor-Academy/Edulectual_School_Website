@@ -1,15 +1,14 @@
 # Robots.txt for Edulectual K12 Online School
-# %SITE_URL%
+# Production Domain: https://www.edulectual.com
 
 User-agent: *
+
+# Allow search engines to crawl public website pages
 Allow: /
 
-# Sitemap
-Sitemap: %SITE_URL%/sitemap.xml
+# Sitemap location
+Sitemap: https://www.edulectual.com/sitemap.xml
 
-# Crawl delay
-Crawl-delay: 1
-
-# Disallow private areas
+# Disallow private and restricted areas
 Disallow: /api/
 Disallow: /admin/
