@@ -371,7 +371,7 @@ const EarlyYears = () => {
             </h2>
 
             {/* Updated paragraph alignment */}
-            <p className="text-center text-gray-600 text-lg max-w-3xl mx-auto">
+            <p className="text-gray-600 mx-auto">
               Our Early Years curriculum supports children's overall development
               through a variety of engaging and age-appropriate learning
               experiences.
@@ -490,7 +490,7 @@ const EarlyYears = () => {
             </h2>
 
             {/* Updated paragraph alignment */}
-            <p className="text-center text-gray-600 text-lg max-w-3xl mx-auto">
+            <p className="text-gray-600 mx-auto">
               Parents are an important part of the Early Years learning
               experience. Your support helps your child feel comfortable,
               confident and ready to participate.
@@ -532,7 +532,7 @@ const EarlyYears = () => {
               Which Pathway?
             </h2>
 
-            <p className="text-center text-white text-lg max-w-3xl mx-auto">
+            <p className="text-center text-white mx-auto">
               Early Years is the starting point for both of our educational
               pathways, helping children develop the foundations for their
               primary school journey.
@@ -595,7 +595,7 @@ const EarlyYears = () => {
               Fees
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+            <p className="text-gray-600  mx-auto">
               Our indicative 2027-28 tuition fees vary by pathway and country.
               The ranges below are indicative for Nursery to Grade 5, and final
               fees are still to be confirmed.
@@ -705,7 +705,7 @@ const EarlyYears = () => {
               A Typical Early Years Session
             </h2>
 
-            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+            <p className="text-gray-600 mx-auto">
               Each session is designed to keep children engaged through
               interactive activities, storytelling, play and discovery.
             </p>
