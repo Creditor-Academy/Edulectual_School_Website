@@ -6,19 +6,11 @@ import { normalizeSiteUrl } from "../src/config/site.js";
 // Placeholder used in HTML, robots.txt and sitemap.xml
 export const SITE_URL_TOKEN = "%SITE_URL%";
 
-// Official production website URL
-export const SITE_URL = "https://www.edulectual.com";
-
 /**
- * Resolve the website URL from environment variables.
+ * Resolve the website URL from environment variables (defaults to DEFAULT_SITE_URL).
  */
 export function resolveSiteUrl(env = {}) {
-  const configuredUrl =
-    env.VITE_SITE_URL ||
-    process.env.VITE_SITE_URL ||
-    SITE_URL;
-
-  return normalizeSiteUrl(configuredUrl);
+  return normalizeSiteUrl(env.VITE_SITE_URL || process.env.VITE_SITE_URL);
 }
 
 /**

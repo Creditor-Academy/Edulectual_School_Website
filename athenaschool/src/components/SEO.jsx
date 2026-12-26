@@ -18,7 +18,8 @@ const SEO = ({
   jsonLd = [],
 }) => {
 
-  // Generate a clean, absolute URL.
+  // Normalize the production domain and clean path.
+  const baseURL = SITE_URL.replace(/\/+$/, "");
   const normalizedPath = canonicalPath(
     path.startsWith("/") ? path : `/${path}`
   );

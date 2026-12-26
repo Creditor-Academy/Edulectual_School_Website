@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import SEO from "../components/SEO";
+import { Helmet } from "react-helmet-async";
 import { faqJsonLd } from "../seo/routeMeta";
 import AdmissionsCTA from "../components/AdmissionsCTA";
 import {
@@ -178,15 +178,16 @@ const Home = () => {
 
   // ================= MAIN =================
 
+  const homeFaqSchema = faqJsonLd(faqs);
+
   return (
     <main className="g-home overflow-hidden bg-white text-slate-800">
 
-      <SEO
-        title="Edulectual K12 Online School | Nursery to Grade 12"
-        description="Edulectual K12 Online School is an online school offering live, teacher-led education from Nursery to Grade 12."
-        path="/"
-        jsonLd={[faqJsonLd(faqs)]}
-      />
+      {homeFaqSchema && (
+        <Helmet>
+          <script type="application/ld+json">{JSON.stringify(homeFaqSchema)}</script>
+        </Helmet>
+      )}
 
       {/* ================= HERO ================= */}
 

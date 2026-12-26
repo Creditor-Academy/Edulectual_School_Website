@@ -1,7 +1,7 @@
-// Writes public/sitemap.xml from every public route in App.jsx, including aliases.
-// Aliases stay in the sitemap; their canonical tags still point at the main page.
+// Writes public/sitemap.xml from canonical public routes in App.jsx (excluding ALIASES).
 import fs from "node:fs";
 import path from "node:path";
+import { ALIASES } from "../src/seo/routeMeta.js";
 
 const priority = (p) => {
   if (p === "/") return "1.0";
@@ -12,7 +12,7 @@ const priority = (p) => {
 
 const appSource = fs.readFileSync(path.join(process.cwd(), "src/App.jsx"), "utf8");
 const routes = [...new Set([...appSource.matchAll(/path="([^"]+)"/g)].map((match) => match[1]))]
-  .filter((route) => route !== "*")
+  .filter((route) => route !== "*" && !Object.prototype.hasOwnProperty.call(ALIASES, route))
   .sort((a, b) => (a === "/" ? -1 : b === "/" ? 1 : a.localeCompare(b)));
 
 const urls = routes.map(
@@ -27,5 +27,9 @@ const xml =
   urls.join("\n") +
   "\n</urlset>\n";
 
-fs.writeFileSync(path.join(process.cwd(), "public/sitemap.xml"), xml);
+const outPath = path.join(process.cwd(), "public/sitemap.xml");
+const existing = fs.existsSync(outPath) ? fs.readFileSync(outPath, "utf8") : "";
+if (existing.replace(/\r\n/g, "\n") !== xml) {
+  fs.writeFileSync(outPath, xml);
+}
 console.log("Sitemap written: " + routes.length + " URLs.");

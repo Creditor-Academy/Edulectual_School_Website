@@ -362,8 +362,6 @@ function App() {
 
             <Route path="/k12-online-school" element={<Page><AthenaAISchool /></Page>} />
             <Route path="/wisdom-ai-school" element={<Page><AthenaAISchool /></Page>} />
-            <Route path="/igcse" element={<Page><CambridgeIGCSE /></Page>} />
-            <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
             <Route path="/music-arts" element={<Page><MusicArtsPartner /></Page>} />
             <Route path="/book-trial" element={<Page><ApplyNow /></Page>} />
             <Route path="/admissions" element={<Page><ApplyNow /></Page>} />

@@ -321,11 +321,11 @@ const Contact = () => {
               </p>
 
               <a
-                href="mailto:admin@lmsathena.com"
+                href="mailto:hr@edulectual.com"
                 className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
               >
                 <Mail className="w-5 h-5 shrink-0" />
-                admin@lmsathena.com
+                hr@edulectual.com
               </a>
 
             </div>
