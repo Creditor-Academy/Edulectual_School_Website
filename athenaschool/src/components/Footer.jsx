@@ -196,10 +196,10 @@ const Footer = () => {
                 <li>
                   <span className="block text-white font-semibold">Email</span>
                   <a
-                    href="mailto:hr@edulectual.com"
+                    href="mailto:admin@lmsathena.com"
                     className="text-blue-300 hover:text-white transition-colors break-all"
                   >
-                    hr@edulectual.com
+                    admin@lmsathena.com
                   </a>
                 </li>
 

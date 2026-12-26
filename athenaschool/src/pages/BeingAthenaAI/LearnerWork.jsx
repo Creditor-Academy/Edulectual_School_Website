@@ -726,10 +726,10 @@ const LearnerWork = () => {
                 <li>
                   Email:{" "}
                   <a
-                    href="mailto:hr@edulectual.com"
+                    href="mailto:admin@lmsathena.com"
                     className="break-all hover:text-white"
                   >
-                    hr@edulectual.com
+                    admin@lmsathena.com
                   </a>
                 </li>
                 <li>

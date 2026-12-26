@@ -17,7 +17,17 @@ Resolve merge regressions introduced by merging `main` (#18, #19, #21) into `seo
 - `athenaschool/src/components/SEO.jsx` – fix `baseURL` ReferenceError using `SITE_URL`
 - `athenaschool/scripts/site-url.mjs` – restore `k12onlineschool.edulectual.com` default via `src/config/site.js`
 - `athenaschool/public/robots.txt` – restore `%SITE_URL%` token instead of hardcoded `www.edulectual.com`
-- `athenaschool/src/components/Contact.jsx` – replace `admin@lmsathena.com` with `hr@edulectual.com`
+- `athenaschool/src/components/Contact.jsx` – use `admin@lmsathena.com` as the public contact email
+- `athenaschool/src/components/AcademicCrew.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/components/EnquiryForm.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/components/Footer.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/lib/enquiryFields.js` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/lib/submitEnquiry.js` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/pages/About/OurLeaders.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/pages/BeingAthenaAI/LearnerWork.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/pages/BeingAthenaAI/MeetOurAcademicCrew.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/pages/Howitworks/Resources.jsx` – revert `hr@edulectual.com` to `admin@lmsathena.com`
+- `athenaschool/src/seo/routeMeta.js` – revert organization JSON-LD email to `admin@lmsathena.com`
 - `athenaschool/scripts/generate-sitemap.mjs` – exclude `ALIASES` and avoid dirtying `public/sitemap.xml` on unchanged builds
 - `athenaschool/scripts/check-sitemap.mjs` – validate canonical sitemap routes without requiring alias URLs
 - `athenaschool/public/sitemap.xml` – regenerate canonical-only sitemap
@@ -33,7 +43,7 @@ Resolve merge regressions introduced by merging `main` (#18, #19, #21) into `seo
 
 ## Decisions (do not revisit)
 - Default origin for this repo is `https://k12onlineschool.edulectual.com` (overridable via `VITE_SITE_URL`).
-- Public contact email is `hr@edulectual.com`.
+- Public contact email is `admin@lmsathena.com` (reverted per team confirmation).
 - Never push directly to `main`/`development`, never self-merge, never open `.env*` files.
 
 ## Plan (5 steps)
@@ -52,7 +62,8 @@ Done:
 - Step 3: Removed duplicate `/igcse` and `/a-levels` routes in `App.jsx`; removed overriding `<SEO>` from `About.jsx`, `Contact.jsx`, `Programs.jsx`, `Pathway.jsx`; updated `Home.jsx` to emit `FAQPage` JSON-LD only.
 - Step 4: Removed manual `document.head` DOM mutation in `NotFound.jsx`; preserved all 5 security headers across all `location` blocks in `deploy/nginx.conf`.
 - Step 5: Verified ESLint (`0` errors on all 12 edited JS/JSX files), `npm run build` (`0`, 98 routes + `404.html` prerendered, 64 canonical URLs in `dist/sitemap.xml`), `npm test` (`0`, 64 pages verified), and `LEGACY_HITS=0` (`admin@lmsathena` / `www.edulectual`) in `dist/`.
-Not done: Commit, push to `seo/k12-technical-seo-fixes`, and raise PR #17 for Team Lead review.
+- Step 6: Reverted `hr@edulectual.com` back to `admin@lmsathena.com` across all 11 files (`AcademicCrew.jsx`, `Contact.jsx`, `EnquiryForm.jsx`, `Footer.jsx`, `enquiryFields.js`, `submitEnquiry.js`, `OurLeaders.jsx`, `LearnerWork.jsx`, `MeetOurAcademicCrew.jsx`, `Resources.jsx`, `routeMeta.js`); verified `git grep` (`0` `hr@edulectual` matches), ESLint (`0`), `npm run build` (`0`), and `npm test` (`0`).
+Not done: Commit and push email revert to `seo/k12-technical-seo-fixes`, then raise PR #17 for Team Lead review.
 
 ## Next step (one, concrete)
 Commit changes on `seo/k12-technical-seo-fixes`, push to origin, link this brief in PR #17, and request Team Lead review.

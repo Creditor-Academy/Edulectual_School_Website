@@ -75,6 +75,6 @@ export function enquiryResult(payload, httpOk) {
 
   return {
     ok: false,
-    message: "We could not send your enquiry. Please try again, or email hr@edulectual.com.",
+    message: "We could not send your enquiry. Please try again, or email admin@lmsathena.com.",
   };
 }

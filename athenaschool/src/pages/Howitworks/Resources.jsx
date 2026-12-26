@@ -86,7 +86,7 @@ function Resources() {
       {
         question: 'Still stuck?',
         answer:
-          'Contact support with a screenshot. Email hr@edulectual.com. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA) on working days.',
+          'Contact support with a screenshot. Email admin@lmsathena.com. Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA) on working days.',
         icon: MessageCircle,
       },
     ],
@@ -151,10 +151,10 @@ function Resources() {
         <>
           Email{' '}
           <a
-            href="mailto:hr@edulectual.com"
+            href="mailto:admin@lmsathena.com"
             className="font-bold text-blue-700 hover:underline"
           >
-            hr@edulectual.com
+            admin@lmsathena.com
           </a>{' '}
           or call our India or USA team. See the contact page for full details.
         </>
@@ -171,7 +171,7 @@ function Resources() {
           leadership through the contact page. We acknowledge every concern
           and explain what we will do.{' '}
           <span className="font-semibold text-rose-600">
-            Email hr@edulectual.com and we will review it with you.
+            Email admin@lmsathena.com and we will review it with you.
           </span>
         </>
       ),
@@ -537,10 +537,10 @@ function Resources() {
             <p className="text-center leading-relaxed text-blue-900">
               Need further assistance? Email{' '}
               <a
-                href="mailto:hr@edulectual.com"
+                href="mailto:admin@lmsathena.com"
                 className="font-bold text-blue-700 hover:underline"
               >
-                hr@edulectual.com
+                admin@lmsathena.com
               </a>.
             </p>
 
@@ -820,10 +820,10 @@ function Resources() {
               <p className="mb-7 leading-relaxed text-gray-600">
                 Have a question or need assistance? Send us an email at{' '}
                 <a
-                  href="mailto:hr@edulectual.com"
+                  href="mailto:admin@lmsathena.com"
                   className="font-bold text-sky-700 underline decoration-sky-300 underline-offset-4 transition hover:text-blue-950"
                 >
-                  hr@edulectual.com
+                  admin@lmsathena.com
                 </a>{' '}
                 or call our India or USA team. See the contact page for full
                 details.
@@ -874,7 +874,7 @@ function Resources() {
               </Link>
 
               <p className="mt-5 text-sm font-medium text-rose-600">
-                Email hr@edulectual.com and we will review it with you.
+                Email admin@lmsathena.com and we will review it with you.
               </p>
 
             </div>

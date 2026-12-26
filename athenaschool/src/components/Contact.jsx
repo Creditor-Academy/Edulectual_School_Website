@@ -108,7 +108,7 @@ const Contact = () => {
       setError(
         submitError instanceof Error
           ? submitError.message
-          : "We could not send your enquiry. Please try again, or email hr@edulectual.com."
+          : "We could not send your enquiry. Please try again, or email admin@lmsathena.com."
       );
     } finally {
       submittingRef.current = false;
@@ -321,11 +321,11 @@ const Contact = () => {
               </p>
 
               <a
-                href="mailto:hr@edulectual.com"
+                href="mailto:admin@lmsathena.com"
                 className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
               >
                 <Mail className="w-5 h-5 shrink-0" />
-                hr@edulectual.com
+                admin@lmsathena.com
               </a>
 
             </div>

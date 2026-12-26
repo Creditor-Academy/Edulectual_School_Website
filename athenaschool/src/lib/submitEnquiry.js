@@ -8,7 +8,7 @@ const DEFAULT_GOOGLE_SCRIPT_URL =
 export const GOOGLE_SCRIPT_URL =
   import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL || DEFAULT_GOOGLE_SCRIPT_URL;
 
-const SEND_ERROR = "We could not send your enquiry. Please try again, or email hr@edulectual.com.";
+const SEND_ERROR = "We could not send your enquiry. Please try again, or email admin@lmsathena.com.";
 
 export async function submitEnquiry(fields) {
   if (!GOOGLE_SCRIPT_URL) {

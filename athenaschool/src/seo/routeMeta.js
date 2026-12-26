@@ -501,7 +501,7 @@ export function organizationJsonLd(siteUrl) {
         url: siteUrl + "/",
         description:
           "Fully online school for Nursery to Grade 12 with live, teacher-led classes on a Pearson Edexcel British pathway and an Indian curriculum pathway with NIOS exams.",
-        email: "hr@edulectual.com",
+        email: "admin@lmsathena.com",
         telephone: ["+91 98117 73207", "+1 (425) 400-9246"],
         sameAs: [
           "https://www.youtube.com/@edulectualk12",
