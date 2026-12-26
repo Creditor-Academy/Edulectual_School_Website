@@ -6,8 +6,8 @@ import { canonicalPath, SITE_NAME } from "../seo/routeMeta";
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",
 
-  description = 
-    "Explore Edulectual K12 Online School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
+  description =
+  "Explore Edulectual K12 Online School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
 
   path = "/",
 
@@ -23,20 +23,25 @@ const SEO = ({
     path.startsWith("/") ? path : `/${path}`
   );
 
+  // Generate canonical URL.
   const canonicalURL =
-    `${SITE_URL}${normalizedPath === "/" ? "/" : normalizedPath}`;
+    normalizedPath === "/"
+      ? `${baseURL}/`
+      : `${baseURL}${normalizedPath}`;
 
+  // Generate absolute OG image URL.
   const imageURL = image.startsWith("http")
     ? image
-    : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
+    : `${baseURL}/${image.replace(/^\/+/, "")}`;
 
+  // Robots configuration.
   const robotsContent = noindex
     ? "noindex, nofollow"
     : "index, follow";
 
   return (
     <Helmet>
-      {/* Basic SEO */}
+      {/* Basic SEO Metadata */}
       <title>{title}</title>
 
       <meta
@@ -50,9 +55,13 @@ const SEO = ({
       />
 
       {/* Canonical URL */}
-     {!noCanonical && canonicalURL && (
-  <link rel="canonical" href={canonicalURL} />
-)}
+      {!noCanonical && !noindex && (
+        <link
+          rel="canonical"
+          href={canonicalURL}
+        />
+      )}
+
       {/* Open Graph Metadata */}
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content={SITE_NAME} />

@@ -792,7 +792,7 @@ function Resources() {
 
             <div className="mx-auto mb-7 h-1.5 w-20 rounded-full bg-amber-400" />
 
-            <p className="mx-auto max-w-2xl text-lg leading-relaxed text-gray-600">
+            <p className="mx-auto leading-relaxed text-gray-600">
               Need help with your child's learning or the platform? Reach out
               to our support team. We're here to help you.
             </p>

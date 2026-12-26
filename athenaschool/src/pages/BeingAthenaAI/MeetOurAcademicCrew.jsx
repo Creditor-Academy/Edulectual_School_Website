@@ -249,9 +249,9 @@ const TeacherProfilesSection = () => (
           Meet the teaching team
         </h2>
 
-        <p className="mt-4 ">
-          Get to know the educators who guide our learners across the British and Indian pathways.
-        </p>
+       <p className="mt-4 w-full whitespace-nowrap text-center">
+  Get to know the educators who guide our learners across the British and Indian pathways.
+</p>
       </div>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -297,17 +297,17 @@ const TeacherProfilesSection = () => (
 
 const RecruitmentSection = () => (
   <section className="bg-[#F8FAFC] px-4 py-20 sm:px-6 lg:px-8">
-    <div className="mx-auto max-w-7xl">
-      <div className="mb-10 max-w-2xl">
+    <div className="mx-auto">
+      <div className="mb-10  text-center">
         <span className="mb-4 inline-block rounded-full bg-white px-5 py-2 text-sm font-extrabold text-[#1685C5] shadow-sm">
           Our selection process
         </span>
 
-        <h2 className="font-['Fredoka'] font-bold text-[#14215B]">
+        <h2 className="font-['Fredoka']  text-center font-bold text-[#14215B]">
           How we recruit
         </h2>
 
-        <p className="mt-4 leading-7 text-slate-600">
+        <p className="mt-4 w-full whitespace-nowrap text-center">
           We carefully select teachers who bring subject knowledge, teaching
           expertise and a strong understanding of online education.
         </p>

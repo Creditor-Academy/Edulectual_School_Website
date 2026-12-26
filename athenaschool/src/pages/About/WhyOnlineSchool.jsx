@@ -606,7 +606,7 @@ const WhyOnlineSchool = () => {
               Why we chose to be fully online
             </h2>
 
-            <p className="max-w-2xl mx-auto text-slate-600 mt-5 leading-relaxed">
+            <p className=" text-slate-600 mt-5 leading-relaxed">
               Our online-first approach allows us to focus on teaching,
               learner support, technology and families rather than campus
               infrastructure.

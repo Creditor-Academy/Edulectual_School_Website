@@ -373,7 +373,7 @@ const HabitsOfMind = () => {
                 Ten Habits for Lifelong Learning
               </h2>
 
-              <p className="text-slate-500 max-w-2xl leading-relaxed text-center">
+              <p className="text-slate-500 leading-relaxed text-center">
                 Building thoughtful, independent and confident learners
                 through habits that support learning inside and outside the
                 classroom.
