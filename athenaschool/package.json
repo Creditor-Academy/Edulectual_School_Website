@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-sitemap.mjs && vite build && node scripts/stamp-site-url.mjs",
+    "build": "node scripts/generate-sitemap.mjs && node scripts/check-sitemap.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/stamp-site-url.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node scripts/verify-dist.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",

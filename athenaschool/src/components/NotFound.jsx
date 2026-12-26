@@ -1,43 +1,7 @@
-import React, { useLayoutEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { ArrowRight, Home, BookOpen } from "lucide-react";
 
 const NotFound = () => {
-  const { pathname } = useLocation();
-
-  useLayoutEffect(() => {
-    const title = "404 Page Not Found | Edulectual K12 Online School";
-    const description =
-      "The page you are looking for could not be found. Visit Edulectual K12 Online School to explore our online learning programmes.";
-
-    document.title = title;
-
-    const setMeta = (name, content) => {
-      document
-        .querySelectorAll(`meta[name="${name}"]`)
-        .forEach((element) => element.remove());
-
-      const meta = document.createElement("meta");
-      meta.name = name;
-      meta.content = content;
-      meta.setAttribute("data-not-found-seo", "true");
-      document.head.appendChild(meta);
-    };
-
-    setMeta("robots", "noindex, nofollow");
-    setMeta("description", description);
-    document
-      .querySelectorAll('link[rel="canonical"]')
-      .forEach((element) => element.remove());
-
-    return () => {
-      document
-        .querySelectorAll('[data-not-found-seo="true"]')
-        .forEach((element) => element.remove());
-      document.title = "Edulectual K12 Online School | Nursery to Grade 12";
-    };
-  }, [pathname]);
-
   return (
     <>
       <section

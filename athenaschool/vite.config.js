@@ -4,10 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 import { visualizer } from "rollup-plugin-visualizer";
 import { resolveSiteUrl, siteUrlPlugin } from "./scripts/site-url.mjs";
 
-export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), "");
+export default defineConfig(({ mode, isSsrBuild }) => {
 
-  // Resolve the correct website URL
+  const env = loadEnv(mode, process.cwd(), "");
   const siteUrl = resolveSiteUrl(env);
 
   return {
@@ -15,15 +14,18 @@ export default defineConfig(({ mode }) => {
       react(),
       tailwindcss(),
 
-      // Replace SITE_URL placeholders in HTML files
-      siteUrlPlugin(siteUrl),
+      siteUrlPlugin(siteUrl, env.VITE_GSC_VERIFICATION || ""),
 
-      visualizer({
-        filename: "dist/stats.html",
-        open: false,
-        gzipSize: true,
-        brotliSize: true,
-      }),
+      ...(isSsrBuild
+        ? []
+        : [
+          visualizer({
+            filename: "dist/stats.html",
+            open: false,
+            gzipSize: true,
+            brotliSize: true,
+          }),
+        ]),
 
       {
         name: "service-worker",
@@ -132,7 +134,14 @@ export default defineConfig(({ mode }) => {
     },
 
     css: {
+
       devSourcemap: false,
+
+    },
+
+    ssr: {
+      // CommonJS packages that Node cannot import by name; bundle them into the SSR build.
+      noExternal: ['react-helmet-async'],
     },
 
     publicDir: "public",

@@ -19,7 +19,6 @@ const textExtensions = new Set([
 const oldDomains = [
   /athenaschool\.in/i,
   /edulectualk12school\.in/i,
-  /k12onlineschool\.edulectual\.com/i,
 ];
 
 function walk(dir) {

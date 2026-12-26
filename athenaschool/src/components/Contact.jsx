@@ -297,88 +297,88 @@ const Contact = () => {
 
       {/* CONTACT INFORMATION CARDS */}
 
-<section className="py-16 sm:py-20 bg-white">
-  <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+      <section className="py-16 sm:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
 
-    <div className="grid md:grid-cols-2 gap-7">
+          <div className="grid md:grid-cols-2 gap-7">
 
-      {/* CURRENT FAMILIES */}
+            {/* CURRENT FAMILIES */}
 
-      <div className="bg-white border border-slate-100 shadow-lg shadow-slate-200/50 rounded-3xl p-7 sm:p-8">
+            <div className="bg-white border border-slate-100 shadow-lg shadow-slate-200/50 rounded-3xl p-7 sm:p-8">
 
-        <div className="w-14 h-14 bg-teal-600 rounded-2xl flex items-center justify-center mb-6">
-          <ShieldCheck className="w-7 h-7 text-white" />
-        </div>
+              <div className="w-14 h-14 bg-teal-600 rounded-2xl flex items-center justify-center mb-6">
+                <ShieldCheck className="w-7 h-7 text-white" />
+              </div>
 
-        <h3 className="text-2xl font-bold text-blue-950 mb-3">
-          Current Families & Learner Support
-        </h3>
+              <h3 className="text-2xl font-bold text-blue-950 mb-3">
+                Current Families & Learner Support
+              </h3>
 
-        <p className="text-slate-600 leading-relaxed mb-5">
-          For timetable changes, platform access, technical problems or
-          questions about your child's progress, contact learner support
-          or use the help section of the learning platform.
-        </p>
+              <p className="text-slate-600 leading-relaxed mb-5">
+                For timetable changes, platform access, technical problems or
+                questions about your child's progress, contact learner support
+                or use the help section of the learning platform.
+              </p>
 
-        <a
-          href="mailto:admin@lmsathena.com"
-          className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
-        >
-          <Mail className="w-5 h-5 shrink-0" />
-          admin@lmsathena.com
-        </a>
+              <a
+                href="mailto:admin@lmsathena.com"
+                className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 break-all"
+              >
+                <Mail className="w-5 h-5 shrink-0" />
+                admin@lmsathena.com
+              </a>
 
-      </div>
+            </div>
 
-      {/* OFFICES */}
+            {/* OFFICES */}
 
-      <div className="bg-white border border-slate-100 shadow-lg shadow-slate-200/50 rounded-3xl p-7 sm:p-8">
+            <div className="bg-white border border-slate-100 shadow-lg shadow-slate-200/50 rounded-3xl p-7 sm:p-8">
 
-        <div className="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mb-6">
-          <MapPin className="w-7 h-7 text-white" />
-        </div>
+              <div className="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mb-6">
+                <MapPin className="w-7 h-7 text-white" />
+              </div>
 
-        <h3 className="text-2xl font-bold text-blue-950 mb-3">
-          Our Offices
-        </h3>
+              <h3 className="text-2xl font-bold text-blue-950 mb-3">
+                Our Offices
+              </h3>
 
-        <p className="text-slate-600 leading-relaxed mb-6">
-          Edulectual K12 Online School is a fully online school.
-          Our offices handle administration only and are not teaching campuses.
-        </p>
+              <p className="text-slate-600 leading-relaxed mb-6">
+                Edulectual K12 Online School is a fully online school.
+                Our offices handle administration only and are not teaching campuses.
+              </p>
 
-        <div className="space-y-5">
-          
-          <div className="pt-4 border-t border-slate-100">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-500 mb-2">
-          
-              India
-            </p>
+              <div className="space-y-5">
 
-            <p className="text-slate-700 leading-relaxed">
-              GF-20, Omaxe Square, Jasola District Centre,
-              New Delhi – 110025
-            </p>
+                <div className="pt-4 border-t border-slate-100">
+                  <p className="text-xs font-bold uppercase tracking-wider text-blue-500 mb-2">
+
+                    India
+                  </p>
+
+                  <p className="text-slate-700 leading-relaxed">
+                    GF-20, Omaxe Square, Jasola District Centre,
+                    New Delhi – 110025
+                  </p>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100">
+                  <p className="text-xs font-bold uppercase tracking-wider text-blue-500 mb-2">
+                    USA
+                  </p>
+
+                  <p className="text-slate-700 leading-relaxed">
+                    600 1st Ave, Seattle, WA 98104
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
           </div>
 
-          <div className="pt-4 border-t border-slate-100">
-            <p className="text-xs font-bold uppercase tracking-wider text-blue-500 mb-2">
-              USA
-            </p>
-
-            <p className="text-slate-700 leading-relaxed">
-              600 1st Ave, Seattle, WA 98104
-            </p>
-          </div>
-
         </div>
-
-      </div>
-
-    </div>
-
-  </div>
-</section>
+      </section>
 
 
       {/* ENQUIRY SECTION */}
@@ -625,30 +625,30 @@ const Contact = () => {
 
                   </div>
 
-{/* CONSENT */}
+                  {/* CONSENT */}
 
-<div className="w-full">
-  <label className="grid grid-cols-[16px_minmax(0,1fr)] items-start gap-3 cursor-pointer">
+                  <div className="w-full">
+                    <label className="grid grid-cols-[16px_minmax(0,1fr)] items-start gap-3 cursor-pointer">
 
-    <input
-      type="checkbox"
-      name="consent"
-      required
-      className="mt-1 w-4 h-4 accent-blue-600 shrink-0"
-    />
+                      <input
+                        type="checkbox"
+                        name="consent"
+                        required
+                        className="mt-1 w-4 h-4 accent-blue-600 shrink-0"
+                      />
 
-    <span className="text-xs sm:text-sm text-slate-600 leading-6 break-words">
-      I agree to be contacted about admissions. See our{" "}
-      <a
-        href="/privacy"
-        className="text-blue-700 underline font-medium hover:text-blue-900"
-      >
-        privacy policy
-      </a>.
-    </span>
+                      <span className="text-xs sm:text-sm text-slate-600 leading-6 break-words">
+                        I agree to be contacted about admissions. See our{" "}
+                        <a
+                          href="/privacy"
+                          className="text-blue-700 underline font-medium hover:text-blue-900"
+                        >
+                          privacy policy
+                        </a>.
+                      </span>
 
-  </label>
-</div>
+                    </label>
+                  </div>
 
 
                   {/* ERROR */}
@@ -788,11 +788,10 @@ const Contact = () => {
                       target={social.active ? "_blank" : undefined}
                       rel={social.active ? "noopener noreferrer" : undefined}
                       aria-disabled={!social.active}
-                      className={`inline-flex items-center gap-2 px-3 py-2 rounded-full text-xs font-semibold transition-all ${
-                        social.active
+                      className={`inline-flex items-center gap-2 px-3 py-2 rounded-full text-xs font-semibold transition-all ${social.active
                           ? "bg-blue-50 text-blue-700 hover:bg-blue-100"
                           : "bg-slate-100 text-slate-400 cursor-not-allowed"
-                      }`}
+                        }`}
                       onClick={
                         !social.active
                           ? (e) => e.preventDefault()
@@ -873,14 +872,14 @@ const Contact = () => {
         </div>
 
       </section>
-  
-    
+
+
       {/* ADMISSIONS CTA */}
       <AdmissionsCTA />
-      </section>
+    </section>
   );
 };
-   
-   
+
+
 
 export default Contact;
