@@ -721,8 +721,14 @@ const LearnerWork = () => {
               <h4 className="mb-4 font-bold text-[#FFD166]">Contact</h4>
 
               <ul className="space-y-3 text-sm text-blue-100">
-                <li>Phone (India): +91 98117 73207</li>
-                <li>Phone (USA): +1 (425) 400-9246</li>
+                <li>
+                  Phone (India):{" "}
+                  <a href="tel:+919811773207" className="hover:text-white">+91 98117 73207</a>
+                </li>
+                <li>
+                  Phone (USA):{" "}
+                  <a href="tel:+14254009246" className="hover:text-white">+1 (425) 400-9246</a>
+                </li>
                 <li>
                   Email:{" "}
                   <a
