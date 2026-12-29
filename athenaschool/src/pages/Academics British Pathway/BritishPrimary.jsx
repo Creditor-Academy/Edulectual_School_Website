@@ -632,7 +632,7 @@ const BritishPrimary = () => {
               Fee Information
             </span>
 
-            <h2 className="text-3xl  font-bold text-[#14215B] mt-4 mb-5">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#14215B] mt-4 mb-5">
               Indicative Tuition Fees for 2027-28
             </h2>
 
