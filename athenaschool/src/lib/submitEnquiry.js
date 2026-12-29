@@ -1,6 +1,7 @@
 import { enquiryResult } from "./enquiryFields";
 
 export const ENQUIRY_SOURCE = "Edulectual Website Enquiry Form";
+export const WEBINAR_SOURCE = "Edulectual January Webinar Form";
 
 const DEFAULT_GOOGLE_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbyrjTGlz4-LeQHSyaei5LW7bWzs5AMYYk-qxPRh6g9vZV9dO-JdsG4zeJ1nKbhtRWJTYw/exec";
@@ -8,11 +9,14 @@ const DEFAULT_GOOGLE_SCRIPT_URL =
 export const GOOGLE_SCRIPT_URL =
   import.meta.env.VITE_GOOGLE_SHEETS_ENQUIRY_URL || DEFAULT_GOOGLE_SCRIPT_URL;
 
+export const WEBINAR_SCRIPT_URL =
+  import.meta.env.VITE_GOOGLE_SHEETS_WEBINAR_URL || "";
+
 const SEND_ERROR = "We could not send your enquiry. Please try again, or email admin@lmsathena.com.";
 
-export async function submitEnquiry(fields) {
-  if (!GOOGLE_SCRIPT_URL) {
-    throw new Error("This form is not connected yet. Please try again later.");
+async function postFormToScript(scriptUrl, fields, notConnectedMessage) {
+  if (!scriptUrl) {
+    throw new Error(notConnectedMessage);
   }
 
   const body = new URLSearchParams();
@@ -25,7 +29,7 @@ export async function submitEnquiry(fields) {
   let response;
 
   try {
-    response = await fetch(GOOGLE_SCRIPT_URL, {
+    response = await fetch(scriptUrl, {
       method: "POST",
       body,
       signal: controller.signal,
@@ -46,4 +50,21 @@ export async function submitEnquiry(fields) {
   const result = enquiryResult(payload, response.ok);
   if (!result.ok) throw new Error(result.message || SEND_ERROR);
   return payload;
+}
+
+export async function submitEnquiry(fields) {
+  return postFormToScript(
+    GOOGLE_SCRIPT_URL,
+    fields,
+    "This form is not connected yet. Please try again later."
+  );
+}
+
+export async function submitWebinar(fields, fallbackUrl = "") {
+  const targetUrl = WEBINAR_SCRIPT_URL || fallbackUrl;
+  return postFormToScript(
+    targetUrl,
+    fields,
+    "Webinar registration is not connected yet. Please try again shortly or email admin@lmsathena.com."
+  );
 }

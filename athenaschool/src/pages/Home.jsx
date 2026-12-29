@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import AdmissionsCTA from "../components/AdmissionsCTA";
+import HomeWebinar from "../components/HomeWebinar";
 import {
   ArrowRight,
   ChevronDown,
@@ -343,6 +344,10 @@ const Home = () => {
         <div className="absolute bottom-0 left-0 right-0 h-10 bg-white rounded-t-[50%] scale-x-110 translate-y-5" />
 
       </section>
+
+      {/* ================= JANUARY WEBINAR ================= */}
+
+      <HomeWebinar />
 
       {/* ================= PATHWAYS ================= */}
 
