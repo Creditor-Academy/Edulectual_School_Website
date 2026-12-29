@@ -185,12 +185,16 @@ const Footer = () => {
 
                 <li>
                   <span className="block text-white font-semibold">India</span>
-                  +91 98117 73207
+                  <a href="tel:+919811773207" className="hover:text-white transition-colors">
+                    +91 98117 73207
+                  </a>
                 </li>
 
                 <li>
                   <span className="block text-white font-semibold">USA</span>
-                  +1 (425) 400-9246
+                  <a href="tel:+14254009246" className="hover:text-white transition-colors">
+                    +1 (425) 400-9246
+                  </a>
                 </li>
 
                 <li>

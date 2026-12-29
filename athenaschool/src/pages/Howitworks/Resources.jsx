@@ -191,7 +191,9 @@ function Resources() {
         <>
           Support hours are arranged to cover our main regions.{' '}
           <span className="font-semibold text-rose-600">
-            Call +91 98117 73207 (India and Gulf) or +1 (425) 400-9246 (USA) on working days.
+            Call{' '}
+            <a href="tel:+919811773207" className="underline">+91 98117 73207</a> (India and Gulf) or{' '}
+            <a href="tel:+14254009246" className="underline">+1 (425) 400-9246</a> (USA) on working days.
           </span>
         </>
       ),
@@ -829,7 +831,9 @@ function Resources() {
                 details.
                 {' '}
                 <span className="font-semibold text-rose-600">
-                  Call +91 98117 73207 (India) or +1 (425) 400-9246 (USA) on working days.
+                  Call{' '}
+                  <a href="tel:+919811773207" className="underline">+91 98117 73207</a> (India) or{' '}
+                  <a href="tel:+14254009246" className="underline">+1 (425) 400-9246</a> (USA) on working days.
                 </span>
               </p>
 
