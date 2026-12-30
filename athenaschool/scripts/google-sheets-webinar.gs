@@ -159,7 +159,7 @@ function sendConfirmationEmail(registration) {
       "- Riyadh, Kuwait, Doha, Manama: 5:30 PM\n" +
       "- New York, Toronto: 9:30 AM\n" +
       "- Los Angeles: 6:30 AM\n" +
-      "- Vancouver: 7:30 AM\n\n" +
+      "- Vancouver: 6:30 AM\n\n" +
       "We will email your live joining link before the session starts.\n\n" +
       "Need help? Reply to this email (" + WEBINAR_REPLY_EMAIL + ") or message us on WhatsApp: +91 98117 73207.\n\n" +
       "Warm regards,\n" +
@@ -170,7 +170,7 @@ function sendConfirmationEmail(registration) {
       ["Riyadh, Kuwait, Doha, Manama", "5:30 PM"],
       ["New York, Toronto", "9:30 AM"],
       ["Los Angeles", "6:30 AM"],
-      ["Vancouver", "7:30 AM"],
+      ["Vancouver", "6:30 AM"],
     ];
 
     const timeRowsHtml = regionalTimes

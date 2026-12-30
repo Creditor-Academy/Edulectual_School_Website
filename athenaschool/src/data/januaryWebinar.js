@@ -25,8 +25,7 @@ export const JANUARY_WEBINAR = {
     { cities: "Riyadh, Kuwait, Doha, Manama", time: "5:30 PM" },
     { cities: "New York, Toronto", time: "9:30 AM" },
     { cities: "Los Angeles", time: "6:30 AM" },
-    // British Columbia no longer changes its clocks, so Vancouver is an hour ahead.
-    { cities: "Vancouver", time: "7:30 AM" },
+    { cities: "Vancouver", time: "6:30 AM" },
   ],
 };
 
