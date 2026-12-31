@@ -1,5 +1,5 @@
 # Robots.txt for Edulectual K12 Online School
-# Production Domain: https://www.edulectual.com
+# %SITE_URL%
 
 User-agent: *
 
@@ -7,7 +7,7 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://www.edulectual.com/sitemap.xml
+Sitemap: %SITE_URL%/sitemap.xml
 
 # Disallow private and restricted areas
 Disallow: /api/

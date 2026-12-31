@@ -15,6 +15,8 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
+import { faqJsonLd } from "../../seo/routeMeta";
 import "./FAQ.css";
 
 const FAQ = () => {
@@ -334,8 +336,15 @@ const FAQ = () => {
     setSearchTerm("");
   };
 
+  const faqSchema = faqJsonLd(categories[activeCategory].questions);
+
   return (
     <div className="faq-page">
+      {faqSchema && (
+        <Helmet>
+          <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+        </Helmet>
+      )}
       {/* Hero */}
       <section className="faq-hero">
         <div className="faq-blob faq-blob-one" />

@@ -6,19 +6,11 @@ import { normalizeSiteUrl } from "../src/config/site.js";
 // Placeholder used in HTML, robots.txt and sitemap.xml
 export const SITE_URL_TOKEN = "%SITE_URL%";
 
-// Official production website URL
-export const SITE_URL = "https://www.edulectual.com";
-
 /**
- * Resolve the website URL from environment variables.
+ * Resolve the website URL from environment variables (defaults to DEFAULT_SITE_URL).
  */
 export function resolveSiteUrl(env = {}) {
-  const configuredUrl =
-    env.VITE_SITE_URL ||
-    process.env.VITE_SITE_URL ||
-    SITE_URL;
-
-  return normalizeSiteUrl(configuredUrl);
+  return normalizeSiteUrl(env.VITE_SITE_URL || process.env.VITE_SITE_URL);
 }
 
 /**
@@ -32,12 +24,19 @@ export function applySiteUrl(text, siteUrl) {
   return String(text).split(SITE_URL_TOKEN).join(siteUrl);
 }
 
-/**
- * Vite plugin for replacing SITE_URL placeholders.
- */
-export function siteUrlPlugin(siteUrl) {
-  if (!siteUrl) {
-    throw new Error("Unable to initialize site URL plugin.");
+const GSC_TOKEN = /^[A-Za-z0-9_-]{8,128}$/;
+
+/** Search Console content value only. Empty when missing or not a token. */
+export function gscVerificationMeta(token) {
+  const value = String(token || "").trim();
+  if (!value || !GSC_TOKEN.test(value)) return "";
+  return `<meta name="google-site-verification" content="${value}" />`;
+}
+
+export function siteUrlPlugin(siteUrl, gscToken = "") {
+  const gsc = gscVerificationMeta(gscToken);
+  if (String(gscToken || "").trim() && !gsc) {
+    console.warn("VITE_GSC_VERIFICATION is not a Search Console token, so no meta tag was added.");
   }
 
   return {
@@ -45,7 +44,9 @@ export function siteUrlPlugin(siteUrl) {
 
     // Replace placeholders in index.html
     transformIndexHtml(html) {
-      return applySiteUrl(html, siteUrl);
+      const next = applySiteUrl(html, siteUrl);
+      if (!gsc) return next;
+      return next.replace("</head>", `  ${gsc}\n</head>`);
     },
 
     // Replace placeholders in robots.txt and sitemap.xml

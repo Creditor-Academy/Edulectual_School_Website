@@ -1,6 +1,5 @@
 import React, { useEffect } from 'react';
 import PathwayContent from '../components/PathwayContent';
-import SEO from '../components/SEO';
 
 function Pathway() {
   useEffect(() => {
@@ -66,16 +65,7 @@ function Pathway() {
     }
   }, []);
 
-  return (
-    <>
-      <SEO
-        title="British vs Indian Curriculum | Edulectual K12 Online School"
-        description="Compare the British Pearson Edexcel and Indian NIOS online school pathways at Edulectual K12 Online School. Explore curricula, qualifications, exams and admissions for 2027-28."
-        path="/pathway"
-      />
-      <PathwayContent />
-    </>
-  );
+  return <PathwayContent />;
 }
 
 export default React.memo(Pathway);

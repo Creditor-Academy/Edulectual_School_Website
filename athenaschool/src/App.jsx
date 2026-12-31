@@ -1,12 +1,12 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import { useEffect, Suspense, lazy } from "react";
 
-import { SITE_URL } from "./config/siteUrl";
 import Navigation from "./components/Navigation";
 import Home from "./pages/Home";
 import ErrorBoundary from "./components/ErrorBoundary";
 import BlogComingSoon from "./pages/BeingAthenaAI/BlogCommingSoon";
 import NotFound from "./components/NotFound";
+import RouteSEO from "./components/RouteSEO";
 
 import "./App.css";
 
@@ -215,26 +215,6 @@ function ScrollToTopWrapper({ children }) {
     });
   }, [location.pathname]);
 
-  useEffect(() => {
-    const defaultCanonical = document.querySelector(
-      'link[rel="canonical"][data-default-canonical="true"]'
-    );
-
-    if (location.pathname === "/") {
-      if (!defaultCanonical) {
-        const canonical = document.createElement("link");
-        canonical.rel = "canonical";
-        canonical.href = `${SITE_URL}/`;
-        canonical.setAttribute("data-default-canonical", "true");
-        document.head.appendChild(canonical);
-      }
-    } else {
-      defaultCanonical?.remove();
-      document
-        .querySelectorAll('[data-default-seo="true"]')
-        .forEach((element) => element.remove());
-    }
-  }, [location.pathname]);
 
   return children;
 }
@@ -273,6 +253,9 @@ function App() {
   return (
     <ErrorBoundary>
       <div className="min-h-screen bg-white">
+
+        {/* Per-route title, description, canonical, robots, social tags and JSON-LD */}
+        <RouteSEO />
 
         {/* Main Navigation */}
         <Navigation />
@@ -379,10 +362,9 @@ function App() {
 
             <Route path="/k12-online-school" element={<Page><AthenaAISchool /></Page>} />
             <Route path="/wisdom-ai-school" element={<Page><AthenaAISchool /></Page>} />
-            <Route path="/igcse" element={<Page><CambridgeIGCSE /></Page>} />
-            <Route path="/a-levels" element={<Page><BritishAdvancedLevels /></Page>} />
             <Route path="/music-arts" element={<Page><MusicArtsPartner /></Page>} />
             <Route path="/book-trial" element={<Page><ApplyNow /></Page>} />
+            <Route path="/admissions" element={<Page><ApplyNow /></Page>} />
             <Route path="/apply" element={<Page><ApplyNow /></Page>} />
             <Route path="/academics/ncf-india" element={<Page><NCFIndia /></Page>} />
             <Route path="/academics/learning-culture" element={<Page><LearningCulture /></Page>} />
@@ -391,6 +373,9 @@ function App() {
             <Route path="/academics/middle" element={<Page><Middle /></Page>} />
             <Route path="/academics/senior-school" element={<Page><SeniorSchool /></Page>} />
             <Route path="/academics/music-arts-partner" element={<Page><MusicArtsPartner /></Page>} />
+            <Route path="/academics/british-lower-secondary" element={<Page><BritishLowerSecondary /></Page>} />
+            <Route path="/academics/british-upper-secondary" element={<Page><BritishUpperSecondary /></Page>} />
+            <Route path="/academics/british-advanced-levels" element={<Page><BritishAdvancedLevels /></Page>} />
 
             <Route path="/our-vision" element={<Page><OurVision /></Page>} />
             <Route path="/mission-bridge" element={<Page><MissionBridge /></Page>} />

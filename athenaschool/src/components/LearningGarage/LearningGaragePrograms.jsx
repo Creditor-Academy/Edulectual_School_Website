@@ -1,4 +1,3 @@
-import React from 'react';
 import { Bot, Zap, Wrench, Palette, BrainCircuit, Award } from 'lucide-react';
 
 const LearningGaragePrograms = () => {

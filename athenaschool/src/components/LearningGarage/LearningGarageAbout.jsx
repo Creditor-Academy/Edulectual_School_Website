@@ -1,4 +1,3 @@
-import React from 'react';
 import { Clock3, Award, Target, Check } from 'lucide-react';
 
 const LearningGarageAbout = () => {

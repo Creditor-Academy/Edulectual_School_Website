@@ -1,4 +1,3 @@
-import React from 'react';
 import { Footprints, Gauge, Clock3, Wrench, UsersRound, Laptop } from 'lucide-react';
 
 const LearningGarageBenefits = () => {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const images = [
   { src: '/assets/images/robotics-group.jpg', alt: 'Learners building robotics projects together' },

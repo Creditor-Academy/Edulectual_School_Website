@@ -1,5 +1,4 @@
 import React from "react";
-import SEO from "./SEO";
 import {
   Baby,
   BookOpen,
@@ -140,12 +139,6 @@ const exploreLinks = [
 const Programs = () => {
   return (
     <main className="programmes-page w-full overflow-hidden bg-white font-sans text-[#172554]">
-      <SEO
-        title="Online School Programs | Edulectual K12 Online School"
-        description="Explore Edulectual K12 Online School online school programs from Nursery to Grade 12, including Early Years, Primary, Middle School and Senior School."
-        path="/programs"
-      />
-
       {/* ================= HERO SECTION ================= */}
       <section className="relative overflow-hidden bg-gradient-to-r from-[#F0F5FF] via-[#FFF8F1] to-[#FCEEF2] px-6 py-16 md:px-12 md:py-20">
 

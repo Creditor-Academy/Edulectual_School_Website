@@ -1,4 +1,3 @@
-import React from 'react';
 
 const LearningGarageHero = () => (
   <section className="bg-[#f5f8fc] px-5 py-10 sm:px-6 sm:py-12 lg:px-10 lg:py-16">

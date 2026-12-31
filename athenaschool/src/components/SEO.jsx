@@ -1,12 +1,13 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
 import { SITE_URL } from "../config/siteUrl";
+import { canonicalPath, SITE_NAME } from "../seo/routeMeta";
 
 const SEO = ({
   title = "Edulectual K12 Online School | Nursery to Grade 12",
 
   description =
-    "Explore Edulectual K12 Online School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
+  "Explore Edulectual K12 Online School, offering live online education from Nursery to Grade 12 through British and Indian curriculum pathways.",
 
   path = "/",
 
@@ -14,13 +15,14 @@ const SEO = ({
 
   noindex = false,
   noCanonical = false,
+  jsonLd = [],
 }) => {
 
-  // Normalize the production domain.
+  // Normalize the production domain and clean path.
   const baseURL = SITE_URL.replace(/\/+$/, "");
-
-  // Normalize the page path.
-  const normalizedPath = `/${path.replace(/^\/+|\/+$/g, "")}`;
+  const normalizedPath = canonicalPath(
+    path.startsWith("/") ? path : `/${path}`
+  );
 
   // Generate canonical URL.
   const canonicalURL =
@@ -62,15 +64,9 @@ const SEO = ({
       )}
 
       {/* Open Graph Metadata */}
-      <meta
-        property="og:type"
-        content="website"
-      />
-
-      <meta
-        property="og:site_name"
-        content="Edulectual K12 Online School"
-      />
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content={SITE_NAME} />
+      <meta property="og:locale" content="en" />
 
       <meta
         property="og:url"
@@ -118,6 +114,11 @@ const SEO = ({
         content={imageURL}
       />
 
+      {(Array.isArray(jsonLd) ? jsonLd : [jsonLd]).filter(Boolean).map((data, index) => (
+        <script key={index} type="application/ld+json">
+          {JSON.stringify(data)}
+        </script>
+      ))}
     </Helmet>
   );
 };

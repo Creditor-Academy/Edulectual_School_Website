@@ -17,7 +17,10 @@ npm ci
 ```
 
 **Environment variables (names only)**
-None used by the code (only Vite's built-in dev/prod flags).
+- `VITE_SITE_URL`: public origin for canonicals, the sitemap, robots.txt and prerendered pages. When unset, the build uses https://k12onlineschool.edulectual.com.
+- `VITE_GTM_ID`: Google Tag Manager container ID. When unset, no tracking snippet is rendered.
+- `VITE_GSC_VERIFICATION`: Google Search Console verification token (the `content` value only, not the whole meta tag). When set, every page includes `<meta name="google-site-verification" content="...">`. When unset, that tag is not rendered.
+- `VITE_CLARITY_ID`: Microsoft Clarity project ID. When unset, Clarity is not loaded.
 
 **Services:** None; there is no backend in this repo.
 

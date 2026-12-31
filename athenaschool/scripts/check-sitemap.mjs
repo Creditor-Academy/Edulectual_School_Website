@@ -20,10 +20,29 @@ for (const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   locations.push(pathname.startsWith("/") ? pathname.replace(/\/+$/, "") || "/" : `/${pathname}`);
 }
 
+// Every canonical page in routeMeta must be in the sitemap, and alias routes must stay out.
+const { ALIASES, ROUTE_META } = await import("../src/seo/routeMeta.js");
+const notListed = ROUTE_META.map((m) => m.path).filter((p) => !locations.includes(p));
+if (notListed.length > 0) {
+  console.error("Pages in routeMeta.js but not in the sitemap:", notListed.join(", "));
+  process.exit(1);
+}
+
+const canonicalRoutes = [...routes].filter((pathname) => !Object.prototype.hasOwnProperty.call(ALIASES, pathname));
+const omitted = canonicalRoutes.filter((pathname) => !locations.includes(pathname));
+const aliasListed = locations.filter((pathname) => Object.prototype.hasOwnProperty.call(ALIASES, pathname));
 const missing = locations.filter((pathname) => !routes.has(pathname));
 const duplicates = locations.filter((pathname, index) => locations.indexOf(pathname) !== index);
 
-if (missing.length > 0 || duplicates.length > 0) {
+if (omitted.length > 0 || aliasListed.length > 0 || missing.length > 0 || duplicates.length > 0) {
+  if (omitted.length > 0) {
+    console.error("Canonical routes missing from sitemap.xml:");
+    for (const pathname of omitted) console.error(`  ${pathname}`);
+  }
+  if (aliasListed.length > 0) {
+    console.error("Alias routes should not be in sitemap.xml:");
+    for (const pathname of aliasListed) console.error(`  ${pathname}`);
+  }
   if (missing.length > 0) {
     console.error("Sitemap URLs with no route in App.jsx:");
     for (const pathname of missing) console.error(`  ${pathname}`);
